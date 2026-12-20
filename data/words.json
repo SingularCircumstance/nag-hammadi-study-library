@@ -1,0 +1,942 @@
+{
+ "id": "words",
+ "title": "Words and names",
+ "groups": [
+  {
+   "name": "Words",
+   "items": [
+    {
+     "t": "aeon",
+     "d": "An eternal being or realm of the divine world. The Greek word means an age, and in these texts it is a time, a place and a living being at once. Some texts, Pistis Sophia among them, also use it for the lower heavens of the rulers.",
+     "alt": "æon in Pistis Sophia",
+     "see": [
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "viii1",
+       "Zostrianos"
+      ],
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ],
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ],
+      [
+       "ps2",
+       "Pistis Sophia Book 2"
+      ],
+      [
+       "i5",
+       "Tripartite Tractate"
+      ]
+     ]
+    },
+    {
+     "t": "archon",
+     "d": "One of the powers that made the lower world and govern it. Archon is the Greek word for ruler. Mead always writes “ruler”; the Zinner translations usually keep “archon”.",
+     "alt": "ruler",
+     "see": [
+      [
+       "ps4",
+       "Pistis Sophia Book 4"
+      ],
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "ps2",
+       "Pistis Sophia Book 2"
+      ],
+      [
+       "ps3",
+       "Pistis Sophia Book 3"
+      ],
+      [
+       "ps5",
+       "Pistis Sophia Book 5"
+      ]
+     ]
+    },
+    {
+     "t": "the Fullness",
+     "d": "The divine world as a whole, complete and lacking nothing. The Greek word is pleroma, which many books on Gnosticism leave untranslated.",
+     "alt": "Pleroma",
+     "see": [
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ],
+      [
+       "xi2",
+       "A Valentinian Exposition and Liturgical Readings"
+      ],
+      [
+       "i5",
+       "Tripartite Tractate"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ],
+      [
+       "ix2",
+       "Thought of Norea"
+      ]
+     ]
+    },
+    {
+     "t": "deficiency",
+     "d": "What went missing through Sophia's error, and the state of the world that came of it. It is the opposite of the Fullness, and salvation is its filling up.",
+     "see": [
+      [
+       "i5",
+       "Tripartite Tractate"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "viii2",
+       "Letter of Peter to Philip"
+      ],
+      [
+       "viii1",
+       "Zostrianos"
+      ],
+      [
+       "iii5",
+       "Dialogue of the Savior"
+      ],
+      [
+       "iii4",
+       "Sophia of Jesus Christ"
+      ]
+     ]
+    },
+    {
+     "t": "the All",
+     "d": "Everything that has come forth from the Father, usually meaning the divine world and all who belong to it.",
+     "see": [
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "xi2",
+       "A Valentinian Exposition and Liturgical Readings"
+      ],
+      [
+       "xiii1",
+       "Three Forms of Primal Thought"
+      ],
+      [
+       "ii4",
+       "Substance of the Archons"
+      ],
+      [
+       "x1",
+       "Marsanes"
+      ],
+      [
+       "ix1",
+       "Melchizedek"
+      ]
+     ]
+    },
+    {
+     "t": "gnosis",
+     "d": "Knowledge in the sense of knowing a person, not knowing a fact: knowing God, and so knowing who you are and where you come from. Most of the translations here simply say “knowledge”. Mead keeps the Greek word.",
+     "alt": "knowledge",
+     "see": [
+      [
+       "ps2",
+       "Pistis Sophia Book 2"
+      ],
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ],
+      [
+       "ps4",
+       "Pistis Sophia Book 4"
+      ]
+     ]
+    },
+    {
+     "t": "bridal chamber",
+     "d": "In the Gospel of Philip, the highest of the sacraments, in which what was divided is made one. In other texts it is a picture of the soul's reunion with its true partner.",
+     "see": [
+      [
+       "philip",
+       "Gospel of Philip"
+      ],
+      [
+       "ii6",
+       "Exegesis on the Soul"
+      ],
+      [
+       "i5",
+       "Tripartite Tractate"
+      ],
+      [
+       "thomas",
+       "Gospel of Thomas"
+      ]
+     ]
+    },
+    {
+     "t": "chrism",
+     "d": "Anointing with oil. Philip ranks it above baptism, and plays on the words chrism, Christ and Christian.",
+     "alt": "anointing",
+     "see": [
+      [
+       "philip",
+       "Gospel of Philip"
+      ],
+      [
+       "ps4",
+       "Pistis Sophia Book 4"
+      ],
+      [
+       "ps3",
+       "Pistis Sophia Book 3"
+      ]
+     ]
+    },
+    {
+     "t": "rest",
+     "d": "The state of one who has found what they sought and is at home. The usual word for salvation in these texts.",
+     "alt": "repose",
+     "see": [
+      [
+       "i5",
+       "Tripartite Tractate"
+      ],
+      [
+       "vii1",
+       "Paraphrase of Shem"
+      ],
+      [
+       "iii4",
+       "Sophia of Jesus Christ"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "iii3",
+       "Eugnostos the Blessed"
+      ],
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ]
+     ]
+    },
+    {
+     "t": "mystery",
+     "d": "A hidden truth, or a rite that conveys it. In Pistis Sophia it nearly always means a rite or a word of power.",
+     "see": [
+      [
+       "ps2",
+       "Pistis Sophia Book 2"
+      ],
+      [
+       "ps3",
+       "Pistis Sophia Book 3"
+      ],
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ],
+      [
+       "ps4",
+       "Pistis Sophia Book 4"
+      ],
+      [
+       "ps5",
+       "Pistis Sophia Book 5"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ]
+     ]
+    },
+    {
+     "t": "counterfeit spirit",
+     "d": "A spirit that the rulers fasten to human beings to lead them astray and make them forget.",
+     "alt": "counterfeiting spirit, vile spirit",
+     "see": [
+      [
+       "ps3",
+       "Pistis Sophia Book 3"
+      ],
+      [
+       "ps4",
+       "Pistis Sophia Book 4"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ]
+     ]
+    },
+    {
+     "t": "the Eighth",
+     "d": "The eighth heaven, above the seven that belong to the planets and their rulers. To reach it is to be free of them.",
+     "alt": "Ogdoad",
+     "see": [
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ],
+      [
+       "iii4",
+       "Sophia of Jesus Christ"
+      ],
+      [
+       "ii5",
+       "On the Origin of the World"
+      ],
+      [
+       "vi6",
+       "Discourse on the Eighth and Ninth"
+      ],
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ],
+      [
+       "iii3",
+       "Eugnostos the Blessed"
+      ]
+     ]
+    },
+    {
+     "t": "Logos",
+     "d": "Greek for word, reason or message. Sometimes a name for Christ, sometimes for the saving message itself.",
+     "alt": "Word",
+     "see": [
+      [
+       "vii1",
+       "Paraphrase of Shem"
+      ],
+      [
+       "vii4",
+       "Teachings of Silvanus"
+      ],
+      [
+       "ix3",
+       "Testimony of Truth"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ],
+      [
+       "vii2",
+       "Second Discourse of the Great Seth"
+      ]
+     ]
+    },
+    {
+     "t": "five seals",
+     "d": "A rite of the Sethian texts, linked with baptism. The texts name it and do not describe it.",
+     "see": [
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ],
+      [
+       "xiii1",
+       "Three Forms of Primal Thought"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Names",
+   "items": [
+    {
+     "t": "the Invisible Spirit",
+     "d": "The highest God in the Sethian texts, of whom nothing can be said except what he is not.",
+     "alt": "Unseen Spirit",
+     "see": [
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "viii1",
+       "Zostrianos"
+      ],
+      [
+       "xi3",
+       "Stranger"
+      ],
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ]
+     ]
+    },
+    {
+     "t": "Barbēlō (Barbelo)",
+     "d": "The first to come forth from the Invisible Spirit: his thought, and the Mother of all that follows.",
+     "alt": "Forethought",
+     "see": [
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "viii1",
+       "Zostrianos"
+      ],
+      [
+       "xi3",
+       "Stranger"
+      ],
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ],
+      [
+       "ps5",
+       "Pistis Sophia Book 5"
+      ],
+      [
+       "ps2",
+       "Pistis Sophia Book 2"
+      ]
+     ],
+     "k": "words-barbelo"
+    },
+    {
+     "t": "the Self-Generated",
+     "d": "The divine Son, child of the Spirit and Barbēlō. The Secret Book of John identifies him with Christ.",
+     "alt": "Autogenes",
+     "see": [
+      [
+       "viii1",
+       "Zostrianos"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ],
+      [
+       "iii4",
+       "Sophia of Jesus Christ"
+      ],
+      [
+       "xi3",
+       "Stranger"
+      ],
+      [
+       "x1",
+       "Marsanes"
+      ]
+     ]
+    },
+    {
+     "t": "the Four Lights",
+     "d": "Four great lights that stand around the Self-Generated. Ēlēlēth (Eleleth) is the one who comes to help Nōrea (Norea).",
+     "alt": "Harmozel, Oroiael, Daveithai, Eleleth",
+     "see": [
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "viii1",
+       "Zostrianos"
+      ],
+      [
+       "xiii1",
+       "Three Forms of Primal Thought"
+      ],
+      [
+       "ix1",
+       "Melchizedek"
+      ],
+      [
+       "ii4",
+       "Substance of the Archons"
+      ]
+     ]
+    },
+    {
+     "t": "Sophia",
+     "d": "Wisdom, the youngest of the aeons. She acts without her partner, and from that act come the chief ruler and the lower world. She repents and is restored. Much of this library is the telling of her story.",
+     "alt": "Wisdom; Pistis Sophia, “Faith-Wisdom”",
+     "see": [
+      [
+       "ps2",
+       "Pistis Sophia Book 2"
+      ],
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ],
+      [
+       "iii4",
+       "Sophia of Jesus Christ"
+      ],
+      [
+       "iii3",
+       "Eugnostos the Blessed"
+      ],
+      [
+       "ii5",
+       "On the Origin of the World"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ]
+     ]
+    },
+    {
+     "t": "Achamoth",
+     "d": "From the Hebrew word for wisdom. In Valentinian teaching, a lower Sophia, the daughter of the higher one.",
+     "see": [
+      [
+       "v3",
+       "First Apocalypse of James"
+      ],
+      [
+       "philip",
+       "Gospel of Philip"
+      ]
+     ]
+    },
+    {
+     "t": "Ialdabaōth (Yaldabaoth)",
+     "d": "The chief ruler, the misshapen child of Sophia. He makes the lower world and says he is the only god. In Pistis Sophia he has become one of the punishers in the chaos.",
+     "alt": "Yaltabaoth; also Saklas (“fool”) and Samael",
+     "see": [
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "ps6",
+       "Pistis Sophia Book 6"
+      ],
+      [
+       "ii4",
+       "Substance of the Archons"
+      ],
+      [
+       "xiii1",
+       "Three Forms of Primal Thought"
+      ],
+      [
+       "ps3",
+       "Pistis Sophia Book 3"
+      ],
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ]
+     ],
+     "k": "words-yaldabaoth"
+    },
+    {
+     "t": "Sabaōth (Sabaoth)",
+     "d": "A son of Ialdabaōth who, in two texts of Codex II, turns from his father and is raised up. Pistis Sophia has several figures of this name, a good one and a rebel one, so read carefully.",
+     "see": [
+      [
+       "ii5",
+       "On the Origin of the World"
+      ],
+      [
+       "ps5",
+       "Pistis Sophia Book 5"
+      ],
+      [
+       "ps2",
+       "Pistis Sophia Book 2"
+      ],
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "ps6",
+       "Pistis Sophia Book 6"
+      ]
+     ],
+     "k": "words-sabaoth"
+    },
+    {
+     "t": "Adamas",
+     "d": "The heavenly Adam, the perfect human being after whom earthly Adam is modelled. Take care: in Pistis Sophia the name Adamas belongs to a hostile ruler.",
+     "alt": "Geradamas",
+     "see": [
+      [
+       "ps2",
+       "Pistis Sophia Book 2"
+      ],
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ],
+      [
+       "ps6",
+       "Pistis Sophia Book 6"
+      ],
+      [
+       "ps5",
+       "Pistis Sophia Book 5"
+      ],
+      [
+       "viii1",
+       "Zostrianos"
+      ],
+      [
+       "ps3",
+       "Pistis Sophia Book 3"
+      ]
+     ]
+    },
+    {
+     "t": "Sēth (Seth)",
+     "d": "The third son of Adam and Euha (Eve). In the Sethian texts he is the father of a holy people and comes back to save them.",
+     "see": [
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ],
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "vii5",
+       "Three Steles of Seth"
+      ],
+      [
+       "viii1",
+       "Zostrianos"
+      ],
+      [
+       "v5",
+       "Apocalypse of Adam"
+      ]
+     ],
+     "k": "words-seth"
+    },
+    {
+     "t": "Nōrea (Norea)",
+     "d": "A daughter of Euha who defies the rulers and calls on the true God for help.",
+     "see": [
+      [
+       "ii4",
+       "Substance of the Archons"
+      ],
+      [
+       "ix2",
+       "Thought of Norea"
+      ]
+     ],
+     "k": "words-norea"
+    },
+    {
+     "t": "Zōē (Zoe)",
+     "d": "Greek for life. A daughter of Sophia who teaches and helps in two texts of Codex II.",
+     "alt": "Life",
+     "see": [
+      [
+       "ii5",
+       "On the Origin of the World"
+      ],
+      [
+       "ii4",
+       "Substance of the Archons"
+      ]
+     ],
+     "k": "words-zoe"
+    },
+    {
+     "t": "Mariham Magdalēnē (Mary Magdalene)",
+     "d": "The disciple who understands most and asks most. She is the chief speaker in the Gospel of Mary and Pistis Sophia, and the companion of the Lord in the Gospel of Philip. In some texts it is not certain which Mariham (Mary) is meant.",
+     "alt": "Mary, Mariam",
+     "see": [
+      [
+       "mary",
+       "Gospel of Mary"
+      ],
+      [
+       "philip",
+       "Gospel of Philip"
+      ],
+      [
+       "thomas",
+       "Gospel of Thomas"
+      ],
+      [
+       "iii5",
+       "Dialogue of the Savior"
+      ],
+      [
+       "iii4",
+       "Sophia of Jesus Christ"
+      ],
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ],
+      [
+       "ps2",
+       "Pistis Sophia Book 2"
+      ],
+      [
+       "ps3",
+       "Pistis Sophia Book 3"
+      ],
+      [
+       "ps4",
+       "Pistis Sophia Book 4"
+      ]
+     ],
+     "k": "words-mary-magdalene"
+    },
+    {
+     "t": "Melchizedek",
+     "d": "The priest-king of Genesis 14. In Pistis Sophia he is the great Receiver who gathers the light back from the rulers; one damaged text of Codex IX bears his name.",
+     "alt": "Melchisedec",
+     "see": [
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ],
+      [
+       "ps4",
+       "Pistis Sophia Book 4"
+      ],
+      [
+       "ps5",
+       "Pistis Sophia Book 5"
+      ],
+      [
+       "ix1",
+       "Melchizedek"
+      ]
+     ]
+    },
+    {
+     "t": "Ieou (Yew)",
+     "d": "In Pistis Sophia, the overseer of the Light who put the rulers in their places. Mead spells the name Yew.",
+     "alt": "Ieou, Jeu",
+     "see": [
+      [
+       "ps4",
+       "Pistis Sophia Book 4"
+      ],
+      [
+       "ps5",
+       "Pistis Sophia Book 5"
+      ],
+      [
+       "ps2",
+       "Pistis Sophia Book 2"
+      ],
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ]
+     ],
+     "k": "words-yew"
+    },
+    {
+     "t": "the Virgin of Light",
+     "d": "In Pistis Sophia, the judge of souls after death.",
+     "see": [
+      [
+       "ps3",
+       "Pistis Sophia Book 3"
+      ],
+      [
+       "ps4",
+       "Pistis Sophia Book 4"
+      ],
+      [
+       "ps2",
+       "Pistis Sophia Book 2"
+      ],
+      [
+       "ps6",
+       "Pistis Sophia Book 6"
+      ],
+      [
+       "ps1",
+       "Pistis Sophia Book 1"
+      ]
+     ]
+    },
+    {
+     "t": "Hermes Trismegistus",
+     "d": "“Thrice-great Hermes”, the teacher in the Hermetic writings, which are Egyptian and Greek but not Christian. Three of them were copied into Codex VI.",
+     "see": [
+      [
+       "vi6",
+       "Discourse on the Eighth and Ninth"
+      ],
+      [
+       "vi7",
+       "Prayer of Thanksgiving"
+      ],
+      [
+       "vi8",
+       "Excerpt from the Perfect Discourse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kinds of text",
+   "items": [
+    {
+     "t": "Sethian",
+     "d": "A modern name for the texts that tell the story of the Invisible Spirit, Barbēlō, Sophia and Ialdabaōth and honour Sēth. The ancient authors did not use it.",
+     "see": [
+      [
+       "ii1",
+       "Secret Book of John"
+      ],
+      [
+       "iii2",
+       "Sacred Book of the Great Unseen Spirit"
+      ],
+      [
+       "ii4",
+       "Substance of the Archons"
+      ],
+      [
+       "v5",
+       "Apocalypse of Adam"
+      ],
+      [
+       "vii5",
+       "Three Steles of Seth"
+      ],
+      [
+       "viii1",
+       "Zostrianos"
+      ],
+      [
+       "xi3",
+       "Stranger"
+      ],
+      [
+       "xiii1",
+       "Three Forms of Primal Thought"
+      ]
+     ]
+    },
+    {
+     "t": "Valentinian",
+     "d": "The school of Valentinus, a Christian teacher at Rome in the second century. Its texts are closer in feeling to the New Testament and speak of the Father, the Son and the Fullness.",
+     "see": [
+      [
+       "truth",
+       "Gospel of Truth"
+      ],
+      [
+       "philip",
+       "Gospel of Philip"
+      ],
+      [
+       "i4",
+       "Treatise on the Resurrection"
+      ],
+      [
+       "i5",
+       "Tripartite Tractate"
+      ],
+      [
+       "xi1",
+       "Interpretation of Knowledge"
+      ],
+      [
+       "xi2",
+       "A Valentinian Exposition and Liturgical Readings"
+      ]
+     ]
+    },
+    {
+     "t": "Hermetic",
+     "d": "Belonging to the teaching of Hermes Trismegistus.",
+     "see": [
+      [
+       "vi6",
+       "Discourse on the Eighth and Ninth"
+      ],
+      [
+       "vi7",
+       "Prayer of Thanksgiving"
+      ],
+      [
+       "vi8",
+       "Excerpt from the Perfect Discourse"
+      ]
+     ]
+    },
+    {
+     "t": "codex",
+     "d": "A book with pages, as opposed to a scroll. The Nag Hammadi find is thirteen codices, numbered with Roman numerals."
+    },
+    {
+     "t": "tractate",
+     "d": "One text within a codex. “II,3” means the third text in Codex II."
+    },
+    {
+     "t": "lacuna",
+     "d": "A hole or lost patch in a manuscript. Words restored by editors stand in square brackets."
+    }
+   ]
+  }
+ ],
+ "lead": [
+  "The same words and names come back in text after text, and no single text explains them. This page gathers the ones a reader meets most often. It was written for this library and is not part of any ancient text.",
+  "Spellings change from one translation to the next, so other forms are given beside each word. The texts listed under “Found in” are those in this library that use the word most; the lists are counted from the texts themselves, not chosen by hand, except under Mariham Magdalēnē (Mary Magdalene), Melchizedek, Hermes and the three kinds of text.",
+  "Names in our own explanations are given as the Coptic spells them, with the usual English form in parentheses at the first mention. Quotes, titles and link labels keep the spelling of the translation they come from."
+ ]
+}

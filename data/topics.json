@@ -1,0 +1,8625 @@
+{
+ "id": "topics",
+ "title": "Topic index",
+ "lead": [
+  "Every passage in the English texts of this library that mentions a topic, text by text. It was made by searching the translations for the words each topic uses, so it finds words, not ideas: a passage that talks about a topic in other words will not be listed, and a few listed passages only mention the word in passing.",
+  "Translators use different words for the same thing. Mead writes ruler where Zinner writes archon, so look under both. The Sophia and Mary page has a hand-picked version of the first topic.",
+  "Names in our own explanations are given as the Coptic spells them, with the usual English form in parentheses at the first mention. Quotes, titles and link labels keep the spelling of the translation they come from."
+ ],
+ "groups": [
+  {
+   "name": "Sophia",
+   "items": [
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-7",
+       "Chapter 7"
+      ],
+      [
+       "ii1-ii-9",
+       "Chapter 9 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-ii-16",
+       "Chapter 16"
+      ],
+      [
+       "ii1-ii-19",
+       "Chapter 19 · Codices II and IV together"
+      ],
+      [
+       "ii1-iv-7",
+       "Chapter 7"
+      ],
+      [
+       "ii1-iv-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-iv-16",
+       "Chapter 16"
+      ],
+      [
+       "ii1-bg-7",
+       "Chapter 7"
+      ],
+      [
+       "ii1-bg-9",
+       "Chapter 9"
+      ],
+      [
+       "ii1-bg-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-bg-13",
+       "Chapter 13"
+      ],
+      [
+       "ii1-bg-14",
+       "Chapter 14"
+      ],
+      [
+       "ii1-iii-7",
+       "Chapter 7"
+      ],
+      [
+       "ii1-iii-9",
+       "Chapter 9"
+      ],
+      [
+       "ii1-iii-13",
+       "Chapter 13"
+      ],
+      [
+       "ii1-iii-14",
+       "Chapter 14"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "Wisdom, the youngest power of the upper world, whose fall and repentance set the big story going. Also called Pistis Sophia, Sophia Zōē (Zoe) or the Mother. 124 passages in 20 texts."
+    },
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-2",
+       "Samael, the “Blind God”"
+      ],
+      [
+       "ii4-10",
+       "The Origin of the Blind God"
+      ],
+      [
+       "ii4-11",
+       "God of Hosts, Sabaoth"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "On the Origin of the World",
+     "see": [
+      [
+       "ii5-2",
+       "The Emanation of Sophia and the Hosts"
+      ],
+      [
+       "ii5-3",
+       "The Manifestation of Yaldabaoth"
+      ],
+      [
+       "ii5-5",
+       "The Seven Heavens of Chaos"
+      ],
+      [
+       "ii5-7",
+       "Sabaoth Sings Praises to Pistis"
+      ],
+      [
+       "ii5-8",
+       "Sabaoth Creates Angels, Israel, and Jesus Christ"
+      ],
+      [
+       "ii5-11",
+       "Adam of Light"
+      ],
+      [
+       "ii5-15",
+       "The Creation of Heavenly Bodies"
+      ],
+      [
+       "ii5-16",
+       "The Creation of the Man"
+      ],
+      [
+       "ii5-18",
+       "The Seven Archons Fashion Adam"
+      ],
+      [
+       "ii5-19",
+       "Eve Gives Life to Adam"
+      ],
+      [
+       "ii5-24",
+       "Sophia Zoe"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sacred Book of the Great Unseen Spirit",
+     "see": [
+      [
+       "iii2-10",
+       "The Creation of the Material World"
+      ],
+      [
+       "iii2-14",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Eugnostos the Blessed",
+     "see": [
+      [
+       "iii3-5",
+       "The Immortal Human and Sophia"
+      ],
+      [
+       "iii3-8",
+       "The Savior, Pistis Sophia, and Six Androgynous Spiritual Entities"
+      ],
+      [
+       "iii3-11",
+       "The Names of the Aeons"
+      ],
+      [
+       "iii3-12",
+       "The Aeons are Completed"
+      ],
+      [
+       "iii3-13",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sophia of Jesus Christ",
+     "see": [
+      [
+       "iii4-1",
+       "Opening"
+      ],
+      [
+       "iii4-6",
+       "The Immortal Human, Sophia, and Ogdoad"
+      ],
+      [
+       "iii4-7",
+       "The First-Begotten Androgynous Son"
+      ],
+      [
+       "iii4-8",
+       "Savior and Pistis Sophia"
+      ],
+      [
+       "iii4-9",
+       "The Aeons"
+      ],
+      [
+       "iii4-10",
+       "Mother Sophia and Yaldabaoth"
+      ],
+      [
+       "iii4-11",
+       "Conclusion"
+      ],
+      [
+       "iii4-12",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-app2",
+       "The soul on the Way of the Midst"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-29",
+       "Chapter 29"
+      ],
+      [
+       "ps1-30",
+       "Chapter 30"
+      ],
+      [
+       "ps1-31",
+       "Chapter 31"
+      ],
+      [
+       "ps1-32",
+       "Chapter 32"
+      ],
+      [
+       "ps1-33",
+       "Chapter 33"
+      ],
+      [
+       "ps1-34",
+       "Chapter 34"
+      ],
+      [
+       "ps1-35",
+       "Chapter 35"
+      ],
+      [
+       "ps1-36",
+       "Chapter 36"
+      ],
+      [
+       "ps1-37",
+       "Chapter 37"
+      ],
+      [
+       "ps1-38",
+       "Chapter 38"
+      ],
+      [
+       "ps1-39",
+       "Chapter 39"
+      ],
+      [
+       "ps1-40",
+       "Chapter 40"
+      ],
+      [
+       "ps1-41",
+       "Chapter 41"
+      ],
+      [
+       "ps1-42",
+       "Chapter 42"
+      ],
+      [
+       "ps1-43",
+       "Chapter 43"
+      ],
+      [
+       "ps1-44",
+       "Chapter 44"
+      ],
+      [
+       "ps1-45",
+       "Chapter 45"
+      ],
+      [
+       "ps1-46",
+       "Chapter 46"
+      ],
+      [
+       "ps1-47",
+       "Chapter 47"
+      ],
+      [
+       "ps1-48",
+       "Chapter 48"
+      ],
+      [
+       "ps1-49",
+       "Chapter 49"
+      ],
+      [
+       "ps1-50",
+       "Chapter 50"
+      ],
+      [
+       "ps1-51",
+       "Chapter 51"
+      ],
+      [
+       "ps1-52",
+       "Chapter 52"
+      ],
+      [
+       "ps1-53",
+       "Chapter 53"
+      ],
+      [
+       "ps1-54",
+       "Chapter 54"
+      ],
+      [
+       "ps1-55",
+       "Chapter 55"
+      ],
+      [
+       "ps1-56",
+       "Chapter 56"
+      ],
+      [
+       "ps1-57",
+       "Chapter 57"
+      ],
+      [
+       "ps1-58",
+       "Chapter 58"
+      ],
+      [
+       "ps1-59",
+       "Chapter 59"
+      ],
+      [
+       "ps1-60",
+       "Chapter 60"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-63",
+       "Chapter 63"
+      ],
+      [
+       "ps2-64",
+       "Chapter 64"
+      ],
+      [
+       "ps2-65",
+       "Chapter 65"
+      ],
+      [
+       "ps2-66",
+       "Chapter 66"
+      ],
+      [
+       "ps2-67",
+       "Chapter 67"
+      ],
+      [
+       "ps2-68",
+       "Chapter 68"
+      ],
+      [
+       "ps2-69",
+       "Chapter 69"
+      ],
+      [
+       "ps2-70",
+       "Chapter 70"
+      ],
+      [
+       "ps2-71",
+       "Chapter 71"
+      ],
+      [
+       "ps2-72",
+       "Chapter 72"
+      ],
+      [
+       "ps2-73",
+       "Chapter 73"
+      ],
+      [
+       "ps2-74",
+       "Chapter 74"
+      ],
+      [
+       "ps2-75",
+       "Chapter 75"
+      ],
+      [
+       "ps2-76",
+       "Chapter 76"
+      ],
+      [
+       "ps2-77",
+       "Chapter 77"
+      ],
+      [
+       "ps2-78",
+       "Chapter 78"
+      ],
+      [
+       "ps2-79",
+       "Chapter 79"
+      ],
+      [
+       "ps2-80",
+       "Chapter 80"
+      ],
+      [
+       "ps2-81",
+       "Chapter 81"
+      ],
+      [
+       "ps2-82",
+       "Chapter 82"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-137",
+       "Chapter 137"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "First Apocalypse of James",
+     "see": [
+      [
+       "v3-v-11",
+       "Chapter 11"
+      ],
+      [
+       "v3-v-12",
+       "Chapter 12"
+      ],
+      [
+       "v3-ct-11",
+       "Chapter 11"
+      ],
+      [
+       "v3-ct-12",
+       "Chapter 12"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Idea of Our Great Power",
+     "see": [
+      [
+       "vi4-9",
+       "The Archon of the West"
+      ],
+      [
+       "vi4-11",
+       "The Aeon of Beauty"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Paraphrase of Shem",
+     "see": [
+      [
+       "vii1-23",
+       "The Memorial of the Son of the Majesty"
+      ],
+      [
+       "vii1-24",
+       "The Paraphrase of the Memorial"
+      ],
+      [
+       "vii1-31",
+       "Shem’s Mind Dons the Deathless Memorial"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Discourse of the Great Seth",
+     "see": [
+      [
+       "vii2-2",
+       "The Incarnation"
+      ],
+      [
+       "vii2-9",
+       "I am Christ, the Son of Man"
+      ],
+      [
+       "vii2-10",
+       "Salvation and Harmony"
+      ],
+      [
+       "vii2-11",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-8",
+       "Authrounios Describes the Creation"
+      ],
+      [
+       "viii1-11",
+       "Differences Between Souls"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Marsanes",
+     "see": [
+      [
+       "x1-2",
+       "The Thirteen Seals"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Interpretation of Knowledge",
+     "see": [
+      [
+       "xi1-6",
+       "Sleep, Sabbath, and the Son"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "A Valentinian Exposition and Liturgical Readings",
+     "see": [
+      [
+       "xi2-6",
+       "The Fall and Repentance of Sophia"
+      ],
+      [
+       "xi2-7",
+       "The Creation"
+      ],
+      [
+       "xi2-8",
+       "The Creation of the Angels"
+      ],
+      [
+       "xi2-10",
+       "The All will be Rectified"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Three Forms of Primal Thought",
+     "see": [
+      [
+       "xiii1-9",
+       "Primal Thought Responds"
+      ],
+      [
+       "xiii1-14",
+       "The Three Descents of Primal Thought"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "On the Origin of the World (Codex XIII fragments)",
+     "see": [
+      [
+       "xiii2-2",
+       "The Seven Heavens of Chaos (Corresponds to NHC II, 5, 102)"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Mariham (Mary)",
+   "items": [
+    {
+     "t": "Sophia of Jesus Christ",
+     "see": [
+      [
+       "iii4-5",
+       "The Father and the Generation Above Which There Is No Kingdom"
+      ],
+      [
+       "iii4-10",
+       "Mother Sophia and Yaldabaoth"
+      ],
+      [
+       "iii4-12",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "Mariham Magdalēnē (Mary Magdalene), and in some texts Maria (Mary) the mother of Iēsous (Jesus). Pistis Sophia has both. 113 passages in 17 texts.",
+     "k": "topics-mary-sophia-of-jesus-christ"
+    },
+    {
+     "t": "Dialogue of the Savior",
+     "see": [
+      [
+       "iii5-6",
+       "Seeking and Revealing"
+      ],
+      [
+       "iii5-8",
+       "The Place of Life"
+      ],
+      [
+       "iii5-11",
+       "The Great Height and the Abyss"
+      ],
+      [
+       "iii5-12",
+       "The Archons and the Bridal Chamber Garments"
+      ],
+      [
+       "iii5-13",
+       "Life and Death"
+      ],
+      [
+       "iii5-14",
+       "Understanding Everything"
+      ],
+      [
+       "iii5-15",
+       "The Works of the Father and the Works of the World"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-dialogue-of-the-savior"
+    },
+    {
+     "t": "Gospel of Mary",
+     "see": [
+      [
+       "mary-mary-and-jesus",
+       "Mary and Jesus"
+      ],
+      [
+       "mary-overcoming-the-powers",
+       "Overcoming the Powers"
+      ],
+      [
+       "mary-conflict-over-authority",
+       "Conflict over Authority"
+      ],
+      [
+       "mary-subtitle",
+       "Colophon"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-gospel-of-mary"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-the-virgin-birth",
+       "The Virgin Birth"
+      ],
+      [
+       "philip-father-son-and-holy-spirit",
+       "Father, Son, and Holy Spirit"
+      ],
+      [
+       "philip-becoming-christians",
+       "Becoming Christians"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-gospel-of-philip"
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-8",
+       "Chapter 8"
+      ],
+      [
+       "ps1-17",
+       "Chapter 17"
+      ],
+      [
+       "ps1-18",
+       "Chapter 18"
+      ],
+      [
+       "ps1-19",
+       "Chapter 19"
+      ],
+      [
+       "ps1-20",
+       "Chapter 20"
+      ],
+      [
+       "ps1-21",
+       "Chapter 21"
+      ],
+      [
+       "ps1-24",
+       "Chapter 24"
+      ],
+      [
+       "ps1-25",
+       "Chapter 25"
+      ],
+      [
+       "ps1-30",
+       "Chapter 30"
+      ],
+      [
+       "ps1-33",
+       "Chapter 33"
+      ],
+      [
+       "ps1-34",
+       "Chapter 34"
+      ],
+      [
+       "ps1-36",
+       "Chapter 36"
+      ],
+      [
+       "ps1-43",
+       "Chapter 43"
+      ],
+      [
+       "ps1-45",
+       "Chapter 45"
+      ],
+      [
+       "ps1-50",
+       "Chapter 50"
+      ],
+      [
+       "ps1-52",
+       "Chapter 52"
+      ],
+      [
+       "ps1-59",
+       "Chapter 59"
+      ],
+      [
+       "ps1-60",
+       "Chapter 60"
+      ],
+      [
+       "ps1-61",
+       "Chapter 61"
+      ],
+      [
+       "ps1-62",
+       "Chapter 62"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-pistis-sophia-book-1"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-72",
+       "Chapter 72"
+      ],
+      [
+       "ps2-73",
+       "Chapter 73"
+      ],
+      [
+       "ps2-74",
+       "Chapter 74"
+      ],
+      [
+       "ps2-83",
+       "Chapter 83"
+      ],
+      [
+       "ps2-84",
+       "Chapter 84"
+      ],
+      [
+       "ps2-85",
+       "Chapter 85"
+      ],
+      [
+       "ps2-86",
+       "Chapter 86"
+      ],
+      [
+       "ps2-87",
+       "Chapter 87"
+      ],
+      [
+       "ps2-88",
+       "Chapter 88"
+      ],
+      [
+       "ps2-89",
+       "Chapter 89"
+      ],
+      [
+       "ps2-90",
+       "Chapter 90"
+      ],
+      [
+       "ps2-94",
+       "Chapter 94"
+      ],
+      [
+       "ps2-95",
+       "Chapter 95"
+      ],
+      [
+       "ps2-96",
+       "Chapter 96"
+      ],
+      [
+       "ps2-97",
+       "Chapter 97"
+      ],
+      [
+       "ps2-98",
+       "Chapter 98"
+      ],
+      [
+       "ps2-99",
+       "Chapter 99"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-pistis-sophia-book-2"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-103",
+       "Chapter 103"
+      ],
+      [
+       "ps3-108",
+       "Chapter 108"
+      ],
+      [
+       "ps3-109",
+       "Chapter 109"
+      ],
+      [
+       "ps3-110",
+       "Chapter 110"
+      ],
+      [
+       "ps3-111",
+       "Chapter 111"
+      ],
+      [
+       "ps3-113",
+       "Chapter 113"
+      ],
+      [
+       "ps3-114",
+       "Chapter 114"
+      ],
+      [
+       "ps3-115",
+       "Chapter 115"
+      ],
+      [
+       "ps3-116",
+       "Chapter 116"
+      ],
+      [
+       "ps3-117",
+       "Chapter 117"
+      ],
+      [
+       "ps3-118",
+       "Chapter 118"
+      ],
+      [
+       "ps3-119",
+       "Chapter 119"
+      ],
+      [
+       "ps3-120",
+       "Chapter 120"
+      ],
+      [
+       "ps3-121",
+       "Chapter 121"
+      ],
+      [
+       "ps3-122",
+       "Chapter 122"
+      ],
+      [
+       "ps3-123",
+       "Chapter 123"
+      ],
+      [
+       "ps3-124",
+       "Chapter 124"
+      ],
+      [
+       "ps3-125",
+       "Chapter 125"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-pistis-sophia-book-3"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-126",
+       "Chapter 126"
+      ],
+      [
+       "ps4-127",
+       "Chapter 127"
+      ],
+      [
+       "ps4-128",
+       "Chapter 128"
+      ],
+      [
+       "ps4-129",
+       "Chapter 129"
+      ],
+      [
+       "ps4-130",
+       "Chapter 130"
+      ],
+      [
+       "ps4-131",
+       "Chapter 131"
+      ],
+      [
+       "ps4-132",
+       "Chapter 132"
+      ],
+      [
+       "ps4-133",
+       "Chapter 133"
+      ],
+      [
+       "ps4-134",
+       "Chapter 134"
+      ],
+      [
+       "ps4-135",
+       "Chapter 135"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-pistis-sophia-book-4"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-138",
+       "Chapter 138"
+      ],
+      [
+       "ps5-139",
+       "Chapter 139"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-pistis-sophia-book-5"
+    },
+    {
+     "t": "Pistis Sophia: Book 6",
+     "see": [
+      [
+       "ps6-144",
+       "Chapter 144"
+      ],
+      [
+       "ps6-145",
+       "Chapter 145"
+      ],
+      [
+       "ps6-146",
+       "Chapter 146"
+      ],
+      [
+       "ps6-148",
+       "Chapter 148"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-pistis-sophia-book-6"
+    },
+    {
+     "t": "Gospel of Thomas",
+     "see": [
+      [
+       "thomas-21",
+       "Saying 21"
+      ],
+      [
+       "thomas-114",
+       "Saying 114"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-gospel-of-thomas"
+    },
+    {
+     "t": "First Apocalypse of James",
+     "see": [
+      [
+       "v3-v-13",
+       "Chapter 13"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-first-apocalypse-of-james"
+    },
+    {
+     "t": "Second Apocalypse of James",
+     "see": [
+      [
+       "v4-3",
+       "A Priestly Relative Urges James’ Father to Intervene"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-second-apocalypse-of-james"
+    },
+    {
+     "t": "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English)",
+     "see": [
+      [
+       "ce01-187",
+       "Page 187"
+      ],
+      [
+       "ce01-188",
+       "Page 188"
+      ],
+      [
+       "ce01-189",
+       "Page 189"
+      ],
+      [
+       "ce01-190",
+       "Page 190"
+      ],
+      [
+       "ce01-191",
+       "Page 191"
+      ],
+      [
+       "ce01-192",
+       "Page 192"
+      ],
+      [
+       "ce01-197",
+       "Page 197"
+      ],
+      [
+       "ce01-204",
+       "Page 204"
+      ],
+      [
+       "ce01-205",
+       "Page 205"
+      ],
+      [
+       "ce01-206",
+       "Page 206"
+      ],
+      [
+       "ce01-212",
+       "Page 212"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-book-of-the-resurrection-of-jesus-christ-by-bartholomew-the-apostle-budge-s-english"
+    },
+    {
+     "t": "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English)",
+     "see": [
+      [
+       "ce05-339",
+       "Page 339"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-an-encomium-on-saint-john-the-baptist-attributed-to-john-chrysostom-budge-s-english"
+    },
+    {
+     "t": "Instructions of Apa Pachomius the Archimandrite (Budge’s English)",
+     "see": [
+      [
+       "ce06-362",
+       "Page 362"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-instructions-of-apa-pachomius-the-archimandrite-budge-s-english"
+    },
+    {
+     "t": "Book of the Resurrection: the Paris fragments (Budge’s English)",
+     "see": [
+      [
+       "ce07-219",
+       "Page 219"
+      ],
+      [
+       "ce07-220",
+       "Page 220"
+      ],
+      [
+       "ce07-221",
+       "Page 221"
+      ],
+      [
+       "ce07-222",
+       "Page 222"
+      ],
+      [
+       "ce07-224",
+       "Page 224"
+      ],
+      [
+       "ce07-225",
+       "Page 225"
+      ],
+      [
+       "ce07-226",
+       "Page 226"
+      ],
+      [
+       "ce07-230",
+       "Page 230"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-mary-book-of-the-resurrection-the-paris-fragments-budge-s-english"
+    }
+   ]
+  },
+  {
+   "name": "Barbēlō (Barbelo)",
+   "items": [
+    {
+     "t": "Gospel of Judas",
+     "see": [
+      [
+       "ct3-2",
+       "Chapter 2"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The first thought of the unknowable Father, the Mother-Father of everything. 29 passages in 9 texts.",
+     "k": "topics-barbelo-gospel-of-judas"
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-4",
+       "Chapter 4 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-5",
+       "Chapter 5"
+      ],
+      [
+       "ii1-ii-6",
+       "Chapter 6"
+      ],
+      [
+       "ii1-ii-7",
+       "Chapter 7"
+      ],
+      [
+       "ii1-iv-5",
+       "Chapter 5"
+      ],
+      [
+       "ii1-iv-6",
+       "Chapter 6"
+      ],
+      [
+       "ii1-iv-7",
+       "Chapter 7"
+      ],
+      [
+       "ii1-bg-4",
+       "Chapter 4"
+      ],
+      [
+       "ii1-bg-5",
+       "Chapter 5"
+      ],
+      [
+       "ii1-bg-6",
+       "Chapter 6"
+      ],
+      [
+       "ii1-bg-7",
+       "Chapter 7"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-barbelo-secret-book-of-john"
+    },
+    {
+     "t": "Sacred Book of the Great Unseen Spirit",
+     "see": [
+      [
+       "iii2-15",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-barbelo-sacred-book-of-the-great-unseen-spirit"
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-ii-16",
+       "The defences: the seventh to the thirteenth aeon"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-barbelo-books-of-jeu-our-translation-draft-in-progress"
+    },
+    {
+     "t": "Three Steles of Seth",
+     "see": [
+      [
+       "vii5-2",
+       "The Three Steles"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-barbelo-three-steles-of-seth"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-9",
+       "Zostrianos Asks Ephesech About the Waters"
+      ],
+      [
+       "viii1-18",
+       "Youel Instructs and Baptizes Zostrianos"
+      ],
+      [
+       "viii1-21",
+       "Barbelo"
+      ],
+      [
+       "viii1-23",
+       "The Four Lights"
+      ],
+      [
+       "viii1-25",
+       "Protophanes"
+      ],
+      [
+       "viii1-27",
+       "Conclusion: The Crowned Zostrianos Descends and Awakens the Straying Ones"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-barbelo-zostrianos"
+    },
+    {
+     "t": "Marsanes",
+     "see": [
+      [
+       "x1-2",
+       "The Thirteen Seals"
+      ],
+      [
+       "x1-4",
+       "The Triple-Powered One"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-barbelo-marsanes"
+    },
+    {
+     "t": "Stranger",
+     "see": [
+      [
+       "xi3-2",
+       "Barbelos is Triple-Male"
+      ],
+      [
+       "xi3-4",
+       "Youel’s Second Revelation"
+      ],
+      [
+       "xi3-5",
+       "Youel’s Third Revelation"
+      ],
+      [
+       "xi3-7",
+       "Youel’s Fifth Revelation"
+      ],
+      [
+       "xi3-8",
+       "The Stranger Ascends"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-barbelo-stranger"
+    },
+    {
+     "t": "Three Forms of Primal Thought",
+     "see": [
+      [
+       "xiii1-5",
+       "Primal Thought as Barbelo"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-barbelo-three-forms-of-primal-thought"
+    }
+   ]
+  },
+  {
+   "name": "Ialdabaōth (Yaldabaoth), Saklas and Samaēl (Samael)",
+   "items": [
+    {
+     "t": "Gospel of Judas",
+     "see": [
+      [
+       "ct3-7",
+       "Chapter 7"
+      ],
+      [
+       "ct3-8",
+       "Chapter 8"
+      ],
+      [
+       "ct3-9",
+       "Chapter 9"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The lion-faced chief ruler and his other names. 38 passages in 14 texts.",
+     "k": "topics-yaldabaoth-saklas-and-samael-gospel-of-judas"
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-iv-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-bg-9",
+       "Chapter 9"
+      ],
+      [
+       "ii1-bg-10",
+       "Chapter 10"
+      ],
+      [
+       "ii1-bg-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-bg-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-bg-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-iii-9",
+       "Chapter 9"
+      ],
+      [
+       "ii1-iii-10",
+       "Chapter 10"
+      ],
+      [
+       "ii1-iii-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-iii-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-iii-17",
+       "Chapter 17"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-secret-book-of-john"
+    },
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-2",
+       "Samael, the “Blind God”"
+      ],
+      [
+       "ii4-5",
+       "The Serpent"
+      ],
+      [
+       "ii4-10",
+       "The Origin of the Blind God"
+      ],
+      [
+       "ii4-11",
+       "God of Hosts, Sabaoth"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-substance-of-the-archons"
+    },
+    {
+     "t": "On the Origin of the World",
+     "see": [
+      [
+       "ii5-5",
+       "The Seven Heavens of Chaos"
+      ],
+      [
+       "ii5-6",
+       "The Transgression of Yaldabaoth"
+      ],
+      [
+       "ii5-7",
+       "Sabaoth Sings Praises to Pistis"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-on-the-origin-of-the-world"
+    },
+    {
+     "t": "Sacred Book of the Great Unseen Spirit",
+     "see": [
+      [
+       "iii2-10",
+       "The Creation of the Material World"
+      ],
+      [
+       "iii2-15",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-sacred-book-of-the-great-unseen-spirit"
+    },
+    {
+     "t": "Sophia of Jesus Christ",
+     "see": [
+      [
+       "iii4-12",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-sophia-of-jesus-christ"
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-ii-15",
+       "The defences: the first six aeons"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-books-of-jeu-our-translation-draft-in-progress"
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-31",
+       "Chapter 31"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-pistis-sophia-book-1"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-102",
+       "Chapter 102"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-pistis-sophia-book-3"
+    },
+    {
+     "t": "Pistis Sophia: Book 6",
+     "see": [
+      [
+       "ps6-144",
+       "Chapter 144"
+      ],
+      [
+       "ps6-145",
+       "Chapter 145"
+      ],
+      [
+       "ps6-146",
+       "Chapter 146"
+      ],
+      [
+       "ps6-147",
+       "Chapter 147"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-pistis-sophia-book-6"
+    },
+    {
+     "t": "Apocalypse of Adam",
+     "see": [
+      [
+       "v5-7",
+       "The Four Hundred Thousand"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-apocalypse-of-adam"
+    },
+    {
+     "t": "Second Discourse of the Great Seth",
+     "see": [
+      [
+       "vii2-3",
+       "The Ruler of the World and His Collaborators Scheme"
+      ],
+      [
+       "vii2-10",
+       "Salvation and Harmony"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-second-discourse-of-the-great-seth"
+    },
+    {
+     "t": "Three Forms of Primal Thought",
+     "see": [
+      [
+       "xiii1-8",
+       "The Origin of Yaldabaoth"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-three-forms-of-primal-thought"
+    },
+    {
+     "t": "On the Origin of the World (Codex XIII fragments)",
+     "see": [
+      [
+       "xiii2-2",
+       "The Seven Heavens of Chaos (Corresponds to NHC II, 5, 102)"
+      ],
+      [
+       "xiii2-4",
+       "Sabaoth Sings Praises to Pistis (Corresponds to NHC II, 5, 103)"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-yaldabaoth-saklas-and-samael-on-the-origin-of-the-world-codex-xiii-fragments"
+    }
+   ]
+  },
+  {
+   "name": "Archons, rulers and authorities",
+   "items": [
+    {
+     "t": "Gospel of Judas",
+     "see": [
+      [
+       "ct3-3",
+       "Chapter 3"
+      ],
+      [
+       "ct3-6",
+       "Chapter 6"
+      ],
+      [
+       "ct3-7",
+       "Chapter 7"
+      ],
+      [
+       "ct3-8",
+       "Chapter 8"
+      ],
+      [
+       "ct3-9",
+       "Chapter 9"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The powers that made and run the lower world. Mead says ruler; the Zinner translations usually say archon. 253 passages in 40 texts."
+    },
+    {
+     "t": "Prayer of Paul, the Apostle",
+     "see": [
+      [
+       "i1-1",
+       "The Prayer of Paul, the Apostle"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Secret Book of James",
+     "see": [
+      [
+       "i2-7",
+       "Save Yourselves"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-8",
+       "The Aeons Procreate"
+      ],
+      [
+       "i5-19",
+       "The Two Orders"
+      ],
+      [
+       "i5-20",
+       "The Demiurge"
+      ],
+      [
+       "i5-21",
+       "The Origins of Humanity and Death"
+      ],
+      [
+       "i5-22",
+       "Different Opinions"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-9",
+       "Chapter 9 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-10",
+       "Chapter 10 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-ii-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-ii-13",
+       "Chapter 13"
+      ],
+      [
+       "ii1-ii-14",
+       "Chapter 14 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-15",
+       "Chapter 15 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-16",
+       "Chapter 16"
+      ],
+      [
+       "ii1-ii-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-ii-18",
+       "Chapter 18"
+      ],
+      [
+       "ii1-ii-19",
+       "Chapter 19 · Codices II and IV together"
+      ],
+      [
+       "ii1-iv-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-iv-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-iv-13",
+       "Chapter 13"
+      ],
+      [
+       "ii1-iv-16",
+       "Chapter 16"
+      ],
+      [
+       "ii1-iv-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-iv-18",
+       "Chapter 18"
+      ],
+      [
+       "ii1-bg-9",
+       "Chapter 9"
+      ],
+      [
+       "ii1-bg-10",
+       "Chapter 10"
+      ],
+      [
+       "ii1-bg-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-bg-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-bg-13",
+       "Chapter 13"
+      ],
+      [
+       "ii1-bg-14",
+       "Chapter 14"
+      ],
+      [
+       "ii1-bg-15",
+       "Chapter 15"
+      ],
+      [
+       "ii1-bg-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-bg-18",
+       "Chapter 18"
+      ],
+      [
+       "ii1-bg-19",
+       "Chapter 19"
+      ],
+      [
+       "ii1-iii-9",
+       "Chapter 9"
+      ],
+      [
+       "ii1-iii-10",
+       "Chapter 10"
+      ],
+      [
+       "ii1-iii-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-iii-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-iii-13",
+       "Chapter 13"
+      ],
+      [
+       "ii1-iii-14",
+       "Chapter 14"
+      ],
+      [
+       "ii1-iii-15",
+       "Chapter 15"
+      ],
+      [
+       "ii1-iii-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-iii-18",
+       "Chapter 18"
+      ],
+      [
+       "ii1-iii-19",
+       "Chapter 19"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-1",
+       "Introduction"
+      ],
+      [
+       "ii4-2",
+       "Samael, the “Blind God”"
+      ],
+      [
+       "ii4-3",
+       "The Archons Create Adam"
+      ],
+      [
+       "ii4-4",
+       "The Garden of Eden and Eve"
+      ],
+      [
+       "ii4-5",
+       "The Serpent"
+      ],
+      [
+       "ii4-7",
+       "The Flood"
+      ],
+      [
+       "ii4-8",
+       "The Archons Try to Rape Norea"
+      ],
+      [
+       "ii4-9",
+       "The Angel Eleleth"
+      ],
+      [
+       "ii4-10",
+       "The Origin of the Blind God"
+      ],
+      [
+       "ii4-11",
+       "God of Hosts, Sabaoth"
+      ],
+      [
+       "ii4-12",
+       "Norea’s Final Questions"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "On the Origin of the World",
+     "see": [
+      [
+       "ii5-3",
+       "The Manifestation of Yaldabaoth"
+      ],
+      [
+       "ii5-4",
+       "Yaldabaoth Creates Heaven, Earth, and Sons"
+      ],
+      [
+       "ii5-5",
+       "The Seven Heavens of Chaos"
+      ],
+      [
+       "ii5-6",
+       "The Transgression of Yaldabaoth"
+      ],
+      [
+       "ii5-7",
+       "Sabaoth Sings Praises to Pistis"
+      ],
+      [
+       "ii5-9",
+       "Yaldabaoth Begets Death"
+      ],
+      [
+       "ii5-12",
+       "Eros"
+      ],
+      [
+       "ii5-13",
+       "Paradise"
+      ],
+      [
+       "ii5-14",
+       "The Creation of Plants and Animals"
+      ],
+      [
+       "ii5-16",
+       "The Creation of the Man"
+      ],
+      [
+       "ii5-17",
+       "Eve"
+      ],
+      [
+       "ii5-18",
+       "The Seven Archons Fashion Adam"
+      ],
+      [
+       "ii5-20",
+       "The Authorities and their Angels Assault the Likeness of Eve"
+      ],
+      [
+       "ii5-21",
+       "The Offspring of the Archon, the Authorities, and their Angels"
+      ],
+      [
+       "ii5-22",
+       "The Tree of Knowledge"
+      ],
+      [
+       "ii5-23",
+       "The Archons Curse Eve, Adam, and All Creation"
+      ],
+      [
+       "ii5-24",
+       "Sophia Zoe"
+      ],
+      [
+       "ii5-25",
+       "The Seven Archons and their Demonic Angels"
+      ],
+      [
+       "ii5-26",
+       "The Deathless Man"
+      ],
+      [
+       "ii5-27",
+       "The Logos"
+      ],
+      [
+       "ii5-28",
+       "The Consummation of the Age"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Exegesis on the Soul",
+     "see": [
+      [
+       "ii6-2",
+       "The Prostitution of the Soul according to the Scriptures"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sacred Book of the Great Unseen Spirit",
+     "see": [
+      [
+       "iii2-7",
+       "Companions for the Lights"
+      ],
+      [
+       "iii2-8",
+       "The Great One Erects Thrones for the Lights"
+      ],
+      [
+       "iii2-11",
+       "Repentance and the Seed of the Great Seth"
+      ],
+      [
+       "iii2-12",
+       "The Three Descents of Seth"
+      ],
+      [
+       "iii2-13",
+       "A Baptismal Hymn"
+      ],
+      [
+       "iii2-15",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Eugnostos the Blessed",
+     "see": [
+      [
+       "iii3-3",
+       "The Appearance of He Who Is"
+      ],
+      [
+       "iii3-13",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sophia of Jesus Christ",
+     "see": [
+      [
+       "iii4-2",
+       "The Savior Appears to His Disciples"
+      ],
+      [
+       "iii4-8",
+       "Savior and Pistis Sophia"
+      ],
+      [
+       "iii4-12",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Dialogue of the Savior",
+     "see": [
+      [
+       "iii5-2",
+       "Introduction"
+      ],
+      [
+       "iii5-4",
+       "The Apocalypse"
+      ],
+      [
+       "iii5-12",
+       "The Archons and the Bridal Chamber Garments"
+      ],
+      [
+       "iii5-14",
+       "Understanding Everything"
+      ],
+      [
+       "iii5-15",
+       "The Works of the Father and the Works of the World"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Melchizedek",
+     "see": [
+      [
+       "ix1-3",
+       "His Life, Death, and Resurrection"
+      ],
+      [
+       "ix1-6",
+       "The High Priest, Sacrifices, and Baptism"
+      ],
+      [
+       "ix1-7",
+       "The Real Adam and Eve"
+      ],
+      [
+       "ix1-14",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Testimony of Truth",
+     "see": [
+      [
+       "ix3-1",
+       "The Law"
+      ],
+      [
+       "ix3-2",
+       "The Arrival of the Son of Man"
+      ],
+      [
+       "ix3-3",
+       "The Error of the Foolish"
+      ],
+      [
+       "ix3-4",
+       "The Resurrection"
+      ],
+      [
+       "ix3-6",
+       "Knowing the Truth"
+      ],
+      [
+       "ix3-11",
+       "The Confusion of the Heretics"
+      ],
+      [
+       "ix3-12",
+       "The One who Possesses Wisdom"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-3",
+       "Bringing heaven down"
+      ],
+      [
+       "jeu-9",
+       "The hymn to the First Mystery"
+      ],
+      [
+       "jeu-ii-1",
+       "The promise of the mysteries"
+      ],
+      [
+       "jeu-ii-2",
+       "Keep them secret"
+      ],
+      [
+       "jeu-ii-3",
+       "What Jesus will give"
+      ],
+      [
+       "jeu-ii-6",
+       "The call to the three baptisms"
+      ],
+      [
+       "jeu-ii-10",
+       "The mystery that removes the wickedness of the rulers"
+      ],
+      [
+       "jeu-ii-11",
+       "When the soul leaves the body"
+      ],
+      [
+       "jeu-ii-14",
+       "The disciples ask for the mystery"
+      ],
+      [
+       "jeu-ii-15",
+       "The defences: the first six aeons"
+      ],
+      [
+       "jeu-ii-16",
+       "The defences: the seventh to the thirteenth aeon"
+      ],
+      [
+       "jeu-ii-17",
+       "The fourteenth aeon and the three rulers of the light"
+      ],
+      [
+       "jeu-app2",
+       "The soul on the Way of the Midst"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-the-rulers",
+       "The Rulers"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-1",
+       "Chapter 1"
+      ],
+      [
+       "ps1-7",
+       "Chapter 7"
+      ],
+      [
+       "ps1-8",
+       "Chapter 8"
+      ],
+      [
+       "ps1-10",
+       "Chapter 10"
+      ],
+      [
+       "ps1-11",
+       "Chapter 11"
+      ],
+      [
+       "ps1-12",
+       "Chapter 12"
+      ],
+      [
+       "ps1-13",
+       "Chapter 13"
+      ],
+      [
+       "ps1-14",
+       "Chapter 14"
+      ],
+      [
+       "ps1-18",
+       "Chapter 18"
+      ],
+      [
+       "ps1-20",
+       "Chapter 20"
+      ],
+      [
+       "ps1-21",
+       "Chapter 21"
+      ],
+      [
+       "ps1-22",
+       "Chapter 22"
+      ],
+      [
+       "ps1-23",
+       "Chapter 23"
+      ],
+      [
+       "ps1-25",
+       "Chapter 25"
+      ],
+      [
+       "ps1-26",
+       "Chapter 26"
+      ],
+      [
+       "ps1-27",
+       "Chapter 27"
+      ],
+      [
+       "ps1-28",
+       "Chapter 28"
+      ],
+      [
+       "ps1-29",
+       "Chapter 29"
+      ],
+      [
+       "ps1-30",
+       "Chapter 30"
+      ],
+      [
+       "ps1-31",
+       "Chapter 31"
+      ],
+      [
+       "ps1-32",
+       "Chapter 32"
+      ],
+      [
+       "ps1-35",
+       "Chapter 35"
+      ],
+      [
+       "ps1-39",
+       "Chapter 39"
+      ],
+      [
+       "ps1-41",
+       "Chapter 41"
+      ],
+      [
+       "ps1-45",
+       "Chapter 45"
+      ],
+      [
+       "ps1-46",
+       "Chapter 46"
+      ],
+      [
+       "ps1-48",
+       "Chapter 48"
+      ],
+      [
+       "ps1-52",
+       "Chapter 52"
+      ],
+      [
+       "ps1-55",
+       "Chapter 55"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-63",
+       "Chapter 63"
+      ],
+      [
+       "ps2-74",
+       "Chapter 74"
+      ],
+      [
+       "ps2-75",
+       "Chapter 75"
+      ],
+      [
+       "ps2-76",
+       "Chapter 76"
+      ],
+      [
+       "ps2-77",
+       "Chapter 77"
+      ],
+      [
+       "ps2-79",
+       "Chapter 79"
+      ],
+      [
+       "ps2-81",
+       "Chapter 81"
+      ],
+      [
+       "ps2-82",
+       "Chapter 82"
+      ],
+      [
+       "ps2-84",
+       "Chapter 84"
+      ],
+      [
+       "ps2-86",
+       "Chapter 86"
+      ],
+      [
+       "ps2-87",
+       "Chapter 87"
+      ],
+      [
+       "ps2-88",
+       "Chapter 88"
+      ],
+      [
+       "ps2-90",
+       "Chapter 90"
+      ],
+      [
+       "ps2-93",
+       "Chapter 93"
+      ],
+      [
+       "ps2-96",
+       "Chapter 96"
+      ],
+      [
+       "ps2-97",
+       "Chapter 97"
+      ],
+      [
+       "ps2-98",
+       "Chapter 98"
+      ],
+      [
+       "ps2-100",
+       "Chapter 100"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-102",
+       "Chapter 102"
+      ],
+      [
+       "ps3-103",
+       "Chapter 103"
+      ],
+      [
+       "ps3-108",
+       "Chapter 108"
+      ],
+      [
+       "ps3-109",
+       "Chapter 109"
+      ],
+      [
+       "ps3-111",
+       "Chapter 111"
+      ],
+      [
+       "ps3-112",
+       "Chapter 112"
+      ],
+      [
+       "ps3-113",
+       "Chapter 113"
+      ],
+      [
+       "ps3-115",
+       "Chapter 115"
+      ],
+      [
+       "ps3-117",
+       "Chapter 117"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-126",
+       "Chapter 126"
+      ],
+      [
+       "ps4-127",
+       "Chapter 127"
+      ],
+      [
+       "ps4-128",
+       "Chapter 128"
+      ],
+      [
+       "ps4-129",
+       "Chapter 129"
+      ],
+      [
+       "ps4-130",
+       "Chapter 130"
+      ],
+      [
+       "ps4-131",
+       "Chapter 131"
+      ],
+      [
+       "ps4-132",
+       "Chapter 132"
+      ],
+      [
+       "ps4-133",
+       "Chapter 133"
+      ],
+      [
+       "ps4-134",
+       "Chapter 134"
+      ],
+      [
+       "ps4-135",
+       "Chapter 135"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-136",
+       "Chapter 136"
+      ],
+      [
+       "ps5-137",
+       "Chapter 137"
+      ],
+      [
+       "ps5-138",
+       "Chapter 138"
+      ],
+      [
+       "ps5-139",
+       "Chapter 139"
+      ],
+      [
+       "ps5-140",
+       "Chapter 140"
+      ],
+      [
+       "ps5-141",
+       "Chapter 141"
+      ],
+      [
+       "ps5-143",
+       "Chapter 143"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 6",
+     "see": [
+      [
+       "ps6-144",
+       "Chapter 144"
+      ],
+      [
+       "ps6-145",
+       "Chapter 145"
+      ],
+      [
+       "ps6-146",
+       "Chapter 146"
+      ],
+      [
+       "ps6-147",
+       "Chapter 147"
+      ],
+      [
+       "ps6-148",
+       "Chapter 148"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Thomas",
+     "see": [
+      [
+       "thomas-78",
+       "Saying 78"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Apocalypse of Paul",
+     "see": [
+      [
+       "v2-1",
+       "A Small Child Gives a Revelation to Paul"
+      ],
+      [
+       "v2-5",
+       "The Seventh Heaven and the Ancient of Days"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "First Apocalypse of James",
+     "see": [
+      [
+       "v3-v-4",
+       "Chapter 4"
+      ],
+      [
+       "v3-v-5",
+       "Chapter 5"
+      ],
+      [
+       "v3-v-8",
+       "Chapter 8"
+      ],
+      [
+       "v3-v-10",
+       "Chapter 10"
+      ],
+      [
+       "v3-v-13",
+       "Chapter 13"
+      ],
+      [
+       "v3-ct-4",
+       "Chapter 4"
+      ],
+      [
+       "v3-ct-5",
+       "Chapter 5"
+      ],
+      [
+       "v3-ct-8",
+       "Chapter 8"
+      ],
+      [
+       "v3-ct-10",
+       "Chapter 10"
+      ],
+      [
+       "v3-ct-12",
+       "Chapter 12"
+      ],
+      [
+       "v3-ct-13",
+       "Chapter 13"
+      ],
+      [
+       "v3-po-8",
+       "Chapter 8"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Apocalypse of James",
+     "see": [
+      [
+       "v4-8",
+       "The Good Door through James"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Apocalypse of Adam",
+     "see": [
+      [
+       "v5-8",
+       "Rescue from Fire"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Idea of Our Great Power",
+     "see": [
+      [
+       "vi4-5",
+       "The Life and Death of the One Who Knows"
+      ],
+      [
+       "vi4-6",
+       "He Defeats the Archons"
+      ],
+      [
+       "vi4-8",
+       "The Archons Strike Back"
+      ],
+      [
+       "vi4-9",
+       "The Archon of the West"
+      ],
+      [
+       "vi4-11",
+       "The Aeon of Beauty"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Plato, Republic 588a–589b",
+     "see": [
+      [
+       "vi5-1",
+       "The excerpt"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Discourse on the Eighth and Ninth",
+     "see": [
+      [
+       "vi6-4",
+       "Writing the Book"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Paraphrase of Shem",
+     "see": [
+      [
+       "vii1-24",
+       "The Paraphrase of the Memorial"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Discourse of the Great Seth",
+     "see": [
+      [
+       "vii2-2",
+       "The Incarnation"
+      ],
+      [
+       "vii2-3",
+       "The Ruler of the World and His Collaborators Scheme"
+      ],
+      [
+       "vii2-4",
+       "Crucified Not in Reality, but in Appearance"
+      ],
+      [
+       "vii2-6",
+       "The Meaning of the Crucifixion"
+      ],
+      [
+       "vii2-7",
+       "Triumph over Persecution"
+      ],
+      [
+       "vii2-8",
+       "The Hebdomad Creates Farces"
+      ],
+      [
+       "vii2-10",
+       "Salvation and Harmony"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Apocalypse of Peter",
+     "see": [
+      [
+       "vii3-5",
+       "An Evil, Deceitful Leader"
+      ],
+      [
+       "vii3-7",
+       "Leaders Who Wander"
+      ],
+      [
+       "vii3-11",
+       "The Root of their Error will be Pulled Out"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Teachings of Silvanus",
+     "see": [
+      [
+       "vii4-22",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-8",
+       "Authrounios Describes the Creation"
+      ],
+      [
+       "viii1-13",
+       "The Aeons, the Triple-Male Child, and Barbelo"
+      ],
+      [
+       "viii1-27",
+       "Conclusion: The Crowned Zostrianos Descends and Awakens the Straying Ones"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Letter of Peter to Philip",
+     "see": [
+      [
+       "viii2-4",
+       "The Deficiency and the Tyrannical / Proud One"
+      ],
+      [
+       "viii2-6",
+       "Battling the Powers"
+      ],
+      [
+       "viii2-9",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Interpretation of Knowledge",
+     "see": [
+      [
+       "xi1-9",
+       "Conclusion: The Spiritual Struggle"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Three Forms of Primal Thought",
+     "see": [
+      [
+       "xiii1-1",
+       "Introduction: Primal Thought"
+      ],
+      [
+       "xiii1-9",
+       "Primal Thought Responds"
+      ],
+      [
+       "xiii1-11",
+       "The Time of Fulfillment"
+      ],
+      [
+       "xiii1-16",
+       "Primal Thought Saves the Sons of Light, Including Jesus"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "On the Origin of the World (Codex XIII fragments)",
+     "see": [
+      [
+       "xiii2-3",
+       "The Transgression of Yaldabaoth (Corresponds to NHC II, 5, 103)"
+      ],
+      [
+       "xiii2-9",
+       "The Seven Archons Fashion Adam (Corresponds to NHC II, 5, 115)"
+      ],
+      [
+       "xiii2-14",
+       "The Deathless Man (Corresponds to NHC II, 5, 124)"
+      ],
+      [
+       "xiii2-15",
+       "The Logos (Corresponds to NHC II, 5, 125)"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English)",
+     "see": [
+      [
+       "ce03-242",
+       "Page 242"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Adamas and the Perfect Human",
+   "items": [
+    {
+     "t": "Gospel of Judas",
+     "see": [
+      [
+       "ct3-2",
+       "Chapter 2"
+      ],
+      [
+       "ct3-7",
+       "Chapter 7"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The heavenly human, image of the first thought. In Pistis Sophia, Adamas is instead a tyrant. 53 passages in 19 texts."
+    },
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-8",
+       "The Aeons Procreate"
+      ],
+      [
+       "i5-26",
+       "The Election, the Calling, the Restoration, and the Redemption"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-2",
+       "Chapter 2 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-8",
+       "Chapter 8 · Codices II and IV together"
+      ],
+      [
+       "ii1-bg-2",
+       "Chapter 2"
+      ],
+      [
+       "ii1-bg-8",
+       "Chapter 8"
+      ],
+      [
+       "ii1-bg-13",
+       "Chapter 13"
+      ],
+      [
+       "ii1-bg-19",
+       "Chapter 19"
+      ],
+      [
+       "ii1-iii-8",
+       "Chapter 8"
+      ],
+      [
+       "ii1-iii-13",
+       "Chapter 13"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-5",
+       "The Serpent"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sacred Book of the Great Unseen Spirit",
+     "see": [
+      [
+       "iii2-5",
+       "Divine Emanations"
+      ],
+      [
+       "iii2-6",
+       "The Four Lights"
+      ],
+      [
+       "iii2-9",
+       "The Seed of the Great Seth"
+      ],
+      [
+       "iii2-12",
+       "The Three Descents of Seth"
+      ],
+      [
+       "iii2-15",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Melchizedek",
+     "see": [
+      [
+       "ix1-5",
+       "Gamaliel Invokes Divine Beings through Jesus Christ"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Thought of Norea",
+     "see": [
+      [
+       "ix2-1",
+       "The Thought of Norea"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-ii-2",
+       "Keep them secret"
+      ],
+      [
+       "jeu-ii-10",
+       "The mystery that removes the wickedness of the rulers"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Mary",
+     "see": [
+      [
+       "mary-conflict-over-authority",
+       "Conflict over Authority"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-the-rulers",
+       "The Rulers"
+      ],
+      [
+       "philip-father-son-and-holy-spirit",
+       "Father, Son, and Holy Spirit"
+      ],
+      [
+       "philip-humans-and-animals",
+       "Humans and Animals"
+      ],
+      [
+       "philip-baptism-chrism-eucharist-bridal-chamber",
+       "Baptism, Chrism, Eucharist, Bridal Chamber"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-15",
+       "Chapter 15"
+      ],
+      [
+       "ps1-27",
+       "Chapter 27"
+      ],
+      [
+       "ps1-note",
+       "The note of a scribe"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-66",
+       "Chapter 66"
+      ],
+      [
+       "ps2-67",
+       "Chapter 67"
+      ],
+      [
+       "ps2-70",
+       "Chapter 70"
+      ],
+      [
+       "ps2-75",
+       "Chapter 75"
+      ],
+      [
+       "ps2-76",
+       "Chapter 76"
+      ],
+      [
+       "ps2-77",
+       "Chapter 77"
+      ],
+      [
+       "ps2-79",
+       "Chapter 79"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-112",
+       "Chapter 112"
+      ],
+      [
+       "ps3-113",
+       "Chapter 113"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-131",
+       "Chapter 131"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-136",
+       "Chapter 136"
+      ],
+      [
+       "ps5-139",
+       "Chapter 139"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 6",
+     "see": [
+      [
+       "ps6-144",
+       "Chapter 144"
+      ],
+      [
+       "ps6-146",
+       "Chapter 146"
+      ],
+      [
+       "ps6-147",
+       "Chapter 147"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Three Steles of Seth",
+     "see": [
+      [
+       "vii5-2",
+       "The Three Steles"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-6",
+       "The Baptisms of Zostrianos"
+      ],
+      [
+       "viii1-8",
+       "Authrounios Describes the Creation"
+      ],
+      [
+       "viii1-9",
+       "Zostrianos Asks Ephesech About the Waters"
+      ],
+      [
+       "viii1-12",
+       "The Four Lights and the Ascent of the Soul"
+      ],
+      [
+       "viii1-16",
+       "Zostrianos Praises the Self-Generated Aeons"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Life of Bishop Pisentius, by John the Elder (Budge’s English)",
+     "see": [
+      [
+       "ce04-297",
+       "Page 297"
+      ],
+      [
+       "ce04-304",
+       "Page 304"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Sēth (Seth) and his seed",
+   "items": [
+    {
+     "t": "Gospel of Judas",
+     "see": [
+      [
+       "ct3-7",
+       "Chapter 7"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "Adam's third son and the 'immovable race' descended from him. 29 passages in 9 texts.",
+     "k": "topics-seth-and-his-seed-gospel-of-judas"
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-8",
+       "Chapter 8 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-iv-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-bg-8",
+       "Chapter 8"
+      ],
+      [
+       "ii1-bg-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-iii-8",
+       "Chapter 8"
+      ],
+      [
+       "ii1-iii-17",
+       "Chapter 17"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-seth-and-his-seed-secret-book-of-john"
+    },
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-6",
+       "Adam and Eve’s Children"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-seth-and-his-seed-substance-of-the-archons"
+    },
+    {
+     "t": "Sacred Book of the Great Unseen Spirit",
+     "see": [
+      [
+       "iii2-6",
+       "The Four Lights"
+      ],
+      [
+       "iii2-7",
+       "Companions for the Lights"
+      ],
+      [
+       "iii2-9",
+       "The Seed of the Great Seth"
+      ],
+      [
+       "iii2-11",
+       "Repentance and the Seed of the Great Seth"
+      ],
+      [
+       "iii2-12",
+       "The Three Descents of Seth"
+      ],
+      [
+       "iii2-14",
+       "Conclusion"
+      ],
+      [
+       "iii2-15",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-seth-and-his-seed-sacred-book-of-the-great-unseen-spirit"
+    },
+    {
+     "t": "Melchizedek",
+     "see": [
+      [
+       "ix1-5",
+       "Gamaliel Invokes Divine Beings through Jesus Christ"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-seth-and-his-seed-melchizedek"
+    },
+    {
+     "t": "Apocalypse of Adam",
+     "see": [
+      [
+       "v5-1",
+       "Introduction"
+      ],
+      [
+       "v5-4",
+       "Noah (Deucalion) and the Flood"
+      ],
+      [
+       "v5-9",
+       "The Illuminator of Knowledge in the Flesh"
+      ],
+      [
+       "v5-12",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-seth-and-his-seed-apocalypse-of-adam"
+    },
+    {
+     "t": "Second Discourse of the Great Seth",
+     "see": [
+      [
+       "vii2-11",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-seth-and-his-seed-second-discourse-of-the-great-seth"
+    },
+    {
+     "t": "Three Steles of Seth",
+     "see": [
+      [
+       "vii5-1",
+       "Opening"
+      ],
+      [
+       "vii5-2",
+       "The Three Steles"
+      ],
+      [
+       "vii5-3",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-seth-and-his-seed-three-steles-of-seth"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-6",
+       "The Baptisms of Zostrianos"
+      ],
+      [
+       "viii1-12",
+       "The Four Lights and the Ascent of the Soul"
+      ],
+      [
+       "viii1-16",
+       "Zostrianos Praises the Self-Generated Aeons"
+      ],
+      [
+       "viii1-27",
+       "Conclusion: The Crowned Zostrianos Descends and Awakens the Straying Ones"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-seth-and-his-seed-zostrianos"
+    }
+   ]
+  },
+  {
+   "name": "Nōrea (Norea)",
+   "items": [
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-6",
+       "Adam and Eve’s Children"
+      ],
+      [
+       "ii4-7",
+       "The Flood"
+      ],
+      [
+       "ii4-8",
+       "The Archons Try to Rape Norea"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "Euha's (Eve's) daughter who burns Nōhe's (Noah's) ark and calls on the light. 4 passages in 2 texts.",
+     "k": "topics-norea-substance-of-the-archons"
+    },
+    {
+     "t": "Thought of Norea",
+     "see": [
+      [
+       "ix2-1",
+       "The Thought of Norea"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-norea-thought-of-norea"
+    }
+   ]
+  },
+  {
+   "name": "Euha",
+   "items": [
+    {
+     "t": "Gospel of Judas",
+     "see": [
+      [
+       "ct3-7",
+       "Chapter 7"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The first woman, often a figure of the spiritual life or instructor. 29 passages in 13 texts.",
+     "k": "topics-eve-gospel-of-judas"
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-iv-17",
+       "Chapter 17"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-secret-book-of-john"
+    },
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-5",
+       "The Serpent"
+      ],
+      [
+       "ii4-6",
+       "Adam and Eve’s Children"
+      ],
+      [
+       "ii4-8",
+       "The Archons Try to Rape Norea"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-substance-of-the-archons"
+    },
+    {
+     "t": "On the Origin of the World",
+     "see": [
+      [
+       "ii5-16",
+       "The Creation of the Man"
+      ],
+      [
+       "ii5-17",
+       "Eve"
+      ],
+      [
+       "ii5-19",
+       "Eve Gives Life to Adam"
+      ],
+      [
+       "ii5-20",
+       "The Authorities and their Angels Assault the Likeness of Eve"
+      ],
+      [
+       "ii5-21",
+       "The Offspring of the Archon, the Authorities, and their Angels"
+      ],
+      [
+       "ii5-22",
+       "The Tree of Knowledge"
+      ],
+      [
+       "ii5-23",
+       "The Archons Curse Eve, Adam, and All Creation"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-on-the-origin-of-the-world"
+    },
+    {
+     "t": "Melchizedek",
+     "see": [
+      [
+       "ix1-7",
+       "The Real Adam and Eve"
+      ],
+      [
+       "ix1-13",
+       "The Death and Resurrection of Christ"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-melchizedek"
+    },
+    {
+     "t": "Testimony of Truth",
+     "see": [
+      [
+       "ix3-9",
+       "The Jealous Creator"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-testimony-of-truth"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-adam-eve-and-the-bridal-chamber",
+       "Adam, Eve, and the Bridal Chamber"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-gospel-of-philip"
+    },
+    {
+     "t": "Apocalypse of Adam",
+     "see": [
+      [
+       "v5-2",
+       "The Creation of Adam and Eve"
+      ],
+      [
+       "v5-3",
+       "Adam’s Vision"
+      ],
+      [
+       "v5-4",
+       "Noah (Deucalion) and the Flood"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-apocalypse-of-adam"
+    },
+    {
+     "t": "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English)",
+     "see": [
+      [
+       "ce01-196",
+       "Page 196"
+      ],
+      [
+       "ce01-197",
+       "Page 197"
+      ],
+      [
+       "ce01-201",
+       "Page 201"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-book-of-the-resurrection-of-jesus-christ-by-bartholomew-the-apostle-budge-s-english"
+    },
+    {
+     "t": "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English)",
+     "see": [
+      [
+       "ce03-250",
+       "Page 250"
+      ],
+      [
+       "ce03-251",
+       "Page 251"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-mysteries-of-saint-john-the-apostle-and-holy-virgin-budge-s-english"
+    },
+    {
+     "t": "Life of Bishop Pisentius, by John the Elder (Budge’s English)",
+     "see": [
+      [
+       "ce04-324",
+       "Page 324"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-life-of-bishop-pisentius-by-john-the-elder-budge-s-english"
+    },
+    {
+     "t": "Instructions of Apa Pachomius the Archimandrite (Budge’s English)",
+     "see": [
+      [
+       "ce06-362",
+       "Page 362"
+      ],
+      [
+       "ce06-363",
+       "Page 363"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-instructions-of-apa-pachomius-the-archimandrite-budge-s-english"
+    },
+    {
+     "t": "Book of the Resurrection: the Paris fragments (Budge’s English)",
+     "see": [
+      [
+       "ce07-226",
+       "Page 226"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-eve-book-of-the-resurrection-the-paris-fragments-budge-s-english"
+    }
+   ]
+  },
+  {
+   "name": "The serpent and the tree of knowledge",
+   "items": [
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-21",
+       "The Origins of Humanity and Death"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The tree, its fruit and the instructor who urged eating it. 29 passages in 14 texts."
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-15",
+       "Chapter 15 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-iv-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-bg-15",
+       "Chapter 15"
+      ],
+      [
+       "ii1-iii-15",
+       "Chapter 15"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-4",
+       "The Garden of Eden and Eve"
+      ],
+      [
+       "ii4-5",
+       "The Serpent"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "On the Origin of the World",
+     "see": [
+      [
+       "ii5-7",
+       "Sabaoth Sings Praises to Pistis"
+      ],
+      [
+       "ii5-13",
+       "Paradise"
+      ],
+      [
+       "ii5-20",
+       "The Authorities and their Angels Assault the Likeness of Eve"
+      ],
+      [
+       "ii5-22",
+       "The Tree of Knowledge"
+      ],
+      [
+       "ii5-23",
+       "The Archons Curse Eve, Adam, and All Creation"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Testimony of Truth",
+     "see": [
+      [
+       "ix3-9",
+       "The Jealous Creator"
+      ],
+      [
+       "ix3-10",
+       "The Serpent is Christ"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-humans-and-animals",
+       "Humans and Animals"
+      ],
+      [
+       "philip-baptism-chrism-eucharist-bridal-chamber",
+       "Baptism, Chrism, Eucharist, Bridal Chamber"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-66",
+       "Chapter 66"
+      ],
+      [
+       "ps2-67",
+       "Chapter 67"
+      ],
+      [
+       "ps2-71",
+       "Chapter 71"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-126",
+       "Chapter 126"
+      ],
+      [
+       "ps4-132",
+       "Chapter 132"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Paraphrase of Shem",
+     "see": [
+      [
+       "vii1-24",
+       "The Paraphrase of the Memorial"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Teachings of Silvanus",
+     "see": [
+      [
+       "vii4-8",
+       "The Plots of the Enemy"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "On the Origin of the World (Codex XIII fragments)",
+     "see": [
+      [
+       "xiii2-13",
+       "The Archons Curse Eve, Adam, and All Creation (Corresponds to NHC II, 5, 120)"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English)",
+     "see": [
+      [
+       "ce03-244",
+       "Page 244"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Life of Bishop Pisentius, by John the Elder (Budge’s English)",
+     "see": [
+      [
+       "ce04-317",
+       "Page 317"
+      ],
+      [
+       "ce04-329",
+       "Page 329"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Instructions of Apa Pachomius the Archimandrite (Budge’s English)",
+     "see": [
+      [
+       "ce06-355",
+       "Page 355"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Nōhe and the flood",
+   "items": [
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-19",
+       "Chapter 19 · Codices II and IV together"
+      ],
+      [
+       "ii1-bg-19",
+       "Chapter 19"
+      ],
+      [
+       "ii1-iii-19",
+       "Chapter 19"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The flood the rulers send, and who is saved from it. 31 passages in 18 texts.",
+     "k": "topics-noah-and-the-flood-secret-book-of-john"
+    },
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-7",
+       "The Flood"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-substance-of-the-archons"
+    },
+    {
+     "t": "Exegesis on the Soul",
+     "see": [
+      [
+       "ii6-7",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-exegesis-on-the-soul"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-uprooting-evil",
+       "Uprooting Evil"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-gospel-of-philip"
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-33",
+       "Chapter 33"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-pistis-sophia-book-1"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-65",
+       "Chapter 65"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-pistis-sophia-book-2"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-134",
+       "Chapter 134"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-pistis-sophia-book-4"
+    },
+    {
+     "t": "Apocalypse of Adam",
+     "see": [
+      [
+       "v5-4",
+       "Noah (Deucalion) and the Flood"
+      ],
+      [
+       "v5-5",
+       "Another Generation"
+      ],
+      [
+       "v5-6",
+       "Noah Divides the Earth"
+      ],
+      [
+       "v5-7",
+       "The Four Hundred Thousand"
+      ],
+      [
+       "v5-9",
+       "The Illuminator of Knowledge in the Flesh"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-apocalypse-of-adam"
+    },
+    {
+     "t": "Idea of Our Great Power",
+     "see": [
+      [
+       "vi4-3",
+       "The Aeon of Matter"
+      ],
+      [
+       "vi4-5",
+       "The Life and Death of the One Who Knows"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-idea-of-our-great-power"
+    },
+    {
+     "t": "Excerpt from the Perfect Discourse",
+     "see": [
+      [
+       "vi8-7",
+       "The Will of God"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-excerpt-from-the-perfect-discourse"
+    },
+    {
+     "t": "Paraphrase of Shem",
+     "see": [
+      [
+       "vii1-19",
+       "Darkness Provokes the Flood"
+      ],
+      [
+       "vii1-21",
+       "Nature Burns Sodom"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-paraphrase-of-shem"
+    },
+    {
+     "t": "A Valentinian Exposition and Liturgical Readings",
+     "see": [
+      [
+       "xi2-9",
+       "From the Fall to the Flood"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-a-valentinian-exposition-and-liturgical-readings"
+    },
+    {
+     "t": "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English)",
+     "see": [
+      [
+       "ce01-190",
+       "Page 190"
+      ],
+      [
+       "ce01-200",
+       "Page 200"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-book-of-the-resurrection-of-jesus-christ-by-bartholomew-the-apostle-budge-s-english"
+    },
+    {
+     "t": "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English)",
+     "see": [
+      [
+       "ce03-253",
+       "Page 253"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-mysteries-of-saint-john-the-apostle-and-holy-virgin-budge-s-english"
+    },
+    {
+     "t": "Life of Bishop Pisentius, by John the Elder (Budge’s English)",
+     "see": [
+      [
+       "ce04-273",
+       "Page 273"
+      ],
+      [
+       "ce04-274",
+       "Page 274"
+      ],
+      [
+       "ce04-278",
+       "Page 278"
+      ],
+      [
+       "ce04-295",
+       "Page 295"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-life-of-bishop-pisentius-by-john-the-elder-budge-s-english"
+    },
+    {
+     "t": "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English)",
+     "see": [
+      [
+       "ce05-341",
+       "Page 341"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-an-encomium-on-saint-john-the-baptist-attributed-to-john-chrysostom-budge-s-english"
+    },
+    {
+     "t": "Instructions of Apa Pachomius the Archimandrite (Budge’s English)",
+     "see": [
+      [
+       "ce06-363",
+       "Page 363"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-instructions-of-apa-pachomius-the-archimandrite-budge-s-english"
+    },
+    {
+     "t": "Book of the Resurrection: the Paris fragments (Budge’s English)",
+     "see": [
+      [
+       "ce07-221",
+       "Page 221"
+      ],
+      [
+       "ce07-222",
+       "Page 222"
+      ]
+     ],
+     "see_label": "Passages",
+     "k": "topics-noah-and-the-flood-book-of-the-resurrection-the-paris-fragments-budge-s-english"
+    }
+   ]
+  },
+  {
+   "name": "The bridal chamber",
+   "items": [
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-17",
+       "The Aeon of the Word"
+      ],
+      [
+       "i5-26",
+       "The Election, the Calling, the Restoration, and the Redemption"
+      ],
+      [
+       "i5-28",
+       "The True Baptism"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "Philip's holiest mystery and an image of reunion elsewhere. 30 passages in 14 texts."
+    },
+    {
+     "t": "Exegesis on the Soul",
+     "see": [
+      [
+       "ii6-3",
+       "The Restoration of the Soul"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Dialogue of the Savior",
+     "see": [
+      [
+       "iii5-12",
+       "The Archons and the Bridal Chamber Garments"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Melchizedek",
+     "see": [
+      [
+       "ix1-7",
+       "The Real Adam and Eve"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Odes of Solomon",
+     "see": [
+      [
+       "odes-38",
+       "Ode 38"
+      ],
+      [
+       "odes-42",
+       "Ode 42"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-the-mystery-of-marriage",
+       "The Mystery of Marriage"
+      ],
+      [
+       "philip-overcoming-the-world",
+       "Overcoming the World"
+      ],
+      [
+       "philip-adam-eve-and-the-bridal-chamber",
+       "Adam, Eve, and the Bridal Chamber"
+      ],
+      [
+       "philip-baptism-chrism-eucharist-bridal-chamber",
+       "Baptism, Chrism, Eucharist, Bridal Chamber"
+      ],
+      [
+       "philip-spiritual-growth",
+       "Spiritual Growth"
+      ],
+      [
+       "philip-conclusion",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Thomas",
+     "see": [
+      [
+       "thomas-75",
+       "Saying 75"
+      ],
+      [
+       "thomas-104",
+       "Saying 104"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Thunder, Perfect Mind",
+     "see": [
+      [
+       "vi2-2",
+       "First “I Am” Speech"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Authentic Logos",
+     "see": [
+      [
+       "vi3-2",
+       "The Logos as Medicine"
+      ],
+      [
+       "vi3-12",
+       "Conclusion: The Rational Soul"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Discourse of the Great Seth",
+     "see": [
+      [
+       "vii2-5",
+       "The Son of Greatness is Conveyed to the Height"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Teachings of Silvanus",
+     "see": [
+      [
+       "vii4-7",
+       "Know Yourself"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English)",
+     "see": [
+      [
+       "ce01-182",
+       "Page 182"
+      ],
+      [
+       "ce01-194",
+       "Page 194"
+      ],
+      [
+       "ce01-196",
+       "Page 196"
+      ],
+      [
+       "ce01-200",
+       "Page 200"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English)",
+     "see": [
+      [
+       "ce05-336",
+       "Page 336"
+      ],
+      [
+       "ce05-341",
+       "Page 341"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Instructions of Apa Pachomius the Archimandrite (Budge’s English)",
+     "see": [
+      [
+       "ce06-360",
+       "Page 360"
+      ],
+      [
+       "ce06-372",
+       "Page 372"
+      ],
+      [
+       "ce06-377",
+       "Page 377"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Baptism and washing",
+   "items": [
+    {
+     "t": "Gospel of Judas",
+     "see": [
+      [
+       "ct3-9",
+       "Chapter 9"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "Water, the living water and baptisms of fire and spirit. 93 passages in 27 texts."
+    },
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-28",
+       "The True Baptism"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-4",
+       "Chapter 4 · Codices II and IV together"
+      ],
+      [
+       "ii1-bg-4",
+       "Chapter 4"
+      ],
+      [
+       "ii1-iii-4",
+       "Chapter 4"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "On the Origin of the World",
+     "see": [
+      [
+       "ii5-24",
+       "Sophia Zoe"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Exegesis on the Soul",
+     "see": [
+      [
+       "ii6-3",
+       "The Restoration of the Soul"
+      ],
+      [
+       "ii6-5",
+       "Repentance"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sacred Book of the Great Unseen Spirit",
+     "see": [
+      [
+       "iii2-12",
+       "The Three Descents of Seth"
+      ],
+      [
+       "iii2-13",
+       "A Baptismal Hymn"
+      ],
+      [
+       "iii2-15",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Dialogue of the Savior",
+     "see": [
+      [
+       "iii5-10",
+       "One Who Understands"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Melchizedek",
+     "see": [
+      [
+       "ix1-6",
+       "The High Priest, Sacrifices, and Baptism"
+      ],
+      [
+       "ix1-9",
+       "The Commissioning of Melchizedek"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Testimony of Truth",
+     "see": [
+      [
+       "ix3-5",
+       "Born Again by the Logos"
+      ],
+      [
+       "ix3-11",
+       "The Confusion of the Heretics"
+      ],
+      [
+       "ix3-12",
+       "The One who Possesses Wisdom"
+      ],
+      [
+       "ix3-14",
+       "Baptism"
+      ],
+      [
+       "ix3-16",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-ii-3",
+       "What Jesus will give"
+      ],
+      [
+       "jeu-ii-6",
+       "The call to the three baptisms"
+      ],
+      [
+       "jeu-ii-7",
+       "The baptism of water"
+      ],
+      [
+       "jeu-ii-8",
+       "The baptism of fire"
+      ],
+      [
+       "jeu-ii-9",
+       "The baptism of the Holy Spirit"
+      ],
+      [
+       "jeu-ii-11",
+       "When the soul leaves the body"
+      ],
+      [
+       "jeu-ii-14",
+       "The disciples ask for the mystery"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Odes of Solomon",
+     "see": [
+      [
+       "odes-11",
+       "Ode 11"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-becoming-christians",
+       "Becoming Christians"
+      ],
+      [
+       "philip-overcoming-the-world",
+       "Overcoming the World"
+      ],
+      [
+       "philip-adam-eve-and-the-bridal-chamber",
+       "Adam, Eve, and the Bridal Chamber"
+      ],
+      [
+       "philip-baptism-chrism-eucharist-bridal-chamber",
+       "Baptism, Chrism, Eucharist, Bridal Chamber"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-7",
+       "Chapter 7"
+      ],
+      [
+       "ps1-57",
+       "Chapter 57"
+      ],
+      [
+       "ps1-61",
+       "Chapter 61"
+      ],
+      [
+       "ps1-62",
+       "Chapter 62"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-63",
+       "Chapter 63"
+      ],
+      [
+       "ps2-86",
+       "Chapter 86"
+      ],
+      [
+       "ps2-91",
+       "Chapter 91"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-112",
+       "Chapter 112"
+      ],
+      [
+       "ps3-115",
+       "Chapter 115"
+      ],
+      [
+       "ps3-116",
+       "Chapter 116"
+      ],
+      [
+       "ps3-117",
+       "Chapter 117"
+      ],
+      [
+       "ps3-122",
+       "Chapter 122"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-128",
+       "Chapter 128"
+      ],
+      [
+       "ps4-130",
+       "Chapter 130"
+      ],
+      [
+       "ps4-133",
+       "Chapter 133"
+      ],
+      [
+       "ps4-135",
+       "Chapter 135"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-138",
+       "Chapter 138"
+      ],
+      [
+       "ps5-141",
+       "Chapter 141"
+      ],
+      [
+       "ps5-142",
+       "Chapter 142"
+      ],
+      [
+       "ps5-143",
+       "Chapter 143"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Thomas",
+     "see": [
+      [
+       "thomas-46",
+       "Saying 46"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Apocalypse of Adam",
+     "see": [
+      [
+       "v5-11",
+       "The Seed of Seth Vindicated"
+      ],
+      [
+       "v5-12",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Paraphrase of Shem",
+     "see": [
+      [
+       "vii1-22",
+       "The Defective Baptism"
+      ],
+      [
+       "vii1-23",
+       "The Memorial of the Son of the Majesty"
+      ],
+      [
+       "vii1-26",
+       "The Polluted Baptism"
+      ],
+      [
+       "vii1-27",
+       "The Body of the Son of the Majesty is Crucified"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Discourse of the Great Seth",
+     "see": [
+      [
+       "vii2-6",
+       "The Meaning of the Crucifixion"
+      ],
+      [
+       "vii2-7",
+       "Triumph over Persecution"
+      ],
+      [
+       "vii2-8",
+       "The Hebdomad Creates Farces"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-6",
+       "The Baptisms of Zostrianos"
+      ],
+      [
+       "viii1-9",
+       "Zostrianos Asks Ephesech About the Waters"
+      ],
+      [
+       "viii1-10",
+       "Kalyptos and the Path of Ascent"
+      ],
+      [
+       "viii1-16",
+       "Zostrianos Praises the Self-Generated Aeons"
+      ],
+      [
+       "viii1-18",
+       "Youel Instructs and Baptizes Zostrianos"
+      ],
+      [
+       "viii1-27",
+       "Conclusion: The Crowned Zostrianos Descends and Awakens the Straying Ones"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "A Valentinian Exposition and Liturgical Readings",
+     "see": [
+      [
+       "xi2-12",
+       "Liturgical Reading: On the First Baptism"
+      ],
+      [
+       "xi2-13",
+       "Liturgical Reading: On Baptism"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Three Forms of Primal Thought",
+     "see": [
+      [
+       "xiii1-9",
+       "Primal Thought Responds"
+      ],
+      [
+       "xiii1-12",
+       "Primal Thought is Androgynous"
+      ],
+      [
+       "xiii1-13",
+       "Primal Thought is the Logos"
+      ],
+      [
+       "xiii1-15",
+       "The Five Seals"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English)",
+     "see": [
+      [
+       "ce01-183",
+       "Page 183"
+      ],
+      [
+       "ce01-202",
+       "Page 202"
+      ],
+      [
+       "ce01-211",
+       "Page 211"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English)",
+     "see": [
+      [
+       "ce05-335",
+       "Page 335"
+      ],
+      [
+       "ce05-336",
+       "Page 336"
+      ],
+      [
+       "ce05-337",
+       "Page 337"
+      ],
+      [
+       "ce05-338",
+       "Page 338"
+      ],
+      [
+       "ce05-339",
+       "Page 339"
+      ],
+      [
+       "ce05-340",
+       "Page 340"
+      ],
+      [
+       "ce05-342",
+       "Page 342"
+      ],
+      [
+       "ce05-344",
+       "Page 344"
+      ],
+      [
+       "ce05-345",
+       "Page 345"
+      ],
+      [
+       "ce05-346",
+       "Page 346"
+      ],
+      [
+       "ce05-347",
+       "Page 347"
+      ],
+      [
+       "ce05-348",
+       "Page 348"
+      ],
+      [
+       "ce05-349",
+       "Page 349"
+      ],
+      [
+       "ce05-350",
+       "Page 350"
+      ],
+      [
+       "ce05-351",
+       "Page 351"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Book of the Resurrection: the Paris fragments (Budge’s English)",
+     "see": [
+      [
+       "ce07-223",
+       "Page 223"
+      ],
+      [
+       "ce07-228",
+       "Page 228"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "The five seals",
+   "items": [
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-20",
+       "Chapter 20 · Codices II and IV together"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "A Sethian rite of five sealings, most prominent in the Trimorphic Protennoia and the Gospel of the Egyptians. 6 passages in 3 texts."
+    },
+    {
+     "t": "Sacred Book of the Great Unseen Spirit",
+     "see": [
+      [
+       "iii2-8",
+       "The Great One Erects Thrones for the Lights"
+      ],
+      [
+       "iii2-12",
+       "The Three Descents of Seth"
+      ],
+      [
+       "iii2-15",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Three Forms of Primal Thought",
+     "see": [
+      [
+       "xiii1-15",
+       "The Five Seals"
+      ],
+      [
+       "xiii1-16",
+       "Primal Thought Saves the Sons of Light, Including Jesus"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Anointing and chrism",
+   "items": [
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-6",
+       "Chapter 6"
+      ],
+      [
+       "ii1-ii-15",
+       "Chapter 15 · Codices II and IV together"
+      ],
+      [
+       "ii1-iv-6",
+       "Chapter 6"
+      ],
+      [
+       "ii1-bg-6",
+       "Chapter 6"
+      ],
+      [
+       "ii1-bg-11",
+       "Chapter 11"
+      ],
+      [
+       "ii1-bg-15",
+       "Chapter 15"
+      ],
+      [
+       "ii1-iii-6",
+       "Chapter 6"
+      ],
+      [
+       "ii1-iii-15",
+       "Chapter 15"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The oil of anointing, which Philip ranks above baptism. 31 passages in 17 texts."
+    },
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-12",
+       "Norea’s Final Questions"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "On the Origin of the World",
+     "see": [
+      [
+       "ii5-13",
+       "Paradise"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sacred Book of the Great Unseen Spirit",
+     "see": [
+      [
+       "iii2-4",
+       "The Three Ogdoads Petition for a Power"
+      ],
+      [
+       "iii2-15",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Testimony of Truth",
+     "see": [
+      [
+       "ix3-11",
+       "The Confusion of the Heretics"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-ii-3",
+       "What Jesus will give"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Odes of Solomon",
+     "see": [
+      [
+       "odes-36",
+       "Ode 36"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-the-resurrection",
+       "The Resurrection"
+      ],
+      [
+       "philip-becoming-christians",
+       "Becoming Christians"
+      ],
+      [
+       "philip-overcoming-the-world",
+       "Overcoming the World"
+      ],
+      [
+       "philip-adam-eve-and-the-bridal-chamber",
+       "Adam, Eve, and the Bridal Chamber"
+      ],
+      [
+       "philip-baptism-chrism-eucharist-bridal-chamber",
+       "Baptism, Chrism, Eucharist, Bridal Chamber"
+      ],
+      [
+       "philip-uprooting-evil",
+       "Uprooting Evil"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-112",
+       "Chapter 112"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-128",
+       "Chapter 128"
+      ],
+      [
+       "ps4-130",
+       "Chapter 130"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-143",
+       "Chapter 143"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Truth",
+     "see": [
+      [
+       "truth-restoring-what-was-needed",
+       "Restoring what was Needed"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-19",
+       "Zostrianos is Anointed"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "A Valentinian Exposition and Liturgical Readings",
+     "see": [
+      [
+       "xi2-11",
+       "Liturgical Reading: On Anointing"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Stranger",
+     "see": [
+      [
+       "xi3-4",
+       "Youel’s Second Revelation"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Three Forms of Primal Thought",
+     "see": [
+      [
+       "xiii1-4",
+       "The Logos and the Three Names"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Life of Bishop Pisentius, by John the Elder (Budge’s English)",
+     "see": [
+      [
+       "ce04-302",
+       "Page 302"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "The kiss",
+   "items": [
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-3",
+       "The Church"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "A spiritual sign of new life in Philip and elsewhere. 30 passages in 14 texts."
+    },
+    {
+     "t": "Eugnostos the Blessed",
+     "see": [
+      [
+       "iii3-13",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-father-son-and-holy-spirit",
+       "Father, Son, and Holy Spirit"
+      ],
+      [
+       "philip-becoming-christians",
+       "Becoming Christians"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-38",
+       "Chapter 38"
+      ],
+      [
+       "ps1-51",
+       "Chapter 51"
+      ],
+      [
+       "ps1-60",
+       "Chapter 60"
+      ],
+      [
+       "ps1-61",
+       "Chapter 61"
+      ],
+      [
+       "ps1-62",
+       "Chapter 62"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-63",
+       "Chapter 63"
+      ],
+      [
+       "ps2-94",
+       "Chapter 94"
+      ],
+      [
+       "ps2-98",
+       "Chapter 98"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-108",
+       "Chapter 108"
+      ],
+      [
+       "ps3-110",
+       "Chapter 110"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-128",
+       "Chapter 128"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-138",
+       "Chapter 138"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Truth",
+     "see": [
+      [
+       "truth-the-place-of-rest",
+       "The Place of Rest"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "First Apocalypse of James",
+     "see": [
+      [
+       "v3-v-10",
+       "Chapter 10"
+      ],
+      [
+       "v3-ct-10",
+       "Chapter 10"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Apocalypse of James",
+     "see": [
+      [
+       "v4-8",
+       "The Good Door through James"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English)",
+     "see": [
+      [
+       "ce01-204",
+       "Page 204"
+      ],
+      [
+       "ce01-206",
+       "Page 206"
+      ],
+      [
+       "ce01-212",
+       "Page 212"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English)",
+     "see": [
+      [
+       "ce03-257",
+       "Page 257"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Life of Bishop Pisentius, by John the Elder (Budge’s English)",
+     "see": [
+      [
+       "ce04-261",
+       "Page 261"
+      ],
+      [
+       "ce04-266",
+       "Page 266"
+      ],
+      [
+       "ce04-299",
+       "Page 299"
+      ],
+      [
+       "ce04-322",
+       "Page 322"
+      ],
+      [
+       "ce04-323",
+       "Page 323"
+      ],
+      [
+       "ce04-330",
+       "Page 330"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Mirrors, images and likeness",
+   "items": [
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-8",
+       "The Aeons Procreate"
+      ],
+      [
+       "i5-11",
+       "The Mistake of the Last Aeon, the Word"
+      ],
+      [
+       "i5-21",
+       "The Origins of Humanity and Death"
+      ],
+      [
+       "i5-26",
+       "The Election, the Calling, the Restoration, and the Redemption"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "Seeing the true image of the first human, or oneself, reflected. 41 passages in 14 texts."
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-7",
+       "Chapter 7"
+      ],
+      [
+       "ii1-ii-9",
+       "Chapter 9 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-14",
+       "Chapter 14 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-15",
+       "Chapter 15 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-16",
+       "Chapter 16"
+      ],
+      [
+       "ii1-ii-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-ii-19",
+       "Chapter 19 · Codices II and IV together"
+      ],
+      [
+       "ii1-iv-7",
+       "Chapter 7"
+      ],
+      [
+       "ii1-iv-16",
+       "Chapter 16"
+      ],
+      [
+       "ii1-iv-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-bg-14",
+       "Chapter 14"
+      ],
+      [
+       "ii1-bg-15",
+       "Chapter 15"
+      ],
+      [
+       "ii1-bg-16",
+       "Chapter 16"
+      ],
+      [
+       "ii1-bg-19",
+       "Chapter 19"
+      ],
+      [
+       "ii1-iii-14",
+       "Chapter 14"
+      ],
+      [
+       "ii1-iii-15",
+       "Chapter 15"
+      ],
+      [
+       "ii1-iii-16",
+       "Chapter 16"
+      ],
+      [
+       "ii1-iii-19",
+       "Chapter 19"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-2",
+       "Samael, the “Blind God”"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Eugnostos the Blessed",
+     "see": [
+      [
+       "iii3-3",
+       "The Appearance of He Who Is"
+      ],
+      [
+       "iii3-4",
+       "The Father and the Generation Above Which There Is No Kingdom"
+      ],
+      [
+       "iii3-5",
+       "The Immortal Human and Sophia"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sophia of Jesus Christ",
+     "see": [
+      [
+       "iii4-4",
+       "The Appearance of He Who Is"
+      ],
+      [
+       "iii4-5",
+       "The Father and the Generation Above Which There Is No Kingdom"
+      ],
+      [
+       "iii4-6",
+       "The Immortal Human, Sophia, and Ogdoad"
+      ],
+      [
+       "iii4-12",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Odes of Solomon",
+     "see": [
+      [
+       "odes-13",
+       "Ode 13"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-adam-eve-and-the-bridal-chamber",
+       "Adam, Eve, and the Bridal Chamber"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "First Apocalypse of James",
+     "see": [
+      [
+       "v3-v-10",
+       "Chapter 10"
+      ],
+      [
+       "v3-v-13",
+       "Chapter 13"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Discourse on the Eighth and Ninth",
+     "see": [
+      [
+       "vi6-2",
+       "The Prayer"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Excerpt from the Perfect Discourse",
+     "see": [
+      [
+       "vi8-7",
+       "The Will of God"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Paraphrase of Shem",
+     "see": [
+      [
+       "vii1-16",
+       "Nature Agrees to Create the Heavens and the Earth"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Teachings of Silvanus",
+     "see": [
+      [
+       "vii4-19",
+       "A Hymn of Praise"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-8",
+       "Authrounios Describes the Creation"
+      ],
+      [
+       "viii1-21",
+       "Barbelo"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Marsanes",
+     "see": [
+      [
+       "x1-9",
+       "Letter Mysticism"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Fate and destiny",
+   "items": [
+    {
+     "t": "On the Origin of the World",
+     "see": [
+      [
+       "ii5-9",
+       "Yaldabaoth Begets Death"
+      ],
+      [
+       "ii5-21",
+       "The Offspring of the Archon, the Authorities, and their Angels"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The chain the rulers forge over human lives. 40 passages in 11 texts."
+    },
+    {
+     "t": "Eugnostos the Blessed",
+     "see": [
+      [
+       "iii3-1",
+       "Eugnostos Writes About the Cosmic Order"
+      ],
+      [
+       "iii3-13",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-ii-11",
+       "When the soul leaves the body"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-10",
+       "Chapter 10"
+      ],
+      [
+       "ps1-13",
+       "Chapter 13"
+      ],
+      [
+       "ps1-14",
+       "Chapter 14"
+      ],
+      [
+       "ps1-15",
+       "Chapter 15"
+      ],
+      [
+       "ps1-16",
+       "Chapter 16"
+      ],
+      [
+       "ps1-18",
+       "Chapter 18"
+      ],
+      [
+       "ps1-20",
+       "Chapter 20"
+      ],
+      [
+       "ps1-21",
+       "Chapter 21"
+      ],
+      [
+       "ps1-22",
+       "Chapter 22"
+      ],
+      [
+       "ps1-23",
+       "Chapter 23"
+      ],
+      [
+       "ps1-25",
+       "Chapter 25"
+      ],
+      [
+       "ps1-26",
+       "Chapter 26"
+      ],
+      [
+       "ps1-27",
+       "Chapter 27"
+      ],
+      [
+       "ps1-28",
+       "Chapter 28"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-84",
+       "Chapter 84"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-105",
+       "Chapter 105"
+      ],
+      [
+       "ps3-109",
+       "Chapter 109"
+      ],
+      [
+       "ps3-111",
+       "Chapter 111"
+      ],
+      [
+       "ps3-112",
+       "Chapter 112"
+      ],
+      [
+       "ps3-113",
+       "Chapter 113"
+      ],
+      [
+       "ps3-115",
+       "Chapter 115"
+      ],
+      [
+       "ps3-116",
+       "Chapter 116"
+      ],
+      [
+       "ps3-120",
+       "Chapter 120"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-130",
+       "Chapter 130"
+      ],
+      [
+       "ps4-131",
+       "Chapter 131"
+      ],
+      [
+       "ps4-132",
+       "Chapter 132"
+      ],
+      [
+       "ps4-133",
+       "Chapter 133"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-136",
+       "Chapter 136"
+      ],
+      [
+       "ps5-143",
+       "Chapter 143"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "First Apocalypse of James",
+     "see": [
+      [
+       "v3-v-7",
+       "Chapter 7"
+      ],
+      [
+       "v3-v-8",
+       "Chapter 8"
+      ],
+      [
+       "v3-ct-7",
+       "Chapter 7"
+      ],
+      [
+       "v3-ct-8",
+       "Chapter 8"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Interpretation of Knowledge",
+     "see": [
+      [
+       "xi1-6",
+       "Sleep, Sabbath, and the Son"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "On the Origin of the World (Codex XIII fragments)",
+     "see": [
+      [
+       "xiii2-11",
+       "The Offspring of the Archon, the Authorities, and their Angels (Corresponds to NHC II, 5, 117)"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Resurrection",
+   "items": [
+    {
+     "t": "Treatise on the Resurrection",
+     "see": [
+      [
+       "i4-1",
+       "Introduction"
+      ],
+      [
+       "i4-4",
+       "The Spiritual Resurrection"
+      ],
+      [
+       "i4-7",
+       "What is Better than the Flesh"
+      ],
+      [
+       "i4-8",
+       "The Resurrection is Real"
+      ],
+      [
+       "i4-9",
+       "The World is an Illusion"
+      ],
+      [
+       "i4-10",
+       "Experience the Resurrection Now"
+      ],
+      [
+       "i4-11",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "Rising, often said to happen now rather than after death. 20 passages in 9 texts."
+    },
+    {
+     "t": "Exegesis on the Soul",
+     "see": [
+      [
+       "ii6-4",
+       "The Marriage of the Soul"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Testimony of Truth",
+     "see": [
+      [
+       "ix3-4",
+       "The Resurrection"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-names",
+       "Names"
+      ],
+      [
+       "philip-the-resurrection",
+       "The Resurrection"
+      ],
+      [
+       "philip-overcoming-the-world",
+       "Overcoming the World"
+      ],
+      [
+       "philip-adam-eve-and-the-bridal-chamber",
+       "Adam, Eve, and the Bridal Chamber"
+      ],
+      [
+       "philip-baptism-chrism-eucharist-bridal-chamber",
+       "Baptism, Chrism, Eucharist, Bridal Chamber"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Authentic Logos",
+     "see": [
+      [
+       "vi3-12",
+       "Conclusion: The Rational Soul"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English)",
+     "see": [
+      [
+       "ce01-212",
+       "Page 212"
+      ],
+      [
+       "ce01-214",
+       "Page 214"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Repose of Saint John the Evangelist and Apostle (Budge’s English)",
+     "see": [
+      [
+       "ce02-235",
+       "Page 235"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Life of Bishop Pisentius, by John the Elder (Budge’s English)",
+     "see": [
+      [
+       "ce04-330",
+       "Page 330"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English)",
+     "see": [
+      [
+       "ce05-344",
+       "Page 344"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Rest and the place of rest",
+   "items": [
+    {
+     "t": "Prayer of Paul, the Apostle",
+     "see": [
+      [
+       "i1-1",
+       "The Prayer of Paul, the Apostle"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The repose that is the goal of the soul. 103 passages in 34 texts."
+    },
+    {
+     "t": "Treatise on the Resurrection",
+     "see": [
+      [
+       "i4-1",
+       "Introduction"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-8",
+       "The Aeons Procreate"
+      ],
+      [
+       "i5-11",
+       "The Mistake of the Last Aeon, the Word"
+      ],
+      [
+       "i5-13",
+       "The Battle Between the Emanations"
+      ],
+      [
+       "i5-15",
+       "The Son Reveals Himself"
+      ],
+      [
+       "i5-16",
+       "The Fullness of the Word"
+      ],
+      [
+       "i5-17",
+       "The Aeon of the Word"
+      ],
+      [
+       "i5-19",
+       "The Two Orders"
+      ],
+      [
+       "i5-20",
+       "The Demiurge"
+      ],
+      [
+       "i5-21",
+       "The Origins of Humanity and Death"
+      ],
+      [
+       "i5-25",
+       "Three Categories of Humans"
+      ],
+      [
+       "i5-29",
+       "More about the Calling"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-3",
+       "Chapter 3"
+      ],
+      [
+       "ii1-ii-18",
+       "Chapter 18"
+      ],
+      [
+       "ii1-iv-3",
+       "Chapter 3"
+      ],
+      [
+       "ii1-iv-18",
+       "Chapter 18"
+      ],
+      [
+       "ii1-bg-4",
+       "Chapter 4"
+      ],
+      [
+       "ii1-bg-18",
+       "Chapter 18"
+      ],
+      [
+       "ii1-iii-4",
+       "Chapter 4"
+      ],
+      [
+       "ii1-iii-18",
+       "Chapter 18"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "On the Origin of the World",
+     "see": [
+      [
+       "ii5-7",
+       "Sabaoth Sings Praises to Pistis"
+      ],
+      [
+       "ii5-26",
+       "The Deathless Man"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Book of Thomas the Contender",
+     "see": [
+      [
+       "ii7-4",
+       "Wisdom and Foolishness"
+      ],
+      [
+       "ii7-7",
+       "Beatitudes"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sacred Book of the Great Unseen Spirit",
+     "see": [
+      [
+       "iii2-12",
+       "The Three Descents of Seth"
+      ],
+      [
+       "iii2-13",
+       "A Baptismal Hymn"
+      ],
+      [
+       "iii2-15",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Eugnostos the Blessed",
+     "see": [
+      [
+       "iii3-4",
+       "The Father and the Generation Above Which There Is No Kingdom"
+      ],
+      [
+       "iii3-10",
+       "The Aeons"
+      ],
+      [
+       "iii3-12",
+       "The Aeons are Completed"
+      ],
+      [
+       "iii3-13",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sophia of Jesus Christ",
+     "see": [
+      [
+       "iii4-5",
+       "The Father and the Generation Above Which There Is No Kingdom"
+      ],
+      [
+       "iii4-9",
+       "The Aeons"
+      ],
+      [
+       "iii4-10",
+       "Mother Sophia and Yaldabaoth"
+      ],
+      [
+       "iii4-11",
+       "Conclusion"
+      ],
+      [
+       "iii4-12",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Dialogue of the Savior",
+     "see": [
+      [
+       "iii5-2",
+       "Introduction"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Melchizedek",
+     "see": [
+      [
+       "ix1-14",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Thought of Norea",
+     "see": [
+      [
+       "ix2-1",
+       "The Thought of Norea"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Testimony of Truth",
+     "see": [
+      [
+       "ix3-13",
+       "The Generation of the Son of Man"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-ii-5",
+       "The mystery of the forgiveness of sins"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Odes of Solomon",
+     "see": [
+      [
+       "odes-3",
+       "Ode 3"
+      ],
+      [
+       "odes-11",
+       "Ode 11"
+      ],
+      [
+       "odes-20",
+       "Ode 20"
+      ],
+      [
+       "odes-25",
+       "Ode 25"
+      ],
+      [
+       "odes-26",
+       "Ode 26"
+      ],
+      [
+       "odes-28",
+       "Ode 28"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-adam-eve-and-the-bridal-chamber",
+       "Adam, Eve, and the Bridal Chamber"
+      ],
+      [
+       "philip-spiritual-growth",
+       "Spiritual Growth"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-111",
+       "Chapter 111"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-130",
+       "Chapter 130"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Truth",
+     "see": [
+      [
+       "truth-the-return-to-unity",
+       "The Return to Unity"
+      ],
+      [
+       "truth-doing-the-father-s-will",
+       "Doing the Father's Will"
+      ],
+      [
+       "truth-the-father-s-paradise",
+       "The Father's Paradise"
+      ],
+      [
+       "truth-the-father-s-name",
+       "The Father's Name"
+      ],
+      [
+       "truth-the-place-of-rest",
+       "The Place of Rest"
+      ],
+      [
+       "truth-conclusion",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "First Apocalypse of James",
+     "see": [
+      [
+       "v3-v-13",
+       "Chapter 13"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Apocalypse of James",
+     "see": [
+      [
+       "v4-6",
+       "Jesus Appears to James"
+      ],
+      [
+       "v4-8",
+       "The Good Door through James"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Thunder, Perfect Mind",
+     "see": [
+      [
+       "vi2-6",
+       "Third “I Am” Speech"
+      ],
+      [
+       "vi2-7",
+       "Obey me and Live Forever"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Authentic Logos",
+     "see": [
+      [
+       "vi3-11",
+       "The Ignorant Ones"
+      ],
+      [
+       "vi3-12",
+       "Conclusion: The Rational Soul"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Idea of Our Great Power",
+     "see": [
+      [
+       "vi4-6",
+       "He Defeats the Archons"
+      ],
+      [
+       "vi4-11",
+       "The Aeon of Beauty"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Paraphrase of Shem",
+     "see": [
+      [
+       "vii1-7",
+       "The Son of the Majesty has Compassion on the Light of the Spirit"
+      ],
+      [
+       "vii1-10",
+       "The Son of the Majesty is Superior to the Logos"
+      ],
+      [
+       "vii1-11",
+       "The Son of the Majesty Dons the Primal Cloud of Hymen of Nature"
+      ],
+      [
+       "vii1-12",
+       "The Son of the Majesty Helps Those Dwelling in Darkness, but Nature Grows Strong"
+      ],
+      [
+       "vii1-15",
+       "The Son of the Majesty Dons a Garment of Fire"
+      ],
+      [
+       "vii1-17",
+       "The Son of the Majesty Seeks to Desolate Nature"
+      ],
+      [
+       "vii1-19",
+       "Darkness Provokes the Flood"
+      ],
+      [
+       "vii1-21",
+       "Nature Burns Sodom"
+      ],
+      [
+       "vii1-25",
+       "The Son of the Majesty Emerges Triumphant"
+      ],
+      [
+       "vii1-27",
+       "The Body of the Son of the Majesty is Crucified"
+      ],
+      [
+       "vii1-30",
+       "The Last Day"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Discourse of the Great Seth",
+     "see": [
+      [
+       "vii2-3",
+       "The Ruler of the World and His Collaborators Scheme"
+      ],
+      [
+       "vii2-9",
+       "I am Christ, the Son of Man"
+      ],
+      [
+       "vii2-11",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-3",
+       "Zostrianos’ Questions Regarding Existence"
+      ],
+      [
+       "viii1-8",
+       "Authrounios Describes the Creation"
+      ],
+      [
+       "viii1-21",
+       "Barbelo"
+      ],
+      [
+       "viii1-22",
+       "Kalyptos"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Letter of Peter to Philip",
+     "see": [
+      [
+       "viii2-8",
+       "Conclusion"
+      ],
+      [
+       "viii2-9",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Marsanes",
+     "see": [
+      [
+       "x1-2",
+       "The Thirteen Seals"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Stranger",
+     "see": [
+      [
+       "xi3-8",
+       "The Stranger Ascends"
+      ],
+      [
+       "xi3-9",
+       "What He Is Not"
+      ],
+      [
+       "xi3-10",
+       "What He Is"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Repose of Saint John the Evangelist and Apostle (Budge’s English)",
+     "see": [
+      [
+       "ce02-233",
+       "Page 233"
+      ],
+      [
+       "ce02-234",
+       "Page 234"
+      ],
+      [
+       "ce02-239",
+       "Page 239"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Life of Bishop Pisentius, by John the Elder (Budge’s English)",
+     "see": [
+      [
+       "ce04-295",
+       "Page 295"
+      ],
+      [
+       "ce04-301",
+       "Page 301"
+      ],
+      [
+       "ce04-318",
+       "Page 318"
+      ],
+      [
+       "ce04-324",
+       "Page 324"
+      ],
+      [
+       "ce04-326",
+       "Page 326"
+      ],
+      [
+       "ce04-328",
+       "Page 328"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Instructions of Apa Pachomius the Archimandrite (Budge’s English)",
+     "see": [
+      [
+       "ce06-355",
+       "Page 355"
+      ],
+      [
+       "ce06-360",
+       "Page 360"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Book of the Resurrection: the Paris fragments (Budge’s English)",
+     "see": [
+      [
+       "ce07-217",
+       "Page 217"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Forgetfulness and ignorance",
+   "items": [
+    {
+     "t": "Book of Allogenes (the Stranger)",
+     "see": [
+      [
+       "ct4-4",
+       "Chapter 4"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The sleep, drunkenness and forgetting the texts call people to wake from. 101 passages in 36 texts."
+    },
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-1",
+       "The Father"
+      ],
+      [
+       "i5-11",
+       "The Mistake of the Last Aeon, the Word"
+      ],
+      [
+       "i5-13",
+       "The Battle Between the Emanations"
+      ],
+      [
+       "i5-15",
+       "The Son Reveals Himself"
+      ],
+      [
+       "i5-19",
+       "The Two Orders"
+      ],
+      [
+       "i5-20",
+       "The Demiurge"
+      ],
+      [
+       "i5-21",
+       "The Origins of Humanity and Death"
+      ],
+      [
+       "i5-24",
+       "The Incarnation"
+      ],
+      [
+       "i5-25",
+       "Three Categories of Humans"
+      ],
+      [
+       "i5-27",
+       "The Father’s Revelation"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-9",
+       "Chapter 9 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-ii-14",
+       "Chapter 14 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-15",
+       "Chapter 15 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-ii-19",
+       "Chapter 19 · Codices II and IV together"
+      ],
+      [
+       "ii1-iv-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-iv-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-bg-9",
+       "Chapter 9"
+      ],
+      [
+       "ii1-bg-10",
+       "Chapter 10"
+      ],
+      [
+       "ii1-bg-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-bg-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-iii-9",
+       "Chapter 9"
+      ],
+      [
+       "ii1-iii-10",
+       "Chapter 10"
+      ],
+      [
+       "ii1-iii-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-iii-17",
+       "Chapter 17"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Substance of the Archons",
+     "see": [
+      [
+       "ii4-2",
+       "Samael, the “Blind God”"
+      ],
+      [
+       "ii4-4",
+       "The Garden of Eden and Eve"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "On the Origin of the World",
+     "see": [
+      [
+       "ii5-16",
+       "The Creation of the Man"
+      ],
+      [
+       "ii5-21",
+       "The Offspring of the Archon, the Authorities, and their Angels"
+      ],
+      [
+       "ii5-23",
+       "The Archons Curse Eve, Adam, and All Creation"
+      ],
+      [
+       "ii5-25",
+       "The Seven Archons and their Demonic Angels"
+      ],
+      [
+       "ii5-26",
+       "The Deathless Man"
+      ],
+      [
+       "ii5-28",
+       "The Consummation of the Age"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Book of Thomas the Contender",
+     "see": [
+      [
+       "ii7-2",
+       "The Savior Speaks with Thomas"
+      ],
+      [
+       "ii7-6",
+       "Condemnation of the Godless"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sophia of Jesus Christ",
+     "see": [
+      [
+       "iii4-8",
+       "Savior and Pistis Sophia"
+      ],
+      [
+       "iii4-12",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Melchizedek",
+     "see": [
+      [
+       "ix1-9",
+       "The Commissioning of Melchizedek"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Testimony of Truth",
+     "see": [
+      [
+       "ix3-2",
+       "The Arrival of the Son of Man"
+      ],
+      [
+       "ix3-3",
+       "The Error of the Foolish"
+      ],
+      [
+       "ix3-4",
+       "The Resurrection"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-4",
+       "The flesh of ignorance"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Mary",
+     "see": [
+      [
+       "mary-overcoming-the-powers",
+       "Overcoming the Powers"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Odes of Solomon",
+     "see": [
+      [
+       "odes-7",
+       "Ode 7"
+      ],
+      [
+       "odes-18",
+       "Ode 18"
+      ],
+      [
+       "odes-30",
+       "Ode 30"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-uprooting-evil",
+       "Uprooting Evil"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-46",
+       "Chapter 46"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-100",
+       "Chapter 100"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-111",
+       "Chapter 111"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-130",
+       "Chapter 130"
+      ],
+      [
+       "ps4-131",
+       "Chapter 131"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-140",
+       "Chapter 140"
+      ],
+      [
+       "ps5-141",
+       "Chapter 141"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 6",
+     "see": [
+      [
+       "ps6-144",
+       "Chapter 144"
+      ],
+      [
+       "ps6-146",
+       "Chapter 146"
+      ],
+      [
+       "ps6-147",
+       "Chapter 147"
+      ],
+      [
+       "ps6-148",
+       "Chapter 148"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Thomas",
+     "see": [
+      [
+       "thomas-13",
+       "Saying 13"
+      ],
+      [
+       "thomas-28",
+       "Saying 28"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Truth",
+     "see": [
+      [
+       "truth-error-and-forgetfulness",
+       "Error and Forgetfulness"
+      ],
+      [
+       "truth-the-gospel",
+       "The Gospel"
+      ],
+      [
+       "truth-the-book-of-the-living",
+       "The Book of the Living"
+      ],
+      [
+       "truth-the-return-to-unity",
+       "The Return to Unity"
+      ],
+      [
+       "truth-the-parable-of-the-nightmares",
+       "The Parable of the Nightmares"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "First Apocalypse of James",
+     "see": [
+      [
+       "v3-v-6",
+       "Chapter 6"
+      ],
+      [
+       "v3-ct-6",
+       "Chapter 6"
+      ],
+      [
+       "v3-ct-13",
+       "Chapter 13"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Apocalypse of James",
+     "see": [
+      [
+       "v4-9",
+       "James Warns the Crowds"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Thunder, Perfect Mind",
+     "see": [
+      [
+       "vi2-3",
+       "Heed Me"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Authentic Logos",
+     "see": [
+      [
+       "vi3-5",
+       "The Competition"
+      ],
+      [
+       "vi3-6",
+       "The Healing Logos"
+      ],
+      [
+       "vi3-8",
+       "The Devil’s Food"
+      ],
+      [
+       "vi3-11",
+       "The Ignorant Ones"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Excerpt from the Perfect Discourse",
+     "see": [
+      [
+       "vi8-3",
+       "Instruction is Derived from Knowledge"
+      ],
+      [
+       "vi8-7",
+       "The Will of God"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Paraphrase of Shem",
+     "see": [
+      [
+       "vii1-4",
+       "The Light of the Spirit and the Mind of Darkness"
+      ],
+      [
+       "vii1-15",
+       "The Son of the Majesty Dons a Garment of Fire"
+      ],
+      [
+       "vii1-20",
+       "Nature Throws Off the Power of Fire"
+      ],
+      [
+       "vii1-21",
+       "Nature Burns Sodom"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Discourse of the Great Seth",
+     "see": [
+      [
+       "vii2-3",
+       "The Ruler of the World and His Collaborators Scheme"
+      ],
+      [
+       "vii2-4",
+       "Crucified Not in Reality, but in Appearance"
+      ],
+      [
+       "vii2-6",
+       "The Meaning of the Crucifixion"
+      ],
+      [
+       "vii2-10",
+       "Salvation and Harmony"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Teachings of Silvanus",
+     "see": [
+      [
+       "vii4-4",
+       "Reason and Mind"
+      ],
+      [
+       "vii4-5",
+       "Wisdom and Folly"
+      ],
+      [
+       "vii4-6",
+       "Come Back to Your Divine Nature"
+      ],
+      [
+       "vii4-7",
+       "Know Yourself"
+      ],
+      [
+       "vii4-13",
+       "Christ Liberates the Children of Death"
+      ],
+      [
+       "vii4-21",
+       "God is Manifest, Yet Hidden"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-22",
+       "Kalyptos"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Interpretation of Knowledge",
+     "see": [
+      [
+       "xi1-5",
+       "He Instructed the Church"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Stranger",
+     "see": [
+      [
+       "xi3-9",
+       "What He Is Not"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sentences of Sextus",
+     "see": [
+      [
+       "xii1-1",
+       "The Sentences of Sextus"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Three Forms of Primal Thought",
+     "see": [
+      [
+       "xiii1-9",
+       "Primal Thought Responds"
+      ],
+      [
+       "xiii1-11",
+       "The Time of Fulfillment"
+      ],
+      [
+       "xiii1-16",
+       "Primal Thought Saves the Sons of Light, Including Jesus"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English)",
+     "see": [
+      [
+       "ce01-190",
+       "Page 190"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Instructions of Apa Pachomius the Archimandrite (Budge’s English)",
+     "see": [
+      [
+       "ce06-375",
+       "Page 375"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "The counterfeit spirit",
+   "items": [
+    {
+     "t": "Secret Book of James",
+     "see": [
+      [
+       "i2-7",
+       "Save Yourselves"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The despised or counterfeiting spirit that leads souls astray. 10 passages in 5 texts."
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-39",
+       "Chapter 39"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-111",
+       "Chapter 111"
+      ],
+      [
+       "ps3-112",
+       "Chapter 112"
+      ],
+      [
+       "ps3-113",
+       "Chapter 113"
+      ],
+      [
+       "ps3-115",
+       "Chapter 115"
+      ],
+      [
+       "ps3-116",
+       "Chapter 116"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-131",
+       "Chapter 131"
+      ],
+      [
+       "ps4-132",
+       "Chapter 132"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Teachings of Silvanus",
+     "see": [
+      [
+       "vii4-8",
+       "The Plots of the Enemy"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "The ascent of the soul",
+   "items": [
+    {
+     "t": "Treatise on the Resurrection",
+     "see": [
+      [
+       "i4-4",
+       "The Spiritual Resurrection"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The soul's climb past the powers and their questions after death. 14 passages in 12 texts."
+    },
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-26",
+       "The Election, the Calling, the Restoration, and the Redemption"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Exegesis on the Soul",
+     "see": [
+      [
+       "ii6-4",
+       "The Marriage of the Soul"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sophia of Jesus Christ",
+     "see": [
+      [
+       "iii4-12",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Dialogue of the Savior",
+     "see": [
+      [
+       "iii5-11",
+       "The Great Height and the Abyss"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Testimony of Truth",
+     "see": [
+      [
+       "ix3-7",
+       "Knowledge and Salvation"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-27",
+       "Chapter 27"
+      ],
+      [
+       "ps1-32",
+       "Chapter 32"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Apocalypse of Paul",
+     "see": [
+      [
+       "v2-2",
+       "The Third and Fourth Heavens and the Trial of the Soul"
+      ],
+      [
+       "v2-4",
+       "The Sixth Heaven"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "First Apocalypse of James",
+     "see": [
+      [
+       "v3-v-13",
+       "Chapter 13"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Authentic Logos",
+     "see": [
+      [
+       "vi3-6",
+       "The Healing Logos"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-12",
+       "The Four Lights and the Ascent of the Soul"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English)",
+     "see": [
+      [
+       "ce03-242",
+       "Page 242"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "The Virgin of Light",
+   "items": [
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-ii-8",
+       "The baptism of fire"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "In Pistis Sophia, the judge who chooses new bodies for souls. 21 passages in 6 texts."
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-7",
+       "Chapter 7"
+      ],
+      [
+       "ps1-59",
+       "Chapter 59"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-84",
+       "Chapter 84"
+      ],
+      [
+       "ps2-86",
+       "Chapter 86"
+      ],
+      [
+       "ps2-98",
+       "Chapter 98"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-103",
+       "Chapter 103"
+      ],
+      [
+       "ps3-108",
+       "Chapter 108"
+      ],
+      [
+       "ps3-111",
+       "Chapter 111"
+      ],
+      [
+       "ps3-112",
+       "Chapter 112"
+      ],
+      [
+       "ps3-113",
+       "Chapter 113"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-128",
+       "Chapter 128"
+      ],
+      [
+       "ps4-129",
+       "Chapter 129"
+      ],
+      [
+       "ps4-131",
+       "Chapter 131"
+      ],
+      [
+       "ps4-132",
+       "Chapter 132"
+      ],
+      [
+       "ps4-135",
+       "Chapter 135"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 6",
+     "see": [
+      [
+       "ps6-144",
+       "Chapter 144"
+      ],
+      [
+       "ps6-145",
+       "Chapter 145"
+      ],
+      [
+       "ps6-146",
+       "Chapter 146"
+      ],
+      [
+       "ps6-147",
+       "Chapter 147"
+      ],
+      [
+       "ps6-148",
+       "Chapter 148"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "The outer darkness",
+   "items": [
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-15",
+       "The Son Reveals Himself"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The dragon-ring of punishment in Pistis Sophia and elsewhere. 24 passages in 10 texts."
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-app2",
+       "The soul on the Way of the Midst"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-overcoming-the-world",
+       "Overcoming the World"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-102",
+       "Chapter 102"
+      ],
+      [
+       "ps3-105",
+       "Chapter 105"
+      ],
+      [
+       "ps3-106",
+       "Chapter 106"
+      ],
+      [
+       "ps3-107",
+       "Chapter 107"
+      ],
+      [
+       "ps3-119",
+       "Chapter 119"
+      ],
+      [
+       "ps3-120",
+       "Chapter 120"
+      ],
+      [
+       "ps3-125",
+       "Chapter 125"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-126",
+       "Chapter 126"
+      ],
+      [
+       "ps4-127",
+       "Chapter 127"
+      ],
+      [
+       "ps4-128",
+       "Chapter 128"
+      ],
+      [
+       "ps4-130",
+       "Chapter 130"
+      ],
+      [
+       "ps4-131",
+       "Chapter 131"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-143",
+       "Chapter 143"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 6",
+     "see": [
+      [
+       "ps6-145",
+       "Chapter 145"
+      ],
+      [
+       "ps6-146",
+       "Chapter 146"
+      ],
+      [
+       "ps6-147",
+       "Chapter 147"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English)",
+     "see": [
+      [
+       "ce01-186",
+       "Page 186"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Life of Bishop Pisentius, by John the Elder (Budge’s English)",
+     "see": [
+      [
+       "ce04-290",
+       "Page 290"
+      ],
+      [
+       "ce04-327",
+       "Page 327"
+      ],
+      [
+       "ce04-329",
+       "Page 329"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Instructions of Apa Pachomius the Archimandrite (Budge’s English)",
+     "see": [
+      [
+       "ce06-372",
+       "Page 372"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "The Treasury of the Light",
+   "items": [
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-ii-1",
+       "The promise of the mysteries"
+      ],
+      [
+       "jeu-ii-2",
+       "Keep them secret"
+      ],
+      [
+       "jeu-ii-4",
+       "The disciples weep"
+      ],
+      [
+       "jeu-ii-5",
+       "The mystery of the forgiveness of sins"
+      ],
+      [
+       "jeu-ii-7",
+       "The baptism of water"
+      ],
+      [
+       "jeu-ii-8",
+       "The baptism of fire"
+      ],
+      [
+       "jeu-ii-9",
+       "The baptism of the Holy Spirit"
+      ],
+      [
+       "jeu-ii-10",
+       "The mystery that removes the wickedness of the rulers"
+      ],
+      [
+       "jeu-ii-11",
+       "When the soul leaves the body"
+      ],
+      [
+       "jeu-ii-12",
+       "Through the ranks of the Treasury of Light"
+      ],
+      [
+       "jeu-ii-13",
+       "Jeu, the second Treasury and the true God"
+      ],
+      [
+       "jeu-ii-16",
+       "The defences: the seventh to the thirteenth aeon"
+      ],
+      [
+       "jeu-ii-17",
+       "The fourteenth aeon and the three rulers of the light"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The highest region the Pistis Sophia names, and its inheritance. 44 passages in 7 texts."
+    },
+    {
+     "t": "Pistis Sophia: Book 1",
+     "see": [
+      [
+       "ps1-1",
+       "Chapter 1"
+      ],
+      [
+       "ps1-7",
+       "Chapter 7"
+      ],
+      [
+       "ps1-8",
+       "Chapter 8"
+      ],
+      [
+       "ps1-10",
+       "Chapter 10"
+      ],
+      [
+       "ps1-23",
+       "Chapter 23"
+      ],
+      [
+       "ps1-25",
+       "Chapter 25"
+      ],
+      [
+       "ps1-26",
+       "Chapter 26"
+      ],
+      [
+       "ps1-27",
+       "Chapter 27"
+      ],
+      [
+       "ps1-29",
+       "Chapter 29"
+      ],
+      [
+       "ps1-30",
+       "Chapter 30"
+      ],
+      [
+       "ps1-31",
+       "Chapter 31"
+      ],
+      [
+       "ps1-46",
+       "Chapter 46"
+      ],
+      [
+       "ps1-50",
+       "Chapter 50"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 2",
+     "see": [
+      [
+       "ps2-63",
+       "Chapter 63"
+      ],
+      [
+       "ps2-84",
+       "Chapter 84"
+      ],
+      [
+       "ps2-86",
+       "Chapter 86"
+      ],
+      [
+       "ps2-87",
+       "Chapter 87"
+      ],
+      [
+       "ps2-88",
+       "Chapter 88"
+      ],
+      [
+       "ps2-91",
+       "Chapter 91"
+      ],
+      [
+       "ps2-93",
+       "Chapter 93"
+      ],
+      [
+       "ps2-96",
+       "Chapter 96"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-112",
+       "Chapter 112"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-128",
+       "Chapter 128"
+      ],
+      [
+       "ps4-130",
+       "Chapter 130"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-136",
+       "Chapter 136"
+      ],
+      [
+       "ps5-138",
+       "Chapter 138"
+      ],
+      [
+       "ps5-139",
+       "Chapter 139"
+      ],
+      [
+       "ps5-141",
+       "Chapter 141"
+      ],
+      [
+       "ps5-142",
+       "Chapter 142"
+      ],
+      [
+       "ps5-143",
+       "Chapter 143"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 6",
+     "see": [
+      [
+       "ps6-148",
+       "Chapter 148"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "The Pleroma, the fullness",
+   "items": [
+    {
+     "t": "Prayer of Paul, the Apostle",
+     "see": [
+      [
+       "i1-1",
+       "The Prayer of Paul, the Apostle"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "The complete upper world of the aeons. 74 passages in 23 texts."
+    },
+    {
+     "t": "Treatise on the Resurrection",
+     "see": [
+      [
+       "i4-2",
+       "The Lord was Divine and Human"
+      ],
+      [
+       "i4-6",
+       "Chosen for Salvation"
+      ],
+      [
+       "i4-9",
+       "The World is an Illusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-4",
+       "The Aeons"
+      ],
+      [
+       "i5-8",
+       "The Aeons Procreate"
+      ],
+      [
+       "i5-10",
+       "The Nature of Emanation"
+      ],
+      [
+       "i5-11",
+       "The Mistake of the Last Aeon, the Word"
+      ],
+      [
+       "i5-12",
+       "The Conversion Called “Repentance”"
+      ],
+      [
+       "i5-14",
+       "The Aeons’ Prayer Produces the Son"
+      ],
+      [
+       "i5-16",
+       "The Fullness of the Word"
+      ],
+      [
+       "i5-17",
+       "The Aeon of the Word"
+      ],
+      [
+       "i5-18",
+       "The Work of the Word"
+      ],
+      [
+       "i5-19",
+       "The Two Orders"
+      ],
+      [
+       "i5-26",
+       "The Election, the Calling, the Restoration, and the Redemption"
+      ],
+      [
+       "i5-27",
+       "The Father’s Revelation"
+      ],
+      [
+       "i5-29",
+       "More about the Calling"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-8",
+       "Chapter 8 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-ii-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-ii-20",
+       "Chapter 20 · Codices II and IV together"
+      ],
+      [
+       "ii1-iv-12",
+       "Chapter 12"
+      ],
+      [
+       "ii1-iv-17",
+       "Chapter 17"
+      ],
+      [
+       "ii1-iii-17",
+       "Chapter 17"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Book of Thomas the Contender",
+     "see": [
+      [
+       "ii7-3",
+       "The Visible and the Invisible"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Sacred Book of the Great Unseen Spirit",
+     "see": [
+      [
+       "iii2-1",
+       "The Sacred Book"
+      ],
+      [
+       "iii2-4",
+       "The Three Ogdoads Petition for a Power"
+      ],
+      [
+       "iii2-5",
+       "Divine Emanations"
+      ],
+      [
+       "iii2-6",
+       "The Four Lights"
+      ],
+      [
+       "iii2-7",
+       "Companions for the Lights"
+      ],
+      [
+       "iii2-8",
+       "The Great One Erects Thrones for the Lights"
+      ],
+      [
+       "iii2-9",
+       "The Seed of the Great Seth"
+      ],
+      [
+       "iii2-11",
+       "Repentance and the Seed of the Great Seth"
+      ],
+      [
+       "iii2-12",
+       "The Three Descents of Seth"
+      ],
+      [
+       "iii2-14",
+       "Conclusion"
+      ],
+      [
+       "iii2-15",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Dialogue of the Savior",
+     "see": [
+      [
+       "iii5-13",
+       "Life and Death"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Thought of Norea",
+     "see": [
+      [
+       "ix2-1",
+       "The Thought of Norea"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Books of Jeu: our translation (draft, in progress)",
+     "see": [
+      [
+       "jeu-1",
+       "Title and opening"
+      ],
+      [
+       "jeu-4",
+       "The flesh of ignorance"
+      ],
+      [
+       "jeu-ii-5",
+       "The mystery of the forgiveness of sins"
+      ],
+      [
+       "jeu-ii-13",
+       "Jeu, the second Treasury and the true God"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Philip",
+     "see": [
+      [
+       "philip-overcoming-the-world",
+       "Overcoming the World"
+      ],
+      [
+       "philip-adam-eve-and-the-bridal-chamber",
+       "Adam, Eve, and the Bridal Chamber"
+      ],
+      [
+       "philip-uprooting-evil",
+       "Uprooting Evil"
+      ],
+      [
+       "philip-conclusion",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Truth",
+     "see": [
+      [
+       "truth-0",
+       "Prologue"
+      ],
+      [
+       "truth-doing-the-father-s-will",
+       "Doing the Father's Will"
+      ],
+      [
+       "truth-restoring-what-was-needed",
+       "Restoring what was Needed"
+      ],
+      [
+       "truth-the-father-s-name",
+       "The Father's Name"
+      ],
+      [
+       "truth-the-place-of-rest",
+       "The Place of Rest"
+      ],
+      [
+       "truth-conclusion",
+       "Conclusion"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Apocalypse of James",
+     "see": [
+      [
+       "v4-4",
+       "James Begins His Speech"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Authentic Logos",
+     "see": [
+      [
+       "vi3-1",
+       "Introduction: The Origin of the Soul"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Discourse on the Eighth and Ninth",
+     "see": [
+      [
+       "vi6-2",
+       "The Prayer"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Excerpt from the Perfect Discourse",
+     "see": [
+      [
+       "vi8-7",
+       "The Will of God"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Paraphrase of Shem",
+     "see": [
+      [
+       "vii1-12",
+       "The Son of the Majesty Helps Those Dwelling in Darkness, but Nature Grows Strong"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Second Discourse of the Great Seth",
+     "see": [
+      [
+       "vii2-2",
+       "The Incarnation"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Apocalypse of Peter",
+     "see": [
+      [
+       "vii3-2",
+       "Introduction: The Savior Talks to Peter"
+      ],
+      [
+       "vii3-13",
+       "The Living Savior"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Zostrianos",
+     "see": [
+      [
+       "viii1-21",
+       "Barbelo"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Letter of Peter to Philip",
+     "see": [
+      [
+       "viii2-3",
+       "Jesus Appears to the Apostles"
+      ],
+      [
+       "viii2-5",
+       "The Incarnation"
+      ],
+      [
+       "viii2-9",
+       "Text"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Interpretation of Knowledge",
+     "see": [
+      [
+       "xi1-9",
+       "Conclusion: The Spiritual Struggle"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "A Valentinian Exposition and Liturgical Readings",
+     "see": [
+      [
+       "xi2-4",
+       "The Limit"
+      ],
+      [
+       "xi2-5",
+       "The Fullness"
+      ],
+      [
+       "xi2-6",
+       "The Fall and Repentance of Sophia"
+      ],
+      [
+       "xi2-7",
+       "The Creation"
+      ],
+      [
+       "xi2-8",
+       "The Creation of the Angels"
+      ],
+      [
+       "xi2-10",
+       "The All will be Rectified"
+      ],
+      [
+       "xi2-12",
+       "Liturgical Reading: On the First Baptism"
+      ],
+      [
+       "xi2-13",
+       "Liturgical Reading: On Baptism"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English)",
+     "see": [
+      [
+       "ce03-243",
+       "Page 243"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "“I am” speeches",
+   "items": [
+    {
+     "t": "Secret Book of John",
+     "see": [
+      [
+       "ii1-ii-2",
+       "Chapter 2 · Codices II and IV together"
+      ],
+      [
+       "ii1-ii-20",
+       "Chapter 20 · Codices II and IV together"
+      ],
+      [
+       "ii1-bg-2",
+       "Chapter 2"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "Self-revelations in the first person by a divine speaker. 12 passages in 5 texts."
+    },
+    {
+     "t": "Second Apocalypse of James",
+     "see": [
+      [
+       "v4-5",
+       "Pay Attention"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Thunder, Perfect Mind",
+     "see": [
+      [
+       "vi2-1",
+       "The Thunder, Perfect Mind"
+      ],
+      [
+       "vi2-2",
+       "First “I Am” Speech"
+      ],
+      [
+       "vi2-6",
+       "Third “I Am” Speech"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Paraphrase of Shem",
+     "see": [
+      [
+       "vii1-10",
+       "The Son of the Majesty is Superior to the Logos"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Three Forms of Primal Thought",
+     "see": [
+      [
+       "xiii1-2",
+       "Primal Thought Descends and Discloses Herself"
+      ],
+      [
+       "xiii1-9",
+       "Primal Thought Responds"
+      ],
+      [
+       "xiii1-10",
+       "Primal Thought is the Mother of the Voice"
+      ],
+      [
+       "xiii1-14",
+       "The Three Descents of Primal Thought"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  },
+  {
+   "name": "Children and little ones",
+   "items": [
+    {
+     "t": "Tripartite Tractate",
+     "see": [
+      [
+       "i5-4",
+       "The Aeons"
+      ]
+     ],
+     "see_label": "Passages",
+     "d": "Becoming like a child, a recurring sign of entering the kingdom. 14 passages in 11 texts."
+    },
+    {
+     "t": "Book of Thomas the Contender",
+     "see": [
+      [
+       "ii7-3",
+       "The Visible and the Invisible"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Odes of Solomon",
+     "see": [
+      [
+       "odes-28",
+       "Ode 28"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 3",
+     "see": [
+      [
+       "ps3-111",
+       "Chapter 111"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 4",
+     "see": [
+      [
+       "ps4-132",
+       "Chapter 132"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Pistis Sophia: Book 5",
+     "see": [
+      [
+       "ps5-136",
+       "Chapter 136"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Thomas",
+     "see": [
+      [
+       "thomas-21",
+       "Saying 21"
+      ],
+      [
+       "thomas-22",
+       "Saying 22"
+      ],
+      [
+       "thomas-37",
+       "Saying 37"
+      ],
+      [
+       "thomas-46",
+       "Saying 46"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Gospel of Truth",
+     "see": [
+      [
+       "truth-the-gospel",
+       "The Gospel"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "First Apocalypse of James",
+     "see": [
+      [
+       "v3-ct-12",
+       "Chapter 12"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "Life of Bishop Pisentius, by John the Elder (Budge’s English)",
+     "see": [
+      [
+       "ce04-296",
+       "Page 296"
+      ]
+     ],
+     "see_label": "Passages"
+    },
+    {
+     "t": "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English)",
+     "see": [
+      [
+       "ce05-342",
+       "Page 342"
+      ]
+     ],
+     "see_label": "Passages"
+    }
+   ]
+  }
+ ]
+}

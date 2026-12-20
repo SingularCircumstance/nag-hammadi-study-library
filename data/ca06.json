@@ -1,0 +1,1579 @@
+{
+ "id": "ca06",
+ "title": "The Instructions of Apa Pachomius, the Archimandrite",
+ "copt": true,
+ "codex": "British Museum MS Oriental 7024",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Apocrypha (1913), public domain",
+ "intro": [
+  "A long address by Pachomius (died 346), the founder of the first monasteries of shared life in Upper Egypt, spoken to a monk who held a grudge against a brother. It is plain moral teaching: patience, humility, watchfulness, and warnings drawn from scripture.",
+  "The Nag Hammadi codices were found within a few miles of Pachomius’s chief monasteries, and scraps of letters used to stiffen their covers mention monks. Many scholars have thought that Pachomian monks owned or made the codices, though this is disputed. Reading Pachomius’s own teaching beside them is one way to judge how likely that is.",
+  "Our own English translation is printed below, section by section. Turn on Coptic to see the Coptic beside it."
+ ],
+ "questions": [
+  "Could the monk who heard this address also have read the Gospel of Thomas with profit? What in each would he have recognised in the other?",
+  "Compare this teaching with the Teachings of Silvanus in Codex VII, which is also moral instruction and not Gnostic myth.",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic.",
+  "This work comes from the same Egypt, and the same language, as the Nag Hammadi books, but from the church that rejected them. What would its writer and the writer of the Gospel of Truth agree on, and where would they part?"
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Apocrypha in the Dialect of Upper Egypt (London: British Museum, 1913), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s English translation of this work is in this library, on the shelf “English for the Coptic shelf”. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧Fol. 18a ⲗ̅ⲉ̅⟦/i⟧ ⲞⲨⲔⲀⲦⲎⲄⲎⲤⲒⲤ· Ⲉ ⲀϤⲦⲀⲨⲞⲞⲤ Ⲛ̅ϬⲒ ⲠⲈⲚ",
+      "ⲠⲈⲦ ⲞⲨⲀⲀⲂ Ⲛ̅ ⲈⲒⲰⲦ ⲈⲦ ⲦⲀⲒⲎⲨ ⲔⲀⲦⲀ",
+      "ⲤⲘⲞⲦ ⲚⲒ̅Ⲙ· ⲀⲠⲀ ⲠⲀϨⲞⲘⲰ ⲠⲀⲢⲬⲎⲘⲀⲚⲆⲢⲒ-",
+      "ⲦⲎⲤ· ⲈⲦ ⲞⲨⲀⲀⲂ Ⲉ ⲦⲂⲈ ⲞⲨⲤⲞⲚ· Ⲉ Ⲁ ϤⲢ̅",
+      "ⲬⲞⲖⲎ· ⲈⲞⲨⲀ Ⲙ̅ ⲠⲈⲞⲨⲞⲈⲒϢ Ⲛ̅ ⲀⲠⲀ ⲈⲂⲰⲚϨ̅·",
+      "Ⲉ ⲀϤⲚ̅ⲦϤ̅ Ⲉ ⲦⲀⲂⲈⲚⲚⲎⲤⲈ ⲀϤϪⲰ Ⲉ ⲢⲞϤ Ⲛ",
+      "ⲚⲈⲒ ϢⲀϪⲈ· ⲀⲨⲰ ⲈⲢⲈ ϨⲈⲚ ⲔⲈ ⲈⲒⲞⲞⲦⲈ",
+      "Ⲛ̅ϨⲖ̅ⲖⲞ̅ Ⲙ̅ⲘⲀⲨ· ⲈⲨⲢⲀϢⲈ ⲈⲘⲀⲦⲈ ϨⲚ̅",
+      "ⲞⲨⲈⲒⲢⲎⲚⲎ Ⲛ̅ⲦⲈ ⲠⲚⲞⲨⲦⲈ· ⲈⲢⲈ ⲚϤ̅ⲤⲘⲞⲨ",
+      "ⲈⲦ ⲞⲨⲀⲀⲂ ⲘⲚ̅ ⲚⲈⲤⲘⲞⲨ Ⲛ̅ ⲚⲈⲦ ⲞⲨⲀⲀⲂ",
+      "ⲦⲎⲢⲞⲨ ⲚⲀⲈⲒ Ⲉ ϨⲢⲀⲒ̅ Ⲉ ϪⲰⲔ Ⲛ̅ⲦⲚ̅ⲞⲨϪⲀⲒ",
+      "ⲦⲎⲢⲚ̅ ϨⲀⲘⲎⲚ·",
+      "Ⲡⲁ ϣⲏⲣⲉ ⲥⲱⲧⲙ̅ ⲛⲅ̅ ⲣ̅ ⲥⲁⲃⲉ ⲛⲅ̅ ϣⲱⲡ ⲉ ⲣⲟⲕ",
+      "ⲛ̅ⲧⲉⲥⲃⲱ ⲙ̅ⲙⲉ(?) ϩⲓ̈ⲏ ⲅⲁⲣ ⲥⲛ̅ⲧⲉ ⲛⲉ· ⲏ ⲛⲅ̅ ⲣ̅ ϩⲓ̈ⲕⲁⲛⲟⲥ·",
+      "ⲛⲅ̅ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ⲡⲛⲟⲩⲧⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲁⲃⲣⲁϩⲁⲙ ⲉ ⲁϥⲕⲁ",
+      "⟦i⟧Fol. 18b ⲗ̅ⲋ̅⟦/i⟧ ⲡⲉϥⲕⲁϩ ⲁϥⲧⲁⲁϥ ⲉⲩⲙⲛ̅ⲧϣⲙ̅ⲙⲟ̅ | ⲉϥⲟⲩⲏⲏϩ ϩⲛ̅ ϩⲉⲛ-",
+      "ϩⲃⲱ ⲙⲛ̅ ⲓ̈ⲥⲁⲁⲕ ϩⲙ̅ ⲡⲕⲁϩ ⲙ̅ ⲡⲉⲣⲏⲧ ϩⲱⲥ ϣⲙ̅ⲙⲟ̅·",
+      "ⲁϥⲥⲱⲧⲙ̅ ⲁϥⲑⲃ̅ⲃⲓ̈ⲟϥ· ⲁⲩⲉⲛⲧϥ̅ ⲉⲩⲕⲗⲏⲣⲟⲛⲟⲙⲓ̈ⲁ· ϣⲁⲛⲧ",
+      "ⲟⲩⲡⲏⲣⲁⲍⲉ ⲙ̅ⲙⲟϥ ⲉ ⲧⲃⲉ ⲓ̈ⲥⲁⲁⲕ· ⲁϥⲣ̅ ϫⲱⲱⲣⲉ ϩⲙ̅",
+      "ⲡⲡⲓ̈ⲣⲁⲥⲙⲟⲥ ⲁϥⲧⲁⲗⲉ ⲓ̈ⲥⲁⲁⲕ ⲉ ϩⲣⲁⲓ̈ ⲛ̅ⲑⲩⲥⲓⲁ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ· ϩⲙ̅ ⲡⲁⲓ̈ ⲁ ⲡⲛⲟⲩⲧⲉ ⲙⲟⲩⲧⲉ ⲉ ⲣⲟϥ ϫⲉ ⲡⲁ",
+      "ϣⲃⲏⲣ",
+      "Ϫⲓ ⲛⲁⲕ ⲟⲛ ⲙ̅ ⲡⲉⲑⲃ̅ⲃⲓ̈ⲟ ⲛ̅ ⲓⲁⲕⲱⲃ ⲙⲛ̅ ⲧⲉϥⲙⲛ̅ⲧⲥⲙⲏⲧ·",
+      "ⲙⲛ̅ ⲧϥ̅ϩⲩⲡⲟⲙⲟⲛⲏ ϣⲁⲛⲧ ⲉϥϣⲱⲡⲉ ⲛ̅ ⲟⲩⲟⲉⲓⲛ ⲉϥ-"
+     ]
+    }
+   ],
+   "ours": [
+    "An instruction spoken by our holy father, honored in every way, Apa Pachom the archimandrite, the holy one, about a brother who was angry with one of the brothers in the time of Apa Ebonh. He brought him to Tabennese, and spoke these words to him, while other old fathers were there, rejoicing greatly. In the peace of God. May his holy blessings, and the blessings of all the saints, come upon us, and may we all be saved. Amen.",
+    "My son, listen, and be wise, and take hold of the teaching of truth. For there are two ways. Become worthy, and obey God, like Abraham, who left his land, gave himself to a life of a stranger, living in tents with Isaak (Isaac) in the land of promise as a stranger. He obeyed and humbled himself, and they brought him into an inheritance, until they tested him concerning Isaak. He was strong in the trial and lifted Isaak up as a sacrifice to God. Because of this God called him: My friend. Take for yourself too the humility of Iakōb (Jacob), and his simplicity and his endurance, until he became a light"
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲁⲩ ⲉ ⲡⲉⲓⲱⲧ ⲙ̅ ⲡⲧⲏⲣϥ̅· ⲛ̅ⲥⲉⲙⲟⲩⲧⲉ ⲉ ⲣⲟϥ ϫⲉ",
+      "ⲡⲓⲥ̅ⲏ̅ⲗ̅· ϫⲓ ⲛⲁⲕ",
+      "Ⲟⲛ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲥⲁⲃⲉ ⲛ̅ ⲓⲱⲥⲏⲫ ⲙⲛ̅ ⲧⲉϥⲙⲛ̅ⲧ̅ⲥⲙⲏⲧ· ⲛⲅ̅",
+      "ⲁⲅⲱⲛⲓⲍⲉ ϩⲛ̅ ⲟⲩⲉⲅⲕⲣⲁϯⲁ· ⲙⲛ̅ ⲟⲩⲙⲛ̅ⲧ̅ϩⲙ̅ϩⲁⲗ",
+      "ϣⲁⲛⲧ ⲉⲕⲣ̅ ⲣ̅ⲣⲟ· ⲡⲁ ϣⲏ",
+      "Ⲣⲉ ⲕⲱϩ ⲉ ⲡⲃⲓ̈ⲟⲥ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲛⲅ̅ ⲡⲟⲗⲩⲧⲉⲩⲉ ϩⲛ̅ ⲛⲉⲩ",
+      "ⲁⲣⲉⲧⲏ ⲛⲉϩⲥⲉ ⲙ̅ⲙⲟⲕ· ⲙ̅ⲡⲣ̅ ⲁⲙⲉⲗⲉⲓ̈· ⲧⲱⲃⲥ̅ ⲙ̅",
+      "ⲡⲉⲕⲣⲙ̅ ⲛ̅ ϯⲙⲉ ⲛ̅ⲧ ⲁⲕϣⲡ̅ⲧⲱⲱⲣⲉ ⲙ̅ⲙⲟϥ· ⲧⲱⲟⲩⲛ",
+      "ⲙ̅ⲡⲣ̅ ϭⲱ ⲙⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ | ⲧⲁⲣⲉ ⲡⲉⲭⲥ̅ ⲣ̅ ⲟⲩⲟ̅ⲉⲓⲛ ⟦i⟧Fol. 19a ⲗ̅ⲍ̅⟦/i⟧",
+      "ⲉ ⲣⲟⲕ ⲛ̅ⲧⲉ ⲧⲉⲭⲁⲣⲓ̈ⲥ ϯⲟⲩⲱ· ⲉ ⲃⲟⲗ ϩⲓ̈ ϩⲟⲩⲛ· ⲙ̅-",
+      "ⲙⲟⲕ· ⲛⲉϩⲙⲟⲧ ⲅⲁⲣ ⲧⲏⲣⲟⲩ ⲧⲙⲛ̅ⲧ̅ϩⲁⲣϣ̅ϩⲏⲧ ⲧⲉ",
+      "ⲧⲉ ϣⲁⲥϭⲟⲗⲡⲟⲩ ⲛⲁⲕ ⲉ ⲃⲟⲗ' ⲛ̅ⲧⲁ ⲛⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ⲣ̅ϩⲁⲣϣ̅ϩⲏⲧ ⲁⲩⲙⲁⲧⲉ ⲛ̅ⲛⲉⲣⲏⲧ· ⲡϣⲟⲩϣⲟⲩ ⲛ̅ ⲛⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲧⲙⲛ̅ⲧ̅ϩⲁⲣϣ̅ϩⲏⲧ·",
+      "Ϣⲱⲡⲉ ⲛ̅ ϩⲁⲣϣ̅ϩⲏⲧ· ϫⲉ ⲉⲕⲉⲱⲡ ⲉ ⲡⲁⲣⲓ̈ⲑⲙⲟⲥ ⲛ̅ ⲛⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲉⲕⲡⲓⲥⲧⲉⲩⲉ ϫⲉ ⲉⲕⲛⲁϫⲓ ⲛ̅ⲟⲩⲕⲗⲟⲙ ⲛ̅ ⲁⲧ",
+      "ⲧⲁⲕⲟ Ⲟⲩⲙⲉⲉⲩⲉ· ⲛⲅ̅ ϥⲓ ⲉ ⲣⲟⲕ ⲛ̅ ϩⲏⲧϥ̅ ϩⲛ̅ ⲟⲩⲙⲛ̅ⲧ̅-",
+      "ϩⲁⲣϣ̅ϩⲏⲧ· ϣⲁⲛⲧⲉ ⲡⲛⲟⲩⲧⲉ ϯⲙ̅ⲧⲟⲛ ⲛⲁⲕ Ⲟⲩⲛⲏ-",
+      "ⲥϯⲁ· ⲛⲅ̅ ϩⲩⲡⲟⲙⲉⲓⲛⲉ ⲉ ⲣⲟⲥ ϩⲛ̅ ⲟⲩⲙⲟⲩⲛ ⲉ ⲃⲟⲗ :—",
+      "Ⲟⲩϣⲗⲏⲗ· ⲁϫⲛ̅ ⲱϫⲛ̅ ϩⲙ̅ ⲡⲉⲕⲧⲁⲙⲓ̈ⲟⲛ· ⲟⲩⲧⲱⲕ·",
+      "ⲙⲛ̅ ⲡⲛⲟⲩⲧⲉ· Ⲟⲩϩⲏⲧ ⲛ̅ ⲟⲩⲱⲧ ⲙⲛ̅ ⲡⲉⲕⲥⲟⲛ· Ⲟⲩ-",
+      "ⲡⲁⲣⲑⲉⲛⲓ̈ⲁ ϩⲛ̅ ⲛⲉⲕⲙⲉⲗⲟⲥ ⲧⲏⲣⲟⲩ· Ⲟⲩⲡⲁⲣⲑⲉⲛⲓⲁ",
+      "ϩⲛ̅ ⲛⲉⲕⲙⲉⲉⲩⲉ· Ⲟⲩⲧⲃ̅ⲃⲟ̅ ⲛ̅ⲥⲱⲙⲁ ⲙⲛ̅ ⲟⲩ|ⲧⲃ̅ⲃⲟ̅ ⲛ̅ ⟦i⟧Fol. 19b ⲗ̅ⲏ̅⟦/i⟧",
+      "ϩⲏⲧ Ⲟⲩⲙⲁⲕϩ̅ ⲉϥϭⲟⲗϫ̅ ⲙⲛ̅ ⲟⲩϩⲏⲧ ⲉϥⲑⲃ̅ⲃⲓ̈ⲏⲩ·",
+      "Ⲟⲩⲙⲛ̅ⲧ̅ⲣⲙ̅ⲣⲁϣ ⲙ̅ ⲡⲛⲁⲩ ⲙ̅ ⲡϭⲱⲛ̅ⲧ̅· ⲣ̅ϣⲁⲛ Ⲟⲩ-",
+      "ⲙⲉⲉⲩⲉ ϩⲣⲟϣ ⲉ ϫⲱⲕ· ⲙ̅ⲡⲣ̅ ⲣ̅ ϩⲏⲧ ϣⲏⲙ· ⲁⲗⲗⲁ",
+      "ϩⲩⲡⲟⲙⲉⲓ̈ⲛⲉ ϩⲛ̅ ⲟⲩⲟⲩⲣⲟⲧ ⲉⲕϫⲱ ⲙ̅ⲙⲟⲥ ⲉ ϩⲛ̅ ⲟⲩⲕⲱⲧⲉ",
+      "ⲇⲉ ⲁⲩⲕⲱⲧⲉ ⲉⲣⲟⲓ̈· ⲁⲛⲟⲕ ⲇⲉ ⲁⲓ̈ⲃⲟⲟⲣⲟⲩ ϩⲙ̅ ⲡⲣⲁⲛ ⲙ̅",
+      "ⲡϫⲟⲉⲓⲥ· ⲛ̅ⲧⲉⲩⲛⲟⲩ ϣⲁⲣⲉ ⲧⲃⲟⲏⲑⲉⲓ̈ⲁ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉⲓ̈",
+      "ⲛⲁⲕ· ⲛⲅ̅ ⲛⲟϫⲟⲩ ⲛ̅ⲥⲁ ⲃⲟⲗ ⲙ̅ⲙⲟⲕ ⲛ̅ⲧⲉ ⲡⲟⲩⲣⲟⲧ",
+      "ⲕⲱⲧⲉ ⲉ ⲣⲟⲕ ⲛ̅ⲧⲉ ⲡⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙⲟⲟϣⲉ",
+      "ⲛⲙ̅ⲙⲁⲕ·",
+      "Ⲉ ⲃⲟⲗ ϫⲉ ⲡⲟⲩⲣⲟⲧ ⲙⲟⲟϣⲉ ⲙⲛ̅ ⲡⲉⲧⲑⲃ̅ⲃⲓ̈ⲏⲩ· ⲁⲩⲱ",
+      "ⲕⲛⲁⲥⲉⲓ ⲛ̅ⲑⲉ ⲉⲧ ⲉⲣⲉ ⲧⲉⲕⲯⲩⲭⲏ ⲟⲩⲁϣⲥ̅· Ⲛⲉϩⲓ̈ⲟⲟⲩⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "that saw the Father of the All, and was called Israēl (Israel). Take for yourself too the wisdom of Iōsēph (Joseph) and his simplicity, and contend in self-control and in service, until you reign.",
+    "My son, imitate the life of the saints, and walk in their virtues. Wake up; do not be careless. Remember the man of truth you pledged yourself to be. Get up; do not stay with the dead, so that Christ may shine on you and grace may grow in you, outside and inside. For all graces — it is meekness that brings them to light for you. The saints were meek, and they obtained the promises. The boast of the saints is meekness. Be meek, so that you may be counted among the saints, trusting that you will receive an imperishable crown.",
+    "A thought: bear it in meekness until God gives you rest. A fast: endure it with perseverance. A prayer without ceasing in your inner room. A joining of yourself to God. One heart with your brother. Virginity in all your members; virginity in your thoughts. Purity of body and purity of heart. A neck that is bowed, and a heart that is humble. Gentleness at the time of anger.",
+    "If a thought weighs on you, do not lose heart, but endure it with gladness, saying: They surrounded me on every side, but in the name of the Lord I drove them away. At once the help of God comes to you, and you throw them out, and joy surrounds you, and the glory of God walks with you. For joy walks with the humble, and you will be satisfied as your soul desires. For the ways"
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲅⲁⲣ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲡⲉ ⲡⲉⲑⲃ̅ⲃⲓ̈ⲟ ⲛ̅ ϩⲏⲧ· ⲙⲛ̅ ⲟⲩⲙⲛ̅ⲧ-",
+      "ⲣⲙ̅ⲣⲁϣ· ⲡⲉϫⲁϥ ⲅⲁⲣ ϫⲉ ⲉⲓⲛⲁϭⲱϣⲧ̅ ⲉϫⲛ̅ ⲛⲓ̈ⲙ",
+      "ⲛ̅ⲥⲁ ⲡⲉⲧ ⲑⲃ̅ⲃⲓ̈ⲏⲩ ⲙⲛ̅ ⲡⲣⲙ̅ⲣⲁϣ· Ⲉⲕϣⲁⲛ ⲙⲟⲟϣⲉ ϩⲓ̈",
+      "ⲛⲉϩⲓ̈ⲟⲟⲩⲉ ⲙ̅ ⲡϫⲥ̅ ⲡϫⲥ̅ ⲛⲁⲣⲟⲉⲓⲥ ⲉ ⲣⲟⲕ ⲛϥ̅ ϯϭⲟⲙ",
+      "⟦i⟧Fol. 20a ⲗ̅ⲑ̅⟦/i⟧ ⲛⲁⲕ· ⲛϥ̅ | ⲙⲟϩⲕ̅ ⲛ̅ⲥⲟⲟⲩⲛ ϩⲓ̈ ⲙⲛ̅ⲧ̅ⲣⲙ̅ⲛ̅ϩⲏⲧ ⲛ̅ⲧⲉ",
+      "ⲡⲉⲕⲣ̅ ⲡⲙⲉⲉⲩⲉ· ϭⲱ ⲙ̅ⲡⲉϥ ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ· ⲛ̅ ⲟⲩⲟⲉⲓϣ",
+      "ⲛⲓ̈ⲙ· ⲛϥ̅ⲛⲁϩⲙⲉⲕ ⲉ ⲃⲟⲗ ϩⲓ̈ⲧⲙ̅ ⲡⲇⲓ̈ⲁⲃⲟⲗⲟ[ⲥ]· ⲛϥ̅-",
+      "ⲭⲁⲣⲓ̈ⲍⲉ ⲛⲁⲕ ⲛ̅ⲧⲉϥⲉⲓⲣⲏⲛⲏ ϩⲛ̅ ⲧⲉⲕϩⲁⲏ·",
+      "Ⲡⲁ ϣⲏⲣⲉ ϯϩⲱⲛ ⲉ ⲧⲟⲟⲧⲕ̅ ⲉ ⲣⲟⲉⲓⲥ ⲛⲅ̅ ⲛⲏⲫⲉ· ⲉⲕⲥⲟⲟⲩⲛ",
+      "ⲛ̅ ⲛⲉⲧ ϭⲟⲣⲕ̅ ⲉ ⲣⲟⲕ· Ⲡⲉⲡⲛⲁ̅ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ϭⲁⲃϩⲏⲧ· ⲙⲛ̅",
+      "ⲡⲁⲧ ⲙⲛ̅ⲧ̅ⲁⲧⲛⲁϩⲧⲉ· ϣⲁⲩⲙⲟⲟϣⲉ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ :—",
+      "Ⲡⲉⲡⲛⲁ̅ ⲙ̅ ⲡϭⲟⲗ ⲙⲛ̅ ⲡⲁⲧ ⲙⲛ̅ⲧⲥⲁⲛⲕⲟⲧⲥ̅· ϣⲁⲩ-",
+      "ⲙⲟⲟϣⲉ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ :— Ⲡⲉⲡⲛⲁ̅ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲙⲁⲓ̈",
+      "ϩⲟⲙⲛ̅ⲧ̅· ⲙⲛ̅ ⲡⲁⲧ ⲙⲛ̅ⲧ̅ⲉϣⲱⲱⲧ· ⲙⲛ̅ ⲡⲁⲧ ⲙⲛ̅ⲧ̅-",
+      "ⲣⲉϥⲱⲣⲕ̅ ⲛ̅ ⲛⲟⲩϫ: ⲙⲛ̅ ⲡⲁⲧ ⲡⲟⲛⲩⲣⲓ̈ⲁ· ⲙⲛ̅",
+      "ⲧⲙⲛ̅ⲧ̅ⲉⲓⲣ̅ ⲃⲟⲟⲛⲉ· ϣⲁⲩⲙⲟⲟϣⲉ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ·",
+      "Ⲡⲉⲡⲛⲁ̅ ⲛ̅ ⲧⲕⲉⲛⲟⲇⲟⲝⲓ̈ⲁ· ⲙⲛ̅ ⲡⲁⲧ ⲙⲛ̅ⲧ̅ⲗⲁⲃⲟⲓⲁϩⲧ̅",
+      "ϣⲁⲩⲙⲟⲟϣⲉ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ· Ⲡⲉⲡⲛⲁ̅ ⲛ̅ ⲧⲡⲟⲣⲛⲓⲁ",
+      "ⲙⲛ̅ ⲧⲁⲕⲁⲑⲁⲣⲥⲓ̈ⲁ ϣⲁⲩⲙⲟⲟϣⲉ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ :— |",
+      "⟦i⟧Fol. 20b ⲙ̅⟦/i⟧ Ⲡⲉⲡⲛⲁ̅ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ϫⲁϫⲉ· ⲙⲛ̅ ⲡⲁⲧ ⲗⲩⲡⲏ· ϣⲁⲩ-",
+      "ⲙⲟⲟϣⲉ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ·",
+      "Ⲟⲩⲟⲓ ⲇⲉ ⲛ̅ ⲧⲉⲯⲩⲭⲏ ⲛ̅ ⲧⲁⲗⲉⲡⲱⲣⲟⲥ· ⲉⲧ ⲟⲩⲛⲁϭⲟⲓⲗⲉ",
+      "ⲉ ⲣⲟⲥ ⲛ̅ⲥⲉ ⲣ̅ ϫⲟⲉⲓⲥ Ⲉ ϫⲱⲥ ⲧⲁⲓ̈ ⲛ̅ ϯⲙⲉⲓⲛⲉ ϣⲁⲩ-",
+      "ⲧⲣⲉⲥⲟⲩⲉ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲉ ⲃⲟⲗ ϫⲉ ⲁⲥϣⲱⲡⲉ",
+      "ϩⲁ ⲧⲉⲩⲉⲝⲟⲩⲥⲓ̈ⲁ· ⲉⲥⲡⲉⲣⲓⲥⲡⲁ ⲉ ⲡⲉⲓ ⲥⲁ ⲙⲛ̅ ⲡⲁⲓ̈",
+      "ϣⲁⲛⲧ ⲉⲥⲕⲁⲧⲁⲛⲧⲁ ⲉⲛ ⲧⲁⲣⲧⲁⲣⲟⲥ ⲛ̅ ⲁⲙⲛ̅ⲧⲉ·",
+      "Ⲡⲁ ϣⲏⲣⲉ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱⲓ̈ ⲙ̅ⲡⲣ̅ ⲁⲙⲉⲗⲉⲓ̈· ⲙ̅ⲡⲣ̅ ϯ ϩⲓ̈ⲛⲏⲃ",
+      "ⲛ̅ ⲛⲉⲕⲃⲁⲗ ϩⲣⲉⲕⲣⲓⲕⲉ ⲛ̅ ⲛⲉⲕⲃⲟⲩⲱϩⲉ· ϫⲉ ⲉⲕⲛⲁⲣ̅",
+      "ⲃⲟⲗ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩϭⲁϩⲥⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ϩⲉⲛϩⲁⲁϭⲉ· Ⲛⲉⲡⲛⲁ̅",
+      "ⲅⲁⲣ ⲧⲏⲣⲟⲩ ⲱ̅ ⲡⲁ ϣⲏⲣⲉ ⲁⲩⲉⲛⲱⲭⲗⲉⲓ ⲛⲁⲓ̈ ⲛ̅ϩⲁϩ",
+      "ⲛ̅ⲥⲟⲡ ϫⲓⲛ ⲧⲁⲙⲛ̅ⲧϣⲏⲣⲉ ϣⲏⲙ· ⲉⲓ ϩⲙ̅ ⲡϫⲁⲓ̈ⲉ",
+      "ⲉϣⲁⲩⲑⲗⲓⲃⲉ ⲙ̅ⲙⲟⲓ̈ ϣⲁⲛⲧⲉ ⲡⲁ ϩⲏⲧ ⲡⲁⲁⲕⲉ ϩⲱⲥ ⲧⲉ",
+      "ⲛ̅ⲧⲁⲙⲉⲉⲩⲉ· ϫⲉ ⲛ̅ⲧⲁ ϭⲟⲙ ⲁⲛ ⲧⲉ ⲉ ⲁϩⲉ ⲣⲁⲧ· ⲟⲩⲃⲉ",
+      "ⲧⲁⲡⲉⲓⲗⲏ· ⲙ̅ ⲡⲉⲇⲣⲁⲕⲱⲛ· ϣⲁϥϩⲉϫϩⲱϫⲧ̅ ⲅⲁⲣ ⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "of God are humility of heart and gentleness. For he said: On whom will I look but on the humble and the gentle? If you walk in the ways of the Lord, the Lord will watch over you and give you strength, and fill you with knowledge and understanding, so that you remember him and stay before him at all times, and he will save you from the devil and grant you his peace at your end.",
+    "My son, I urge you to watch and be sober, knowing those who lie in wait for you. The spirit of faintheartedness and the spirit of unbelief walk together. The spirit of lying and the spirit of disobedience walk together. The spirit of the love of money, of discontent, of false swearing, of malice and of doing evil walk together. The spirit of vainglory and the spirit of rashness walk together. The spirit of fornication and of uncleanness walk together. The spirit of enmity and the spirit of bitterness walk together. Woe to the wretched soul in which these dwell and over which they become masters! This kind make it far from God, because it has come under their power, and it is dragged this way and that, until it comes down to the Tartarus of Amente.",
+    "My son, listen to me; do not be careless. Do not give sleep to your eyes or slumber to your eyelids, so that you may escape like a gazelle from the snares. For all the spirits, my son, troubled me many times from my childhood, when I was in the desert. They afflicted me until my heart was crushed, so that I thought I had no strength to stand. Instead the threat of the dragon — for he would press"
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲥⲁ ⲥⲁ ⲛⲓⲙ :— | ⲉⲓϣⲁⲛⲉⲓ ⲉ ⲧⲙⲏⲏⲧⲉ· ϣⲁϥⲙⲁϩⲟⲩ ⲉ ⟦i⟧Fol. 21a ⲙ̅ⲁ̅⟦/i⟧",
+      "ϩⲟⲩⲛ ⲉ ⲣⲟⲓ· ⲛ̅ⲥⲉϯ ⲛⲙ̅ⲙⲁⲓ̈· ⲉⲓϣⲁⲛⲁⲛⲁⲭⲱⲣⲉⲓ̈·",
+      "ϣⲁϥⲑⲗⲓ̈ⲃⲉ ⲙ̅ⲙⲟⲓ ϩⲛ̅ ⲧⲉϥⲙⲛ̅ⲧ̅ⲟⲩⲁϩⲓⲓ̈ⲏⲧ· ⲁ ⲡⲁ ϩⲏⲧ",
+      "ⲣ̅ ϩⲃⲁ ⲛ̅ⲧⲟⲟⲓ̈· ⲛ̅ⲟⲩⲁⲡⲥ̅ ⲛ̅ⲥⲟⲡ ϣⲁⲓ̈ⲕⲧⲟⲓ̈ ⲛ̅ ⲥⲁ ⲥⲁ",
+      "ⲛⲓⲙ ⲁⲩⲱ ⲙ ⲉⲓ̈ⲙ̅ⲧⲟⲛ· ⲉⲓϣⲁⲛⲡⲱⲧ ⲇⲉ ⲉ ⲣⲁⲧϥ̅ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ ϩⲛ̅ ⲟⲩⲣⲓ̈ⲙⲉ ⲙⲛ̅ ⲟⲩⲑⲃ̅ⲃⲓ̈ⲟ· ⲙⲛ̅ ⲟⲩⲛⲏⲥϯⲁ",
+      "ⲙⲛ̅ ϩⲉⲛⲟⲩϣⲏ ⲛ̅ ⲣⲟⲉⲓ̈ⲥ· ϣⲁⲣⲉ ⲡϫⲁϫⲉ ⲣ̅ϭⲱⲃ ⲛ̅",
+      "ⲛⲁϩⲣⲁⲓ̈· ⲙⲛ̅ ⲛⲉϥ ⲕⲉ ⲡⲛⲁ̅ ⲧⲏⲣⲟⲩ ⲛ̅ⲧⲉ ⲡⲟⲩⲣⲟⲧ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ· ⲉⲓ ⲛⲁⲓ̈· ⲁⲩⲱ ϣⲁⲓ̈ⲉⲓⲙⲉ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲉ ⲧⲃⲟⲏ-",
+      "ⲑⲉⲓ̈ⲁ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ϫⲉ ϩⲓ̈ⲧⲛ̅ ⲛⲉϥⲁⲛⲟⲭⲏ· ⲉϥⲧⲥⲁⲃⲟ̅",
+      "ⲛ̅ ⲛ̅ϣⲏⲣⲉ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ· ⲉ ⲧⲉϥϭⲟⲙ· ⲙⲛ̅ ⲧⲉϥ-",
+      "ⲙⲛ̅ⲧ̅ⲭⲣⲥ̅·",
+      "Ⲡⲁ ϣⲏⲣⲉ ⲙ̅ⲡⲣ̅· ⲧϭⲁⲓ ⲉ ⲗⲁⲁⲩ ⲛ̅ⲣⲱⲙⲉ ⲉⲛⲉϩ ⲙⲏ-",
+      "ⲡⲟⲧⲉ ⲛⲅ̅ ⲛⲁⲩ ⲉ ⲟⲩⲁ ⲉⲩⲧⲁⲓⲟ ⲙ̅ⲙⲟϥ ⲛⲅ̅ ϫⲟⲟⲥ ϫⲉ ⲁ",
+      "ⲡⲁⲓ̂ ⲟⲩⲱ ⲉϥϫⲓ̈ ⲛ̅ ⲧⲉϥⲙⲟⲧⲛⲉⲥ· ϩⲁⲣⲉϩ ⲉ ⲣⲟⲕ ⲉ ⲡⲉⲓ",
+      "ⲙⲉⲉⲩⲉ· ϫⲉ ϥϩⲟⲟⲩ ⲉⲙⲁⲧⲉ· ϫⲉ ⲡⲛⲟⲩ|ⲧⲉ ⲙⲟⲥⲧⲉ ⟦i⟧Fol. 21b ⲙ̅ⲃ̅⟦/i⟧",
+      "ⲙ̅ ⲡⲉⲧ ⲧⲁⲓ̈ⲟ ⲙ̅ⲙⲟϥ· ⲟⲩⲁⲁϥ ⲉϥⲙⲟⲥⲧⲉ ⲙ̅ ⲡⲉϥⲥⲟⲛ·",
+      "Ⲡⲉⲧ ϫⲱ ⲇⲉ· ⲙ̅ⲙⲟⲥ ⲉ ⲣⲟϥ ϫⲉ ⲁⲛⲟⲕ ⲡⲉ· ⲉⲩⲗⲁⲁⲩ",
+      "ⲡⲉ· ⲉϥⲣ̅ ϩⲁⲗ ⲙ̅ⲙⲟϥ ⲙⲁⲩⲁⲁϥ· ⲉⲣⲉ ⲛⲓⲙ ⲛⲁϣ-",
+      "ⲃⲟⲏⲑⲉⲓ ⲉ ⲣⲟϥ ⲉϥⲟ̅ ⲛ̅ ϫⲁⲥⲓ̈ϩⲏⲧ ⲉϥϯ ⲙ̅ ⲡϥ̅ϩⲏⲧ ⲛ̅ⲑⲉ",
+      "ⲙ̅ ⲡϩⲏⲧ ⲙ̅ⲡⲛⲟⲩⲧⲉ· ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲙⲛ̅ ⲡⲉⲧ",
+      "ⲧⲛ̅ⲧⲱⲛ ⲉ ⲣⲟⲓ̈ ϥⲛⲁⲥⲱⲧⲙ̅ ⲧⲉⲛⲟⲩ ⲉ ⲡϥ̅ϫⲡⲓ̈ⲟ̅· ϫⲉ",
+      "ⲕⲛⲁⲃⲱⲕ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲁⲙⲛ̅ⲧⲉ ⲥⲉⲛⲁⲛⲟϫⲕ̅· ⲙⲛ̅ ⲛⲉⲧ",
+      "ⲙⲟⲟⲩⲧ ⲥⲉⲛⲁⲡⲱⲣϣ ϩⲁ ⲣⲟⲕ ⲛ̅ⲟⲩϫⲟⲟⲗⲥ̅ ⲛ̅ⲥⲉϩⲟⲃⲥⲕ̅",
+      "ⲛ̅ ⲟⲩϥⲛ̅ⲧ̅· ⲡⲣⲱⲙⲉ ϩⲱⲱϥ ⲛ̅ⲧⲁϥϫⲡⲟ̅ ⲛⲁϥ ⲙ̅ ⲡⲉⲑⲃ̅-",
+      "ⲃⲓ̈ⲟ· ⲁϥⲕⲣⲓⲛⲉ ⲙ̅ⲙⲟϥ ⲙⲁⲩⲁⲁϥ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ",
+      "ⲛⲁⲛⲟⲃⲉ· ⲟ̅ ⲛ̅ⲛⲟϭ ⲡⲁⲣⲁ ⲛⲁ ⲟⲩⲟⲛ ⲛⲓ̈ⲙ· ⲛϥ̅ ⲧⲙ̅",
+      "ⲕⲣⲓⲛⲉ ⲛ̅ⲗⲁⲁⲩ ⲁⲩⲱ ⲛϥ̅ ⲧⲙ̅ ϭⲁⲓ̈ ⲉ ⲗⲁⲁⲩ ⲛ̅ⲧⲕ̅ ⲛⲓ̅ⲙ·",
+      "ⲉⲕⲕⲣⲓ̈ⲛⲉ ⲛ̅ ⲟⲩϩⲙ̅ϩⲁⲗ ⲙ̅ ⲡⲱⲕ ⲁⲛ ⲡⲉ ⁛—",
+      "Ⲡⲉ ⲛⲧ ⲁϥϩⲉ ⲅⲁⲣ ⲟⲩⲛ̅ϭⲟⲙ ⲙ̅ ⲡϥ̅ϫⲟⲉⲓⲥ ⲉ ⲧⲁϩⲟϥ ⲉ",
+      "ⲣⲁⲧϥ̅ ⁛—",
+      "| Ⲣⲟ̅ⲉⲓⲥ ⲉ ⲣⲟⲕ ⲡⲁ ϣⲏⲣⲉ· ⲙ̅ⲡⲣ̅ ⲧϭⲁⲓ̈ ⲉ ⲗⲁⲁⲩ ⲛ̅ ⟦i⟧Fol. 22a ⲙ̅ⲅ̅⟦/i⟧",
+      "ⲣⲱⲙⲉ ⲉⲛⲉϩ· ϫⲓ̈ ϯⲡⲉ ⲛ̅ⲛⲁⲣⲉⲧⲏ ⲧⲏⲣⲟⲩ ⲛⲅ̅ ϩⲁⲣⲉϩ",
+      "ⲉ ⲣⲟⲟⲩ· Ⲉϣϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩϣⲙ̅ⲙⲟ̅· ⲟⲗⲕ̅ ⲉ ⲣⲟⲕ ⲙ̅ⲡⲣ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "on every side. If I went into the middle, he would fill it against me and they would fight with me. If I withdrew, he would afflict me in his dread solitude. My heart grew weary within me. Many times I turned on every side and found no rest. But when I ran to God with weeping and humility, and fasting and nights of watching, the enemy grew weak before me, with all his other spirits, and the joy of God came to me. At once I knew the help of God: that through his patience he teaches the children of men his power and his kindness.",
+    "My son, never despise anyone, in case you see someone honored and say: This one is great, he receives his reward. Keep this thought in mind: it is very evil, for God hates the one who honors himself and hates his brother. Whoever says of himself, I am somebody, deceives only himself. Who can help someone who is proud, who sets his heart like the heart of God, saying: There is no one like me? Now he will hear his rebuke: You will go down to Amente; they will throw you down, and the dead will spread a mat under you and cover you with worms.",
+    "But the one who has gained humility judges himself alone, saying: My sins are greater than everyone’s. He judges no one and despises no one. Who are you to judge a servant who is not yours? Whoever has found the power of his master will set him on his feet. Watch yourself, my son; never despise anyone. Take a share of all the virtues and keep them. If you are a stranger, keep yourself apart; do not"
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲱⲧ ⲉϩⲟⲩⲛ ⲉ ⲣⲱⲙⲉ· ⲁⲩⲱ ⲛⲅ̅ ⲧⲙ̅ ⲧⲱϩ· ⲙⲛ̅",
+      "ⲛⲉⲩϩⲃⲏⲩⲉ ⁛— ⲛⲧⲕ̅ ⲟⲩϩⲏⲕⲉ ⲙ̅ⲡⲣ̅ ⲉⲅⲕⲁⲉⲓ ϩⲛ̅ ⲗⲁⲁⲩ",
+      "ⲛ̅ ϩⲱⲃ· ⲙⲏⲡⲟⲧⲉ ⲛ̅ⲥⲉϫⲡⲓⲟⲕ· ϫⲉ ⲧⲙⲛ̅ⲧϩⲏⲕⲉ ϩⲟⲟⲩ",
+      "ϩⲛ̅ ⲣⲱϥ· ⲙ̅ ⲡⲁⲥⲉⲃⲏⲥ· ⲛⲅ̅ ⲥⲱⲧⲙ̅ ⲁⲛ ϫⲉ ⲉⲧⲉⲧⲛ̅",
+      "ϣⲁⲛϩⲕⲟ̅ ⲧⲉⲧⲛⲁⲗⲩⲡⲏ· ⲁⲩⲱ ⲧⲉⲧⲛⲁϫⲉ ⲡⲉⲑⲟⲟⲩ ⲉ",
+      "ⲡⲁⲣⲭⲱⲛ ⲁⲩⲱ ⲉⲙ̅ ⲙⲛ̅ⲧ̅ⲉⲓ̂ⲱⲧ ⁛— Ϭⲱϣⲧ̅ ⲟⲛ ⲙⲏⲡⲱⲥ",
+      "ⲛ̅ⲥⲉⲕⲁ ⲟⲩⲡⲟⲗⲩⲙⲟⲥ ⲉ ϫⲱⲕ ⲉ ⲧⲃⲉ ⲟⲩⲗⲁⲁⲩ ⲉⲕϣⲁⲁⲧ",
+      "ⲙ̅ⲙⲟϥ ⲕⲁⲧⲁ ⲡⲥⲁⲣⲕⲓ̈ⲕⲟⲛ· ⲉ ⲧⲃⲉ ⲧⲉⲧⲣⲟⲫⲏ ⲛⲅ̅ⲉⲛ-",
+      "ⲕⲁⲕⲉⲓ̈· ⲁⲗⲗⲁ ϩⲩⲡⲟⲙⲉⲓⲛⲉ ⲡⲁⲛⲧⲱⲥ ⲁ ⲡⲛⲟⲩⲧⲉ",
+      "ⲟⲩⲱ ⲉϥⲉⲛⲉⲣⲅⲉ ϩⲛ̅ ⲟⲩ ⲡⲉⲑⲏⲡ·",
+      "Ⲁⲣⲓ ⲡⲙⲉⲉⲩⲉ ⲛ̅ ⲁⲃⲃⲁⲕⲟⲩⲙ ϩⲛ̅ ϯⲟⲩⲇⲁⲓ̈ⲁ· ⲁⲩⲱ",
+      "⟦i⟧Fol. 22b ⲙ̅ⲇ̅⟦/i⟧ ⲇⲁⲛⲓ̈ⲏⲗ | ϩⲛ̅ ⲧⲉⲭⲁⲗⲇⲁⲓ̈ⲁ· ⲡⲇⲓ̈ⲁⲥⲧⲏⲙⲁ ⲅⲁⲣ",
+      "ⲉⲧ ⲟⲩⲧⲱⲟⲩ ϣⲁϥⲣ̅ ϩⲙⲉ ⲧⲏ ⲙ̅ ⲙⲟⲛⲏ· ⲙⲁⲗⲓ̈ⲥⲧⲁ",
+      "ⲇⲁⲛⲓ̈ⲏⲗ ⲉϥⲙ̅ ⲡⲉ ⲥⲏⲧ ⲙ̅ ⲡϣⲏⲓ̈ ⲉϥⲟ̅ ⲛ̅ϩⲣⲉ ⲛ̅ ⲛⲉⲑⲏ-",
+      "ⲣⲓ̈ⲟⲛ· ⲁϥⲥⲃ̅ⲧⲉ ⲡⲁⲣⲓⲥⲧⲟⲛ ⲛⲁϥ· ⲁⲣⲓ ⲡⲙⲉⲉⲩⲉ ⲛ̅",
+      "ⲏⲗⲓ̈ⲁⲥ ϩⲛ̅ ⲧⲉⲣⲏⲙⲟⲥ· ⲙⲛ̅ ⲧⲉⲭⲏⲣⲁ ⲉⲧ ϩⲛ̅ ⲥⲉⲣⲉⲡⲧⲁ·",
+      "ⲧⲁⲓ̈ ⲉⲧ ⲉⲣⲉ ⲧⲙⲁⲥϯⲅⲝ̅ ⲙ̅ ⲡϩⲉⲃⲱⲱⲛ ⲙⲛ̅ ⲧⲁⲛⲁⲅⲕⲏ",
+      "ⲙ̅ ⲡⲉϩⲕⲟ̅· ϩⲟⲣϣ̅ ⲉ ϫⲱⲥ ⲁⲩⲱ ⲉⲥϩⲙ̅ ⲡⲉϭⲣⲱⲱϩ",
+      "ⲛ̅ϯϭⲟⲧ ⲙ̅ⲡⲉ ⲥⲣ̅ ϭⲁⲃϩⲏⲧ· ⲁⲗⲗⲁ· ⲁⲥⲁⲅⲱⲛⲓⲍⲉ·",
+      "ⲁⲥϫⲣⲟ̅ ⲁⲥⲙⲁⲧⲉ ⲛ̅ ⲛⲉⲣⲏⲧ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲁ ⲡⲉⲥⲏⲓ̈ ⲣ̅",
+      "ϩⲉⲛⲟⲩϥⲉ ⲙ̅ ⲡⲉⲟⲩⲟⲉⲓ̈ϣ ⲙ̅ ⲡϩⲉⲃⲱⲱⲛ· Ⲛ ⲟⲩⲙⲛ̅ⲧ-",
+      "ϫⲱⲱⲣⲉ ⲁⲛ ⲡⲉ ϯ ⲟⲉⲓⲕ ϩⲙ̅ ⲡⲉⲟⲩⲟⲉⲓϣ ⲙ̅ ⲡϩⲉⲛⲟⲩϥⲉ",
+      "ⲁⲩⲱ ⲛ̅ ⲟⲩⲙⲛ̅ⲧ̅ϩⲏⲕⲉ ⲁⲛ ⲧⲉ· ⲉⲕϣⲁⲛⲉⲅⲕⲁⲕⲉⲓ̈ ϩⲙ̅",
+      "ⲛⲉϭⲣⲱⲱϩ· Ϥⲥⲏϩ ⲅⲁⲣ ⲉ ⲧⲃⲉ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ϫⲉ ⲉⲩⲣ̅",
+      "ϭⲣⲱⲱϩ· ⲉⲩⲑⲗⲓ̈ⲃⲉ ⲉⲩⲙⲟⲕϩ̅· ⲉⲩϣⲟⲩϣⲟⲩ ⲅⲁⲣ ⲙ̅-",
+      "⟦i⟧Fol. 23a ⲙ̅ⲉ̅⟦/i⟧ ⲙⲟⲟⲩ ϩⲛ̅ ⲛⲉⲩⲑⲗⲓ̈ⲯⲓ̈ⲥ· Ⲉⲕϣⲁⲛϩⲩⲡⲟ|ⲙⲉⲓ̈ⲛⲉ· ϩⲙ̅",
+      "ⲡⲁⲅⲱⲛ ⲛ̅ ⲛⲉⲅⲣⲁⲫⲏ· ⲙⲛ̅ ⲗⲁⲁⲩ ⲙ̅ ⲙⲛ̅ⲧϩⲙ̅ϩⲁⲗ",
+      "ⲛⲁϣⲱⲡⲉ ⲛⲁⲛ Ⲛⲑⲉ ⲉⲧ ⲥⲏϩ· ϫⲉ ⲙ̅ⲡⲣ̅ ⲧⲣⲉⲩ ⲣ̅ ϩⲁⲗ",
+      "ⲙ̅ⲙⲱⲧⲛ̅ ϩⲛ̅ ⲟⲩⲱⲙ ⲙⲛ̅ ⲟⲩⲥⲱ· ⲏ ϩⲛ̅ ⲟⲩⲙⲉⲣⲟⲥ ⲛ̅",
+      "ϣⲁ ⲏ· ⲛ̅ⲥⲟⲩⲁ· ⲏ ⲛ̅ⲥⲁⲃⲃⲁⲧⲟⲛ· ⲛⲁⲓ ⲉⲧ ϣⲟⲟⲡ ⲛ̅",
+      "ϩⲁⲓ̈ⲃⲉⲥ· ⲛ̅ⲛⲉⲧ ⲛⲁϣⲱⲡⲉ",
+      "Ⲙⲉⲗⲏⲧⲁ ⲛ̅ ⲛⲁⲩ ⲛⲓⲙ ⲛ̅ ⲛ̅ϣⲁϫⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛⲅ̅ ϩⲩⲡⲟ-",
+      "ⲙⲉⲓ̈ⲛⲉ ϩⲙ̅ ⲡϩⲓ̈ⲥⲉ ⲛⲅ̅ ϣⲡ̅ ϩⲙⲟⲧ ϩⲛ̅ ϩⲱⲃ ⲛⲓ̈ⲙ — Ⲡⲱⲧ",
+      "ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲧⲁⲓ̈ⲟ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲛⲅ̅ ⲙⲉⲣⲉ ⲡⲉⲧ ϫⲡⲓ̈ⲟ̅·"
+     ]
+    }
+   ],
+   "ours": [
+    "run after people, and do not mingle in their works. If you are poor, do not be ashamed of anything, lest they mock you, for poverty is bitter in the mouth of the ungodly. And do not listen to them saying: If you are hungry you will be grieved, and you will speak evil of the rulers and of the fathers.",
+    "Watch, too, lest they bring a war upon you because of something you lack in the flesh, because of food, and you lose heart. Endure, by all means: God is already at work in something hidden. Remember Abbakoum (Habakkuk) in Ioudaia (Judea) and Daniēl (Daniel) in Chaldea. For the distance between them was a two-month journey, yet Daniēl, down in the pit, as the food of wild beasts, had his meal made ready for him. Remember Ēlias (Elijah) in the desert, and the widow in Sarepta, on whom the scourge of famine and the need of hunger pressed, and in her want she did not lose heart in any way, but contended and won, and obtained the promises of God, and her house had plenty in the time of famine.",
+    "It is no great strength to give bread in a time of plenty, and it is no poverty to lose heart in times of want. For it is written of the saints that they were in want, afflicted and distressed, for they boasted in their afflictions. If you endure in the contest of the Scriptures, there will be no slavery for us, as it is written: Let no one make slaves of you in food or drink, or in the matter of a feast, a new moon or a sabbath, which are shadows of what is to come.",
+    "Meditate at all times on the words of God, and endure in the toil, and give thanks in everything. Flee from the honor of people, and love the one who is in want."
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙ̅ⲙⲟⲕ ϩⲛ̅ ⲑⲟⲧⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· Ⲙⲁⲣⲉ ⲣⲱⲙⲉ ⲛⲓⲙ",
+      "ϯϩⲏⲩ ⲉ ⲣⲟⲕ ϫⲉ ⲉⲕⲉϯ ϩⲏⲩ ⲛ̅ⲣⲱⲙⲉ ⲛⲓ̈ⲙ· ⲛⲅ̅ ⲙⲟⲩⲛ",
+      "ⲉⲃⲟⲗ ϩⲙ̅ ⲡⲉⲕϩⲱⲃ ⲙⲛ̅ ⲡⲉⲕϣⲁϫⲉ ⲉⲧ ⲛⲁⲛⲟⲩϥ·",
+      "Ⲙⲡⲣ̅ ϯⲟⲩⲟⲓ̈ ⲉ ⲑⲏ ⲟⲩⲟⲓ ⲉ ⲡⲁϩⲟⲩ ϫⲉ ⲛ̅ⲛⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲙⲉⲥⲧⲱⲕ· ⲡⲉⲕⲗⲟⲙ ⲅⲁⲣ ⲉϥⲛⲁϣⲱⲡⲉ ⲛ̅ ⲛⲉⲧ ⲛⲁ-",
+      "ⲙⲟⲩⲛ ⲉ ⲃⲟⲗ· Ⲁⲩⲱ ⲛ̅ϩⲟⲩⲟ· ⲛ̅ϩⲟⲩⲟ· ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ",
+      "ⲡⲛⲟⲩⲧⲉ ⲧⲁⲣⲉϥⲛⲁϩⲙⲉⲕ·",
+      "Ⲉⲕϣⲁⲛϩⲙⲟⲟⲥ ⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ̅ ⲛⲉⲥⲛⲏⲩ· ⲙ̅ⲡⲣ̅ ϫⲓ̈",
+      "ϩⲣⲁⲕ ϩⲛ̅ ⲗⲁⲁⲩ | ⲛ̅ϣⲁϫⲉ ⲛ̅ⲉⲗⲗⲏⲃ· Ⲥⲉⲇⲣⲁⲕ ⟦i⟧Fol. 23b ⲙ̅ⲋ̅⟦/i⟧",
+      "ⲙⲓ̈ⲥⲁⲕ ⲁⲃⲇⲉⲛⲁⲅⲱ· ⲁⲩⲁⲑⲉⲧⲉⲓ̈ ⲙ̅ⲡϫⲓ̈ ϩⲣⲁϥ ⲛ̅",
+      "ⲛⲁⲃⲟⲩⲭⲟⲇⲟⲛⲟⲥⲟⲣ· ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ⲙ̅ⲡⲉ ϥⲉϣⲥⲟⲕⲟⲩ",
+      "ϩⲛ̅ ⲛⲉϥⲟⲩⲉⲗⲗⲉ ⲙ̅ ⲙⲟⲩⲥⲓ̈ⲕⲟⲛ ⲟⲩⲇⲉ ⲙ̅ⲡⲉ ϥⲉϣⲁ-",
+      "ⲡⲁⲧⲁ ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ ⲛ̅ϭⲓ ⲛ̅ ⲟⲩⲱⲙ ⲛ̅ ⲧⲉϥⲧⲣⲁⲡⲉⲍⲁ·",
+      "ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ⲁⲩⲟⲩⲱϣⲙ̅ ⲙ̅ ⲡϥ̅ϣⲁϩ ⲡⲁⲓ̈ ⲉⲧ ϫⲟⲥⲉ ⲛ̅",
+      "ϩⲙⲉ ⲯⲓⲧ ⲙ̅ ⲙⲁϩⲉ ⲙ̅ⲡ ⲟⲩⲡⲱⲱⲛⲉ ⲙⲛ̅ ⲡⲉⲧⲡⲟⲟⲛⲉ·",
+      "ⲁⲗⲗⲁ ⲁⲩⲥⲟⲟⲩⲧⲛ̅ ⲙⲛ̅ ⲡⲉⲧ ⲥⲟⲩⲧⲱⲛ ⲉⲧⲉ ⲡⲛⲟⲩⲧⲉ ⲡⲉ·",
+      "ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ⲁϥⲁⲁⲩ ⲛ̅ⲁⲡⲉ ⲉϫⲛ̅ ⲛⲉⲩϫⲁϫⲉ· Ⲇⲁⲛⲓⲏⲗ",
+      "ⲟⲛ ⲙ̅ⲡⲉ ϥⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ⲡⲓⲗⲟⲅⲓⲥⲙⲟⲥ ⲉⲑⲟⲟⲩ· ⲛ̅",
+      "ⲛⲉⲭⲁⲗⲇⲁⲓ̈ⲟⲥ· ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ⲁϥϣⲱⲡⲉ ⲉϥⲥⲟⲧⲡ̅",
+      "ⲉⲙⲁⲧⲉ· ⲁⲩⲱ ⲁⲩϩⲉ ⲉⲩⲣⲟⲉⲓ̈ⲥ ⲙⲛ̅ ⲟⲩⲙⲛ̅ⲧ̅ⲣⲙ̅ⲛ̅ϩⲏⲧ",
+      "ϩⲣⲁⲓ̈ ⲛ̅ ϩⲏⲧϥ̅· ⲁϥⲧⲱⲙ ⲛ̅ⲧⲧⲁⲡⲣⲟ̅ ⲛ̅ⲙⲙⲟⲩⲓ̈ ⲛ̅ⲁ-",
+      "ⲅⲣⲓ̈ⲟⲛ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ϣⲏⲣⲉ· ⲉⲕϣⲁⲛⲕⲁ ⲡⲛⲟⲩⲧⲉ ⲛⲁⲕ ⲛ̅ϩⲉⲗ-",
+      "ⲡⲓⲥ· ϥⲛⲁϣⲱⲡⲉ ⲛⲁⲕ ⲛ̅ⲃⲟⲏⲧⲟⲥ· ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ ⲧⲉⲕⲁ-",
+      "ⲛⲁⲅⲕⲏ· ϣϣⲉ ⲅⲁⲣ ⲉ ⲡⲉⲧ ⲛⲁϯ ⲡⲉϥ|ⲟⲩⲟⲓ̈ ⲉ ⲡⲛⲟⲩⲧⲉ ⟦i⟧Fol. 24a ⲙ̅ⲍ̅⟦/i⟧",
+      "ⲉ ⲡⲓⲥⲧⲉⲩⲉ· ϫⲉ ϥϣⲟⲟⲡ· ⲁⲩⲱ ϥⲛⲁϣⲱⲡⲉ· ⲛ̅ ⲧⲁⲓ̈",
+      "ⲃⲉⲉⲕⲉ ⲛ̅ ⲛⲉⲧ ϣⲓⲛⲉ ⲛ̅ⲥⲱϥ· Ⲛⲧⲁⲩⲥⲉϩ ⲛⲉⲓ ϣⲁϫⲉ ⲇⲉ",
+      "ⲛⲁⲛ· ϫⲉ ⲕⲁⲥ ⲉⲛⲛⲁⲡⲓⲥⲧⲉⲩⲉ ⲉ ⲡⲛⲟⲩⲧⲉ ⲛ̅ⲧⲛ̅ⲁⲅⲱ-",
+      "ⲛⲓⲍⲉ ϫⲓ̈ⲛ ⲟⲩⲕⲟⲩⲓ̈ ϣⲁ ⲟⲩⲛⲟϭ ϩⲛ̅ ϩⲉⲛⲛⲏⲥϯⲁ ⲙⲛ̅",
+      "ϩⲉⲛϣⲗⲏⲗ ⲙⲛ̅ ⲡⲕⲉ ⲥⲉⲉⲡⲉ ⲛ̅ϣⲙ̅ϣⲉ· ϣⲁ ϩⲣⲁⲓ̈",
+      "ⲉⲩⲡⲁϭⲥⲉ· ⲉ ⲁⲥϣⲟⲟⲩⲉ ϩⲛ̅ ⲣⲱⲕ ϩⲛ̅ ⲟⲩⲛⲏⲥϯⲁ· ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ ⲛⲁⲣ̅ ⲡⲉⲥⲱⲃϣ̅ ⲁⲛ ⲁⲗⲗⲁ ⲕⲛⲁϩⲉ· ⲉ ⲛⲁⲓ̈",
+      "ⲧⲏⲣⲟⲩ ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ ⲧⲉⲕⲁⲛⲁⲅⲕⲏ ⲙⲟⲛⲟⲛ· ⲑⲃ̅ⲃⲓ̈ⲟⲕ",
+      "ϩⲛ̅ ϩⲱⲃ ⲛⲓ̈ⲙ· Ⲕⲁ ⲛⲉⲕϣⲁϫⲉ ⲙ̅ⲡⲁϩⲟⲩ ⲕⲁⲛ· ⲉⲕⲛⲟⲓ"
+     ]
+    }
+   ],
+   "ours": [
+    "yourself in the fear of God. Let everyone take benefit from you, so that you benefit everyone, and keep on in your good work and your good word. Do not turn back, lest God hate you; for your crown will belong to those who persevere. And above all, obey God, so that he may save you.",
+    "When you sit among the brothers, do not delight in any Greek talk. Shadrach, Meshach and Abednego refused the delicacies of Nabouchodonosor (Nebuchadnezzar); that is why he could not draw them with his instruments of music, nor deceive them with the foods of his table. So they quenched his furnace, which was forty-nine cubits high: they were not turned aside or changed, but were made straight with the one who is straight, who is God. That is why he set them as heads over their enemies. Daniēl too did not listen to the evil reasonings of the Chaldeans; that is why he became very choice, and they found watchfulness and understanding in him, and he shut the mouths of the wild lions.",
+    "Now then, my son, if you set God before you as your hope, he will be a helper to you in the time of your need. For whoever turns to God must believe that he exists, and that he rewards those who seek him. These words were written for us so that we might believe in God and contend, from small to great, in fasts and prayers and the rest of the service, up to the most trifling things. If your mouth grows dry in a fast, God will not forget it, but you will find all these things again at the time of your need.",
+    "Only humble yourself in everything. Let your words come after, even if you understand"
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ ϩⲱⲃ ⲛⲓ̅ⲙ ϩⲛ̅ ⲟⲩⲉⲓⲣⲏⲛⲏ· Ⲙ̅ⲡⲣ̅ ⲧⲟⲡⲕ̅ ⲉⲥⲱϣ ⲁⲗⲗⲁ",
+      "ϥⲓ ϩⲁ ⲡⲉⲓ̈ⲣⲁⲥⲙⲟⲥ ⲛⲓ̈ⲙ ϩⲛ̅ ⲟⲩⲣⲁϣⲉ· Ⲉⲛⲉ ⲕⲥⲟⲟⲩⲛ",
+      "ⲅⲁⲣ ⲙ̅ ⲡⲧⲁⲓ̈ⲟ ⲉⲧ ⲟⲩⲏⲏϩ ⲛ̅ⲥⲁ ⲙ̅ ⲡⲓⲣⲁⲥⲙⲟⲥ· ⲛ ⲉⲕ-",
+      "ⲛⲁϣⲗⲏⲗ ⲁⲛ ⲡⲉ· ϫⲉ ϥⲓⲧⲟⲩ ϩⲓ̈ ϫⲱⲓ̈· ⲉ ⲃⲟⲗ ϫⲉ",
+      "ⲛⲁⲛⲟⲩⲥ ⲛⲁⲕ ⲉⲕϣⲗⲏⲗ ⲉⲕⲣⲓ̈ⲙⲉ· ⲉⲕⲁϣⲁϩⲟⲙ ϣⲁⲛⲧ",
+      "⟦i⟧Fol. 24b ⲙ̅ⲏ̅⟦/i⟧ ⲉⲕⲟⲩϫⲁⲓ̈ ⲛ̅ ϩⲟⲩⲟ̅ ⲉ ⲣⲟⲥ ⲉ ⲧⲣⲉ ⲕⲕⲁ ⲡⲉⲕϩⲏⲧ | ⲉ ⲃⲟⲗ",
+      "ⲛ̅ⲥⲉϥⲓⲧⲕ̅ ⲛ̅ ⲁⲓ̈ⲭⲙⲁⲗⲱⲧⲟⲥ·",
+      "Ⲱ ⲡⲣⲱⲙⲉ ⲉⲕⲣ̅ ⲟⲩ ϩⲛ̅ ⲧⲃⲁⲃⲩⲗⲱⲛ ⲁⲕⲣ̅ ⲁⲁⲥ ϩⲛ̅ ⲟⲩ",
+      "ⲕⲁϩ ⲛ̅ ϣⲙ̅ⲙⲟ̅· ⲉ ⲃⲟⲗ ϫⲉ ⲙ̅ⲡⲉ ⲕⲇⲟⲕⲏⲙⲁⲍⲉ· ⲛⲅ̅",
+      "ⲕⲁ ⲡⲛⲟⲩⲧⲉ ⲛⲁⲕ ϩⲛ̅ ⲟⲩⲥⲟⲟⲩⲧⲛ̅ ⁛— ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ϭⲉ ⲱ",
+      "ⲡ[ⲁ] ⲥⲟⲛ ⲙ̅ⲡⲣ̅ ⲕⲁ ⲡⲉⲕϩⲏⲧ ⲉ ⲃⲟⲗ· ⲙⲉϣⲁⲕ ⲛ̅ⲧⲟⲕ",
+      "ϣⲁⲕⲱⲃϣ̅ ⲛ̅ ⲟⲩⲕⲟⲩⲓ̈ ⲛⲉⲕϫⲁϫⲉ ⲇⲉ ⲛ̅ⲧⲟⲟⲩ· ⲙⲉⲩⲛ̅-",
+      "ⲕⲟⲧⲕ̅ ⲟⲩⲇⲉ ⲙⲉⲩⲱⲃϣ̅· ⲛ̅ⲧⲉⲩϣⲏ ⲙⲛ̅ ⲡⲉϩⲟⲟⲩ· ⲉⲩⲥ-",
+      "ⲙⲛ̅ ⲕⲣⲟϥ ⲉ ⲣⲟⲕ· Ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ⲙ̅ⲡⲣ̅ ⲡⲱⲧ ⲛ̅ⲥⲁ",
+      "ⲧⲙⲛ̅ⲧ̅ⲛⲟϭ ϫⲉ ⲛ̅ⲛⲉ ⲕⲑⲃ̅ⲃⲓ̈ⲟ· ⲛ̅ⲧⲉ ⲛⲉⲕϫⲁϫⲉ ⲣⲁϣⲉ",
+      "ⲙ̅ⲙⲟⲕ· Ⲡⲱⲧ ⲛ̅ⲧⲟϥ ⲛ̅ⲥⲁ ⲡⲉⲑⲃ̅ⲃⲓ̈ⲟ· ϫⲉ ⲡⲉⲧ ϫⲓ̈ⲥⲉ",
+      "ⲙ̅ⲙⲟϥ ⲥⲉⲛⲟⲑⲃ̅ⲃⲓ̈ⲟϥ· ⲡⲉⲧ ⲑⲃ̅ⲃⲓ̈ⲟ ⲇⲉ ⲙ̅ⲙⲟϥ ⲥⲉⲛⲁ-",
+      "ϫⲁⲥⲧϥ̅· — Ⲉϣⲱⲡⲉ ⲛⲅ̅ ⲛⲁϣⲣ̅ ϩⲓ̈ⲕⲁⲛⲟⲥ ⲁⲛ ⲉ ⲣⲟⲕ",
+      "ⲧⲟϭⲕ̅ ⲉ ⲟⲩⲁ· ⲉϥⲣ̅ ϩⲱⲃ ϩⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓ̈ⲟⲛ ⲙ̅ ⲡⲉⲭⲣ̅ⲥ̅·",
+      "ⲁⲩⲱ ⲕⲛⲁⲡⲣⲟⲕⲟⲡⲧⲉⲓ ⲛⲙ̅ⲙⲁϥ· ⲏ ⲛⲅ̅ ⲥⲱⲧⲙ̅ ⲏ",
+      "ⲛⲅ̅ ϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲙ̅ ⲡⲉⲧ ⲥⲱⲧⲙ̅· ⲏ ⲛⲅ̅ ⲣ̅ ϫⲱⲱⲣⲉ",
+      "⟦i⟧Fol. 25a ⲙ̅ⲑ̅⟦/i⟧ ⲛ̅ⲥⲉⲙⲟⲩⲧⲉ ⲉ ⲣⲟⲕ ϫⲉ ϩⲏⲗⲓ̈ⲁⲥ· ⲏ | ⲛⲅ̅ ⲥⲱⲧⲙ̅",
+      "ⲛ̅ⲥⲁ ⲛ̅ϫⲱⲱⲣⲉ ⲛ̅ⲥⲉⲙⲟⲩⲧⲉ ⲉ ⲣⲟⲕ ϫⲉ ⲉⲗⲓ̈ⲥⲁⲓⲟⲥ·",
+      "Ⲉⲡⲉⲓ ⲇⲏ ⲁϥⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ϩⲏⲗⲓ̈ⲁⲥ ⲁ ⲡⲉϥⲡⲛⲁ̅ ⲣ̅ ϩⲟⲩⲟ̅",
+      "ⲕⲱⲃ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱϥ· ⲉⲕⲟⲩⲱϣ Ⲉ ⲟⲩⲱϩ· ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ",
+      "ⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲧⲛ̅ⲧⲱⲛⲅ̅ ⲉ ⲁⲃⲣⲁϩⲁⲙ ⲙⲛ̅ ⲗⲱⲧ· ⲙⲛ̅",
+      "ⲙⲱⲩⲥⲏⲥ ⲙⲛ̅ ⲥⲁⲙⲟⲩⲏⲗ·",
+      "Ⲉⲕⲟⲩⲱϣ· ⲉ ⲟⲩⲱϩ ϩⲙ̅ ⲡϫⲁⲓ̈ⲉ· ⲉⲓⲥ ⲛⲉⲡⲣⲟⲫⲏⲧⲏⲥ",
+      "ⲧⲏⲣⲟⲩ ϩⲓ̈ ϩⲏ ⲙ̅ⲙⲟⲕ· ⲧⲛ̅ⲧⲱⲛⲅ̅ ⲉ ⲣⲟⲟⲩ ⲉⲩⲥⲟⲣⲙ̅",
+      "ϩⲛ̅ ⲛ̅ϫⲁⲓ̈ⲉ· ⲙⲛ̅ ⲛ̅ⲉⲓ̈ⲁ ⲙⲛ̅ ⲛⲉϣⲕⲟⲗ ⲙ̅ ⲡⲕⲁϩ· ⲉⲩⲣ̅",
+      "ϭⲣⲱϩ ⲉⲩⲑⲗⲓ̈ⲃⲉ ⲉⲩⲙⲟⲕϩ̅· Ⲡⲉϫⲁϥ ⲟⲛ ϫⲉ ⲧϩⲁⲓ̈ⲃⲉⲥ",
+      "ⲛ̅ ⲛⲉⲧⲟⲟⲃⲉ ⲁⲩⲱ ⲡⲉⲡⲛⲁ̅ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ· ⲉⲧϫⲏⲩ ⲛ̅ϭⲟⲛⲥ̅·",
+      "ⲛⲁⲥⲙⲟⲩ ⲉ ⲣⲟⲕ· ⲗⲟⲓⲡⲟⲛ Ⲁ ⲡⲗⲩⲥⲧⲏⲥ ⲧⲁⲩⲉ ⲟⲩ-",
+      "ϣⲁϫⲉ ϩⲓ̈ ⲡⲉⲥ⳨ⲟ̅ⲥ̅· ⲁ ⲡϫⲟⲉⲓⲥ ⲕⲁ ⲛⲉϥⲛⲟⲃⲉ ⲛⲁϥ ⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "everything, in peace. Do not open your mouth to curse, but bear every trial with joy. If you knew the honor that comes after the trial, you would not pray, Take it away from me. Instead it is good for you to pray, weeping, and to be patient until you are saved from it, rather than letting your heart go and being taken captive. O man, what are you doing in Babylōn (Babylon)? You have grown old in a foreign land, because you did not test yourself and set God before you with an upright heart.",
+    "For this reason, my brother, do not let your heart go. If you grow weary for a little, your enemies do not sleep or grow weary, night or day; they are set against you. So do not seek greatness, lest you be humbled and your enemies rejoice over you. Seek humility instead, for whoever exalts himself will be humbled, and whoever humbles himself will be exalted.",
+    "If you are not able by yourself, join yourself to someone who is working in the gospel of Christ, and you will advance with him. Either listen, or submit to one who listens, or be strong, and they will call you Hēlias; or follow the strong, and they will call you Elisaios (Elisha). Because he followed Hēlias, his spirit came upon him double.",
+    "If you want to live among people, be like Abraham and Lōt (Lot), and Mōusēs (Moses) and Samouēl (Samuel). If you want to live in the desert, look: all the prophets went before you. Be like them, wandering in deserts and mountains and the caves of the earth, in want, afflicted and distressed. He also said: The shadow of the poor and the spirit of people who are wronged will bless you. The robber said one word on the cross, and the Lord forgave him his sins"
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲃⲟⲗ· ⲁϥϫⲓ̈ⲧϥ̅ ⲉ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ· ⲉⲓ̈ⲥ ⲟⲩⲏⲏⲣ ⲡⲉ ⲡⲉⲕ-",
+      "ⲧⲁⲓ̈ⲟ ⲉⲕϣⲁⲛϩⲩⲡⲟⲙⲉⲓ̈ⲛⲉ· ϩⲛ̅ ⲟⲩⲡⲓ̈ⲣⲁⲥⲙⲟⲥ· ⲏ",
+      "ⲟⲩⲡⲛⲁ̅ ⲙ̅ ⲡⲟⲣⲛⲓ̈ⲁ· ⲏ ⲟⲩⲡⲛⲁ̅ ⲙ̅ ⲙⲛ̅ⲧ̅ϫⲁⲥⲓ̈ϩⲏⲧ· ⲏ",
+      "ⲕⲉ ⲗⲁⲁⲩ ⲙ̅ ⲡⲁⲑⲟⲥ· ϩⲁⲡⲗⲱⲥ ⲛⲅ̅ ⲁⲅⲱ|ⲛⲓ̈ⲍⲉ ϩⲱⲱⲕ ⟦i⟧Fol. 25b ⲛ̅⟦/i⟧",
+      "ⲟⲩⲃⲉ ⲙ̅ ⲡⲁⲑⲱⲥ· ⲙ̅ ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ ⲉ ⲧⲙ̅ ⲟⲩⲁϩⲕ̅ ⲛ̅ⲥⲱϥ·",
+      "ⲁⲩⲱ ⲓⲥ̅ ⲛⲁⲭⲁⲣⲓ̈ⲍⲉ ⲛⲁⲕ ⲛ̅ⲛϥ̅ⲉⲣⲏⲧ· ⲣⲟⲉⲓⲥ ⲉ",
+      "ⲣⲟⲕ ⲉ ⲧⲉⲃϣⲉ ϫⲉ ⲛ̅ⲧⲟⲥ ⲧⲉ ⲧⲙⲁⲁⲩ ⲛ̅ ⲛ̅ϭⲉⲣⲏⲧ",
+      "ⲧⲏⲣⲟⲩ·",
+      "Ⲡⲁ ϣⲏⲣⲉ ⲡⲱⲧ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲉⲡⲓ̈ⲑⲩⲙⲓⲁ· ϫⲉ ⲛ̅ⲧⲟⲥ ⲧⲉ",
+      "ⲧⲉ ϣⲁⲥⲣ̅ ⲡⲛⲟⲩⲥ ⲛ̅ⲕⲁⲕⲉ ⲙⲉⲥⲕⲁⲁϥ· ⲉ ⲥⲟⲩⲛ̅ ⲡⲙⲩⲥ-",
+      "ⲧⲏⲣⲓ̈ⲟⲛ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲁⲩⲱ ϣⲁⲥⲁⲁⲕ ⲛ̅ ϣⲙ̅ⲙⲟ ⲉ",
+      "ⲧⲁⲥⲡⲉ ⲙ̅ ⲡⲉⲡⲛⲁ̅· ⲁⲩⲱ ⲙⲉⲥⲕⲁⲁⲕ ⲉ ⲫⲟⲣⲉⲓ ⲙ̅",
+      "ⲡⲉⲥ⳨ⲟ̅ⲥ̅ ⲙ̅ ⲡⲉⲭⲣ̅ⲥ̅· ⲁⲩⲱ ⲙⲉⲥⲕⲁ ⲡϩⲏⲧ ⲉ ⲛⲏⲫⲉ",
+      "ⲉ ⲛⲉⲥⲙⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· Ⲣⲟⲉⲓⲥ ⲉ ⲣⲟⲕ ⲉ ⲡⲟⲩⲱⲥϣ̅ ⲛ̅",
+      "ⲙ̅ⲙⲁϩⲧ̅ ⲡⲁⲓ ⲉϣⲁϥⲁⲁⲕ ⲛ̅ ϣⲙ̅ⲙⲟ̅ ⲉⲛⲁⲅⲁⲑⲟⲛ ⲙ̅",
+      "ⲡⲡⲁⲣⲁⲇⲉⲓ̈ⲥⲟⲥ· ⲣⲟⲉⲓⲥ ⲉ ⲣⲟⲕ ⲉ ⲡϫⲱϩⲙ̅ ⲡⲁⲓ̈ ⲉϣⲁϥϯ",
+      "ϭⲱⲛⲧ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙⲛ̅ ⲛⲉϥⲁⲅⲅⲉⲗⲟⲥ·",
+      "Ⲡⲁ ϣⲏⲣⲉ ⲕⲟⲧⲕ̅ ⲉ ⲡⲛⲟⲩⲧⲉ ⲛⲅ̅ ⲙⲉⲣⲓⲧϥ̅ ⲛⲅ̅ ⲡⲱⲧ ⲉ",
+      "ⲃⲟⲗ· ⲙ̅ ⲡϫⲁϫⲉ ⲛⲅ̅ ⲙⲉⲥⲧⲱϥ ⲛ̅ⲧⲉ ⲛⲉϩⲙⲟⲧ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ ϣⲱⲡⲉ ⲛⲁⲕ· ⲛⲅ̅ ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ̈ | ⲙ̅ ⲡⲉⲥⲙⲟⲩ ⟦i⟧Fol. 26a ⲛ̅ⲁ̅⟦/i⟧",
+      "ⲛ̅ ⲓⲟⲩⲇⲁ ⲡϣⲏⲣⲉ ⲛ̅ ⲓⲁⲕⲱⲃ· ⲡⲉϫⲁϥ ⲅⲁⲣ ϫⲉ ⲓⲟⲩⲇⲁ",
+      "ⲛⲉⲕⲥⲛⲏⲩ ⲛⲁⲥⲙⲟⲩ ⲉ ⲣⲟⲕ ⲛⲉⲕϭⲓϫ ⲛⲁϣⲱⲡⲉ ⲉϫⲙ̅",
+      "ⲡϫⲓ̈ⲥⲉ ⲛ̅ ⲛⲉⲕϫⲁϫⲉ· ⲛ̅ⲥⲉⲣ̅ ϩⲙ̅ϩⲁⲗ ⲛⲁⲕ ⲛ̅ϭⲓ ⲛ̅ϣⲏⲣⲉ",
+      "ⲙ̅ ⲡⲉⲕⲉⲓ̈ⲱⲧ· Ϩⲁⲣⲉϩ ⲉ ⲣⲟⲕ ⲉ ⲧⲙⲛ̅ϫⲁⲥⲓϩⲏⲧ ϫⲉ",
+      "ⲛ̅ⲧⲟⲥ ⲧⲉ ⲧⲁⲣⲭⲏ ⲙ̅ ⲡⲉⲑⲟⲟⲩ ⲛⲓ̈ⲙ· Ⲧⲁⲣⲭⲏ ⲛ̅",
+      "ⲧⲙⲛ̅ⲧϫⲁⲥⲓϩⲏⲧ ⲡⲉ ⲥⲁϩⲱⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· Ⲧⲉⲧ",
+      "ⲟⲩⲏⲏϩ· ⲛ̅ⲥⲱⲥ ⲧⲉ ⲧⲙⲛ̅ⲧⲛⲁϣⲧ̅ϩⲏⲧ· Ⲉⲕϣⲁⲛⲣⲟⲉⲓⲥ",
+      "ⲉ ⲣⲟⲕ ⲉ ⲛⲁⲓ̈· ⲡⲉⲕⲙⲁ ⲛ̅ ⲙ̅ⲧⲟⲛ ⲡⲉ ⲑⲓ̈ⲉⲗ̅ⲏ̅ⲙ̅ ⲛ̅ ⲧⲡⲉ·",
+      "ⲣ̅ϣⲁⲛ ⲡϫⲥ̅ ⲟⲩⲁϣⲕ̅ ⲛϥ̅ϯ ⲉⲟⲟⲩ ⲛⲁⲕ· ⲣⲟⲉⲓⲥ ⲉ ⲣⲟⲕ",
+      "ⲙ̅ⲡⲣ̅ ϫⲓⲥⲉ ⲛ̅ϩⲏⲧ ⲁⲗⲗⲁ ⲙⲟⲩⲛ ⲉ ⲃⲟⲗ ⲉⲕⲑⲃ̅ⲃⲓⲏⲩ·",
+      "ⲧⲁⲣⲉ ⲕϭⲱ ϩⲙ̅ ⲡⲉⲟⲟⲩ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲁϥ ⲛⲁⲕ·",
+      "Ⲣⲟⲉⲓⲥ ⲉ ⲣⲟⲕ ⲛⲅ̅ ⲛⲏⲫⲉ· ϫⲉ ⲛⲁⲓ̈ⲁⲧϥ̅ ⲙ̅ ⲡⲉⲧ ⲟⲩ-",
+      "ⲛⲁϩⲉ ⲉ ⲣⲟϥ ⲉϥⲣⲟⲉⲓ̈ⲥ· ϫⲉ ⲥⲉⲛⲁⲕⲁⲑⲓⲥⲧⲁ ⲙ̅ⲙⲟϥ",
+      "ⲉϫⲛ̅ ⲛ̅ | ϩⲩⲡⲁⲣⲭⲟⲛⲧⲁ ⲙ̅ ⲡⲉϥϫⲟⲉⲓⲥ· ⲁⲩⲱ ϥⲛⲁ- ⟦i⟧Fol. 26b ⲛ̅ⲃ̅⟦/i⟧"
+     ]
+    }
+   ],
+   "ours": [
+    "and took him into paradise. How great will your honor be if you endure in a trial — whether a spirit of fornication, or a spirit of pride, or any other passion! In short, if you contend against the passions of the devil, so as not to follow him, Iēsous (Jesus) will grant you his promises.",
+    "Watch out for drunkenness, for it is the mother of all evils. My son, flee from desire, for it darkens the mind and does not let it understand the mystery of God. It makes you a stranger to the language of the Spirit, and does not let you wear the cross of Christ, or let the heart be watchful for the blessings of God. Watch out for the fullness of the belly, which makes you a stranger to the good things of paradise. Watch out for impurity, which makes God and his angels angry.",
+    "My son, turn to God and love him, and flee from the enemy and hate him, and the graces of God will be yours, and you will inherit the blessing of Iouda (Judah), the son of Iakōb. For he said: Iouda, your brothers will praise you; your hands will be on the neck of your enemies, and the sons of your father will serve you.",
+    "Guard yourself against pride, for it is the beginning of every evil. The beginning of pride is to depart from God, and what follows it is hardness of heart. If you keep watch over these things, your place of rest is the Ierousalēm (Jerusalem) of heaven. When the Lord wants you, he gives you glory. Take care not to exalt your heart; persevere in humility, so that you may remain in the glory God has given you. Take care and be watchful, for blessed is the one whom his master finds watching: he will set him over his possessions, and he will"
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲉ ⲧⲙⲛ̅ⲧ̅ⲉⲣⲟ̅· ⲉϥⲣⲁϣⲉ ⲛ̅ⲧⲉ ⲛⲉϣⲃⲏⲣ ⲙ̅",
+      "ⲡⲡⲁⲧϣⲉⲗⲉⲉⲧ ⲙⲉⲣⲓⲧϥ̅ ϫⲉ ⲁⲩϩⲉ ⲉ ⲣⲟϥ ⲉϥⲣⲟⲉⲓⲥ",
+      "ⲉ ⲡⲉϥⲙⲁ ⲛ̅ ⲉⲗⲟⲟⲗⲉ·",
+      "Ⲡⲁ ϣⲏⲣⲉ ⲁⲣⲓ̈ ϩⲁⲣϣ̅ ϩⲏⲧ ϩⲛ̅ ϩⲱⲃ ⲛⲓ̅ⲙ· ϫⲉ ϥⲥⲏϩ ϫⲉ",
+      "ϭⲉⲡⲏ ⲧⲁϩⲟⲕ ⲉ ⲣⲁⲧⲕ̅ ⲛ̅ ⲟⲩⲥⲱⲧⲡ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅",
+      "ⲟⲩⲣ̅ⲅⲁⲧⲏⲥ ⲉⲙ ϥ̅ϫⲓ̈ ϣⲓ̈ⲡⲉ· ϯ ⲡⲉⲕⲟⲩⲟⲓ̈ ⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲛ̅ⲑⲉ ⲙ̅ ⲡⲉⲧ ϫⲟ̅ ⲙⲛ̅ ⲡⲉⲧ ⲱϩⲥ̅ ⲁⲩⲱ ⲕⲛⲁⲱⲗ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲧⲉⲕⲁⲡⲟⲑⲩⲕⲏ ⲛ̅ ⲛ̅ⲁⲅⲁⲑⲟⲛ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· Ⲙ̅ⲡⲣ̅ ϯϩⲟ̅",
+      "ⲉ ⲃⲟⲗ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉⲓ̈ ϩⲩⲡⲟⲕⲣⲓⲧⲏⲥ· ⲁⲗⲗⲁ ⲁⲡⲟⲧⲁⲥⲥⲉ",
+      "ⲛ̅ ⲛⲉⲕⲟⲩⲱϣ ⲛ̅ ϩⲏⲧ ⲛⲅ̅ ⲣ̅ ϩⲱⲃ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲉⲕⲣ̅",
+      "ϩⲱⲃ ⲉ ⲡⲉⲕⲟⲩϫⲁⲓ̈ ⲙ̅ⲙⲓ̈ⲛ ⲙ̅ⲙⲟⲕ· Ⲣ̅ϣⲁⲛ ⲟⲩⲡⲁⲑⲟⲥ",
+      "ⲧⲟⲃⲥⲕ̅ ⲉ ⲧⲃⲉ ⲟⲩⲙⲛ̅ⲧ̅ ⲙⲁⲓ̈ ϩⲟⲙⲛ̅ⲧ̅· ⲙⲛ̅ ⲟϫⲕⲱϩ?·",
+      "ⲏ ⲟⲩⲙⲟⲥⲧⲉ· ⲙⲛ̅ ⲡⲕⲉⲥⲉⲉⲡⲉ ⲙ̅ ⲡⲁⲑⲟⲥ· ⲛⲏⲫⲉ ⲙ̅-",
+      "⟦i⟧Fol. 27a ⲛ̅ⲅ̅⟦/i⟧ ⲙⲟⲕ ⲛⲅ̅ ϫⲓ̈ ⲛⲁⲕ ⲛ̅ⲟⲩϩⲏⲧ ⲙ̅ⲙⲟⲩⲓ̈· ⲛⲅ̅ ϫⲓ̈ | ⲛⲁⲕ ⲛ̅",
+      "ⲟⲩϩⲏⲧ ⲛ̅ ϫⲱⲱⲣⲉ· ⲛⲅ̅ ⲙⲓ̈ϣⲉ ⲛⲙ̅ⲙⲁⲩ ⲛⲅ̅ ⲟϫⲛⲟⲩ",
+      "ⲛ̅ⲑⲉ ⲛ̅ ⲥⲓⲱⲛ ⲙⲛ̅ ⲱⲅ ⲙⲛ̅ ⲛⲣ̅ⲣⲱⲟⲩ ⲧⲏⲣⲟⲩ ⲛ̅ⲛⲁⲙⲟⲣ-",
+      "ⲣⲁⲓ̈ⲟⲥ· ⲛ̅ⲧⲉ ⲡⲙⲉⲣⲓⲧ ⲛ̅ϣⲏⲣⲉ ⲙ̅ ⲙⲟⲛⲟⲅⲉⲛⲏⲥ ⲛ̅ⲣ̅ⲣⲟ̅",
+      "ⲓⲥ̅ ⲙⲓ̈ϣⲉ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱⲕ ⲛⲅ̅ ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ̈ ⲛⲙ̅ ⲡⲟⲗⲓ̈ⲥ",
+      "ⲛ̅ ⲛ̅ϫⲁϫⲉ· Ⲡⲗⲏⲛ ⲛⲟⲩϫⲉ ⲉ ⲃⲟⲗ ⲙ̅ⲙⲟⲕ ⲙ̅ ⲙⲛ̅ⲧ̅-",
+      "ϫⲁⲥⲓ̈ϩⲏⲧ ⲛⲓ̈ⲙ ⲛⲅ̅ ϣⲱⲡⲉ ⲛ̅ ϫⲁⲣϩⲏⲧ·",
+      "Ⲁⲛⲁⲩ ϫⲉ ⲛ̅ ⲧⲉⲣⲉ ⲓ̈ⲏⲥⲟⲩ ⲛ̅ ⲛⲁⲩⲏ ⲣ̅ ϫⲁⲣϩⲏⲧ· ⲁ",
+      "ⲡⲛⲟⲩⲧⲉ ϯ ⲛ̅ⲛⲉϥϫⲁϫⲉ ⲉ ϩⲣⲁⲓ̈ ⲉ ⲧⲟⲟⲧϥ̅· ⲉⲕϣⲁⲛⲣ̅",
+      "ϭⲁⲃϩⲏⲧ ϣⲁⲕⲣ̅ ϣⲙ̅ⲙⲟ̅ ⲉ ⲡⲛⲟⲙⲟⲥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ϣⲁⲣⲉ ⲧⲙⲛ̅ⲧϭⲁⲃϩⲏⲧ· ⲙⲟ̅ϩⲕ̅ ⲛ̅ⲗⲟⲓ̈ϭⲉ· ⲙ̅ ⲙⲛ̅-",
+      "ⲧⲣϥ̅ϫⲛⲁⲁⲩ· ϩⲓ̈ ⲙⲛ̅ⲧⲁⲧⲛⲁϩⲧⲉ ϩⲓ̈ ⲙⲛ̅ⲧⲁⲙⲉⲗⲏⲥ·",
+      "ϣⲁⲛⲧⲉ ⲕⲱϫⲛ̅· Ϣⲱⲡⲉ ⲛ̅ ϩⲏⲧ ⲙ̅ ⲙⲟⲩⲓ̈· ⲛⲅ̅ ⲱϣ ⲉ",
+      "ⲃⲟⲗ ϩⲱⲱⲕ· ϫⲉ ⲛⲓ̈ⲙ ⲡⲉⲧ ⲛⲁϣⲡⲟⲣϫⲛ̅ ⲉ ⲧⲁⲅⲁⲡⲏ",
+      "⟦i⟧Fol. 27b ⲛ̅ⲇ̅⟦/i⟧ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲛⲅ̅ ϫⲟⲟⲥ ϫⲉ ⲉϣϫⲉ ⲡⲁ ⲕⲉ ⲣⲱ|ⲙⲉ ⲉⲧ",
+      "ϩⲓ̈ ⲃⲟⲗ ⲧⲁⲕⲟ̅· ⲁⲗⲗⲁ ⲡⲉⲧ ϩⲓ̈ ϩⲟⲩⲛ· ⲣ̅ ⲃⲣ̅ⲣⲉ ϩⲛ̅",
+      "ⲟⲩϩⲟⲟⲩ ⲉⲩϩⲟⲟⲩ· Ⲉϣⲱⲡⲉ ⲉⲕ ϩⲙ̅ ⲡϫⲁⲓ̈ⲉ ⲙⲓ̈ϣⲉ",
+      "ϩⲛ̅ ϩⲉⲛϣⲗⲏⲗ· ⲙⲛ̅ ϩⲉⲛⲛⲏⲥϯⲁ· ⲙⲛ̅ ⲟⲩⲑⲙ̅ⲕⲟ̅·",
+      "ⲉϣⲱⲡⲉ ⲉⲕϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ ϣⲱⲡⲉ ⲛ̅ⲥⲁⲃⲉ",
+      "ⲛ̅ⲑⲉ ⲛ̅ ⲛⲓ̈ϩⲟϥ· ⲁⲩⲱ ⲛ̅ⲁⲕⲁⲓ̈ⲣⲉⲟⲥ ⲛ̅ⲑⲉ ⲛ̅ⲛⲉⲓ̈ϭ-",
+      "ⲣⲟⲟⲙⲡⲉ· Ⲣϣⲁⲛ ⲟⲩⲁ· ⲥⲟϣⲕ̅· ϥⲓ ϩⲁ ⲣⲟϥ ⲉⲕ-"
+     ]
+    }
+   ],
+   "ours": [
+    "enter into the kingdom, rejoicing, and the friends of the true bridegroom will love him, because they found him watching over his place in the vineyard.",
+    "My son, be patient in everything, for it is written: Hurry; present yourself as one approved by God, a worker who has nothing to be ashamed of. Turn to God like the one who sows and the one who reaps, and you will gather into your storehouse the good things of God. Do not make a show like the hypocrites, but renounce your own heart’s desires and do the work of God, and you will be working for your own salvation.",
+    "If a passion weighs on you, about the love of money, or envy, or hatred, or any other passion, be sober, and take for yourself the heart of a lion and the heart of a strong man, and fight with them and crush them, like Sihon and Og and all the kings of the Amorites. And the beloved, only-begotten Son, King Iēsous, will fight for you, and you will inherit the cities of your enemies. But throw out of you all pride and become strong-hearted. See how, when Iēsous (Joshua) the son of Nauē (Nun) was strong-hearted, God gave his enemies into his hand. If you become faint-hearted, you become a stranger to the law of God. Faint-heartedness fills a person with excuses of laziness, unbelief and carelessness, until you are cut off.",
+    "Become lion-hearted, and cry out yourself: Who can separate me from the love of God? And say: Even if this outer man of mine is wasting away, the inner one is being renewed day by day. If you are in the desert, walk in prayers and fasts and humility. If you are among people, be wise as serpents and innocent as doves. If someone strikes you, bear it,"
+   ]
+  },
+  {
+   "n": "10",
+   "label": "Page 10",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲣⲟⲟⲩⲓ̅· ⲛⲅ̅ ϩⲉⲗⲡⲓⲍⲉ ⲉ ⲡⲛⲟⲩⲧⲉ· ϫⲉ ⲉϥⲉⲓⲣⲉ ⲉ",
+      "ⲧⲉⲕⲛⲟϥⲣⲉ· ⲛ̅ⲧⲟⲕ ⲇⲉ ⲙ̅ⲡⲣ̅ ⲥⲱϣ ⲛ̅ ⲑⲓ̈ⲕⲱⲛ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ ϫⲉ ⲛ̅ⲧⲟϥ ⲡⲉ ⲛⲧ ⲁϥϫⲟⲟⲥ· ϫⲉ ⲡⲉⲧ ⲛⲁ-",
+      "ϯ ⲉⲟⲟⲩ ⲛⲁⲓ̈· ϯⲛⲁ ϯ ⲉⲟⲟⲩ ⲛⲁϥ· ⲡⲉⲧ ⲛⲁ ϯ ⲥⲱϣ ⲛⲁⲓ̈·",
+      "ϯⲛⲁ ϯ ⲥⲱϣ ⲛⲁϥ· Ⲁⲩⲱ ⲉⲩϣⲁⲛⲧⲁⲓ̈ⲟⲕ ⲟⲛ ⲙ̅ⲡⲣ̅",
+      "ⲣⲁϣⲉ· ϫⲉ ϥⲥⲏϩ Ϫⲉ ⲟⲩⲟⲓ̈ ⲛⲏⲧⲛ̅ ⲣ̅ϣⲁⲛ ⲛ̅ⲣⲱⲙⲉ",
+      "ⲧⲏⲣⲟⲩ ⲧⲁⲓ̈ⲉ ⲧⲏⲩⲧⲛ̅·",
+      "Ⲡⲉϫⲁϥ ⲟⲛ ϫⲉ ⲛⲁⲓ̈ⲁⲧ ⲧⲏⲩⲧⲛ̅ ⲉⲩϣⲁⲛⲛⲉϭⲛⲉϭ ⲧⲏⲩⲧⲛ̅",
+      "ⲛ̅ⲥⲉⲡⲱⲧ ⲛ̅ⲥⲱⲧⲛ̅ ⲛ̅ⲥⲉⲧⲥⲧⲉ ⲡⲉⲧⲛ̅ | ⲣⲁⲛ ⲉ ⲃⲟⲗ ϩⲱⲥ ⟦i⟧Fol. 28a ⲛ̅ⲉ̅⟦/i⟧",
+      "ⲡⲟⲛⲏⲣⲟⲥ· Ⲉⲓⲥ ⲛⲉⲛⲉⲓⲟⲟⲧⲉ ⲟⲛ· ⲃⲁⲣⲛⲁⲃⲁⲥ ⲙⲛ̅ ⲡⲁⲩ-",
+      "ⲗⲟⲥ ⲛ̅ ⲧⲉⲣ ⲟⲩⲧⲁⲓⲟⲩ· ⲁⲩⲡⲉϩ ⲛⲉⲩϩⲟⲓ̈ⲧⲉ ⲁⲩⲗⲩⲡⲏ",
+      "ⲉⲩⲙⲟⲥⲧⲉ ⲙ̅ ⲡⲉⲟⲟⲩ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ· Ⲡⲉⲧⲣⲟⲥ ϩⲱⲱϥ",
+      "ⲙⲛ̅ ⲓⲱϩⲁⲛⲛⲏⲥ· ⲛ̅ ⲧⲉⲣ ⲟⲩⲥⲟϣⲟⲩ ϩⲙ̅ ⲡⲥⲩⲛϩⲉⲇⲣⲓⲟⲛ·",
+      "ⲁⲩⲉⲓ ⲉ ⲃⲟⲗ ⲉⲩⲣⲁϣⲉ· ϫⲉ ⲁⲩⲣ̅ ⲙ̅ⲡϣⲁ· ⲉ ⲧⲣⲉ",
+      "ⲩⲥⲟϣⲟⲩ ⲉϫⲙ̅ ⲡⲣⲁⲛ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲙ̅ ⲡϫⲟⲉⲓ̈ⲥ·",
+      "ⲉⲩϩⲉⲗⲡⲓ̈ⲍⲉ ⲉ ⲡⲧⲁⲓ̈ⲟ ⲛ̅ ⲧⲡⲉ ⁛—",
+      "Ⲛ̅ⲧⲟⲕ ⲇⲉ ⲱ ⲡⲁ ϣⲏⲣⲉ ⲡⲱⲧ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲙⲟⲧⲛⲉⲥ ⲙ̅ ⲡⲉⲓ̈",
+      "ⲁⲓ̈ⲱⲛ ϫⲉ ⲉⲕⲉⲁⲡⲟⲗⲁⲩⲉ ⲙ̅ⲙⲟⲕ ϩⲙ̅ ⲡⲉⲓ̈ ⲁⲓ̈ⲱⲛ ⲉⲧ",
+      "ⲛⲏⲩ· Ⲙ̅ⲡⲣ̅ ⲁⲙⲉⲗⲉⲓ̈ ⲉⲕϯ ϩⲟⲟⲩ ⲛ̅ⲥⲁ ϩⲟⲟⲩ· ⲛ̅ⲥⲉⲉⲓ̈",
+      "ⲛ̅ⲥⲱⲕ ⲙ̅ⲡⲁⲧ ⲉⲕⲉⲓⲙⲉ· ⲛⲅ̅ ⲉⲓ̈ ⲉ ⲡϩⲱϣ ⲛ̅ ⲧⲉⲕⲁⲛⲁⲅⲕⲏ",
+      "ⲛ̅ⲧⲉ ⲛⲉⲓ ϣⲁⲃⲉ ϩⲟ· ⲕⲱⲧⲉ ⲉ ⲣⲟⲕ ⲛ̅ⲥⲉⲧⲟⲣⲡⲕ̅ ϩⲛ̅",
+      "ⲟⲩⲙⲛ̅ⲧⲟⲩⲁϩⲓ̈ⲏⲧ· ⲛ̅ⲥⲉϫⲓⲧⲕ̅ ⲉ ⲛⲉⲩⲧⲟⲡⲟⲥ ⲛ̅ⲕⲁⲕⲉ·",
+      "ⲛⲁⲓ̈ | ⲉⲧ ⲙⲏϩ ⲛ̅ϩⲟⲧⲉ ϩⲓ̈ ⲁⲛⲁⲅⲕⲏ· Ⲙ̅ⲡⲣ̅ ⲗⲩⲡⲉⲓ ⟦i⟧Fol. 28b ⲛ̅ⲋ̅⟦/i⟧",
+      "ⲉⲩϣⲁⲛⲥⲟϣⲕ̅ ϩⲓ̈ⲧⲛ̅ ϩⲉⲛⲣⲱⲙⲉ ⲁⲗⲗⲁ ⲗⲩⲡⲏ ⲛⲅ̅",
+      "ⲁϣⲁϩⲟⲙ· ⲉⲕϣⲁⲛⲣ̅ ⲛⲟⲃⲉ· ⲡⲁⲓ̈ ⲛⲁⲙⲉ ⲡⲉ ⲡⲥⲱϣ·",
+      "ⲛⲅ̅ ⲃⲱⲕ ϩⲛ̅ ⲧⲉ ⲡⲗⲩⲅⲏ ⲛ̅ ⲛⲉⲕⲛⲟⲃⲉ· Ϯϩⲱⲛ ⲉ ⲧⲟⲟⲧⲕ̅",
+      "ⲉⲙⲁⲧⲉ ⲉ ⲧⲣⲉ ⲕⲙⲉⲥⲧⲉ ⲡⲉⲟⲟⲩ ⲉⲧ ϣⲟⲩⲉⲓⲧ· Ⲡϩⲟⲡⲗⲟⲛ",
+      "ⲙ̅ ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ ⲡⲉ ⲧⲕⲉⲛⲟⲇⲟⲝⲓ̈ⲁ· ⲛ̅ⲧⲁⲩⲣ̅ ϩⲁⲗ ⲛ̅",
+      "ⲉⲩϩⲁ ϩⲙ̅ ⲡⲉⲓ ⲥⲙⲟⲧ· ⲛ̅ⲧⲁϥϫⲟⲟⲥ ⲛⲁⲥ ϫⲉ ⲟⲩⲱⲙ",
+      "ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡϣⲏⲛ· ⲥⲥⲟⲩⲱⲛ ⲛ̅ϭⲓ ⲛⲉⲧⲛ̅ⲃⲁⲗ ⲛ̅ⲧⲉⲧⲛ̅-",
+      "ϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲓ̈ⲛⲟⲩⲧⲉ ⁛— Ⲁⲥⲥⲱⲧⲙ̅ ⲉⲥⲙⲉⲉⲩⲉ ϫⲉ",
+      "ⲧⲙⲉ ⲧⲉ ⲁⲥⲡⲱⲧ ⲛ̅ⲥⲁ ⲡⲉⲟⲟⲩ ⲛ̅ ⲧⲙⲛ̅ⲧⲛⲟⲩⲧⲉ· ⲁⲩϥⲓ",
+      "ⲛⲧⲟⲟⲧⲥ̅ ⲛ̅ ⲧⲕⲉ ⲙⲛ̅ⲧⲣⲱⲙⲉ· Ⲛⲧⲟⲕ ⲇⲉ ϩⲱⲱⲕ ⲉⲕϣⲁⲛ-",
+      "ⲡⲱⲧ ⲛ̅ⲥⲁ ⲡⲉⲟⲟⲩ ⲉⲧ ϣⲟⲩⲉⲓ̈ⲧ· ϣⲁϥⲁⲁⲕ ⲛ̅ ϣⲙ̅ⲙⲟ̅ ⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "keeping quiet, and hope in God that he will work for your good. Do not you yourself despise the image of God, for it is he who said: Whoever gives glory to me, I will give glory to him; whoever despises me, I will despise him. And if they honor you, do not rejoice, for it is written: Woe to you when all people speak well of you. He also said: Blessed are you when they mock you and persecute you and cast out your name as evil. Look at our fathers, too: when Barnabas and Paulos (Paul) were honored, they tore their clothes in grief, hating the glory of people. Petros (Peter) and Iōhannēs (John) too, when they were beaten in the council, went out rejoicing that they had been found worthy to be beaten for the holy name of the Lord, hoping for the honor of heaven.",
+    "And you, my son, flee from the comfort of this age, so that you may enjoy yourself in the age to come. Do not be careless, putting off day after day, lest they come for you before you know it, and you come into the straits of your need, and these with changed faces surround you and seize you in their solitude and take you to their places of darkness, full of fear and constraint.",
+    "Do not grieve if people despise you; grieve, rather, and groan if you sin. That is the true disgrace, and you will go into the grief of your sins. I beg you earnestly to hate empty glory. Vainglory is the weapon of the devil. It was in this way that Heua (Eve) was deceived, when he said to her: Eat from the tree; your eyes will be opened and you will be like gods. She listened, thinking it was true, and she ran after the glory of divinity, and her humanity too was taken from her. And you, if you run after empty glory, it makes you a stranger to"
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Page 11",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· Ⲉⲩϩⲁ ⲇⲉ ϩⲱⲱⲥ ⲙ̅ⲡ ⲟⲩⲥϩⲁⲓ̈",
+      "ⲛⲁⲥ ⲉ ⲧⲣⲉ ⲩⲧⲁⲙⲟⲥ ⲉ ⲡⲉⲓ̈ ⲡⲟⲗⲩⲙⲟⲥ ϩⲁⲑⲏ ⲙ̅ⲡⲁⲧϥ",
+      "⟦i⟧Fol. 29a ⲛ̅ⲍ̅⟦/i⟧ ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ ⲡⲏⲣⲁⲍⲉ ⲙ̅ⲙⲟⲥ :— | Ⲇⲓ̈ⲁ ⲧⲟⲩⲧⲟ̅· ⲁ",
+      "ⲡⲗⲟⲅⲟⲥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉⲓ ⲁϥϫⲓ̈ ⲥⲁⲣⲝ̅ ⲉ ⲃⲟⲗ ϩⲙ̅",
+      "ⲙⲁⲣⲓⲁ ⲧⲡⲁⲣⲑⲉⲛⲟⲥ ϣⲁⲛⲧ ⲉϥⲉⲗⲉⲩⲑⲉⲣⲟⲩ ⲙ̅ ⲡⲅⲉ-",
+      "ⲛⲟⲥ ⲛ̅ ⲉⲩϩⲁ· Ⲛ̅ⲧⲟⲕ ⲇⲉ ⲁⲩⲧⲥⲁⲃⲟⲕ ⲉ ⲡⲉⲓ ⲡⲟⲗⲩⲙⲟⲥ",
+      "ϩⲓ̈ⲧⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ· ⲉⲧ ϩⲓ̈ ϩⲏ ⲙ̅ⲙⲟⲕ ϩⲛ̅ ⲛⲉⲅⲣⲁⲫⲏ",
+      "ⲉⲧ ⲟⲩⲁⲁⲃ· Ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ϭⲉ ⲱ̅ ⲡ[ⲁ] ⲥⲟⲛ· ⲙ̅ⲡⲣ̅ ϫⲟⲟⲥ",
+      "ϫⲉ ⲙ̅ⲡⲉ ⲓⲥⲱⲧⲙ̅ : ⲏ ⲙ̅ⲡ ⲟⲩⲧⲁⲙⲟⲓ̈ ϩⲁⲑⲏ ⲛ̅ⲥⲁϥ ⲙⲛ̅",
+      "ϣ[ⲟ]ⲙⲧⲉ ⲙ̅ⲡⲟⲟⲩ ⲛ̅ϩⲟⲟⲩ· ϥⲥⲏϩ ⲅⲁⲣ ϫⲉ ⲁ ⲡⲉⲩϩⲣⲟⲟⲩ",
+      "ⲉⲓ ⲉ ⲃⲟⲗ ⲉϫⲙ̅ ⲡⲕⲁϩ ⲧⲏⲣϥ̅· ⲁ ⲛⲉⲩϣⲁϫⲉ ⲡⲱϩ ϣⲁ",
+      "ⲛⲉⲕⲣⲱⲟⲩ ⲛ̅ ⲧⲟⲓⲕⲟⲩⲙⲉⲛⲏ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲉⲩϣⲁⲛⲧⲁⲓ̈ⲟⲕ· ⲕⲁ ⲡⲉⲕϩⲏⲧ ⲙ̅ⲙⲟⲕ ⲛⲅ̅",
+      "ϯ ⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· Ⲉⲩϣⲁⲛⲥⲟϣⲕ̅ ⲇⲉ ⲟⲛ ϯ ⲉⲟⲟⲩ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲛⲅ̅ ϣⲡ̅ ϩⲙⲟⲧ ⲛ̅ ⲧⲟⲟⲧϥ̅ ϫⲉ ⲁⲕⲣ̅ⲡⲙ̅ⲡϣⲁ",
+      "ⲛ̅ ⲧⲙⲉⲣⲓⲥ ⲙ̅ ⲡⲉϥϣⲏⲣⲉ ⲙⲛ̅ ⲛⲉϥ ⲡⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "Ⲉϣϫⲉ ⲁⲩⲙⲟⲩⲧⲉ ⲉ ⲡⲉⲕϫⲥ̅ ϫⲉ ⲡⲉ ⲡⲗⲁⲛⲟⲥ· ⲁⲩⲱ",
+      "⟦i⟧Fol. 29b ⲛ̅ⲏ̅⟦/i⟧ ⲛⲉⲡⲣⲟⲫⲏⲧⲏⲥ ϫⲉ | ⲛⲉⲧ ⲥⲟϣϥ̅· ⲁⲩⲱ ϩⲉⲛⲕⲟⲟⲩⲉ ϫⲉ",
+      "ⲛⲉⲧ ⲗⲟⲃⲉ· ⲉⲓⲉ ⲡⲟⲥⲟ ⲙⲁⲗⲗⲟⲛ ⲁⲛⲟⲛ ⲛ̅ⲕⲁϩⲓ ϩⲓ̈",
+      "ⲕⲣ̅ⲙⲉⲥ· ⲙ̅ⲡⲣ̅ ⲗⲩⲡⲉⲓ ⲉⲩϣⲁⲛⲥⲟϣⲕ̅· ⲧⲉ ϩⲓ̈ⲏ ⲧⲉ ⲧⲁⲓ̈·",
+      "ⲙ̅ ⲡⲉⲕⲱⲛϩ̅· Ⲉϣⲱⲡⲉ ⲇⲉ ⲧⲉⲕⲁⲙⲉⲗⲓ̈ⲁ ⲧⲉⲧ ⲥⲱⲕ",
+      "ⲙ̅ⲙⲟⲕ ⲉⲓⲉ ⲣⲓⲙⲉ ⲛⲅ̅ ⲛⲉϩⲡⲉ· ϫⲉ ⲛⲉⲧ ⲟⲩϩⲗⲟⲟⲗⲉ",
+      "ⲙ̅ⲙⲟⲟⲩ ϩⲓ̈ϫⲛ̅ ⲛ̅ⲕⲟⲕⲕⲟⲥ· ⲁⲩϭⲟⲟⲗⲟⲩ ⲙ̅ ⲡⲉⲓⲉⲓⲧⲛ̅ ⲉ",
+      "ⲃⲟⲗ ϫⲉ ⲁⲩⲁⲙⲉⲗⲉⲓ̈ ⲉ ⲡⲛⲟⲙⲟⲥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲉ ⲁⲩ-",
+      "ⲟⲩⲁϩⲟⲩ ⲛ̅ⲥⲁ ⲡⲟⲩⲱϣ ⲙ̅ ⲡⲉⲩϩⲏⲧ· Ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ",
+      "ϣⲏⲣⲉ ⲣⲓ̈ⲙⲉ ⲉ ϩⲣⲁⲓ̈ ⲉ ⲡⲛⲟⲩⲧⲉ ⲛ̅ ⲛⲁⲩ ⲛⲓ̈ⲙ· ϫⲉ",
+      "ϥⲥⲏϩ ϫⲉ ⲛⲁⲓ̈ⲁⲧϥ̅ ⲙ̅ ⲡⲉ ⲛⲧⲁⲕⲥⲟⲧⲡϥ̅· ⲁⲩⲱ ⲁⲕϣⲟⲡϥ̅",
+      "ⲉ ⲣⲟⲕ· ⲁⲕⲕⲱ ⲛ̅ ϩⲉⲛⲙⲉⲉⲩⲉ· ϩⲙ̅ ⲡⲉϥϩⲏⲧ ⲉ ⲡⲉⲓⲁ",
+      "ⲙ̅ⲡⲣⲓ̈ⲙⲉ ⲡⲙⲁ ⲛ̅ⲧⲁⲕⲥⲙⲛ̅ⲧϥ̅·",
+      "Ϫⲡⲟ̅ ⲛⲁⲕ ⲛ̅ ⲟⲩⲙⲛ̅ⲧⲃⲁⲗϩⲏⲧ· ⲛⲅ̅ ϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉⲓ̈",
+      "ϩⲓ̈ⲉⲓⲃ· ⲛ̅ⲃⲁⲗϩⲏⲧ· ⲉⲩϥⲓ ⲙ̅ⲡⲉⲩⲥⲁⲣⲧ̅ ⲛ̅ⲥⲉϣⲁϫⲉ",
+      "ⲁⲛ· Ⲙ̅ⲡⲣ̅ ⲡⲱⲱⲛⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩⲙⲁ ⲉⲩⲙⲁ· ⲉⲕϫⲱ",
+      "⟦i⟧Fol. 30a ⲛ̅ⲑ̅⟦/i⟧ ⲙ̅ⲙⲟⲥ ϫⲉ ⲉⲓⲛⲁϩⲉ ⲉ ⲡⲛⲟⲩⲧⲉ ϩⲙ̅ ⲡⲉⲓ̈ ⲙⲁ ⲏ ⲡⲁⲓ̈ |",
+      "ⲡⲉϫⲉ ⲡⲛⲟⲩⲧⲉ ϫⲉ ϯⲙⲟⲩϩ ⲛ̅ ⲧⲡⲉ· ϯⲙⲟⲩϩ ⲙ̅ ⲡⲕⲁϩ·"
+     ]
+    }
+   ],
+   "ours": [
+    "the glory of God. As for Heua, it was not written to her, so that she might be taught about this war, before the devil tempted her. That is why the Word of God came and took flesh from Maria (Mary) the virgin, to set free the race of Heua. But you have been taught about this war by the saints who went before you, in the holy Scriptures.",
+    "So, my brother, do not say: I never heard, or they never taught me — not until yesterday or the day before. For it is written: Their voice has gone out over the whole earth, and their words have reached the ends of the world.",
+    "So now, if they honor you, let go of your heart, and give glory to God. And if they strike you, give glory to God again, and give him thanks, because you have been found worthy of the portion of his Son and his saints. If they called your Lord a deceiver, and the prophets despised, and others mad, how much more us, who are earth and ashes? Do not grieve when they strike you: this is the way of your life.",
+    "But if it is your carelessness that is drawing you on, then weep and mourn; for those who were wrapped in scarlet have embraced the dunghill, because they neglected the law of God and followed the desire of their own hearts. So now, my son, weep to God at all times, for it is written: Blessed is the one you have chosen and taken to yourself. You have laid thoughts in his heart toward this place of weeping, the place you have set. Gain a single-minded humility, and become like these lambs, the simple ones, who are shorn and do not speak. Do not move from place to place, saying: I will find God in this place or that. God has said: I fill heaven; I fill the earth."
+   ]
+  },
+  {
+   "n": "12",
+   "label": "Page 12",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁⲩⲱ ⲟⲛ ⲉⲕϣⲁⲛϫⲓ̈ⲟⲟⲣ ⲛ̅ ⲟⲩⲙⲟⲟⲩ· ϯⲛⲙ̅ⲙⲁⲕ· ⲁⲩⲱ",
+      "ⲟⲛ ⲛⲉⲓⲉⲣⲱⲟⲩ ⲛⲁⲟⲙⲥⲕ̅ ⲁⲛ :—",
+      "Ⲉⲓ̈ⲙⲉ ⲡⲁ ϣⲏⲣⲉ ϫⲉ ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ϩⲙ̅ ⲡⲉⲕⲥⲁ ⲛ ϩⲟⲩⲛ·",
+      "ϩⲱⲥ ⲧⲉ ⲉ ⲧⲣⲉ ⲕϭⲱ ϩⲙ̅ ⲡⲛⲟⲙⲟⲥ ⲙⲛ̅ ⲛⲉⲛⲧⲟⲗⲏ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ· Ⲉⲓⲥ ⲡⲗⲩⲥⲧⲏⲥ ϩⲓ̈ ⲡⲉⲥ⳨ⲟ̅ⲥ̅ ⲁϥⲃⲱⲕ ⲉ ⲡⲡⲁⲣⲁ-",
+      "ⲇⲓ̈ⲥⲟⲥ· Ⲉⲓⲥ ⲓⲟⲩⲇⲁⲥ ϩⲱⲱϥ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ̅ ⲛ̅ⲁⲡⲟ-",
+      "ⲥⲧⲟⲗⲟⲥ· ⲁϥⲡⲁⲣⲁⲇⲓ̈ⲇⲟⲩ ⲙ̅ ⲡϥ̅ϫⲥ̅· Ⲉⲓⲥ ϩⲣⲁⲁⲃ·",
+      "ϩⲓ̈ ⲧⲉⲥⲡⲟⲣⲛⲓ̈ⲁ· ⲁⲥⲱⲡ ⲙⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ· Ⲉⲓⲥ ⲉⲩϩⲁ",
+      "ϩⲱⲱⲥ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ ⲁⲩⲣ̅ ϩⲁⲗ ⲙ̅ⲙⲟⲥ· Ⲉⲓⲥ ⲓ̈ⲱⲃ",
+      "ϩⲛ̅ ⲧⲕⲟⲡⲣⲓⲁ· ⲁⲩⲧⲛ̅ⲧⲱⲛϥ̅ ⲉ ⲡⲉϥϫⲟⲉⲓⲥ· Ⲉⲓⲥ ⲁⲇⲁⲙ",
+      "ϩⲱⲱϥ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ ⲁϥϩⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲛ̅ⲧⲟⲗⲏ·",
+      "Ⲉⲓⲥ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ⲧⲡⲉ ⲁⲩϫⲓ̈ⲧⲟⲩ ⲉ ⲡⲛⲟⲩⲛ· Ⲉⲓⲥ",
+      "ϩⲏⲗⲓ̈ⲁⲥ ϩⲱⲱϥ ⲙⲛ̅ ⲉⲛⲱⲭ ⲁⲩϫⲓ̈ⲧⲟⲩ ⲉ ⲧⲙⲛ̅ⲧⲉⲣⲟ̅",
+      "ⲛ̅ ⲙⲡⲏⲩⲉ | ϩⲙ̅ ⲙⲁ ϭⲉ ⲛⲓⲙ· ϣⲓ̈ⲛⲉ ⲛ̅ⲥⲁ ⲡⲛⲟⲩⲧⲉ ⟦i⟧Fol. 30b ⲝ̅⟦/i⟧",
+      "ⲛ̅ⲧⲉⲧⲛ̅ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡⲉϥϩⲟ̅ ⲛ̅ ⲟⲩⲟⲉⲓ̈ϣ ⲛⲓⲙ· ϣⲓⲛⲉ",
+      "ⲛⲥⲱϥ ⲛ̅ⲑⲉ ⲛ̅ ⲁⲃⲣⲁϩⲁⲙ ⲉ ⲁϥⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ⲡⲛⲟⲩⲧⲉ",
+      "ⲁϥⲧⲁⲗⲉ ⲡⲉϥϣⲏⲣⲉ ⲉ ϩⲣⲁⲓ̈ ⲛ̅ ⲟⲩⲑⲩⲥⲓⲁ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲁϥⲙⲟⲩⲧⲉ ⲉ ⲣⲟϥ ϫⲉ ⲡⲁ ϣⲃⲏⲣ· ϣⲓⲛⲉ ⲛⲥⲱϥ ⲛ̅ⲑⲉ ⲛ̅",
+      "ⲓⲱⲥⲏⲫ ⲡⲁⲓ̈ ⲛ̅ⲧ ⲁϥⲁⲅⲱⲛⲓⲍⲉ ⲟⲩⲃⲉ ⲡϩⲱϫⲙ̅ ϣⲁⲛⲧ",
+      "ⲉϥⲣ̅ ⲣ̅ⲣⲟ̅ ⲉϫⲛ̅ ⲛⲉϥϫⲁϫⲉ· ϣⲓⲛⲉ ⲛ̅ⲥⲱϥ ⲛ̅ⲑⲉ ⲙ̅",
+      "ⲙⲱⲩⲥⲏⲥ ⲛ̅ⲧ ⲁϥⲁⲩⲁϩϥ̅ ⲛ̅ⲥⲁ ⲡⲉϥϫⲟⲉⲓⲥ· ⲁϥⲁⲁϥ ⲛ̅",
+      "ⲛⲟⲙⲟⲑⲉⲧⲏⲥ· ⲁⲩⲱ ⲁϥⲧⲥⲁⲃⲟϥ ⲉ ⲡⲉϥⲉⲓⲛⲉ· Ⲁ",
+      "ⲇⲁⲛⲓⲏⲗ ϣⲓⲛⲉ ⲛ̅ⲥⲱϥ ⲁϥⲧⲥⲁⲃⲟϥ ⲉ ϩⲉⲛⲛⲟϭ ⲙ̅",
+      "ⲙⲩⲥⲧⲏⲣⲓⲟⲛ· ⲁϥⲛⲁϩⲙⲉϥ ⲉ ⲧⲧⲁⲡⲣⲟ̅ ⲛⲙ̅ⲙⲟⲩⲓ̈·",
+      "Ⲁ ⲡϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ϩⲁⲅⲓ̈ⲟⲥ ϣⲓⲛⲉ ⲛ̅ⲥⲱϥ ⲁⲩϭⲛ̅ⲧϥ̅ ϩⲛ̅",
+      "ⲧⲉϩⲣⲱ ⲛ̅ ⲥⲁⲧⲉ· Ⲁ ⲓⲱⲃ ⲡⲱⲧ ⲉ ⲣⲁⲧϥ̅· ⲁϥⲧⲁⲗϭⲟϥ",
+      "ϩⲛ̅ ⲧⲉϥⲡⲗⲩⲅⲏ· Ⲁ ⲥⲟⲩⲥⲁⲛⲛⲁ ϣⲓ̈ⲛⲉ ⲛ̅ⲥⲱϥ· ⲁϥ-",
+      "ⲧⲟⲩϫⲟⲥ ⲉ ⲧϭⲓϫ ⲛ ⲙ̅ ⲡⲁⲣⲁⲛⲟⲙⲟⲥ· Ⲁ ⲓ̈ⲟⲩⲇⲉⲓ̈ⲑ",
+      "ϣⲓ̈ⲛⲉ ϣⲓⲛⲉ̈ ⲛ̅ⲥⲱϥ ⲁⲥϩⲉ ⲉ ⲣⲟϥ ϩⲛ̅ ⲧⲉⲥⲕⲩⲛⲏ ⲛ̅",
+      "ⲟⲗⲟⲫⲉⲣⲛⲏⲥ· ⲛ̅ⲧⲁ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ϣⲓⲛⲉ ⲛ̅ⲥⲱϥ ⲁϥⲧⲟⲩ-",
+      "ϫⲟⲟⲩ· ⲁϥⲧⲟⲩϫⲉ ϩⲉⲛ|ⲕⲟⲟⲩⲉ· ⟦i⟧Fol. 31a ⲝ̅ⲁ̅⟦/i⟧",
+      "Ⲛ̅ⲧⲟⲕ ϩⲱⲱⲕ ⲱ̅ ⲡⲁ ϣⲏⲣⲉ· ϣⲁ ⲧⲛⲁⲩ ⲉⲕⲁⲙⲉⲗⲉⲓ̈",
+      "ⲁϣ ⲡⲉ ⲣⲁⲧⲥ̅ ⲛ̅ ⲧⲉⲕⲁⲙⲉⲗⲉⲓ̈ⲁ· ⲛ̅ⲑⲉ ⲛ̅ⲥⲛⲟⲩϥ· ⲧⲁⲓ̈",
+      "ⲟⲛ ⲧⲉ ⲑⲉ ⲛ̅ ⲧⲣⲟⲙⲡⲉ· ⲛ̅ⲑⲉ ⲛ̅ ⲥⲁϥ ⲧⲁⲓ̈ ⲟⲛ ⲧⲉ ⲑⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "And again: If you cross over water, I am with you, and again: the rivers will not swallow you.",
+    "Know, my son, that God is within you, so that you may stay in the law and the commandments of God. Look: the robber on the cross went into paradise. Look: Ioudas (Judas), among the apostles, handed over his Lord. Look: Hraab (Rahab), in her harlotry, was counted with the saints. Look: Heua, in paradise, was deceived. Look: Iōb (Job), on the dunghill, was made equal to his Lord. Look: Adam, in paradise, fell from the commandment. Look: the angels of heaven were taken down into the abyss. Look: Hēlias and Enōch (Enoch) were taken up to the kingdom of heaven. In every place, then, seek God, and seek his face at all times.",
+    "Seek him like Abraham, who obeyed God and lifted his son up as a sacrifice to God, and God called him: My friend. Seek him like Iōsēph, who contended against impurity until he reigned over his enemies. Seek him like Mōusēs, who followed his Lord; he made him a lawgiver and taught him his likeness. Daniēl sought him, and he taught him great mysteries and saved him from the mouth of the lions. The three holy ones sought him, and found him in the furnace of fire. Iōb ran to him, and he healed him in his affliction. Sousanna (Susanna) sought him, and he saved her from the hand of the lawless. Ioudeith (Judith) sought him and found him in the tent of Holofernes. All these sought him and he saved them, and he saved others besides.",
+    "And you, my son, how long will you be careless? What is the measure of your carelessness? As it was yesterday, so it is this year; as it was yesterday, so it is"
+   ]
+  },
+  {
+   "n": "13",
+   "label": "Page 13",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙ̅ⲡⲟⲟⲩ· ϣⲁ ⲧⲛⲁⲩ ⲉⲕⲁⲙⲉⲗⲉⲓ̈ ⲙⲛ̅ ⲡⲣⲟⲕⲟⲡⲏ ⲛⲁ-",
+      "ϣⲱⲡⲉ ⲛⲁⲕ· Ⲛⲏⲫⲉ ⲙ̅ⲙⲟⲕ ⲛⲅ̅ ⲧⲟⲩⲛⲟⲥ ⲡⲕ̅ϩⲏⲧ ⲉ",
+      "ϩⲣⲁⲓ̈ :— Ϩⲁⲡⲥ̅ ⲅⲁⲣ ⲉ ⲣⲟⲕ ⲑⲉ ⲉ ⲧⲣⲉ ⲩⲧⲁϩⲟⲕ ⲉ ⲣⲁⲧⲕ̅",
+      "ⲉ ⲡⲃⲏⲙⲁ ⲙ̅ ⲡⲛⲟⲩⲧⲉ :— ⲛⲅ̅ ϯ ⲗⲟⲅⲟⲥ ϩⲁ ⲛⲉ ⲛⲧ",
+      "ⲁⲕⲁⲁⲩ ϩⲛ̅ ⲟⲩϩⲱⲡ ⲙⲛ̅ ⲛⲉ ⲛⲧ ⲁⲕⲁⲁⲩ ϩⲛ̅ ⲟⲩⲱⲛϩ̅",
+      "ⲉ ⲃⲟⲗ· ⲉϣⲱⲡⲉ ⲉⲕϣⲁⲛⲃⲱⲕ ⲉⲩⲙⲁ ⲉⲣⲉ ⲡⲟⲗⲩⲙⲟⲥ",
+      "ϩⲓ̈ⲱⲱϥ ⲉ ⲡⲁ ⲡⲛⲟⲩⲧⲉ ⲡⲉ· ⲛ̅ⲧⲉ ⲡⲉⲡⲛⲁ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲧⲟⲃⲥⲕ̅ ϫⲉ ⲙ̅ⲡⲣ̅ ⲉⲛⲕⲟⲧⲕ̅ ⲙ̅ ⲡⲉⲓ̈ ⲙⲁ ϫⲉ ⲟⲩⲛ̅ ⲟⲩ-",
+      "ϭⲟⲣϭⲥ̅ ⲛ̅ϩⲏⲧϥ̅· ⲛ̅ⲧⲉ ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ ϩⲱⲱϥ ⲕⲁⲥⲕⲥ̅ ⲉ",
+      "ⲣⲟⲕ· ϫⲉ ⲛ̅ⲧⲁ ⲟⲩϣⲱⲡⲉ ⲛⲙⲙⲟⲕ · ⲙ̅ ⲡϣⲟⲣⲡ̅ ⲛ̅ⲥⲟⲡ·",
+      "ⲏ ϫⲉ ⲕⲁⲛ ⲉⲕⲛⲁⲩ ⲉⲟⲩ· ⲛⲅ̅ ⲗⲩⲡⲏ ⲁⲛ· ⲙ̅ⲡⲣ̅ ⲥⲱⲧⲙ̅",
+      "ⲛ̅ⲥⲁ ⲧⲉϥϩⲟⲙⲟⲓⲗⲓ̈ⲁ ⲛ̅ ⲕⲣⲟϥ· ⲛ̅ⲧⲉ ⲡⲉⲡⲛⲁ̅ ⲙ̅",
+      "⟦i⟧Fol. 31b ⲝ̅ⲃ̅⟦/i⟧ ⲡⲛⲟⲩⲧⲉ | ⲥⲁϩⲱⲱϥ ⲉ ⲃⲟⲗ ⲙⲙⲟⲕ· ⲛⲅ̅ ⲣϭⲱⲃ ⲛⲅ̅ ⲣ̅ ⲁⲧ",
+      "ϭⲟⲙ ⲛ̅ⲑⲉ ⲛⲥⲁⲙⲯⲱⲛ· ⲛ̅ⲧⲉ ⲛⲁⲗⲗⲟⲫⲩⲗⲟⲥ ⲥⲟⲛϩⲕ̅",
+      "ⲛ̅ⲥⲉϫⲓⲧⲕ̅ ⲉ ⲡⲙⲁ ⲛ̅ⲛⲟⲩⲧ· ⲉⲧⲉ ⲡϭⲁϩϭϩ̅ ⲛ̅ ⲛ̅ⲟⲃϩⲉ",
+      "ⲡⲉ ⲁⲩⲱ ⲛⲅ̅ ϣⲱⲡⲉ ⲛⲁⲩ ⲛ̅ ⲥⲱⲃⲉ· ⲉⲧⲉ ⲡⲁⲓ̈ ⲡⲉ ⲛ̅ⲥⲉ-",
+      "ⲣⲁϣⲉ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱⲕ· ⲛⲅ̅ ⲧⲙ̅ ⲥⲟⲩⲛ̅ ⲧⲉϩⲓ̈ⲏ ⲛ̅ ⲧⲉⲕ-",
+      "ⲡⲟⲗⲓⲥ ϫⲉ ⲁⲩⲡⲱⲣⲕ̅ ⲛ̅ ⲛⲉⲕⲃⲁⲗ· ⲉ ⲃⲟⲗ ϫⲉ ⲁⲕⲟⲩⲉⲛϩ̅",
+      "ⲡⲉⲕϩⲏⲧ ⲉ ⲇⲁⲗⲓ̈ⲗⲁ ⲉⲧⲉ ⲡⲁⲓ̈ ⲡⲉ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ· ⲡⲉ ⲛⲧ",
+      "ⲁϥϫⲓ̈ⲧⲕ̅ ⲛ̅ ⲕⲣⲟϥ· ⲉ ⲃⲟⲗ ϫⲉ ⲁⲕⲕⲱ ⲛ̅ ⲥⲱⲕ ⲛ̅ ⲧⲥⲩⲙ-",
+      "ⲃⲟⲩⲗⲓ̈ⲁ ⲙ̅ ⲡⲉⲡⲛⲁ̅· Ⲁⲕⲛⲁⲩ ⲟⲛ ϫⲉ ⲛ̅ⲧ ⲁⲥⲣ̅ⲟⲩ ⲙ̅",
+      "ⲡⲉⲓ̈ ϫⲱⲱⲣⲉ ⲛ̅ ϯϭⲟⲧ ⲇⲁ̅ⲇ̅ ⲛ̅ⲥⲁⲃⲏⲗ ϫⲉ ⲁϥⲙⲉⲧⲁⲛⲟⲓ̈",
+      "ⲧⲁⲭⲏ· ⲉ ⲧⲃⲉ ⲧⲉⲥϩⲓ̈ⲙⲉ ⲛ̅ ⲟⲩⲣⲓ̈ⲁⲥ· Ϥⲥⲏϩ ⲟⲛ ϫⲉ",
+      "ⲁⲧⲉⲧⲛ̅ⲛⲁⲩ ⲉ ⲡⲁ ⲥⲁϣ ⲁⲣⲓ ϩⲟⲧⲉ· Ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲩ-",
+      "ⲧⲁⲙⲟⲕ ϫⲉ ⲙ̅ⲡⲉ ϥϯⲥⲟ ⲉ ⲛⲉⲧ ⲟⲩⲁⲁⲃ· Ⲛⲏⲫⲉ ϭⲉ",
+      "ⲙ̅ⲙⲟⲕ ⲛⲅ̅ ⲥⲟⲩⲛ̅ ⲛⲉⲕⲉⲣⲏⲧ· ⲛⲅ̅ ⲡⲱⲧ ⲉ ⲃⲟⲗ ⲙ̅",
+      "ⲡⲉⲓ̈ ⲟⲩⲁϩⲓ̈[ϩ]ⲏⲧ ⲛⲅ̅ ⲡⲟⲣϫⲕ̅ ⲉ ⲣⲟϥ· ϫⲉ ⲛ̅ⲛⲉ ϥⲡⲱⲣⲕ̅",
+      "ⲛ̅ ⲛ̅ⲃⲁⲗ ⲙ̅ ⲡⲉⲕⲛⲟⲩⲥ ⲛϥ̅ⲁⲁⲕ ⲛ̅ⲃⲗ̅ⲗⲉ ⲛⲅ̅ ⲧⲙ̅ ⲥⲟⲩⲛ̅",
+      "⟦i⟧Fol. 32a ⲝ̅ⲅ̅⟦/i⟧ ⲧⲉϩⲓ̈ⲏ | ⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲡⲉⲕⲙⲁ ⲛ̅ ϣⲱⲡⲉ·",
+      "Ⲡⲁⲗⲓⲛ ⲟⲛ· ⲥⲟⲩⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲙ̅ ⲡⲉⲭⲥ̅ ⲛⲅ̅ ϯⲉⲟⲟⲩ ⲛⲁϥ",
+      "ϫⲉ ⲁϥⲙⲟⲩ ϩⲁ ⲣⲟⲕ· ⲉ ⲧⲃⲉ ⲟⲩ ⲣ̅ϣⲁⲛⲟⲩⲥⲟⲛ ⲧⲁⲩⲉ",
+      "ⲟⲩϣⲁϫⲉ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲕ ϣⲁⲕϭⲱⲛⲧ̅ ⲛⲅ̅ ⲣ̅ⲑⲉ ⲛ̅ ⲛⲉⲓ-",
+      "ⲑⲏⲣⲓⲟⲛ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟϥ· ⲙⲉⲕⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲣⲱ ϫⲉ",
+      "ⲛ̅ⲧⲁ ⲡⲉⲭⲣ̅ⲥ̅· ⲙⲟⲩ ϩⲁ ⲣⲟⲕ· Ⲙ̅ⲡⲛⲁⲩ ϩⲱⲱϥ ⲉⲧ ⲉⲣⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "today. As long as you are careless, how will you make progress? Be sober, and lift your heart up. It is time for you to stand before the judgment seat of God and give account of what you have done in secret and what you have done in the open.",
+    "If you go to a place where there is war, the place of God, and the Spirit of God is there, take care that you do not sleep in that place, because there is an ambush in it. The devil too will lay a trap for you, saying: It happened to you before. Or: Even though you see something, do not grieve. Do not listen to his deceitful talk, or the Spirit of God will draw away from you, and you will grow weak and powerless like Sampsōn (Samson). Then the foreigners will bind you and take you to the place of torment, which is the grinding of teeth, and you will become their laughingstock — that is, they will rejoice over you — and you will not know the way to your city, because they will have put out your eyes. For you opened your heart to Delilah, that is, to the devil. He took you by deceit, because you put behind you the counsel of the Spirit.",
+    "You also saw how this mighty man Daueid (David) was worn down because of Bathsheba; but he repented quickly over the wife of Ourias (Uriah). It is written again: You saw my fall, and you were afraid. So it has been told you that he does not spare the saints. Be sober, then, and know your enemies, and flee from this solitude and separate yourself from it, so that it does not put out the eyes of your mind and make you blind, and you not know the way to the city, your dwelling place.",
+    "Know the city of Christ, too, and give him glory, because he died for you. Why is it, when a brother says a word against you, you grow angry and become like a wild beast toward him? Do you not remember that Christ died for you? And at the time when"
+   ]
+  },
+  {
+   "n": "14",
+   "label": "Page 14",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉⲕϫⲁϫⲉ ⲛⲁⲕⲁⲥⲕⲥ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲕ· ⲉⲧⲉ ⲡⲁⲓ̈ ⲡⲉ",
+      "ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ϣⲁⲕⲣⲓⲕⲉ ⲙ̅ ⲡⲉⲕⲙⲁⲁϫⲉ ⲉ ⲣⲟϥ ⲛϥ̅",
+      "ⲡⲉϩⲧ̅ ⲗⲱⲙⲥ̅ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲣⲟϥ· ⲛⲅ̅ ⲟⲩⲱⲛ ⲙ̅ ⲡⲉⲕϩⲏⲧ·",
+      "ⲛⲅ̅ ⲱⲙⲅ̅ ⲛ̅ ⲧⲙⲁⲧⲟⲩ ⲛ̅ⲧⲁϥⲁⲡⲟⲃⲁⲗⲉ ⲙ̅ⲙⲟⲥ ⲛⲁⲕ·",
+      "Ⲱ ⲡⲉⲃⲓⲏⲛ ⲡⲛⲁⲩ ⲡⲉ ⲡⲁⲓ̈ ⲛⲅ̅ ⲣ̅ ⲑⲏⲣⲓⲟⲛ· ⲏ ⲛⲅ̅ ⲣ̅ ⲑⲉ",
+      "ⲛ̅ⲟⲩⲕⲱϩⲧ̅ ϣⲁⲛⲧ ⲉⲕⲣⲱⲕϩ̅· ⲛ̅ ⲧϥ̅ⲕⲁⲕⲓ̈ⲁ ⲧⲏⲣⲥ̅· ⲛⲅ̅",
+      "ⲡⲉϩ ⲡⲉⲕϩⲏⲧ· ⲛⲅ̅ ⲕⲁ ⲃⲟⲗ ⲙ̅ ⲡⲉⲥϯ ⲃⲱⲱⲛ ⲛ̅ ⲧⲁⲛⲟ-",
+      "ⲙⲓ̈ⲁ· ⲙⲏⲡⲟⲧⲉ ⲛ̅ⲧⲉ ⲧⲙⲁⲧⲟⲩ ϫⲟⲧⲕ̅ ⲛⲅ̅ ⲙⲟⲩ",
+      "Ⲱ ⲡⲣⲱⲙⲉ ⲙ̅ⲡⲉ ⲕⲁⲛⲉⲭⲉ ⲛ̅ ⲟⲩⲕⲟⲩⲓ̈ ⲛ̅ϣⲁϫⲉ·",
+      "ⲛ̅ⲧⲁ ⲡⲉⲕⲥⲟⲛ ϫⲟⲟϥ ⲉ ⲣⲟⲕ· Ⲡⲉⲕϫⲁϫⲉ ϩⲱⲱϥ ⲉϥ-",
+      "ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲱⲙⲕ̅ ⲛ̅ ⲧⲉⲕⲯⲩⲭⲏ ⲉⲓⲉ ⲛ̅ⲧⲁⲕⲣ̅ ⲟⲩ·",
+      "ⲁⲕϩⲣⲟϣ ⲛ̅ϩⲏⲧ ⲉ ϩⲣⲁⲓ̈ | ⲉ ϫⲱϥ· ⲙ̅ⲡⲱⲣ ⲡⲁ ⲙⲉⲣⲓⲧ· ⟦i⟧Fol. 32b ⲝ̅ⲇ̅⟦/i⟧",
+      "ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲩⲧⲟⲉⲓⲧ ⲉ ⲣⲟⲕ ϫⲉ ⲉ ⲡⲙⲁ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲙ̅",
+      "ⲡⲛⲟⲩⲃ ⲛ̅ⲧⲁⲡⲉ· ⲥⲉⲛⲁϩⲉ ⲕⲉ ϫⲱ ⲉ ⲧⲃⲉ ⲛⲟⲩϩⲃⲏⲩⲉ·",
+      "ⲁⲗⲗⲁ ⲛⲏⲫⲉ ⲙ̅ⲙⲟⲕ ⲛⲅ̅ ϥⲓ̈ ϩⲁ ⲡⲉⲧ ⲛⲁⲥⲟϣⲕ̅· ϩⲛ̅",
+      "ⲟⲩⲙⲛ̅ⲧⲣⲙ̅ⲣⲁϣ· ⲛⲅ̅ ⲣ̅ ϩⲁⲣϣ̅ ϩⲏⲧ· ⲙⲛ̅ ⲡⲉⲕⲥⲟⲛ·",
+      "ⲛⲅ̅ ⲧⲙ̅ ⲣ̅ ϩⲟⲧⲉ ϩⲏⲧϥ̅· ⲙ̅ ⲡϩⲓ̈ⲥⲉ ⲛ̅ ⲧⲥⲁⲣⲝ̅·",
+      "Ϯϩⲧⲏⲕ ⲡⲁ ϣⲏⲣⲉ ⲉⲛϣⲁϫⲉ ⲙ̅ ⲡⲥⲟⲫⲟⲥ ⲡⲁⲩⲗⲟⲥ· ⲛ̅ⲑⲉ",
+      "ⲉⲧ ϥ̅ϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲟⲩⲛ̅ ϩⲉⲛⲙⲣ̅ⲣⲉ· ⲙⲛ̅ ϩⲉⲛ ⲑⲗⲓⲯⲓⲥ",
+      "ϭⲉⲉⲧ ⲉ ⲣⲟⲓ ϩⲛ̅ ⲑⲓⲉⲗⲏ̅ⲙ̅· ⲁⲗⲗⲁ ⲛ̅ϯⲧⲙⲁⲓ̈ⲟ ⲁⲛ ⲛ̅",
+      "ⲧⲁ ⲯⲩⲭⲏ ϩⲛ̅ ⲗⲁⲁⲩ ⲛ̅ϣⲁϫⲉ ⲛ̅ⲑⲉ ⲛ̅ϫⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅",
+      "ⲡⲁ ⲇⲣⲟⲙⲟⲥ· ⲁⲩⲱ ϫⲉ ϯⲥⲃ̅ⲧⲱⲧ ⲉ ⲙⲟⲩ ϩⲛ̅ ⲑⲓ̈ⲉⲗⲏ̅ⲙ̅",
+      "ϩⲁ ⲡⲣⲁⲛ ⲙ̅ ⲡⲁ ϫⲟⲉⲓⲥ ⲓⲥ̅ ⲡⲉⲭⲥ̅· Ⲙ̅ⲡⲉ ϩⲓ̈ⲥⲉ ⲅⲁⲣ",
+      "ⲟⲩⲇⲉ ⲡⲓⲣⲁⲥⲙⲟⲥ· ⲕⲱⲗⲧ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲉ ⲃⲱⲕ ϣⲁ",
+      "ⲡϫⲥ̅· ⲧⲱⲕ ⲟⲩⲛ ⲙ̅ⲙⲟⲕ ⲛⲅ̅ ⲣ̅ ϫⲱⲱⲣⲉ ⲁϩⲣⲟⲕ",
+      "ⲙⲛ̅ ⲧⲙⲛ̅ⲧϭⲁⲃϩⲏⲧ ⲙ̅ ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ· Ⲡⲱⲧ ⲛ̅ⲧⲟϥ ⲛ̅ⲥⲁ",
+      "ⲧⲙⲛ̅ⲧϫⲁⲣϩⲏⲧ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "Ⲱ ⲡⲁ ϣⲏⲣⲉ· ⲉ ⲧⲃⲉ ⲟⲩ ⲉⲕ|ⲡⲏⲧ ⲉ ⲃⲟⲗ ⲛ̅ ⲁⲇⲱⲛⲁⲓ̈ ⟦i⟧Fol. 33a ⲝ̅ⲉ̅⟦/i⟧",
+      "ⲡϫⲟⲉⲓⲥ ⲥⲁⲃⲁⲱⲑ· Ⲉⲕⲡⲏⲧ ϩⲱⲱϥ ⲛ̅ⲥⲁ ⲧⲁⲓ̈ⲭⲙⲁⲗⲱ-",
+      "ⲥⲓⲁ ⲛ̅ ⲛⲉⲭⲁⲗⲇⲁⲓⲟⲥ· Ⲉ ⲧⲃⲉ ⲟⲩ ⲉⲕϯ ⲙ̅ ⲡⲉⲕϩⲏⲧ",
+      "ⲉⲟⲩⲱⲙ ⲙⲛ̅ ⲛ̅ⲇⲁⲓⲙⲟⲛⲓⲟⲛ· Ϩⲁⲣⲉϩ ⲉ ⲣⲟⲕ ⲱ̅ ⲡⲁ",
+      "ϣⲏⲣⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲡⲟⲣⲛⲓ̈ⲁ· ⲙ̅ⲡⲣ̅ ⲧⲁⲕⲉ ⲙ̅ ⲙⲉⲗⲟⲥ·",
+      "ⲙ̅ ⲡⲉⲭⲣ̅ⲥ̅· Ⲙ̅ⲡⲣ̅ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ⲛ̅ ⲇⲁⲓⲙⲟⲛⲓ̈ⲟⲛ ⲛⲅ̅ ⲣ̅",
+      "ⲙ̅ ⲙⲉⲗⲟⲥ ⲙ̅ ⲡⲉⲭⲥ̅ ⲙ̅ ⲙⲉⲗⲟⲥ ⲙ̅ ⲡⲟⲣⲛⲏ· Ⲁⲣⲓ"
+     ]
+    }
+   ],
+   "ours": [
+    "your enemy, the devil, lays a trap for you, you bend your ear to him, and he pours poison down into it, and you open your heart and swallow the poison he throws to you. O wretched man, this is the time when you become a wild beast, or like a fire, until you burn up with all his wickedness. Tear open your heart, and throw out the root of lawlessness, lest the poison spread and you die.",
+    "O man, you could not bear a little word your brother said to you, while your enemy is seeking to swallow up your soul. What have you done? You have grown heavy-hearted against him. Do not, my beloved. Do not let them lament over you that, in place of the ornament of gold on the head, they will find baldness because of their works. Be sober instead, and bear the one who strikes you with long-suffering, and be humble toward your brother, and do not be afraid of the toil of the flesh.",
+    "Take heed, my son, to the words of the wise Paulos, as he says: Bonds and afflictions wait for me in Ierousalēm; but I do not count my life of any value, so that I may finish my course; and I am ready to die in Ierousalēm for the name of my Lord Iēsous Christ. For neither toil nor trial hindered the saints from going to the Lord. So gird yourself and be strong against the faintheartedness of the devil, and seek the strong-heartedness of the saints.",
+    "My son, why do you run from Adonai, the Lord Sabaoth? Why do you run after the captivity of the Chaldeans? Why do you set your heart on eating with the demons? Guard yourself, my son, from fornication. Do not destroy the members of Christ. Do not listen to the demons and make the members of Christ the members of a harlot."
+   ]
+  },
+  {
+   "n": "15",
+   "label": "Page 15",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲙⲉⲉⲩⲉ ⲛ̅ ⲧⲁⲛⲁⲅⲕⲏ ⲛ̅ ⲛ̅ⲕⲟⲗⲁⲥⲓⲥ· ⲕⲱⲧ ⲉ ⲕⲣⲏⲥⲓⲥ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙ̅ ⲡⲉⲕ ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ· ⲛⲅ̅ ⲡⲱⲧ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ⲉⲡⲓⲑⲩⲙⲓ̈ⲁ ⲛⲓ̈ⲙ· ⲕⲁⲁⲕ ⲕⲁ ϩⲏⲩ· ⲙ̅ ⲡⲣⲙ̅ ⲛ̅ ⲁⲥ",
+      "ⲙⲛ̅ ⲛⲉϥϩⲃⲏⲩⲉ· ⲛⲅ̅ ϯ ϩⲓⲱⲱⲕ ⲙ̅ ⲡⲣⲙ̅ ⲛ̅ ⲃⲣ̅ⲣⲉ·",
+      "ⲁⲣⲓ̈ ⲡⲙⲉⲉⲩⲉ ⲛ̅ ϯⲁⲛⲁⲅⲕⲏ ⲙ̅ ⲡⲛⲁⲩ ⲉⲧ ⲉⲕⲛⲏⲩ ⲉ",
+      "ⲃⲟⲗ ϩⲛ̅ ⲥⲱⲙⲁ·",
+      "Ⲱ ⲡⲁ ϣⲏⲣⲉ ⲡⲱⲧ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ϫⲉ ⲛ̅ⲧⲟϥ ⲡⲉ",
+      "ⲛⲧ ⲁϥⲧⲁⲙⲓ̈ⲟⲕ· ⲁⲩⲱ ⲁϥϣⲡ̅ ⲛⲉⲓ ϩⲓ̈ⲥⲉ ⲉ ⲧⲃⲏⲏⲧⲕ̅·",
+      "Ⲡⲉϫⲁϥ ⲅⲁⲣ ϫⲉ ⲁⲓ̈ϯ ⲛ̅ ⲧⲁ ϫⲓ̈ⲥⲉ ⲉ ϩⲉⲛⲙⲁⲥϯⲅⲝ̅·",
+      "⟦i⟧Fol. 33b ⲝ̅ⲋ̅⟦/i⟧ ⲁⲩⲱ ⲛⲁⲟⲩⲟⲓϭⲉ ⲉ ϩⲉⲛⲥϣ̅ ⲛⲁⲁⲥ | ⲙ̅ⲡⲉ ⲓⲕⲧⲟ̅ ⲙ̅ ⲡⲁ ϩⲟ̅",
+      "ⲉ ⲃⲟⲗ ⲙ̅ ⲡϣⲓ̈ⲡⲉ ⲛⲙ̅ ⲡⲁϭⲥⲉ· Ⲱ ⲡⲣⲱⲙⲉ ⲟⲩ ⲉ ⲣⲟⲕ",
+      "ⲡⲉ ⲧⲉϩⲓ̈ⲏ ⲛ̅ ⲕⲏⲙⲉ ⲉ ⲧⲣⲉ ⲕⲥⲉ ⲙⲟⲟⲩ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲅⲏⲱⲛ",
+      "ⲡⲁⲓ̈ ⲉⲧ ⲧⲏϩ· ⲟⲩ ⲉ ⲣⲟⲕ ⲡⲉ ⲛⲉⲓ̈ ⲙⲉⲉⲩⲉ ⲉⲧ ⲧⲉϩ· ⲧⲱϩ",
+      "ϣⲁⲛⲧⲉ ⲛⲉⲓ̈ ϩⲓⲥⲉ ⲧⲱⲙⲛ̅ⲧ ⲉ ⲣⲟⲕ· Ⲡⲗⲏⲛ ⲕⲟⲧⲕ̅ ⲛⲅ̅",
+      "ⲣⲓ̈ⲙⲉ ϩⲁ ⲛⲕ̅ⲛⲟⲃⲉ· ϥⲥⲏϩ ⲅⲁⲣ ϫⲉ ⲉⲧⲉⲧⲛ̅ϣⲁⲛϯϩⲁ",
+      "ⲛⲉⲧⲛ̅ⲛⲟⲃⲏ· ⲛⲉⲧ ⲙ̅ ⲯⲩⲭⲏ ⲛⲁⲛⲁⲩ ⲉⲩⲥⲡⲉⲣⲙⲁ ⲛ̅",
+      "ⲛⲟϭ ⲛ̅ⲁϩⲉ· Ⲁⲕⲛⲁⲩ ϭⲉ ⲱ ⲡⲣⲱⲙⲉ ϫⲉ ⲧⲡⲁⲣⲁⲃⲁⲥⲓⲥ",
+      "ϩⲟⲟⲩ· ⲁⲩⲱ ϫⲉ ϣⲁⲣⲉ ⲡⲛⲟⲃⲉ ϫⲡⲉ ⲟⲩⲏⲏⲣ ⲛ̅ϩⲓ̈ⲥⲉ·",
+      "ϩⲓ̈ ⲁⲛⲁⲅⲕⲏ·",
+      "Ⲱ ⲡⲣⲱⲙⲉ ϭⲉⲡⲏ ⲡⲱⲧ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲛⲟⲃⲉ ⲛⲅ̅ ⲣ̅ ⲡⲙⲉⲉⲩⲉ",
+      "ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲙ̅ ⲡⲙⲟⲩ· Ϥⲥⲏϩ ⲅⲁⲣ ϫⲉ ϣⲁⲣⲉ ⲡⲣⲱⲙⲉ",
+      "ⲛ̅ϩⲁⲕ ⲑⲙ̅ⲕⲉ ⲡⲛⲟⲃⲉ· ⲁⲩⲱ ϫⲉ ⲡϩⲟ̅ ⲛ̅ⲛⲁⲥⲕⲏⲧⲏⲥ ⲛⲁⲣ̅",
+      "ⲟⲩⲟⲉⲓⲛ ⲛ̅ⲑⲉ ⲙ̅ⲡⲣⲏ· ⲁⲣⲓ ⲡⲙⲉⲉⲩⲉ ⲟⲛ ⲙ̅ ⲙⲱⲩ̈ⲥⲏⲥ·",
+      "ϫⲉ ⲁϥⲥⲟⲧⲡⲥ̅ ⲛⲁϥ· ⲉ ϣⲡ̅ ϩⲓ̈ⲥⲉ ⲙⲛ̅ ⲡⲗⲁⲟⲥ ⲙ̅",
+      "⟦i⟧Fol. 34a ⲝ̅ⲍ̅⟦/i⟧ ⲡⲛⲟⲩⲧⲉ· ⲛ̅ϩⲟⲩⲟ̅ ⲉ ϫⲓ̈ ⲛ̅ ⲧⲁ|ⲡⲟⲗⲁⲩⲥⲓⲥ ⲙ̅ ⲡⲛⲟⲃⲉ",
+      "ⲡⲣⲟⲥ ⲟⲩⲟⲉⲓϣ· Ⲉⲕϣⲁⲛ ⲙⲉⲣⲉ ⲡϩⲓ̈ⲥⲉ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ⲥⲉⲛⲁⲣ̅ ϣⲃⲏⲣ ⲉ ⲣⲟⲕ ⲛ̅ⲥⲉⲡⲣⲉⲥⲃⲉⲩⲉ ϩⲁ ⲣⲟⲕ ⲛ̅",
+      "ⲛⲁϩⲣⲛ̅ ⲡⲛⲟⲩⲧⲉ· ⲛϥ̅ϯ ⲛⲁⲕ ⲛ̅ⲁⲓ̈ⲧⲏⲙⲁ ⲛⲓⲙ ⲉⲧ",
+      "ⲛⲁⲛⲟⲩϥ· ⲉ ⲃⲟⲗ ϫⲉ ⲁⲕϫⲓ ⲙ̅ ⲡⲉⲕⲥ⳨ⲟ̅ⲥ̅· ⲁⲕⲟⲩⲁϩⲕ̅",
+      "ⲛ̅ⲥⲁ ⲡⲉⲕϫⲥ̅· Ⲙ̅ⲡⲣ̅ ⲡⲱⲧ ⲛ̅ⲥⲁ ⲟⲩⲕⲁⲑⲉⲇⲣⲁ· ⲛ̅ⲉⲟⲟⲩ",
+      "ⲙ̅ ⲙⲛ̅ⲧⲣⲱⲙⲉ· ϫⲉ ⲕⲁⲥ ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲛⲁⲥⲕⲉⲡⲁⲍⲉ",
+      "ⲙ̅ⲙⲟⲕ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲑⲁⲧⲏⲩ ⲉⲧⲉ ⲛⲅ̅ ⲥⲟⲟⲩⲛ ⲙ̅ⲙⲟⲥ ⲁⲛ",
+      "ⲛϥ̅ⲁⲡⲟⲕⲁⲑⲓⲥⲧⲁ ⲙ̅ⲙⲟⲕ ⲉ ⲧⲉϥⲙⲏⲧⲣⲟⲡⲟⲗⲓⲥ ⲑⲓⲉⲗⲏ̅ⲙ̅",
+      "ⲛ̅ ⲧⲡⲉ·"
+     ]
+    }
+   ],
+   "ours": [
+    "Remember the constraint of the punishments. Turn to the judgment of God before you. Flee every desire. Strip off the old man with his works, and put on the new man. Remember the constraint at the time when you go out of the body.",
+    "My son, run to God, for he is the one who made you, and who bore these toils for your sake. For he said: I gave my back to scourges, and my cheeks to blows; I did not turn my face away from the shame of spitting. O man, what have you to do with the way of Kēme (Egypt), to drink the water of the Gihon, which is muddy? What have you to do with these muddy thoughts? They muddy you until these toils meet you.",
+    "Only turn, and weep for your sins. For it is written: If you give an offering for your sins, your soul will see a long-lived seed. You see, then, O man, that transgression is evil, and that sin brings forth much toil and constraint. O man, hurry: flee from sin, and remember the hour of death. For it is written: The prudent man sees sin coming and humbles himself. And: The face of the ascetics will shine like the sun. Remember Mōusēs too, who chose to suffer with the people of God rather than to enjoy the pleasure of sin for a time.",
+    "If you love the toil of the saints, they will become your friends and intercede for you before God, and he will give you every good request, because you took up your cross and followed your Lord. Do not run after a throne of human glory, so that God may shelter you from the hidden pride you do not know of, and restore you to his mother city, the Ierousalēm of heaven."
+   ]
+  },
+  {
+   "n": "16",
+   "label": "Page 16",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲇⲟⲕⲏⲙⲁⲍⲉ ⲟⲛ ⲛ̅ϩⲱⲃ ⲛⲓ̈ⲙ· ⲁⲙⲁϩⲧⲉ ⲙ̅ ⲡⲡⲉⲧ ⲛⲁ-",
+      "ⲛⲟⲩϥ· ϩⲟⲙⲟⲓ̈ⲱⲥ ⲙ̅ⲡⲣ̅ ⲣ̅ ⲧⲁⲥ ⲃⲁⲗ ⲉ ϩⲟⲩⲛ· ⲉ",
+      "ⲑⲉⲓⲕⲱⲛ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ϩⲁⲣⲉϩ ⲟⲛ ⲉ ⲧⲉⲕⲙⲛ̅ⲧϣⲏⲣⲉ",
+      "ϣⲏⲙ· ϫⲉ ⲕⲛⲁϩⲁⲣⲉϩ ⲉ ⲧⲉⲕⲙⲛ̅ⲧ̅ϩⲗ̅ⲗⲟ̅· ⲙⲏⲡⲟⲧⲉ",
+      "ⲛⲅ̅ ϫⲓ̈ ϣⲓ̈ⲡⲉ ⲛⲅ̅ ⲣ̅ ϩⲧⲏⲕ· ϩⲙ̅ ⲡⲉⲓ̈ⲁ ⲛ̅ ⲓⲱⲥⲁⲫⲁⲧ·",
+      "ⲉⲣⲉ ⲡⲥⲱⲛ̅ⲧ ⲧⲏⲣϥ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛⲁⲩ ⲉ ⲣⲟⲕ· ⲛ̅ⲥⲉ",
+      "ⲛⲉϭⲛⲟⲩϭⲕ̅· ⲉⲩ|ϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲛⲉⲛⲙⲉⲉⲩⲉ ⲉ ⲣⲟⲕ ⟦i⟧Fol. 34b ⲝ̅ⲏ̅⟦/i⟧",
+      "ⲙ̅ ⲙⲏⲏⲛⲉ ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩⲉⲥⲟⲟⲩ· ⲁⲛϩⲉ ⲉ ⲣⲟⲕ ⲛ̅ ⲟⲩⲱⲛϣ̅",
+      "ⲙ̅ ⲡⲉⲓ̈ ⲙⲁ· Ⲙⲟⲟϣⲉ ⲛⲁⲕ ⲧⲉⲛⲟⲩ ⲉ ⲡϣⲓ̈ⲕ ⲛ̅ ⲁⲙⲛ̅ⲧⲉ·",
+      "ⲛⲟϫⲕ̅ ⲧⲉⲛⲟⲩ ϩⲙ̅ ⲡϩⲏⲧ ⲙ̅ ⲡⲕⲁϩ· Ⲱ ⲡⲉⲓ̈ ⲛⲟϭ ⲛ̅",
+      "ϣⲓⲡⲉ· ⲛ̅ ϯϭⲟⲧ ⲉⲕⲙⲟⲟϣⲉ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ· ⲉⲩϯ",
+      "ⲉⲟⲟⲩ ⲛⲁⲕ ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩⲥⲱⲧⲡ̅· Ⲙ̅ ⲡⲛⲁⲩ ⲇⲉ ϩⲱⲱϥ",
+      "ⲛ̅ⲧ ⲁⲕⲉⲓ̈ ⲉ ⲡⲉⲓ̈ⲁ ⲛ̅ ⲓⲱⲥⲁⲫⲁⲧ· ⲡⲙⲁ ⲙ̅ ⲡϩⲁⲡ ⲁⲩϩⲉ",
+      "ⲉ ⲣⲟⲕ ⲉⲕⲕⲏ ⲕⲁ ϩⲏⲩ· Ⲁⲩⲱ ⲉⲣⲉ ⲟⲩⲟⲛ ⲛⲓ̈ⲙ ⲑⲉⲱⲣⲉⲓ̈",
+      "ⲛ̅ ⲛⲉⲕⲛⲟⲃⲉ· ⲙⲛ̅ ⲧⲉⲕⲁⲥⲭⲩⲙⲟⲥⲩⲛⲏ ⲉⲧ ϭⲟⲗⲡ̅ ⲉ",
+      "ⲡⲛⲟⲩⲧⲉ ⲙⲛ̅ ⲛ̅ⲣⲱⲙⲉ·",
+      "Ⲟⲩⲟⲓ̈ ⲛⲁⲕ ϩⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲉⲕⲛⲁⲕⲧⲉ ⲡⲉⲕϩⲟ̅",
+      "ⲉ ⲧⲱⲛ· ⲏ ⲉⲕⲛⲁⲟⲩⲱⲛ ⲛ̅ ⲣⲱⲕ ⲛⲅ̅ ϫⲟⲟⲥ ϫⲉ ⲟⲩ",
+      "ⲛⲉⲕⲛⲟⲃⲉ ⲧⲟⲟⲃⲉ ⲉ ⲧⲉⲕⲯⲩⲭⲏ· ⲉⲥⲕⲏⲙ ⲛ̅ⲑⲉ ⲛ̅ⲟⲩ-",
+      "ϭⲟⲟⲩⲛⲉ· Ⲟⲩ ⲡⲉⲧ ⲕ̅ⲛⲁⲁϥ ⲛ̅ⲧⲉⲩⲛⲟⲩ· ⲉⲧ ⲙ̅ⲙⲁⲩ·",
+      "ⲉⲕⲣⲓⲙⲉ· ⲛ̅ⲥⲉⲛⲁϫⲓ̈ ⲣⲓⲙⲉ ⲁⲛ ⲛ̅ⲧⲟⲟⲧⲕ̅· ⲉⲕⲥⲟⲡⲥⲡ̅",
+      "ⲛ̅ⲥⲉⲛⲁϫⲓ̈ ⲥⲟⲡⲥⲡ̅ ⲛ̅ⲧⲟⲟⲧⲕ̅ ⲁⲛ· Ⲉ ⲃⲟⲗ ϫⲉ ϩⲉⲛⲁⲧ-",
+      "ⲛⲁ ⲛⲉ ⲛⲉ ⲛⲧⲁⲩⲧⲁⲁⲕ ⲉ ⲧⲟⲟⲧⲟⲩ· Ⲱ ⲟⲩⲟⲓ̈ ⲙ̅ ⲡⲛⲁⲩ |",
+      "ⲉⲧ ⲉⲕⲛⲁⲥⲱⲧⲙ̅ ⲉ ⲧⲉ ⲥⲙⲏ ⲛ̅ϩⲟⲧⲉ· ⲁⲩⲱ ⲉⲧ ϣⲱⲱⲧ ⲉ ⟦i⟧Fol. 35a ⲝ̅ⲑ̅⟦/i⟧",
+      "ⲃⲟⲗ· ϫⲉ ⲙⲁⲣⲉ ⲛⲣⲉϥⲣ̅ⲛⲟⲃⲉ ⲕⲟⲧⲟⲩ ⲉ ⲁⲙⲛ̅ⲧⲉ·",
+      "Ⲁⲩⲱ ⲟⲛ ϫⲉ ⲥⲁϩⲉ ⲧⲏⲩⲧⲛ̅ ⲉ ⲃⲟⲗ ⲙ̅ⲙⲟⲓ̈· ⲛⲉⲧ",
+      "ⲥϩⲟⲩⲟⲣⲧ̅ ⲉ ⲧⲥⲁⲧⲉ ⲛ̅ ϣⲁ ⲉⲛⲉϩ ⲛ̅ⲧⲁⲩⲥⲃ̅ⲧⲱⲧⲥ̅ ⲙ̅",
+      "ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ ⲙⲛ̅ ⲛϥ̅ⲁⲅⲅⲉⲗⲟⲥ· Ⲁⲩⲱ ⲟⲛ ϫⲉ ⲛⲉⲧ",
+      "ⲉⲓ̈ⲣⲉ ⲛⲙ̅ ⲡⲁⲣⲁⲃⲁⲥⲓⲥ ⲁⲓ̈ⲙⲉⲥⲧⲱⲟⲩ ⲉ ⲧⲣⲁ ϥⲱⲧⲉ ⲉ",
+      "ⲃⲟⲗ ϩⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲙ̅ ⲡϫⲥ̅ ⲛ̅ ⲛⲉⲧ ⲉⲓ̈ⲣⲉ ⲧⲏⲣⲟⲩ ⲛ̅",
+      "ⲧⲁⲛⲟⲙⲓ̈ⲁ :—",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ϣⲏⲣⲉ· ⲭⲣⲱ ⲙ̅ ⲡⲉⲓ̈ ⲕⲟⲥⲙⲟⲥ ϩⲛ̅",
+      "ⲟⲩⲧⲥⲧⲟ̅ ⲉ ⲃⲟⲗ· ⲉⲕⲙⲟⲟϣⲉ ϩⲛ̅ ⲟⲩⲙⲛ̅ⲧⲁⲧⲟ̅ⲡⲕ̅·",
+      "ⲉⲕⲟⲩⲏⲏϩ ⲛ̅ⲥⲁ ⲡϫⲥ̅ ϩⲛ̅ ϩⲱⲃ ⲛⲓ̈ⲙ· ϫⲉ ⲉⲕⲉⲣⲉ ⲉⲩ"
+     ]
+    }
+   ],
+   "ours": [
+    "Test everything, too; hold fast to what is good. Likewise, do not cast an evil eye on the image of God. Guard your youth, so that you may guard your old age, lest you be put to shame and sorrow in the valley of Iōsaphat (Jehoshaphat), when the whole creation of God sees you and they reproach you, saying: We thought of you every day as a sheep; we have found you a wolf in this place. Go now to the pit of Amente; be cast now into the heart of the earth.",
+    "O this great shame! You walked in the world and they gave you glory as one chosen, but at the time you came to the valley of Iōsaphat, the place of judgment, they found you naked, and everyone gazes on your sins and your disgrace, laid bare before God and people. Woe to you in that hour! Where will you turn your face? Or will you open your mouth and say what? Your sins are sealed on your soul, which is black like sackcloth.",
+    "What will you do in that hour? You will weep, and they will not accept weeping from you; you will plead, and they will not accept pleading from you, because those you were handed over to are merciless. O woe at the time when you will hear the fearful voice crying out: Let the sinners turn back to Amente! And again: Depart from me, you cursed, into the eternal fire prepared for the devil and his angels. And again: Those who commit transgression I have hated, so as to cut off from the city of the Lord all who do lawlessness.",
+    "Now then, my son, use this world as one who turns it away, walking without wavering, devoted to Christ in everything, so that you may have"
+   ]
+  },
+  {
+   "n": "17",
+   "label": "Page 17",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲁⲣⲣⲏⲥⲓ̈ⲁ· ϩⲙ̅ ⲡⲉⲓ̈ⲁ ⲛ̅ ⲓⲱⲥⲁⲫⲁⲧ· Ⲙⲁⲣⲟⲩ ⲛⲁⲩ",
+      "ⲉ ⲣⲟⲕ ⲟⲛ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉⲓⲧⲥⲧⲟ̅ ⲉ ⲃⲟⲗ· ϩⲙ̅",
+      "ⲡⲉϩⲟⲟⲩ ⲇⲉ ⲙ̅ ⲡϩⲁⲡ ⲛ̅ⲥⲉϩⲉ ⲉ ⲣⲟⲕ· ⲉⲕⲥⲧⲟⲗⲓ̈ⲍⲉ ϩⲛ̅",
+      "ⲟⲩⲉⲟⲟⲩ· Ⲙ̅ⲡⲣ̅ ⲕⲁ ⲡⲉⲕϩⲏⲧ ⲟⲛ ⲉ ⲃⲟⲗ· ⲙⲛ̅ ⲗⲁⲁⲩ",
+      "ⲛ̅ⲣⲱⲙⲉ· ⲉ ⲧⲃⲉ ⲧⲙⲟⲧⲛⲉⲥ ⲛ̅ ⲧⲉⲕⲯⲩⲭⲏ· ⲁⲗⲗⲁ ⲛⲉϫ",
+      "ⲡⲉⲕⲣⲟⲟⲩϣ ⲉ ⲡϫⲟⲉⲓⲥ ⲁⲩⲱ ⲛ̅ⲧⲟϥ ϥⲛⲁⲥⲁⲛⲟⲩϣⲕ̅·",
+      "⟦i⟧Fol. 35b ⲟ̅⟦/i⟧ Ⲁⲛⲁⲩ ⲉ ⲏⲗⲓ̈ⲁⲥ | ⲛ̅ⲧⲁϥⲕⲁ ϩⲧⲏϥ ⲉ ⲣⲟϥ ϩⲓ̈ϫⲙ̅ ⲡⲉ-",
+      "ⲭⲉⲓ̈ⲙⲁⲣⲣⲟⲥ ⲛ̅ ⲭⲁⲣⲁⲑ ⲉ ⲁϥⲥⲁⲛⲟⲩϣϥ̅ ϩⲓ̈ⲧⲛ̅ ⲟⲩⲁ-",
+      "ⲃⲱⲕ· Ⲣⲟⲉⲓⲥ ⲉ ⲣⲟⲕ ⲉⲙⲁⲧⲉ ⲉ ⲧⲡⲟⲣⲛⲓ̈ⲁ ⲁⲥⲕⲉⲛⲥ̅",
+      "ⲟⲩⲙⲏⲏϣⲉ ⲅⲁⲣ ⲁⲥⲧⲁⲩⲟⲟⲩ ⲉ ϩⲣⲁⲓ̈· Ⲙ̅ⲡⲣ̅ ⲣ̅ ϣⲃⲏⲣ",
+      "ⲉ ⲕⲟⲩⲓ̈· ⲙ̅ⲡⲣ̅ ⲡⲱⲧ ⲉ ϩⲟⲩⲛ ⲉ ⲥϩⲓⲙⲉ· Ⲡⲱⲧ ⲉ ⲃⲟⲗ·",
+      "ⲛ̅ ⲧⲙⲟⲧⲛⲉⲥ ⲙ̅ ⲡⲥⲱⲙⲁ· ϫⲉ ϣⲁⲣⲉ ⲟⲩⲙⲛ̅ⲧϣⲃⲏⲣ",
+      "ⲙⲟⲩϩ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲕⲱϩⲧ̅·",
+      "Ⲙ̅ⲡⲣ̅ ⲡⲱⲧ ⲉ ϩⲟⲩⲛ ⲉ ⲗⲁⲁⲩ ⲛ̅ ⲥⲁⲣⲝ̅ ⲉ ⲃⲟⲗ ϫⲉ ⲣ̅ϣⲁⲛ-",
+      "ⲡⲱⲛⲉ ϩⲓ̈ ϩⲓ̈ⲡⲗⲉⲉⲓⲛ· ϣⲁⲣⲉ ⲡⲕⲱϩⲧ̅ ⲙⲟⲩϩ· ⲛϥ̅ⲣⲉⲕϩ̅",
+      "ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ϩⲩⲗⲏ· Ⲡⲱⲧ ⲉ ϩⲟⲩⲛ ⲉ ⲡϫⲥ̅ ⲛ̅ⲛⲁⲩ",
+      "ⲛⲓⲙ· ⲛⲅ̅ ϩⲙⲟⲟⲥ ϩⲁ ⲧⲉϥϩⲁⲓ̈ⲃⲉⲥ· ϫⲉ ⲡⲉⲧ ⲟⲩⲏⲏϩ",
+      "ϩⲛ̅ ⲧⲃⲟⲏⲑⲓ̈ⲁ ⲙ̅ ⲡⲡⲉⲧ ϫⲟⲥⲉ· ϥⲛⲁϣⲱⲡⲉ ϩⲁ ⲧϩⲁⲓ̈ⲃⲉⲥ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅ ⲧⲡⲉ· ⲛϥ̅ⲛⲁⲕⲓ̈ⲙ ⲁⲛ ϣⲁ ⲉⲛⲉϩ· Ⲁⲣⲓ",
+      "ⲡⲙⲉⲉⲩⲉ ⲙ̅ ⲡϫⲟⲉⲓⲥ· ⲁⲩⲱ ⲑⲓⲉⲗⲏ̅ⲙ̅ ⲛ̅ ⲧⲡⲉ· ⲙⲁⲣⲉⲥ",
+      "ⲁⲗⲉ ⲉ ϩⲣⲁⲓ̈ ⲉϫⲙ̅ ⲡⲉⲕϩⲏⲧ· ⲁⲩⲱ ⲕⲛⲁϣⲱⲡⲉ ϩⲙ̅",
+      "ⲡⲉⲥⲙⲟⲩ ⲛ̅ ⲧⲡⲉ ⲛ̅ⲧⲉ ⲡⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲟⲗⲕ̅· Ϩⲛ̅",
+      "ϩⲁⲣⲉϩ ⲛⲓ̈ⲙ ϩⲁⲣⲉϩ ⲉ ⲡⲉⲕⲥⲱⲙⲁ ⲙⲛ̅ ⲡⲉⲕϩⲏⲧ· ⲡⲱⲧ",
+      "⟦i⟧Fol. 36a ⲟ̅ⲁ̅⟦/i⟧ ⲛ̅ⲥⲁ ϯⲣⲏⲛⲏ ⲙⲛ̅ | ⲡⲧⲃ̅ⲃⲟ̅· ⲉⲩⲙⲏⲣ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ",
+      "ⲧⲁⲣⲉ ⲕⲛⲁⲩ ⲉ ⲡⲛⲟⲩⲧⲉ· Ⲙ̅ⲡⲣ̅ ⲙⲟⲩⲣ ⲟⲛ ⲙⲛ̅ ⲗⲁⲁⲩ",
+      "ⲛ̅ⲣⲱⲙⲉ· ϫⲉ ⲡⲉⲧ ⲙⲏⲣ ⲙ̅ⲛ̅ ⲡⲉϥⲥⲟⲛ· ϥⲟ ⲛ̅ ϫⲁϫⲉ ⲉ",
+      "ⲡⲛⲟⲩⲧⲉ· Ⲁⲩⲱ ⲡⲉⲧ ⲟ ⲛ̅ ⲟⲓⲣⲏⲛⲏ ⲙⲛ̅ ⲡⲉϥⲥⲟⲛ ⲉϥⲟ̅",
+      "ⲛ̅ ⲟⲓ̈ⲣⲏⲛⲏ ⲙⲛ̅ ⲡⲛⲟⲩⲧⲉ· Ⲁⲕⲉⲓⲙⲉ ϭⲉ ⲧⲉⲛⲟⲩ ϫⲉ ⲙⲛ̅",
+      "ⲡⲉⲧⲟ̅ ⲛ̅ⲛⲟϭ ⲉ ϯⲣⲏⲛⲏ· ϩⲱⲥ ⲧⲉ ⲉ ⲧⲣⲉ ⲡⲟⲩⲁ ⲡⲟⲩⲁ·",
+      "ⲙⲉⲣⲉ ⲡϥ̅ⲥⲟⲛ· ⲕⲁⲛ ⲉⲕⲟⲩⲁⲁⲃ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲟⲃⲉ ⲛⲓ̈ⲙ·",
+      "ⲉⲕⲟ̅ ⲛ̅ ϫⲁϫⲉ ⲉ ⲡⲉⲕⲥⲟⲛ· ⲉⲕⲟ̅ ⲛ̅ ϣⲙ̅ⲙⲟ̅ ⲉ ⲡⲛⲟⲩⲧⲉ·",
+      "Ϥⲥⲏϩ ⲅⲁⲣ ϫⲉ ϣⲓⲛⲉ ⲛ̅ⲥⲁ ϯⲣⲏⲛⲏ ⲙⲛ̅ ⲡⲧⲃ̅ⲃⲟ̅· ϫⲉ",
+      "ⲉⲩⲙⲏⲣ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ· Ϥⲥⲏϩ ⲇⲉ ⲟⲛ ϫⲉ ⲕⲁⲛ",
+      "ⲉⲟⲩⲛ̅ⲧⲁⲓ̈ ⲧⲡⲓⲥϯⲥ ⲧⲏⲣⲥ̅ ϩⲱⲥ ⲧⲉ ⲉ ⲡⲉⲛⲉ ⲧⲟⲟⲩ ⲉ ⲃⲟⲗ·"
+     ]
+    }
+   ],
+   "ours": [
+    "boldness in the valley of Iōsaphat. Let them see you in the world as one who turns it away, but on the day of judgment let them find you robed in glory. Do not let your heart go with anyone for the comfort of your soul, but cast your care on the Lord, and he will nourish you. Look at Ēlias, who hid himself by the brook Cherith, and he fed him by a raven.",
+    "Guard yourself well against fornication, for it has gathered a multitude and brought them down. Do not make a friend of a boy; do not run toward a woman. Flee from the comfort of the body, for a friendship fills up like a fire. Do not run toward any flesh, because if it is poured onto stubble, the fire fills it and burns up a heap of fuel. Run to Christ at all times and sit in his shade, for whoever dwells in the help of the Most High will dwell in the shade of the God of heaven and will not be shaken forever. Remember the Lord and the Ierousalēm of heaven; let her rise up upon your heart, and you will be in her blessing of heaven, and the glory of God will wrap you round.",
+    "With all care guard your body and your heart. Pursue peace and holiness, which are bound to each other, so that you may see God. And do not be bound in a grudge with anyone, for whoever is bound against his brother is an enemy to God, and whoever is at peace with his brother is at peace with God. You know now that there is nothing greater than peace, that each one love his brother. Even if you are pure of every sin, if you are an enemy to your brother, you are a stranger to God. For it is written: Seek peace and holiness, for they are bound to each other. And it is written again: Even if I have all faith, so as to move mountains,"
+   ]
+  },
+  {
+   "n": "18",
+   "label": "Page 18",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉⲙⲛ̅ ⲁⲅⲁⲡⲏ ⲇⲉ ⲛ̅ϩⲏⲧ ⲛ̅ ϯⲛⲁϯϩⲏⲩ ⲁⲛ ⲛ̅ⲗⲁⲁⲩ·",
+      "ⲧⲁⲅⲁⲡⲏ ϣⲁⲥⲕⲱⲧ· Ⲟⲩ ⲡⲉⲧ ⲛⲁⲧⲃ̅ⲃⲟ ⲙ̅ ⲡϫⲱϩⲙ̅·",
+      "Ⲉϣϫⲉ ⲟⲩⲛ̅ ⲟⲩⲙⲟⲥⲧⲉ ϩⲙ̅ ⲡⲉⲕϩⲏⲧ ⲏ ⲟⲩⲙⲛ̅ⲧϫⲁϫⲉ",
+      "ⲉϥⲧⲱⲛ ⲡⲉⲕⲧⲃ̅ⲃⲟ̅ :— Ⲡⲉϫⲉ ⲡϫⲥ̅ ϩⲛ̅ ⲓⲉⲣⲏⲙⲓ̈ⲁⲥ· ϫⲉ",
+      "ϥϣⲁϫⲉ ⲙⲛ̅ ⲡⲉⲧ ϩⲓ̈ⲧⲟⲩⲱⲱϥ ϩⲛ̅ ϩⲉⲛϣⲁϫⲉ ⲛ̅ ⲟⲓⲣⲏ-",
+      "ⲛⲓⲕⲟⲛ· ⲉⲣⲉ ⲧⲙⲛ̅ⲧϫⲁϫⲉ ⲇⲉ ϩⲙ̅ ⲡⲉϥϩⲏⲧ | ⲉϥϣⲁϫⲉ ⟦i⟧Fol. 36b ⲟ̅ⲃ̅⟦/i⟧",
+      "ⲙⲛ̅ ⲡⲉⲧ ϩⲓ̈ⲧⲟⲩⲱϥ ϩⲛ̅ ⲟⲩⲕⲣⲟϥ· Ⲉⲣⲉ ⲧⲙⲛ̅ⲧϫⲁϫⲉ",
+      "ϩⲙ̅ ⲡⲉϥϩⲏⲧ ⲏ ⲉϥⲙⲉⲉⲩⲉ ⲉ ⲧⲙⲛ̅ⲧϫⲁϫⲉ ⲙⲏ ⲉ ϩⲣⲁⲓ̈",
+      "ⲉϫⲛ̅ ⲛⲁⲓ̈ ϯⲛⲁϭⲱⲛⲧ̅ ⲁⲛ ⲡⲉϫⲉ ⲡϫⲥ̅· ⲏ ⲉϫⲛ̅ ⲟⲩϩⲉⲑ-",
+      "ⲛⲟⲥ ⲛ̅ ϯⲙⲉⲓ̈ⲛⲉ· ⲧⲁ ⲯⲩⲭⲏ ⲛⲁⲉⲓⲣⲉ ⲁⲛ ⲛ̅ ⲟⲩⲕⲃⲁ·",
+      "Ϩⲱⲥ ⲧⲉ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡⲉⲧⲟ̅ ⲛ̅ϫⲁϫⲉ ⲉ ⲡⲉϥⲥⲟⲛ",
+      "ⲡⲁⲓ̈ ⲡⲉ ⲡϩⲉⲑⲛⲟⲥ· ⲉ ⲃⲟⲗ ϫⲉ ⲛ̅ϩⲉⲑⲛⲟⲥ ⲙⲟⲟϣⲉ ϩⲙ̅",
+      "ⲡⲕⲁⲕⲉ· ⲙ̅ⲡ ⲟⲩⲥⲟⲩⲛ̅ ⲡⲟⲩⲟⲉⲓ̈ⲛ· Ⲧⲁⲓ̈ ⲧⲉ ⲑⲉ ⲙ̅",
+      "ⲡⲉⲧ ⲙⲟⲥⲧⲉ· ⲙ̅ ⲡϥ̅ⲥⲟⲛ ⲉϥⲙⲟⲟϣⲉ ϩⲙ̅ ⲡⲕⲁⲕⲉ· ⲛϥ̅-",
+      "ⲥⲟⲟⲩⲛ ⲁⲛ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲁ ⲡⲙⲟⲥⲧⲉ ⲅⲁⲣ ⲛ̅ ⲧⲙⲛ̅ⲧ-",
+      "ϫⲁϫⲉ ⲧⲱⲙ ⲛ̅ ⲛⲉϥⲃⲁⲗ· ⲛϥ̅ⲛⲁⲩ ⲉ ⲃⲟⲗ ⲁⲛ ⲉ",
+      "ⲑⲉⲓⲕⲱⲛ· ⲙ̅ ⲡⲛⲟⲩⲧⲉ· Ⲉϥϩⲱⲛ ⲇⲉ ⲉ ⲧⲟⲟⲧⲛ̅ ⲛ̅ϭⲓ",
+      "ⲡϫⲥ̅· ϫⲉ ⲙⲉⲣⲉ ⲛⲉⲧⲛ̅ϫⲓ̈ϫⲉⲉⲩⲉ· ⲥⲙⲟⲩ ⲉ ⲛⲉⲧ",
+      "ⲥⲁϩⲟⲩ ⲙ̅ⲙⲱⲧⲛ̅· Ⲉⲣ̅ ⲡⲡⲉⲧ ⲛⲁⲛⲟⲩϥ ⲛ̅ ⲛⲉⲧ ⲡⲏⲧ",
+      "ⲛ̅ⲥⲱⲛ· Ⲉⲓⲉ ⲉⲛϣⲟⲟⲡ ϩⲛ̅ ⲟⲩⲕⲓ̈ⲛⲇⲩⲛⲟⲥ ⲛ̅ ⲁϣ ⲛ̅ ϭⲟⲧ·",
+      "ⲉⲛⲙⲟⲥⲧⲉ ⲛ̅ⲛⲉⲛⲉⲣⲏⲩ ⲛⲉⲛϣⲃⲏⲣ ⲙⲉⲗⲟⲥ ⲉⲧ ϩⲟⲧⲣ̅",
+      "ⲛⲙ̅ⲙⲁⲛ· ⲛ̅ϣⲏⲣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· Ⲛϣⲗϩ̅ⲛⲉ ⲛ̅ ⲧⲃⲱ",
+      "ⲛⲉⲗⲟⲟⲗⲉ· ⲙ̅ⲙⲉ ⲛⲉⲥⲟⲟⲩ ⲙ̅ ⲡⲁϩⲉ | ⲛ̅ⲗⲟⲅⲓ̈ⲕⲟⲛ· ⟦i⟧Fol. 37a ⲟ̅ⲅ̅⟦/i⟧",
+      "ⲛⲁⲓ̈ ⲛⲧⲁϥⲥⲟⲟⲩϩⲟⲩ ⲉ ϩⲟⲩⲛ ⲛ̅ϭⲓ ⲡϣⲱ̅ ⲙ̅ⲙⲉ· ⲡⲙⲟ-",
+      "ⲛⲟⲅⲉⲛⲏⲥ ⲛ̅ ϣⲏⲣⲉ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ· ⲉ ⲁϥⲧⲁⲗⲟϥ ⲉ",
+      "ϩⲣⲁⲓ̈ ⲛ̅ ⲟⲩⲑⲩⲥⲓⲁ ϩⲁⲣⲟⲛ· ⲡⲉⲓ̈ ⲛⲟϭ ⲛ̅ ϯϭⲟⲧ ⲛ̅ⲧⲁ",
+      "ⲡⲗⲟⲅⲟⲥ ⲉⲧ ⲟⲛϩ̅ ϣⲡ ⲛⲉⲓ̈ ϩⲓ̈ⲥⲉ ⲉ ⲧⲃⲏⲏⲧϥ̅· ⲛ̅ⲧⲟⲕ",
+      "ϩⲱⲱⲕ ⲕⲙⲟⲥⲧⲉ ⲙ̅ⲙⲟϥ·",
+      "Ⲱ ⲡⲣⲱⲙⲉ ⲉ ⲧⲃⲉ ⲟⲩ ⲕⲱϩ ⲙⲛ̅ ⲟⲩⲉⲟⲟⲩ ⲉϥϣⲟⲩⲉⲓⲧ·",
+      "ⲏ ⲟⲩⲙⲛ̅ⲧⲙⲁⲓ̈ ϩⲟⲙⲛ̅ⲧ· ⲏ ⲟⲩⲙⲛ̅ⲧⲛⲟϭ· ⲛⲁⲓ̈ ⲛ̅ⲧⲁ",
+      "ⲡϫⲁϫⲉ ⲙⲟⲣⲕ̅ ⲉ ⲧⲃⲏⲏⲧⲟⲩ· ϫⲉ ⲁϥⲛⲁⲁⲕ· ⲛ̅ ϣⲙ̅ⲙⲟ̅",
+      "ⲉ ⲡⲛⲟⲩⲧⲉ· ⲁϣ ⲧⲉ ⲧⲕ̅ⲁⲡⲟⲗⲟⲅⲓ̈ⲁ ⲉⲧ ⲕ̅ⲛⲁⲧⲁϫⲟⲟⲥ ⲉ",
+      "ⲡⲉⲭⲣⲥ̅· ϥⲛⲁϫⲟⲟⲥ ⲛⲁⲕ ϫⲉ ⲉⲫ ⲟⲥⲟⲛ ⲕⲙⲟⲥⲧⲉ ⲙ̅",
+      "ⲡⲉⲕⲥⲟⲛ· ⲁⲛⲟⲕ ⲡⲉⲧ ⲉⲕⲙⲟⲥⲧⲉ ⲙ̅ⲙⲟⲓ̈· Ⲛ̅ⲧⲟⲕ ⲇⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "but have no love in me, I will profit nothing. Love builds up. What will purify defilement? If there is hatred in your heart, or enmity, where is your purity?",
+    "The Lord said in Ierēmias (Jeremiah): He speaks with his neighbor in peaceful words, while enmity is in his heart; he speaks with his neighbor in deceit. Shall I not be angry over these things, says the Lord, or shall my soul not take vengeance on a nation like this? As if he were saying: whoever is an enemy to his brother is the heathen nation; for the nations walk in darkness and do not know the light. So it is with one who hates his brother: he walks in darkness and does not know God, for the hatred of enmity has shut his eyes, and he cannot see the image of God.",
+    "And Christ commands us: Love your enemies; bless those who curse you; do good to those who persecute you. In what danger are we, then, if we hate one another — our friends, the members joined with us, the children of God, the true rational sheep of the fold, whom the true shepherd gathered in, the only-begotten Son of God, who offered himself up as a sacrifice for us! This great power, the living Word, bore these sufferings for him — and you hate him!",
+    "O man, why do you envy a passing glory, or love of money, or greatness, things for which enmity has bound you, making you a stranger to God? What defense will you give to Christ? He will say to you: Inasmuch as you hate your brother, it is I whom you hate. And you"
+   ]
+  },
+  {
+   "n": "19",
+   "label": "Page 19",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉⲕⲛⲁⲃⲱⲕ ⲉⲩⲕⲟⲗⲁⲥⲓⲥ ⲛ̅ ϣⲁ ⲉⲛⲉϩ· ϫⲉ ⲥⲕⲟ̅ ⲛ̅",
+      "ϫⲁϫⲉ ⲉ ⲡⲕ̅ⲥⲟⲛ· ⲡⲉⲕⲥⲟⲛ ⲇⲉ ⲛ̅ⲧⲟϥ ⲉϥⲛⲁⲃⲱⲕ ⲉ",
+      "ϩⲟⲩⲛ ⲉ ⲡⲱⲛ̅ϩ̅ ⲛ̅ ϣⲁ ⲉⲛⲉϩ· ⲉ ⲃⲟⲗ ϫⲉ ⲉϥⲑⲃ̅ⲃⲓ̈ⲟ̅",
+      "ⲙ̅ⲙⲟϥ ⲛⲁⲕ· ⲉ ⲧⲃⲉ ⲓ̅ⲥ̅· Ⲙⲁⲣⲛ̅ ϩⲟⲧϩⲧ̅ ϭⲉ ⲛ̅ⲥⲁ",
+      "ⲡⲁϩⲣⲉ ⲛ̅ ⲧⲉⲡⲗⲩⲅⲏ ⲙ̅ⲡⲁⲧ ⲛ̅ⲙⲟⲩ·",
+      "Ⲱ ⲛⲁⲙⲉⲣⲁⲧⲉ ⲙⲁⲣⲛ̅ ⲡⲱⲧ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓ̈ⲟⲛ",
+      "ⲙ̅ ⲡⲛⲟⲙⲟⲥ ⲙ̅ⲙⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲡⲉⲭⲣ̅ⲥ̅· Ⲁⲩⲱ ⲧⲛ̅ⲛⲁ-",
+      "⟦i⟧Fol. 37b ⲟ̅ⲇ̅⟦/i⟧ ⲥⲱ|ⲧⲙ̅ ⲉ ⲣⲟϥ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲙ̅ⲡⲣ̅ ⲧϭⲁⲓ̈ⲟ ϫⲉ",
+      "ⲛ̅ⲛⲉ ⲩⲧϭⲁⲓ̈ⲉ ⲧⲏⲩⲧⲛ̅· ⲕⲱ ⲉ ⲃⲟⲗ ⲧⲁⲣⲟⲩ ⲕⲱ ⲛⲏⲧⲛ̅",
+      "ⲉ ⲃⲟⲗ· ⲉϣϫⲉ ⲕⲛⲁⲕⲱ ⲉ ⲃⲟⲗ ⲁⲛ ⲛⲥⲉⲛⲁⲕⲱ ⲛⲁⲕ ⲁⲛ",
+      "ⲉ ⲃⲟⲗ ϩⲱⲱⲕ· ⲉϣϫⲉ ⲕⲛⲁⲙⲟⲩⲣ ⲙⲛ̅ ⲡⲉⲕⲥⲟⲛ·",
+      "ⲥⲃ̅ⲧⲱⲧⲕ̅ ⲉⲛⲕⲟⲗⲁⲥⲓⲥ· ϩⲁ ⲛⲉⲕⲡⲁⲣⲁⲡⲧⲱⲙⲁ· ϩⲁ",
+      "ⲧⲕ̅ⲡⲁⲣⲁⲃⲁⲥⲓ̈ⲥ· Ⲛⲉⲕⲡⲟⲣⲛⲓⲁ· ⲉⲧ ⲉⲕⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ·",
+      "ⲛ̅ϫⲓⲟⲩⲉ ⲛⲉⲕϭⲟⲗ· Ⲛⲉⲕϣⲁϫⲉ ⲛ̅ϣⲗⲟϥ ⲛⲉⲕⲙⲉⲉⲩⲉ",
+      "ⲉⲑⲟⲟⲩ ⲛⲉⲕⲙⲛ̅ⲧⲙⲁⲓ̈ ϩⲟⲙⲛ̅ⲧ· ⲛⲉⲕⲡⲉⲑⲟⲟⲩ ⲉⲧ ⲉⲕ-",
+      "ⲛⲁϯ ⲗⲟⲅⲟⲥ ϩⲁⲣⲟⲟⲩ· ϩⲙ̅ ⲡⲃⲏⲙⲁ ⲙ̅ ⲡⲉⲭⲥ̅· ⲉⲣⲉ",
+      "ⲡⲥⲱⲛⲧ̅ ⲧⲏⲣϥ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲑⲉⲱⲣⲉⲓ̈ ⲙ̅ⲙⲟⲕ· ⲉⲣⲉ",
+      "ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲧⲏⲣⲟⲩ ⲙⲛ̅ ⲧⲉⲥⲧⲣⲁϯⲁ ⲧⲏⲣⲥ̅ ⲁϩⲉ ⲣⲁⲧⲟⲩ·",
+      "ⲉⲣⲉ ⲛⲉⲩⲥⲏϥⲉ· ⲧⲟⲕⲙ̅ ⲉⲩⲁⲛⲁⲅⲕⲁⲍⲉ ⲙ̅ⲙⲟⲕ· ⲉ ⲧⲣⲉ",
+      "ⲕⲁⲡⲟⲗⲟⲅⲓ̈ⲍⲉ· ⲁⲩⲱ ⲛⲅ̅ ϩⲟⲙⲟⲗⲟⲅⲉⲓ̈ ⲛ̅ⲛⲉⲕⲛⲟⲃⲉ·",
+      "ⲉⲣⲉ ⲧⲉⲕϩⲃ̅ⲥⲱ ⲧⲏⲣⲥ̅ ⲗⲁⲁⲙ· ⲉⲣⲉ ⲧⲉⲕⲧⲁⲡⲣⲟ̅ ⲧⲏⲙ",
+      "ⲉⲕⲟ̅ ⲛ̅ϩⲃⲁ ⲉⲙⲛ̅ⲧⲁⲕϣⲁϫⲉ ⲙ̅ⲙⲁⲩ ⲉϫⲱ ⲉⲕⲛⲁϯ-",
+      "ⲗⲟⲅⲟⲥ ϩⲁ ⲟⲩⲏⲏⲣ·",
+      "Ⲱ ⲡⲧⲁⲗⲉⲡⲱⲣⲟⲥ ⲙ̅ ⲡⲟⲣⲛⲓⲁ ⲉⲧ ⲑϣ ⲛⲁⲓ ⲉⲧⲟ̅ ⲛ̅ⲟⲩⲁ |",
+      "⟦i⟧Fol. 38a ⲟ̅ⲉ̅⟦/i⟧ ⲙⲟⲟⲙⲉ· ⲉ ⲧⲉⲕⲯⲩⲭⲏ· ⲛⲉⲡⲓ̈ⲑⲩⲙⲓ̈ⲁ ⲛ̅ ⲛ̅ⲃⲁⲗ·",
+      "Ⲙ̅ⲙⲟⲕⲙⲕ̅ ⲉⲑⲟⲟⲩ ⲛⲁⲓ ⲉⲧ ϩⲟϫϩϫ̅ ⲙ̅ ⲡⲉⲡⲛⲁ̅· ⲉⲩϯ",
+      "ⲗⲩⲡⲏ ⲛ̅ ⲧⲉⲯⲩⲭⲏ ⲡϩⲉ ⲛ̅ ⲧⲧⲁⲡⲣⲟ· Ⲡⲗⲁⲥ ⲛ̅ ⲣϥϫⲉ",
+      "ⲛⲟϭ ⲛ̅ϣⲁϫⲉ· Ⲡⲁⲓ̈ ⲉⲧ ϫⲱϩⲙ̅ ⲙ̅ ⲡⲥⲱⲙⲁ̅ ⲧⲏⲣϥ̅·",
+      "ⲛ̅ ⲉⲗⲗⲏⲃ ⲛ̅ ϫⲓ̈ ϩⲣⲁϥ ⲉⲑⲟⲟⲩ· ⲛ̅ⲕⲁⲧⲁⲗⲁⲗⲓ̈ⲁ·",
+      "ⲛ̅ⲕⲱϩ· ⲙ̅ⲙⲟⲥⲧⲉ ⲛ̅ⲉⲗⲕ̅ϣⲁ̅· ⲛ̅ⲕⲱⲙϣ̅ ⲛ̅ⲥⲁ ⲑⲉⲓⲕⲱⲛ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲛ̅ ⲧϭⲁⲓ̈ⲟ ⲛ̅ⲟⲩⲱϣ ⲛ̅ⲑⲏ ⲛⲁⲓ̈ ⲛ̅ⲧⲁⲩ-",
+      "ϥⲟ̅ϭⲕ̅ ⲛ̅ ⲛ̅ⲁⲅⲁⲑⲟⲛ ⲙ̅ ⲡⲡⲁⲣⲁⲇⲉⲓ̈ⲥⲟⲥ· ⲙ̅ ⲡⲁⲑⲟⲥ",
+      "ⲛ̅ϫⲓ̈ⲟⲩⲁ ⲉⲧⲟ̅ ⲛ̅ϣⲗⲟϥ ⲉϫⲟⲟⲩ· Ⲡⲙⲉⲉⲩⲉ ⲉⲑⲟⲟⲩ ⲉ",
+      "ϩⲟⲩⲛ ⲉ ⲑⲉⲓ̈ⲕⲱⲛ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· Ⲡϭⲱⲛⲧ̅ ⲡϯⲧⲱⲛ"
+     ]
+    }
+   ],
+   "ours": [
+    "will go to eternal punishment, because you are an enemy to your brother; while your brother will go into eternal life, because he humbled himself to you for the sake of Iēsous. Let us hurry, then, after the healing of the wound before we die.",
+    "O my beloved, let us run to the gospel of the law of the truth of God, the Christ, and we will hear him saying: Do not condemn, so that they may not condemn you. Forgive, so that they may forgive you. If you will not forgive, they will not forgive you either. If you will be bound against your brother, make yourself ready for punishments for your offenses and your transgression: your fornications that you commit, your thefts, your lies, your blasphemous words, your evil thoughts, your love of money, your wicked things, for which you will give account at the judgment seat of Christ, with the whole creation of God watching you, and all the angels and all the host standing, their swords drawn, compelling you to make your defense and to confess your sins — your whole garment soiled, your mouth shut, you being in shame with no word to say — you will give account for each one.",
+    "O wretched one! Fornication and all these things are one road to your soul: the desires of the eyes; the evil murmurings that choke the spirit and give grief to the soul; the opening of the mouth, the tongue that speaks great words, which defiles the whole body; the empty talk of evil delights; slander; envy; hatred without cause; mocking at the image of God; contempt for one another, the things that stripped you of the good things of paradise; the passion of theft, which is a mockery upon them; the evil thought toward the image of God; anger; strife;"
+   ]
+  },
+  {
+   "n": "20",
+   "label": "Page 20",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲙⲛ̅ⲧⲁⲧϣⲓ̈ⲡⲉ· Ⲧⲙⲛ̅ⲧⲧⲁⲥⲃⲁⲗ ⲡⲙⲉⲉⲩⲉ ⲙ̅ ⲡⲕ̅ϩⲏⲧ",
+      "ϩⲛ̅ ⲟⲩⲡⲟⲛⲩⲣⲓ̈ⲁ· Ⲟⲩⲙⲛ̅ⲧⲁⲧϯⲥⲟ̅ ⲟⲩⲙⲛ̅ⲧϣⲟⲩϣⲟ̇·",
+      "Ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ⲥⲉⲛⲁϫⲛⲟⲩⲕ ⲉ ⲣⲟⲟⲩ ⲉ ⲧⲃⲉ ϫⲉ ⲁⲕⲙⲟⲩⲣ",
+      "ⲙⲛ̅ ⲡⲉⲕⲥⲟⲛ· ⲁⲩⲱ ⲙ̅ⲡⲉ ⲕⲃⲱⲗ ϩⲛ̅ ⲟⲩⲁⲛⲁⲅⲕⲏ· ϩⲛ̅",
+      "ⲟⲩⲁⲅⲁⲡⲏ· ⲛ̅|ⲧⲉ ⲛⲟⲩⲧⲉ· ⟦i⟧Fol. 38b ⲟ̅ⲋ̅⟦/i⟧",
+      "Ⲙⲏ ⲙ̅ⲡⲉ ⲕⲥⲱⲧⲙ̅ ⲛ̅ⲧⲟⲕ ϫⲉ ϣⲁⲣⲉ ⲧⲁⲅⲁⲡⲏ ϩⲱⲃⲥ̅ ⲉ",
+      "ⲃⲟⲗ ⲉϫⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ⲛⲟⲃⲉ· Ⲁⲩⲱ ϫⲉ ⲧⲁⲓ̈ ⲧⲉ ⲑⲉ",
+      "ⲉⲧ ⲉϥⲛⲁⲁⲥ ⲛⲏⲧⲛ̅ ⲛ̅ϭⲓ ⲡⲉⲧⲛ̅ⲉⲓ̈ⲱⲧ ⲉⲧ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ·",
+      "ⲉⲧⲉⲧⲛ̅ ⲧⲙ̅ ⲕⲱ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉⲧⲛ̅ⲉⲣⲏⲩ ϩⲙ̅ ⲡⲉⲧⲛ̅ϩⲏⲧ",
+      "ϥⲛⲁⲕⲱ ⲛⲏⲧⲛ̅ ⲁⲛ ⲉ ⲃⲟⲗ ⲛ̅ϭⲓ ⲡⲉⲧⲛ̅ ⲉⲓ̈ⲱⲧ ⲉⲧ ϩⲛ̅ ⲙ̅",
+      "ⲡⲏⲩⲉ ⲛ̅ⲛⲉⲧⲛ̅ⲛⲟⲃⲉ· Ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲧⲉⲧⲛ̅ⲥⲟⲟⲩⲛ ⲛⲁⲙⲉ-",
+      "ⲣⲁⲁⲧⲉ ϫⲉ ⲁⲛϯ ϩⲓ̈ⲱⲱⲛ ⲙ̅ ⲡⲉⲭⲥ̅ ⲡⲁⲅⲁⲑⲱⲥ· ⲁⲩⲱ",
+      "ⲡⲙⲁⲓ̈ⲣⲱⲙⲉ· ⲙ̅ⲡⲣ̅ ⲧⲣⲛ̅ⲕⲁⲁⲛ ⲕⲁ ϩⲏⲩ ⲙ̅ⲙⲟϥ ⲉ",
+      "ⲧⲃⲉ ⲛⲉⲛ ϩⲃⲏⲩⲉ ⲉⲑⲟⲟⲩ ⲉⲁⲛⲉⲣⲏⲧ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅",
+      "ⲟⲩⲧⲃ̅ⲃⲟ̅· ⲉⲁⲛⲉⲣⲏⲧ ⲛ̅ ⲟⲩⲙⲛ̅ⲧⲙⲟⲛⲟⲭⲟⲥ· ⲙⲁⲣⲛ̅ⲣ̅",
+      "ⲛⲉⲥϩⲃⲏⲩⲉ ⲉⲧⲉ ⲛⲁⲓ ⲛⲉ· Ⲟⲩⲛⲏⲥϯⲁ· ⲟⲩϣⲗⲏⲗ· ⲁϫⲛ̅",
+      "ⲱϫⲛ̅· ⲟⲩⲧⲃ̅ⲃⲟ ⲛ̅ⲥⲱⲙⲁ ⲙⲛ̅ ⲟⲩⲧⲃ̅ⲃⲟ̅ ⲛ̅ ϩⲏⲧ· ⲉϣϫⲉ",
+      "ⲁⲛⲉⲣⲏⲧ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅ ⲟⲩⲧⲃ̅ⲃⲟ̅ ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲩⲧⲁϩⲟⲛ",
+      "ϩⲛ̅ ϩⲉⲛⲡⲟⲣⲛⲓ̈ⲁ· ⲉⲩⲟ ⲛ̅ⲟⲩⲁⲧⲟ̅ ⲛ̅ⲥⲙⲟⲧ· ⲡⲉϫⲁϥ",
+      "ⲅⲁⲣ ϫⲉ ⲁⲩⲡⲟⲣ|ⲛⲉⲩⲉ ϩⲛ̅ ϩⲁϩ ⲛ̅ⲥⲙⲟⲧ· ⲛⲉⲥⲛⲏⲩ· ⟦i⟧Fol. 39a ⲟ̅ⲍ̅⟦/i⟧",
+      "ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲩϭⲛ̅ⲧⲛ̅ ϩⲛ̅ ϩⲉⲛϩⲃⲏⲩⲉ ⲛ̅ ϯⲙⲉⲓⲛⲉ· ⲛ̅ⲥⲉϩⲉ",
+      "ⲉ ⲣⲟⲛ ϩⲁ ⲡⲉⲥⲏⲧ ⲛ̅ⲣⲱⲙⲉ ⲛⲓ̈ⲙ· ⲁⲛⲉⲣⲏⲧ ⲟⲛ ⲙ̅ⲙⲟⲛ",
+      "ⲉⲣ̅ ⲙⲁⲑⲏⲧⲏⲥ· ⲙ̅ ⲡⲉⲭⲥ̅· ⲙⲁⲣⲛ̅ ⲙⲟⲕϩⲛ̅ ϫⲉ ϣⲁⲣⲉ",
+      "ⲧⲙⲟⲕϩⲥ̅ ⲑⲙ̅ⲕⲉ ⲡϫⲱϩⲙ̅·",
+      "Ⲧⲉⲛⲟⲩ ⲇⲉ ⲉⲓⲥ ⲡⲁⲅⲱⲛ ⲕⲏ ⲉ ϩⲣⲁⲓ̈· ⲙ̅ⲡⲣ̅ ⲧⲣⲛ̅ⲃⲟⲗⲛ̅",
+      "ⲉ ⲃⲟⲗ· ϫⲉ ⲛ̅ⲛⲉ ⲛⲣ̅ ϩⲙϩⲁⲗ ⲙ̅ ⲡⲛⲟⲃⲉ· ⲁⲩⲕⲁⲑⲓⲥⲧⲁ",
+      "ⲙ̅ⲙⲟⲛ ⲛ̅ⲣⲉϥⲣ̅ⲟⲩⲟⲉⲓⲛ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲩϫⲓ̈-",
+      "ϫⲣⲟⲡ ⲉ ⲧⲃⲏⲏⲧⲛ̅ ⲙⲁⲣⲛ̅ ⲫⲟⲣⲉⲓ̈ ⲙ̅ ⲡⲕⲁ ⲣⲱϥ·",
+      "ⲁⲩⲙⲏⲏϣⲉ ⲅⲁⲣ ⲟⲩϫⲁⲓ̈ ϩⲙ̅ ⲡⲁⲓ̈ ⲛⲏⲫⲉ ⲙ̅ⲙⲱⲧⲛ̅·",
+      "ⲱ ⲛⲉⲥⲛⲏⲩ· ⲙ̅ⲡⲣ̅ ⲧⲣ ⲛ̅ϥⲓⲱⲡ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ϫⲉ ⲛ̅ⲛⲉ",
+      "ⲩϥⲓⲱⲡ ⲛⲙ̅ⲙⲁⲛ ϩⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲛ̅ ⲛ̅ⲕⲟⲗⲁⲥⲓⲥ· Ⲕⲁⲛ",
+      "ⲛ̅ⲧⲉⲧⲛ̅ ϩⲉⲛⲡⲁⲣⲑⲉⲛⲟⲥ· Ⲕⲁⲛ ⲛ̅ⲧⲉⲧⲉⲛ̅ ϩⲉⲛⲁⲡⲟⲧⲁⲕ-",
+      "ϯⲕⲟⲥ· Ⲕⲁⲛ ⲛ̅ⲧⲉⲧⲛ̅ ϩⲉⲛⲁⲛⲁⲭⲱⲣⲓ̈ⲧⲏⲥ· ⲡⲗⲏⲛ ϥⲛⲁ-",
+      "ϫⲟⲟⲥ ⲛⲁⲛ ϫⲉ ⲁⲩⲉⲓⲥ ⲡⲉⲧⲉ ⲡⲱⲓ ⲡⲉ· ⲙⲛ̅ ⲧⲉϥⲙⲏⲥⲉ |"
+     ]
+    }
+   ],
+   "ours": [
+    "shamelessness; the evil eye; the thought of your heart in wickedness; mercilessness; boasting. All these they will search out in you, because you were bound against your brother and did not loosen yourself, in need, in a love for God.",
+    "Have you not heard that love covers a multitude of sins? And: So will your Father in heaven do to you: if you do not forgive one another from your heart, your Father in heaven will not forgive you your sins. Look, you know, my beloved, that we have put on Christ, the good one and the lover of humankind. Let us not abandon him for our evil deeds, when we promised God a holiness, when we promised a monastic life. Let us do its works, which are these: fasting, unceasing prayer, purity of body and purity of heart.",
+    "If we promised God a holiness, let us not be caught in fornications, made shapeless; for he said: They spread themselves out in many shapes. Brothers, let us not be found in deeds of this kind, and found beneath all people. We have also promised to be disciples of Christ; let us grieve, for grief purifies defilement. Now look, the contest is set out; let us not slacken, lest we become slaves of sin. They appointed us lights of the world: let us not bring reproach on account of ourselves. Let us wear silence, for many have been saved by it.",
+    "Be sober, brothers: let us not carry tales against one another, lest they carry them against us in the hour of punishments. Whether you are virgins, or renunciants, or anchorites, he will still say to us: Behold what is mine, with its interest;"
+   ]
+  },
+  {
+   "n": "21",
+   "label": "Page 21",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧Fol. 39b ⲟ̅ⲏ̅⟦/i⟧ ϥⲛⲁϭⲛ̅ⲁⲣⲓ̈ⲕⲉ ⲉ ⲣⲟⲛ ⲛϥ̅ϫⲟⲟⲥ ⲛⲁⲛ ϫⲉ ⲉⲥⲧⲱⲛ ⲑⲃ̅-",
+      "ⲥⲱ ⲙ̅ ⲡⲙⲁ ⲛ̅ ϣⲉⲗⲉⲉⲧ· Ⲉϥⲧⲱⲛ ⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ ⲛ̅ⲗⲁⲙ-",
+      "ⲡⲁⲥ· Ⲉϣϫⲉ ⲛ̅ⲧⲟⲕ ⲡⲉ ⲡⲁ ϣⲏⲣⲉ· ⲉⲥⲧⲱⲛ ⲧⲁ ϩⲟⲧⲉ·",
+      "ⲉϣϫⲉ ⲁⲕⲙⲉⲥⲧⲱⲓ̈ ϩⲙ̅ ⲡⲉⲓ̈ ⲕⲟⲥⲙⲟⲥ· ⲉⲓⲉ ⲥⲁϩⲱⲱⲕ ⲉ",
+      "ⲃⲟⲗ ⲙ̅ⲙⲟⲓ̈ ϫⲉ ⲛ̅ ϯⲥⲟⲟⲩⲛ ⲙ̅ⲙⲟⲕ ⲁⲛ· Ⲉϣϫⲉ ⲁⲕ-",
+      "ⲙⲉⲥⲧⲉ ⲡⲉⲕⲥⲟⲛ· ⲉⲓⲉ ⲕⲟ̅ ⲛ̅ ϣⲙ̅ⲙⲟ̅ ⲉ ⲧⲁ ⲙⲛ̅ⲧⲉⲣⲟ̅·",
+      "Ⲉϣϫⲉ ⲁⲕⲙⲟⲩⲣ ⲙⲛ̅ ⲡⲉⲕⲥⲟⲛ ⲙ̅ⲡⲉ ⲕⲕⲱ ⲛⲁϥ ⲉ ⲃⲟⲗ·",
+      "ⲉⲓ ⲥⲉⲛⲁⲙⲟⲩⲣ· ⲛ̅ ⲛⲕ̅ϭⲓϫ ϩⲓ̈ ⲡⲁϩⲟⲩ ⲙ̅ⲙⲟⲕ ⲙⲛ̅",
+      "ⲛⲕ̅ⲟⲩⲣⲏⲏⲧⲉ ⲛ̅ⲥⲉⲛⲟⲩϫⲉ ⲙ̅ⲙⲟⲕ ⲉ ⲡⲕⲁⲕⲉ ⲉⲧ ϩⲓ̈ ⲃⲟⲗ",
+      "ⲉϥⲛⲁϣⲱⲡⲉ ⲙ̅ⲙⲁⲩ ⲛ̅ϭⲓ ⲡⲣⲓ̈ⲙⲉ· ⲁⲩⲱ ⲡϭⲁϩϭⲉϩ ⲛ̅",
+      "ⲛ̅ⲟⲃϩⲉ· Ⲉϣϫⲉ ⲁⲕϩⲓ̈ⲟⲩⲉ ⲉ ⲡⲉⲕⲥⲟⲛ· ⲉⲓⲉ ⲥⲉⲛⲁⲧⲁⲁⲕ",
+      "ⲉⲧⲟϥⲓⲧⲟⲩ ⟦i⟧(?)⟦/i⟧ ⲛ̅ ϩⲉⲛⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ⲁⲧⲛⲁ ⲛ̅ⲥⲉⲫⲣⲁⲅⲉⲗ-",
+      "ⲗⲟⲩ ⲙ̅ⲙⲟⲕ ϩⲛ̅ ϩⲉⲛⲙⲁⲥϯⲅⲝ̅ ⲛ̅ⲕⲱϩⲧ̅ ϣⲁ ⲉⲛⲉϩ· Ⲙ̅ⲡⲉ",
+      "ⲕϯⲥⲟ̅ ⲉ ⲧⲁ ϩⲓ̈ⲕⲱⲛ· ⲁⲕⲥⲱϣⲧ̅· ⲁⲕⲃⲁⲃⲱⲱⲧ· ⲁⲕϯ-",
+      "ϣⲓⲡⲉ ⲛⲁⲓ̈· ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ⲛ ϯⲛⲁϯⲥⲟ̅ ⲁⲛ ⲉ ⲣⲟⲕ· ϩⲙ̅",
+      "ⲡϩⲱϣ ⲛ̅ ⲧⲉⲕⲁⲛⲁⲅⲕⲏ·",
+      "⟦i⟧Fol. 40a* ⲟ̅ⲑ̅| * ⲕⲁⲁⲕ· ⲉⲕ is written on the lower margin of this page in a different coloured ink.⟦/i⟧ Ⲙ̅ⲡⲉ ⲕⲣ̅ ⲉⲓⲣⲏⲛⲏ ⲙⲛ̅ ⲡⲉⲕⲥⲟⲛ ϩⲙ̅ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ· Ⲁⲛⲟⲕ",
+      "ϩⲱⲱⲧ ⲙⲛ̅ⲧⲁⲓ̈ ⲛⲙ̅ⲙⲁⲕ· ϩⲙ̅ ⲡⲉϩⲟⲟⲩ· ⲙ̅ ⲡⲛⲟϭ",
+      "ⲛ̅ϩⲁⲡ· Ⲁⲕⲥⲉϣϥ̅ ⲡϩⲏⲕⲉ· ⲁⲛⲟⲕ ϩⲱ ⲡⲉⲧ ⲕ̅ⲥⲱϣ",
+      "ⲙ̅ⲙⲟϥ· Ⲁⲕϩⲓ̈ⲟⲩⲉ ⲉ ⲡⲉⲃⲓ̈ⲏⲛ· ⲛ̅ⲧⲕ̅ ⲡⲉϣⲃⲏⲣ ϩⲱⲱⲕ",
+      "ⲙ̅ ⲡⲉⲛⲧ ⲁϥϩⲓ̈ⲟⲩⲉ ⲉ ⲣⲟⲓ̈ ϩⲙ̅ ⲡⲁ ⲑⲃ̅ⲃⲓⲟ ϩⲓ̈ ⲡⲉⲥⲣ̅ⲟ̅ⲥ̅·",
+      "Ⲙⲏ ⲁⲓ̈ϣⲁⲁⲧⲕ̅ ⲛ̅ⲗⲁⲁⲩ ϩⲛ̅ ⲧⲁ ⲁⲡⲟⲇⲏⲙⲓ̈ⲁ ⲉ ⲡⲕⲟⲥ-",
+      "ⲙⲟⲥ· Ⲙⲏ ⲙ̅ⲡⲉ ⲓⲭⲁⲣⲓⲍⲉ ⲛⲁⲕ ⲙ̅ ⲡⲁ ⲥⲱⲙⲁ ⲙⲛ̅ ⲡⲁ",
+      "ⲥⲛⲟϥ ⲛ̅ ⲟⲩϩⲣⲉ ⲛ̅ ⲱⲛϩ̅· Ⲙⲏ ⲙ̅ⲡⲉ ⲓϫⲓ̈ϯⲡⲉ ⲙ̅ ⲡⲙⲟⲩ",
+      "ϩⲁ ⲣⲟⲕ ϣⲁⲛ ϯⲥⲟⲧⲕ̅· Ⲙⲏ ⲙ̅ⲡⲉ ⲓⲧⲁⲙⲟⲕ ⲉ ⲡⲙⲩⲥ-",
+      "ⲧⲏⲣⲓⲟⲛ ⲛⲙ̅ ⲡⲏⲩⲉ· ϫⲉ ⲉⲓⲛⲁⲁⲕ ⲛⲁⲓ̈ ⲛ̅ⲥⲟⲛ ϩⲓ̈ ϣⲃⲏⲣ·",
+      "Ⲙⲏ ⲙ̅ⲡⲉ ⲓϯ ⲉⲝⲟⲩⲥⲓⲁ ⲛⲁⲕ ⲉ ϩⲱⲙ ⲉϫⲛ̅ ⲛ̅ϩⲟϥ ⲙⲛ̅",
+      "ⲛ̅ⲟⲩⲟⲟϩⲉ· ⲁⲩⲱ ⲉϫⲛ̅ ⲧϭⲟⲙ ⲧⲏⲣⲥ̅ ⲙ̅ ⲡϫⲁϫⲉ ⁛—",
+      "Ⲙⲏ ⲙ̅ⲡⲉ ⲓϯ ⲛⲁⲕ ⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲙ̅ ⲡⲁϩⲣⲉ ⲛ̅ ⲱⲛϩ̅",
+      "ⲛⲁⲓ̈ ⲉⲧ ⲉⲕⲛⲁⲟⲩϫⲁⲓ̈ ⲛ̅ϩⲏⲧⲟⲩ· Ⲛⲁϭⲟⲙ ⲙⲛ̅ ⲛⲁ-",
+      "ⲙⲁⲉⲓⲛ· ⲙⲛ̅ ⲛⲁϣⲡⲏⲣⲉ· ⲛⲁⲓ̈ ⲛ̅ⲧ ⲁⲓ̈ⲫⲟⲣⲉⲓ ⲙ̅ⲙⲟⲟⲩ",
+      "⟦i⟧Fol. 40b ⲡ̅⟦/i⟧ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ· ⲛ̅ϩⲟⲡ|ⲗⲟⲛ ⲛ̅ ⲧⲙⲛ̅ⲧⲙⲁⲧⲟⲓ̈· ⲁⲓⲧⲁⲁⲩ"
+     ]
+    }
+   ],
+   "ours": [
+    "he will find fault with us and say to us: Where is the wedding garment? Where is the light of the lamps? If you are my son, where is my fear? If you loved me in this world, then take yourself away from me, for I do not know you. If you hated your brother, you are a stranger to my kingdom. If you were bound against your brother and did not forgive him, they will bind your hands behind you, and your feet, and throw you into the outer darkness; there will be the weeping and the gnashing of teeth. If you struck your brother, they will hand you over to merciless angels who torment, and they will flog you with whips of fire forever.",
+    "You did not spare my image: you despised it, you mocked it, you put it to shame. So I will not spare you in the distress of your need. You did not make peace with your brother in this world; I too have no peace with you on the day of the great judgment. You despised the poor man: it is I whom you despised. You struck the wretched: you are the companion of the one who struck me in my humiliation on the cross.",
+    "Did I refuse you anything in my sojourn in the world? Did I not grant you my body and my blood as a medicine of life? Did I not take death on myself for you, until I redeemed you? Did I not teach you the mystery of heaven, so that I might make you a brother and a friend to me? Did I not give you authority to tread on snakes and scorpions, and on all the power of the enemy? Did I not give you many medicines of life, by which you would be saved — my powers and my signs and my wonders, which I carried in the world, the weapons of my discipleship? I gave them"
+   ]
+  },
+  {
+   "n": "22",
+   "label": "Page 22",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲁⲕ· ϫⲉ ⲉⲕⲉϩⲟⲕ̅ⲕ̅ ⲛ̅ϩⲏⲧⲟⲩ· ⲛⲅ̅ ⲧⲁⲩⲟ̅ ⲉ ⲡⲉⲥⲏⲧ ⲛ̅",
+      "ⲅⲟⲗⲓ̈ⲁⲑ· ⲉⲧⲉ ⲡⲁⲓ̈ ⲡⲉ ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ· Ⲧⲉⲛⲟⲩ ⲟⲩ ⲡⲉⲧ",
+      "ⲕ̅ϣⲁⲁⲧ ⲙ̅ⲙⲟϥ ϫⲉ ⲉⲕⲉⲣ̅ ϣⲙ̅ⲙⲟ̅ ⲉ ⲣⲟⲓ̈· ⲧⲉⲕⲁⲙⲉ-",
+      "ⲗⲉⲓ̈ⲁ ⲙⲁⲩⲁⲁⲕ ⲧⲛ̅ⲧⲁⲥⲛⲟϫⲕ̅ ⲉ ⲡϣⲓ̈ⲕ ⲛ̅ ⲁⲙⲛ̅ⲧⲉ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ϣⲏ̣ⲣⲉ· ⲛⲁⲓ̈ ⲙⲛ̅ ⲛⲉⲧⲟ̅ ⲛ̅ⲛⲟϭ ⲛⲁⲓ̈",
+      "ⲧⲛ̅ⲛⲁⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲟⲩ ⲉⲛϣⲁⲛⲁⲙⲉⲗⲉⲓ̈ ⲛ̅ⲧⲛ̅ ⲧⲙ̅ ⲥⲱⲧⲙ̅",
+      "ⲉ ⲕⲱ· ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· Ⲙⲁⲣⲛ̅ ⲛⲏⲫⲉ· ⲛ̅ⲧⲛ̅ⲥⲟⲩⲛ̅",
+      "ⲛ̅ⲁⲣⲉⲧⲏ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲛⲁⲓ ⲉⲧ ⲛⲁⲃⲟⲏⲑⲉⲓ ⲉ ⲣⲟⲛ· ⲙ̅",
+      "ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡⲙⲟⲩ· Ⲛⲉⲓ ⲣⲉϥⲣ̅ϩⲙ̅ⲙⲉ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ·",
+      "ⲙ̅ ⲡⲡⲟⲗⲩⲙⲟⲥ ⲉⲧ ⲛⲁϣⲧ̅· ⲁⲩⲱ ⲉⲧ ϩⲁ ϩⲟⲧⲉ· Ⲛⲉⲓ",
+      "ⲣⲉϥⲧⲟⲩⲛⲉⲥ ⲯⲩⲭⲏ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ· Ⲛ ϣⲟⲣⲡ̅",
+      "ⲙⲉⲛ ⲁⲩϯ ⲉ ⲧⲟⲟⲧⲛ̅ ⲛ̅ ⲟⲩⲡⲓⲥϯⲥ· ⲙⲛ̅ ⲟⲩⲥⲟⲟⲩⲛ ⲉ",
+      "ⲧⲣⲉ ⲛⲛⲟⲩϫⲉ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲙⲛ̅ⲧⲁⲧⲁⲧⲛⲁϩⲧⲉ ϩⲣⲁⲓ̈ ⲛ̅",
+      "ϩⲏⲧⲛ̅· Ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁⲩϯ ⲉ ⲧⲟⲟⲧⲛ̅ ⲛ̅ ⲟⲩⲥⲟⲫⲓⲁ ⲙⲛ̅",
+      "ⲟⲩⲙⲛ̅ⲧⲥⲁⲃⲉ· ⲉ ⲧⲣⲉ ⲛⲥⲟⲩⲛ̅ ⲡⲙⲉⲉⲩⲉ ⲙ̅ ⲡⲇⲓ̈ⲁⲃⲟ-",
+      "ⲗⲟⲥ· | ⲛ̅ⲧⲛ̅ⲡⲱⲧ ⲉ ⲃⲟⲗ ⲙ̅ⲙⲟϥ ⲛ̅ⲧⲛ̅ⲙⲉⲥⲧⲱϥ· ⟦i⟧Fol. 41a ⲡ̅ⲁ̅⟦/i⟧",
+      "Ⲁⲩⲧⲁϣⲉⲟ̅ⲉⲓϣ ⲛⲁⲛ ⲛ̅ ⲟⲩⲛⲏⲥϯⲁ ⲙⲛ̅ ⲟⲩϣⲗⲏⲗ·",
+      "ⲙⲛ̅ ⲟⲩⲉⲅⲕⲣⲁϯⲁ· ⲛⲁⲓ̈ ⲉⲧ ⲛⲁϯ ⲛ̅ ⲟⲩϫⲁⲙⲏ ⲙⲛ̅",
+      "ⲟⲩϩⲣⲟⲕ· ⲙ̅ ⲡⲥⲱⲙⲁ ϩⲓ̈ⲧⲛ̅ ⲙ̅ ⲡⲁⲑⲟⲥ :—",
+      "Ⲁⲩϯ ⲛⲁⲛ ⲛ̅ ⲟⲩⲧⲃ̅ⲃⲟ̅ ⲙⲛ̅ ⲟⲩϩⲁⲣⲉϩ· ⲛⲁⲓ ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲛⲁⲟⲩⲱϩ ⲛ̅ϩⲏⲧⲛ̅ ⲉ ⲧⲃⲏⲏⲧⲟⲩ :— Ⲁⲩϯ ⲛⲁⲛ ⲛ̅ ⲟⲩⲙⲛ̅ⲧ-",
+      "ϩⲁⲣϣ̅ ϩⲏⲧ ⲙⲛ̅ ⲟⲩⲙⲛ̅ⲧⲣⲙ̅ⲣⲁϣ· ⲉⲛϣⲁⲛϩⲁⲣⲉϩ ⲉ ⲛⲁⲓ̈",
+      "ⲧⲏⲣⲟⲩ· ⲧⲛ̅ⲛⲁⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ̈ ⲙ̅ ⲡⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲁⲩϯ ⲛⲁⲛ ⲛ̅ ⲟⲩⲁⲅⲁⲡⲏ ⲙⲛ̅ ⲟⲩⲉⲓⲣⲏⲛⲏ· ⲛⲉⲓ ⲇⲩⲛⲁ-",
+      "ⲧⲟⲥ ϩⲙ̅ ⲡⲡⲟⲗⲩⲙⲟⲥ· ⲙⲉⲣⲉ ϫⲁϫⲉ ⲅⲁⲣ ⲉϣϩⲱⲡ ⲉ",
+      "ϩⲟⲩⲛ ⲉ ⲡⲙⲁ ⲉⲧ ⲉⲣⲉ ⲛⲁⲓ̈ ⲛ̅ϩⲏⲧϥ̅· Ⲁⲩϩⲱⲛ ⲉ ⲧⲟⲟⲧⲛ̅",
+      "ⲉ ⲧⲃⲉ ⲡⲣⲁϣⲉ ϫⲉ ⲉⲛⲉⲙⲓ̈ϣⲉ ⲙⲛ̅ ⲧⲗⲩⲡⲏ ⲛ̅ϩⲏⲧϥ̅·",
+      "Ⲁⲩⲧⲥⲁⲃⲟⲛ ⲇⲉ ⲟⲛ ⲉⲩⲙⲛ̅ⲧⲣⲉϥϯ ⲙⲛ̅ ⲟⲩⲙⲛ̅ⲧⲭⲥ̅·",
+      "Ⲁⲩϯ ⲛⲁⲛ ⲙ̅ ⲡⲉϣⲗⲏⲗ ⲉⲧ ⲟⲩⲁⲁⲃ ⲙⲛ̅ ⲟⲩϩⲩⲡⲟⲙⲟⲛⲏ",
+      "ⲛⲁⲓ̈ ⲉϣⲁⲩⲙⲉϩ ⲧⲉⲯⲩⲭⲏ ⲛ̅ ⲟⲩⲟⲉⲓ̈ⲛ· Ⲁⲩϯ ⲛⲁⲛ ⲛ̅",
+      "ⲟⲩ|ⲙⲛ̅ⲧϫⲡⲓ̈ⲏⲧ ⲙⲛ̅ ⲟⲩⲙⲛ̅ⲧⲃⲁⲗϩⲏⲧ· ⲛⲁⲓ̈ ⲉϣⲁⲩⲱϫⲛ̅· ⟦i⟧Fol. 41b ⲡ̅ⲃ̅⟦/i⟧",
+      "ⲛ̅ ⲧⲕⲁⲕⲓ̈ⲁ· Ⲁⲩⲥϩⲁⲓ ⲛⲁⲛ ⲛ̅ ⲟⲩⲙⲛ̅ⲧⲁⲧⲕⲣⲓ̈ⲛⲉ· ϫⲉ",
+      "ⲉⲛⲉϫⲣⲟ̅ ⲉ ⲡϭⲟⲗ ⲡⲉⲓ ϫⲃⲉⲓ̈ⲛ ⲉⲑⲟⲟⲩ ⲉⲧ ϩⲙ̅ ⲡⲣⲱⲙⲉ·",
+      "Ⲉⲛ ⲧⲙ̅ ⲕⲣⲓⲛⲉ ⲅⲁⲣ ⲛ̅ⲥⲉⲛⲁⲕⲣⲓⲛⲉ ⲙ̅ⲙⲟⲛ ⲁⲛ ϩⲙ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "to you, so that you might arm yourself with them and bring down Goliath, that is, the devil. Now what do you lack, that you should be a stranger to me? Your carelessness alone has thrown you into the pit of Amente.",
+    "Now then, my son, these things and things greater than these we will hear if we are careless and do not listen, so as to forgive one another. Let us be sober and know the virtues of God, which will help us on the day of death. These are the stewards in the midst of the hard and fearful war; these raise souls up from among the dead.",
+    "First they gave us faith and knowledge, so that we might cast out the unbelief that is in us. After that they gave us wisdom and understanding, so that we might know the thought of the devil, and flee from him and hate him. They appointed for us fasting and prayer and self-control, which give strength and calm to the body against the passions. They gave us purity and watchfulness, for whose sake God will dwell in us. They gave us long-suffering and gentleness; if we keep all these, we will inherit the glory of God. They gave us love and peace, these mighty ones in the war, for no enemy can hide himself in the place where these are. They commanded us concerning joy, so that we might fight sorrow with it. They taught us generosity and goodness. They gave us the holy prayer and endurance, which fill the soul with light. They gave us lowliness and simplicity of heart, which destroy wickedness. They wrote for us a freedom from judging, so that we might overcome the enemy, this evil anger that is in a person. For if we do not judge, they will not judge us on"
+   ]
+  },
+  {
+   "n": "23",
+   "label": "Page 23",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡϩⲁⲡ· Ⲟⲩⲙⲛ̅ⲧⲣⲉϥϣⲡ̅ϩⲓⲥⲉ ⲅⲁⲣ· ⲙⲛ̅",
+      "ⲟⲩⲙⲛ̅ⲧⲣⲉϥϫⲓ̈ⲧ ⲛ̅ ⲛ̅ϭⲟⲛⲥ̅· ⲁⲩⲧⲁⲁⲩ ⲛⲁⲛ· ϫⲉ ⲛ̅ⲛⲉ-",
+      "ⲥⲧⲁⲩⲟ ⲟⲛ ⲉ ϩⲣⲁⲓ̈ ⲛ̅ϭⲓ ⲧⲙⲛ̅ⲧⲣⲉϥϫⲛⲁⲁⲩ· ⲛ̅ⲧⲁ",
+      "Ⲛⲉⲛⲉⲓⲟⲟⲧⲉ ⲅⲁⲣ ϫⲉⲕ ⲡⲉⲩⲃⲓⲟⲥ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩϩⲕⲟ̅ ⲙⲛ̅",
+      "ⲟⲩⲉⲓⲃⲉ· ⲙⲛ̅ ϩⲉⲛⲙⲟⲕϩⲥ̅ ⲉⲩⲟϣ ϣⲁⲛⲧ ⲟⲩϫⲡⲟ̅ ⲛⲁⲩ",
+      "ⲙ̅ ⲡⲧⲃ̅ⲃⲟ· Ⲙⲁⲗⲓⲥⲧⲁ ⲉⲩⲡⲏⲧ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲙⲛ̅ⲧⲣⲉϥⲥⲉ",
+      "ⲏⲣⲡ̅· ⲧⲁⲓ̈ ⲉⲧ ⲙⲏϩ ⲛ̅ ⲟⲥⲉ ⲛⲓ̈ⲙ· Ⲉⲣⲉ ⲛⲉⲓ̈ ϣⲧⲟⲣⲧⲣ̅·",
+      "ⲙⲛ̅ ⲛⲉⲓ̈ ⲧⲁⲣⲁⲭⲏ· ⲙⲛ̅ ⲛⲉⲓ̈ ⲁⲧⲁⲝⲓ̈ⲁ ϩⲛ̅ ⲛⲉⲛⲙⲉⲗⲟⲥ",
+      "ⲉ ⲧⲃⲉ ⲡⲉϩⲟⲩⲟ ⲙ̅ ⲡⲏⲣⲡ̅· ⲟⲩⲗⲓ̈ⲃⲉ ⲡⲉ ⲉϥⲟϣ ⲛ̅ⲛⲟⲃⲉ·",
+      "ⲡⲉϣ ⲛⲁⲡⲉ· ⲙⲛ̅ ⲡⲉⲥⲣⲟϥⲣⲉϥ ⲛ̅ ⲛ̅ⲕⲁⲣⲡⲟⲥ·",
+      "Ⲑⲩⲇⲟⲛⲏ ⲅⲁⲣ ⲛ̅ ⲧⲙⲛ̅ⲧⲁⲧⲥⲉⲓ̈ ϣⲁⲥⲣ̅ ⲡⲗⲟⲅⲓⲥⲙⲟⲥ",
+      "⟦i⟧Fol. 42a ⲡ̅ⲅ̅⟦/i⟧ ⲛ̅ⲥⲟϭ· ⲛⲥ̅ⲣ̅ ⲧⲥⲩ|ⲛⲏⲇⲏⲥⲓⲥ ⲛ̅ ⲁⲧ ϣⲓ̈ⲡⲉ· ⲛⲥ̅ⲥⲱⲗⲡ̅ ⲉ",
+      "ⲃⲟⲗ ⲙ̅ ⲡⲉⲭⲁⲗⲓⲛⲟⲥ ⲙ̅ ⲡⲗⲁⲥ· Ⲡⲟⲩⲣⲟⲧ ⲙ̅ ⲡⲧⲏⲣϥ̅·",
+      "ⲡⲉⲧ ⲙ̅ ϯⲗⲩⲡⲏ ⲙ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲏ· ⲛ̅ⲧⲛ̅ ⲧⲙ̅",
+      "ⲡⲱϣⲥ̅ ϩⲛ̅ ⲟⲩϩⲩⲇⲟⲛⲏ· Ⲁ ⲡⲟⲩⲏⲏⲃ ⲅⲁⲣ ⲡⲉϫⲁϥ",
+      "ⲙⲛ̅ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ ⲡⲱϣⲥ̅ ⲉ ⲧⲃⲉ ⲡⲏⲣⲡ̅· ⲟⲩⲁⲧⲁ-",
+      "ⲙⲁϩⲧⲉ ⲡⲉ ⲡⲏⲣⲡ̅ ⲟⲩⲥⲱϣ ⲡⲉ ⲡϯϩⲉ· ⲡⲉⲧ ⲛⲁⲧⲁⲁϥ",
+      "ⲉ ⲛⲁⲓ̈· ⲛϥ̅ⲛⲁϣⲱⲡⲉ ⲁⲛ ⲉϥⲟⲩⲁⲁⲃ ⲉ ⲛⲟⲃⲉ· Ⲛⲁⲛⲟⲩ",
+      "ⲡⲏⲣⲡ̅· ⲉⲕϣⲁⲛⲥⲟⲟϥ ϩⲛ̅ ⲟⲩⲣⲱϣⲉ· Ⲉⲕϣⲁⲛϯ ⲛⲉⲕ-",
+      "ⲃⲁⲗ ⲉ ϩⲉⲛⲫⲩⲁⲗⲏ· ⲙⲛ̅ ϩⲉⲛⲁⲡⲟⲧ ⲕⲛⲁⲙⲟⲟϣⲉ ⲉⲕⲕⲏ",
+      "ⲕⲁ ϩⲏⲩ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲥⲁϩⲙⲥ̅·",
+      "Ⲟⲩⲟⲛ ϭⲉ ⲛⲓⲙ· ⲛ̅ⲧⲁⲩⲥⲃ̅ⲧⲱⲧⲟⲩ ⲉⲣ̅ ⲙⲁⲑⲏⲧⲏⲥ ⲛ̅ ⲓⲥ̅·",
+      "ⲙⲁⲣⲟⲩⲥⲁϩⲱⲟⲩ ⲉ ⲃⲟⲗ· ⲙ̅ ⲡⲏⲣⲡ̅ ⲙⲛ̅ ⲡϯϩⲉ· ⲉⲣⲉ",
+      "ⲛⲉⲛⲉⲓⲟⲟⲧⲉ ⲅⲁⲣ ⲥⲟⲟⲩⲛ ⲉ ⲡⲉϩⲟⲩⲟ̅ ⲙ̅ ⲡⲟⲥⲉ ⲉⲧ",
+      "ⲛⲁϣⲱⲡⲉ ⲉ ⲧⲃⲉ ⲡⲏⲣⲡ̅· ⲁⲩⲥⲁϩⲱⲟⲩ ⲉ ⲃⲟⲗ ⲙ̅ⲙⲟϥ·",
+      "ⲉϣⲁⲩⲥⲉ ⲟⲩⲕⲟⲩⲓ̈ ⲅⲁⲣ ⲙ̅ⲙⲁⲧⲉ· ⲉ ⲧⲃⲉ ⲡϣⲱⲛⲉ·",
+      "Ⲉϣϫⲉ ⲛ̅ⲧⲁⲩϯ ⲟⲩⲕⲟⲩⲓ̈ ⲅⲁⲣ ⲉ ⲧⲟⲟ̅ⲧϥ̅ ⲙ̅ ⲡⲛⲟϭ ⲛ̅",
+      "ⲣ̅ⲅⲁⲧⲏⲥ ⲇⲓ̈ⲙⲱⲑⲉⲟⲥ ⲡⲁⲓ ⲉⲧ ⲉⲣⲉ ⲡⲉϥⲥⲱⲙⲁ ⲟϣ",
+      "⟦i⟧Fol. 42b ⲡ̅ⲇ̅⟦/i⟧ ⲛ̅ ϣⲱ|ⲛⲉ· ⲉⲓⲉ ⲡⲉⲧ ⲃ̅ⲣⲃⲣ̅ ϩⲛ̅ ⲧⲕⲁⲕⲓ̈ⲁ ⲛ̅ ⲧⲁⲅⲙⲏ ⲛ̅",
+      "ⲧⲙⲛ̅ⲧϣⲏⲣⲉ ϣⲏⲙ· ⲉⲩⲟϣ ϩⲓ̈ ϫⲱϥ ⲛ̅ϭⲓ ⲛ̅ ϫⲱϩⲙ̅",
+      "ⲛⲙ̅ ⲡⲁⲑⲟⲥ· ⲟⲩ ⲡⲉ ϯⲛⲁϫⲟⲟϥ ⲛⲁⲩ· ϯⲣ̅ ϩⲟⲧⲉ· ⲉ",
+      "ϫⲟⲟⲥ· ϫⲉ ⲙ̅ⲡⲣ̅ ⲧⲣϥ̅ⲥⲱ ⲉ ⲡⲧⲏⲣϥ̅ ϫⲉ ⲛ̅ⲛⲉ ⲟⲩⲁ·",
+      "ⲉϥⲙⲟⲥⲧⲉ ⲙ̅ ⲡϥ̅ⲟⲩϫⲁⲓ̈ ⲕⲣⲙ̅ⲣⲙ̅ ⲉ ⲣⲟⲓ̈· Ⲛⲉⲓ̈ ϣⲁϫⲉ",
+      "ⲅⲁⲣ ϩⲟ̅ⲣϣ̅ ⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲙ̅ ⲡⲉⲟⲩⲟⲉⲓ̈ϣ·"
+     ]
+    }
+   ],
+   "ours": [
+    "the day of judgment. Long-suffering and the bearing of wrongs they gave us, too, so that the spirit of blaming might not rise up again.",
+    "For our fathers finished their life in hunger and thirst and many griefs, until they gained purity, keeping away above all from wine-drinking, which is full of every loss. These disorders and troubles and confusions in our members come from too much wine: it is a madness full of sin, a looseness, and the scattering of the fruits. For the pleasure of wine-drinking makes the reasoning foolish, and brings the conscience to shamelessness, and breaks the bridle of the tongue — the joy of all of it, the one that grieves the Holy Spirit — so that we cannot spread it out in pleasure.",
+    "For the priest, it says, and the prophet went astray because of wine. Wine is a thing without restraint; drunkenness is contemptible. Whoever gives himself to these will not stay pure of sins. Wine is good if you drink it in measure. If you set your eyes on bowls and cups, you will walk naked like a madman. So let all who have made themselves ready to be disciples of Iēsous keep away from wine and drunkenness, for our fathers, knowing how much loss comes from wine, kept away from it; they drank only a little, on account of sickness. For if they gave a little into the hand of the great worker Dimōtheos (Timothy), whose body was many times sick, what of one who is boiling with the wickedness of youth, upon whom the defilements and the passions are many? What shall I say to them? I am afraid to say it. Do not let him drink at all, lest anyone who hates his own salvation grumble against me. For these words are heavy for many at this time."
+   ]
+  },
+  {
+   "n": "24",
+   "label": "Page 24",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲡⲗⲏⲛ ⲛⲁⲙⲉⲣⲁⲧⲉ· ⲛⲁⲛⲟⲩⲥ ⲉ ϩⲁⲣⲉϩ ⲁⲩⲱ ⲟⲩϩⲏⲩ",
+      "ⲡⲉⲧ ⲙⲟⲕϩⲥ̅· Ⲡⲉⲧ ⲛⲁⲙⲟⲕϩϥ̅ ⲅⲁⲣ· ϥⲛⲁⲧⲟⲩϫⲟ ⲙ̅",
+      "ⲡⲉϥϫⲟⲓ̈ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲗⲩⲙⲏⲛ ⲙ̅ ⲡⲟⲩϫⲁⲓ ⲉⲧ ⲛⲁⲛⲟⲩϥ·",
+      "Ⲁⲩⲱ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲩⲱ ϥⲛⲁⲥⲉⲓ ⲛ̅ ⲛⲁⲅⲁⲑⲟⲛ ⲛ̅ ⲧⲡⲉ·",
+      "Ⲡⲛⲟϭ ⲇⲉ ⲟⲛ· ⲉ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ· ⲁⲩϯ ⲉ ⲧⲟⲟⲧⲛ̅ ⲙ̅",
+      "ⲡⲉⲑⲃ̅ⲃⲓ̈ⲟ ⲡⲁⲓ̈ ⲉⲧ ⲣⲟⲉⲓ̈ⲥ ⲉⲛⲁⲣⲉⲧⲏ ⲧⲏⲣⲟⲩ· Ⲧⲉⲓ ⲛⲟϭ",
+      "ⲛ̅ ϭⲟⲙ ⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ϭⲟⲟⲗⲉϥ ⲙ̅ⲙⲟⲥ",
+      "ⲉϥⲛⲏⲩ ⲉ ⲡⲕⲟⲥⲙⲟⲥ ⲡⲉ ⲡⲉⲑⲃ̅ⲃⲓ̈ⲟ· ⲡⲥⲟⲃⲧ̅ ⲛ̅ ⲛ̅ⲁⲣⲉⲧⲏ·",
+      "Ⲡⲉⲑⲩⲥⲁⲩⲣⲟⲥ ⲛ̅ ⲛⲉⲡⲣⲁⲝⲓⲥ· ⲡϩⲟⲡⲗⲟⲛ ⲛ̅ ⲣⲉϥ-",
+      "ⲛⲟⲩϩⲙ̅· ⲡⲉⲑⲉⲣⲁⲡⲉⲩⲧⲏⲥ ⲙ̅ ⲡⲗⲩⲡⲏ ⲛⲓ̈ⲙ· ⲛ̅ ⲧⲉⲣ",
+      "ⲟⲩⲧⲁⲙⲓ̈ⲟ ⲇⲉ ⲛ̅ ⲛⲉⲓ̈ ϣⲛ̅ⲥ· ⲙⲛ̅ ⲛⲉⲓⲉ ⲡⲛⲟⲩⲃ ⲉ ⲧⲉⲥ-",
+      "ⲕⲩⲛⲏ ⲙⲛ̅ ⲛⲉⲓ̈ ⲕⲟⲥⲙⲏⲥⲓ̈ⲥ | ⲧⲏⲣⲟⲩ ⲛ̅ⲧⲁⲩϩⲟⲃⲥⲟⲩ ⲛ̅ ⟦i⟧Fol. 43a ⲡ̅ⲉ̅⟦/i⟧",
+      "ⲟⲩϩⲱⲃⲥ̅ ⲛ̅ϭⲟⲟⲩⲛⲉ :—",
+      "Ⲟⲩⲉⲗⲁⲭⲓⲥⲧⲟⲛ ⲙⲉⲛ ⲡⲉ ⲛ̅ ⲛⲁϩⲣⲛ̅ ⲛ̅ⲣⲱⲙⲉ ϥⲥⲟⲧⲡ̅ ⲇⲉ",
+      "ⲁⲩⲱ ϥⲧⲁⲓ̈ⲏⲩ ⲛ̅ⲛⲁϩⲣⲛ̅ ⲡⲛⲟⲩⲧⲉ· ⲉⲛϣⲁⲛϫⲡⲟϥ ⲛⲁⲛ·",
+      "ⲧⲛ̅ⲛⲁϩⲱⲙ ⲉϫⲛ̅ ⲧϭⲟⲙ ⲧⲏⲣⲥ̅ ⲙ̅ ⲡϫⲁϫⲉ· Ⲡⲉϫⲁϥ",
+      "ⲅⲁⲣ ϫⲉ ⲉⲓⲛⲁϭⲱϣⲧ̅ ⲉϫⲛ̅ ⲛⲓⲙ ⲁⲛ ⲛ̅ⲥⲁ ⲡⲉⲧ ⲑⲃ̅ⲃⲓⲏⲩ",
+      "ⲙⲛ̅ ⲡⲣⲙ̅ⲣⲁϣ· Ⲙ̅ⲡⲣ̅ ⲧⲣ̅ ⲛⲕⲁ ⲡⲛ̅ϩⲏⲧ ⲉ ⲃⲟⲗ ϩⲙ̅",
+      "ⲡⲉⲟⲩⲟⲉⲓϣ· ⲙ̅ ⲡϩⲉⲃⲱⲱⲛ ϫⲉ ⲁⲥⲁϣⲁⲓ̈ ⲛ̅ϭⲓ ⲧⲙⲛ̅ⲧ-",
+      "ϣⲟⲩϣⲟ ⲙⲛ̅ ⲧⲙⲛ̅ⲧⲥⲁⲃⲉ ⲣⲱⲙⲉ· Ⲁⲥⲁϣⲁⲓ̈ ⲛ̅ϭⲓ",
+      "ⲧⲙⲛ̅ⲧⲗⲁⲃⲙⲁϩⲧ̅· ⲁⲥⲣ̅ ⲣ̅ⲣⲟ̅ ⲛ̅ϭⲓ ⲧⲡⲟⲣⲛⲓ̈ⲁ ϩⲓⲧⲙ̅ ⲡⲥⲉⲓ̈",
+      "ⲛ̅ ⲧⲥⲁⲣⲝ̅· ⲁⲥⲁⲣⲭⲉⲓ̈ ⲛ̅ϭⲓ ⲧⲙⲛ̅ⲧϫⲁⲥⲓϩⲏⲧ· ⲁⲛⲕⲟⲩⲓ̈",
+      "ⲗⲟ̅ ⲉⲩⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ⲛ̅ⲛⲟϭ· ⲁⲛⲛⲟϭ ⲕⲁ ⲧⲟⲟⲧⲟⲩ ⲉ ⲃⲟⲗ",
+      "ⲉⲩϥⲓⲣⲟⲟⲩϣ ϩⲁ ⲛ̅ⲕⲟⲩⲓ̈· Ⲁ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲙⲟⲟϣⲉ ϩⲛ̅",
+      "ⲛⲉϥⲟⲩⲱϣ ⲛ̅ϩⲏⲧ· Ⲡⲉⲟⲩⲟⲉⲓϣ ⲧⲉⲛⲟⲩ ⲡⲉ ⲡⲁⲓ̈ ⲉ ⲧⲣ̅",
+      "ⲛ̅ⲱϣ ⲉ ⲃⲟⲗ ⲙⲛ̅ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ· Ϫⲉ ⲟⲩⲟⲓ̈ ⲛⲁⲓ̈",
+      "ⲧⲁ ⲯⲩⲭⲏ ϫⲉ ⲡⲣϥ̅ ⲣ̅ ϩⲟⲧⲉ ⲧⲁⲕⲟ ϩⲓ|ϫⲙ̅ ⲡⲕⲁϩ· ⲁⲩⲱ ⟦i⟧Fol. 43b ⲡ̅ⲋ̅⟦/i⟧",
+      "ⲡⲉⲧ ⲥⲟⲩⲧⲱⲛ ϩⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲛⲉϥϣⲟⲟⲡ ⲁⲛ ⲕⲁⲧⲁ",
+      "ⲡⲉⲭⲣⲥ̅· ⲉⲧⲉ ⲡⲁⲓ̈ ⲡⲉ ⲛϥ̅ϣⲟⲟⲡ ⲁⲛ ⲉ ⲡⲧⲏⲣϥ̅· ⲁⲩⲱ",
+      "ϫⲉ ⲁ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ϩⲟϫϩϫ̅ ⲙ̅ ⲡⲉⲧ ϩⲓ̈ⲧⲟⲩⲱⲱϥ·",
+      "Ⲁⲅⲱⲛⲓⲍⲉ ⲛⲁⲙⲉⲣⲁⲧⲉ· ϫⲉ ⲁ ⲡⲉⲟⲩⲟⲉⲓϣ ϩⲱⲛ ⲉ ϩⲟⲩⲛ·",
+      "ⲁⲩⲱ ⲁ ⲛⲉϩⲟⲟⲩ ⲥⲃⲟⲕ ⲙⲛ̅ ⲟⲩⲉⲓⲱⲧ ⲉϥϯⲥⲃⲱ ⲛ̅ ⲛⲉϥ-",
+      "ϣⲏⲣⲉ· ⲙⲛ̅ ⲟⲩϣⲏⲣⲉ ⲉϥⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ⲡⲉϥⲉⲓⲱⲧ· ⲁⲩⲱϫⲛ̅",
+      "ⲛ̅ϭⲓ ⲙ̅ ⲡⲁⲣⲑⲉⲛⲟⲥ ⲉⲧ ⲛⲁⲛⲱⲟⲩ· ⲁⲩⲉⲛⲕⲟⲧⲕ̅ ⲛ̅ϭⲓ"
+     ]
+    }
+   ],
+   "ours": [
+    "Yet, my beloved, it is good to keep watch, and it is a gain to grieve. For whoever grieves will rescue his ship into the harbor of good and holy salvation, and he will be filled with the good things of heaven.",
+    "But greater than all these, they gave us humility, which watches over all the virtues. This great holy power, which God put on when he came into the world, is humility: the wall of the virtues, the treasure of good works, the weapon of the deliverer, the healer of every grief. When they made these garments and this gold for the tabernacle, and all these ornaments, they covered them with a covering of sackcloth. It is the least before people, but it is choice and precious before God. If we gain it, we will tread on all the power of the enemy. For he said: On whom will I look, but on the one who is humble and gentle?",
+    "Let us not let our hearts go in this time of famine, for boasting and human cunning have multiplied; madness has multiplied; fornication has reigned through the fullness of the flesh; arrogance has taken command. The little ones have ceased to obey the great; the great have let go of their hands and no longer take care for the little. Each one walks in his own heart’s desires.",
+    "Now is the time for us to cry out with the prophet: Woe is me, my soul, for the God-fearing has perished from the earth, and there is none upright among people according to Christ — that is, he is not there at all; and each one oppresses his neighbor. Contend, my beloved, for the time has drawn near, and the days are short, and a father teaching his children, and a son obeying his father, are few. The good virgins have perished; the holy"
+   ]
+  },
+  {
+   "n": "25",
+   "label": "Page 25",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ⲉⲓⲟⲟⲧⲉ ⲉⲧ ⲟⲩⲁⲁⲃ ⲕⲁⲧⲁ ⲙⲁ· Ⲁⲛⲙⲁⲁⲩ· ⲟⲩⲱϫⲛ̅",
+      "ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉⲓ ⲭⲏⲣⲁ· Ⲁⲛϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲛ̅ⲟⲣⲫⲁⲛⲟⲥ·",
+      "Ⲁⲩϩⲱⲙ ⲉϫⲛ̅ ⲛⲉⲧ ⲑⲃ̅ⲃⲓ̈ⲏⲩ· ⲁⲩϯ ⲕⲗ̅ⲯ ⲉϫⲛ̅ ⲛⲁ-",
+      "ⲡⲏⲩⲉ· ⲛ̅ ⲛ̅ϩⲏⲕⲉ· ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ Ⲡⲁⲣⲁ ⲕⲉ ⲕⲟⲩⲓ̈ ⲡⲉ ⲛ̅ϯ",
+      "ⲉ ⲧⲟⲣⲅⲏ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉⲓ̈ ⲛ̅ⲧⲛ̅ⲣ̅ ϩⲏⲃⲉ· ⲉⲙⲛ̅ ⲡⲉⲧ",
+      "ⲥⲟⲗⲥⲗ̅ ⲙ̅ⲙⲟⲛ· ⲛ̅ⲧⲁ ⲛⲁⲓ ⲧⲏⲣⲟⲩ ϣⲱⲡⲉ ⲙ̅ⲙⲟⲛ· ϫⲉ",
+      "⟦i⟧Fol. 44a ⲡ̅ⲍ̅⟦/i⟧ ⲙ̅ⲡⲉ ⲛⲙⲟⲕϩⲛ̅|· ⲙⲁⲣⲛ̅ⲁⲅⲱⲛⲓⲍⲉ ⲱ ⲛⲁ ⲙⲉⲣⲁⲁⲧⲉ",
+      "ϫⲉ ⲉⲛⲉϫⲓ̈ ⲙ̅ ⲡⲉⲕⲗⲟⲙ ⲉⲧ ⲥⲃ̅ⲧⲱⲧ· Ⲡⲉⲑⲣⲟⲛⲟⲥ",
+      "ⲡⲟⲣϣ̅· ⲡⲣⲟ̅ ⲛ̅ ⲧⲙⲛ̅ⲧⲉⲣⲟ ⲟⲩⲱⲛ· Ⲡⲉⲧ ⲛⲁϫⲣⲟ",
+      "ϯⲛⲁϯ ⲛⲁϥ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲙⲁⲛⲛⲁ ⲉⲑ ⲏⲡ· Ⲉⲛϣⲁⲛⲁ-",
+      "ⲅⲱⲛⲓⲍⲉ· ⲛ̅ⲧⲛ̅ϫⲣⲟ̅ ⲉⲛⲡⲁⲑⲟⲥ· ⲧⲛ̅ⲛⲁⲣ̅ ⲣ̅ⲣⲟ̅ ϣⲁ ⲉⲛⲉϩ·",
+      "Ⲉⲩϣⲁⲛϫⲣⲟ̅ ⲇⲉ ⲉ ⲣⲟⲛ ⲧⲛ̅ⲛⲁⲣ̅ ϩⲧⲏⲛ· ⲛ̅ⲧⲛ̅ⲣⲓⲙⲉ ϩⲛ̅",
+      "ⲟⲩⲣⲓ̈ⲙⲉ ⲉϥⲥⲁϣⲉ·",
+      "Ⲙ̅ⲁⲣⲛ̅ⲙⲓ̈ϣⲉ ⲉ ⲣⲟⲛ ⲉⲛ ϩⲟⲥⲟⲛ ⲟⲩⲛ̅ ⲙⲉⲧⲁⲛⲟⲓ̈ⲁ ⲕⲏ ⲛⲁⲛ",
+      "ⲉ ϩⲣⲁⲓ̈· ⲙⲁⲣⲛ̅ⲫⲟⲣⲉⲓ̈ ⲛ̅ ⲧⲙⲟⲕϩⲥ̅· ⲧⲁⲣⲛ̅ⲣ̅ ⲃⲣ̅ⲣⲉ",
+      "ϩⲙ̅ ⲡⲧⲃ̅ⲃⲟ̅· ⲙⲁⲣⲛ̅ⲣ̅ ⲙⲁⲓ̈ ⲣⲱⲙⲉ· ⲧⲁⲣⲛ̅ⲣ̅ ϣⲃⲏⲣ",
+      "ⲉ ⲓⲥ̅ ⲡⲙⲁⲓ̈ ⲣⲱⲙⲉ· Ⲉϣϫⲉ ⲁⲛⲉⲣⲏⲧ ⲙⲛ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲛ̅ ⲟⲩⲙⲛ̅ⲧⲙⲟⲛⲟⲭⲟⲥ ϩⲛ̅ ⲟⲩⲁⲅⲁⲡⲏ· Ⲟⲩⲡⲁⲣⲑⲉⲛⲓ̈ⲁ",
+      "ⲁⲛ ⲙ̅ⲙⲁⲧⲉ ⲛ̅ⲥⲱⲙⲁ ⲁⲗⲗⲁ ⲟⲩⲡⲁⲣⲑⲉⲛⲓ̈ⲁ ⲛ̅ⲥⲁ ϩⲱⲱⲕ",
+      "ⲉ ⲃⲟⲗ ⲛ̅ⲛⲟⲃⲉ ⲛⲓⲙ· Ⲁⲩⲧⲥ̅ⲧⲟ̅ ⲅⲁⲣ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲉⲛⲡⲁⲣ-",
+      "ⲑⲉⲛⲟⲥ ϩⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓ̈ⲟⲛ ⲉ ⲧⲃⲉ ⲧⲉⲩⲙⲛ̅ⲧⲣⲉϥϫⲛⲁⲁⲩ·",
+      "⟦i⟧Fol. 44b ⲡ̅ⲏ̅⟦/i⟧ Ⲛⲉⲧ ⲣⲟⲉⲓⲥ ϩⲛ̅ ⲟⲩⲙⲛ̅ⲧϫⲱⲱⲣⲉ ϣⲁⲩⲃⲱⲕ ⲉ ϩⲟⲩⲛ | ⲉ",
+      "ⲡⲙⲁ ⲛ̅ ϣⲉⲗⲉⲉⲧ· Ⲅⲉⲛⲟⲓ̈ⲧⲉ ϭⲉ ⲛ̅ⲧⲉ ⲟⲩⲟⲛ ⲛⲓ̈ⲙ ⲃⲱⲕ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲡⲙⲁ ⲉⲧ ⲙ̅ⲙⲁⲩ ϣⲁ ⲉⲛⲉϩ· ⲧⲙⲛ̅ⲧⲙⲁⲓ̈",
+      "ϩⲟⲙⲛ̅ⲧ ⲉⲧ ⲟⲩϯ ⲛⲙ̅ⲙⲁⲛ ⲉ ⲧⲃⲏⲏⲧⲥ·",
+      "Ⲉϣϫⲉ ⲕⲟⲩⲱϣ ⲉ ϫⲡⲟ̅ ⲛⲁⲕ ⲛ̅ ϩⲉⲛⲭⲣⲏⲙⲁ ⲛⲁⲓ̈ ⲉⲧⲟ̅",
+      "ⲙ̅ⲙⲟⲟⲗⲉ· ⲛ̅ⲧ ⲟⲓ̈ⲙⲉ ⲙ̅ ⲡⲕⲱϩⲧ̅ ϩⲛ̅ ⲟⲩⲙⲛ̅ⲧⲙⲁⲓ̈ⲧⲟ̅",
+      "ⲛ̅ϩⲟⲩⲟ· ⲏ ϩⲛ̅ ⲟⲩⲙⲛ̅ⲧⲉϣⲱⲱⲧ ⲏ ϩⲛ̅ ⲟⲩϫⲓ̈ ⲛ ϭⲟⲛⲥ̅·",
+      "ⲏ ϩⲛ̅ ⲟⲩⲉⲓⲣ ⲃⲟⲛⲉ· ⲏ ϩⲛ̅ ⲟⲩϩⲱⲃ ⲛ̅ ϭⲓϫ ⲉϥⲟϣ· ⲉⲙ",
+      "ⲉⲕⲥⲣ̅ϥⲉ ⲉ ϣⲙ̅ϣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲡⲗⲏⲛ ϩⲛ̅ ⲥⲙⲟⲧ ⲛⲓ̈ⲙ",
+      "ⲉϣϫⲉ ⲁⲕⲉⲡⲓⲑⲩⲙⲉⲓ̈ ⲉ ⲥⲱⲟⲩϩ ⲛⲁⲕ ⲉ ϩⲟⲩⲛ ⲛ̅ ⲟⲩⲛⲟⲩⲃ",
+      "ⲏ ⲟⲩϩⲟⲙⲛ̅ⲧ· Ⲁⲣⲓ ⲡⲙⲉⲉⲩⲉ ⲙ̅ ⲡⲉ ⲛⲧ ⲁϥϫⲟⲟϥ ϩⲙ̅",
+      "ⲡⲉⲩⲁⲅⲅⲉⲗⲓ̈ⲟⲛ· ϫⲉ ⲡⲁⲧ ϩⲏⲧ· ⲥⲉⲛⲁϥⲓ ⲛ̅ ⲧⲉⲕⲯⲩⲭⲏ",
+      "ϩⲛ̅ ϯⲟⲩϣⲏ· ⲛⲉ ⲛ̅ⲧ ⲁⲕⲥⲃ̅ⲧⲱⲧⲟⲩ ⲇⲉ ⲉⲩⲛⲁϣⲱⲡⲉ ⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "fathers have fallen asleep in place after place. We have become motherless like widows; we have become like orphans. They have trampled on the humble; they have struck down the hopes of the poor. Because of this, it will be a little longer before the wrath of God comes and we are destroyed, with no one to comfort us. All these things came on us because we did not grieve.",
+    "Let us contend, my beloved, so that we may receive the crown that is ready. The throne is spread; the door of the kingdom is open. To the one who overcomes I will give of the hidden manna. If we contend and overcome the passions, we will reign forever; but if they overcome us, we will be sorry, and weep with a bitter weeping. Let us fight for ourselves while there is repentance set before us. Let us wear grief, so that we may be renewed in purity. Let us love people, so that we may become friends of Iēsous, the lover of people.",
+    "If we have promised God a monastic life in love, it is not only a virginity of body, but a virginity apart from every sin. For they turned virgins away in the gospel because of their blaming. Those who keep watch in strength go into the wedding place. May it be, then, that everyone goes into that place forever.",
+    "The love of money — they commanded us concerning it. If you want to gain riches, which are the fuel of the fire, by too much greed, or by buying and selling, or by theft, or by doing evil, or by much handwork, without taking leisure for the service of God — in short, by any means — if you have desired to gather gold or silver to yourself, remember what he said in the gospel: You fool, they will take your soul tonight; and what you have prepared, whose will they be?"
+   ]
+  },
+  {
+   "n": "26",
+   "label": "Page 26",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲓ̈ⲙ· Ϩⲟⲙⲟⲓ̈ⲱⲥ ⲇⲉ ϫⲉ ⲉϥⲥⲱⲟⲩϩ ⲉ ϩⲟⲩⲛ ⲉϥⲥⲟⲟⲩⲛ",
+      "ⲁⲛ ϫⲉ ⲉϥⲥⲱⲟⲩϩ ⲛ̅ ⲛⲓ̈ⲙ·",
+      "Ⲁⲅⲱⲛⲓ̈ⲍⲉ ⲱ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛⲅ̅ϯ ⲟⲩⲃⲉ ⲙ̅ ⲡⲁⲑⲟⲥ· ⲛⲅ̅ ϫⲟⲟⲥ",
+      "ϫⲉ ϯⲛⲁⲁⲥ ⲛ̅ⲑⲉ ⲛ̅ ⲁⲃⲣⲁϩⲁⲙ· ϯⲛⲁⲥⲟⲟⲩⲧⲛ̅ ⲉ ϩⲣⲁⲓ̈",
+      "ⲉ ⲡⲛⲟⲩⲧⲉ ⲉⲧ ϫⲟⲥⲉ· ⲡⲉ ⲛⲧ ⲁϥⲧⲁⲙⲓ̈ ⲉ ⲧⲡⲉ ⲙⲛ̅ |",
+      "ⲡⲕⲁϩ· ϫⲉ ⲉⲛⲉ ϯⲛⲁϫⲓ̈ ⲗⲁⲁⲩ ϩⲛ̅ ⲛⲉⲧⲉ ⲛⲟⲩⲕ ⲛⲉ ⟦i⟧Fol. 45a ⲡ̅ⲑ̅⟦/i⟧",
+      "ⲧⲏⲣⲟⲩ· ϫⲓⲛ ⲟⲩϩⲱⲥ ϣⲁ ⲟⲩⲙⲟⲩⲥ ⲛ̅ ⲧⲟⲟⲩⲉ· Ⲟⲩ-",
+      "ⲛⲟϭ ⲛⲁⲅⲁⲑⲟⲛ ⲡⲉ ⲛ̅ ⲟⲩϣⲙ̅ⲙⲟ̅ ⲉϥⲑⲃ̅ⲃⲓ̈ⲏⲩ· ⲁⲩⲱ",
+      "ⲡϫⲥ̅ ⲙⲉ ⲛ̅ ⲟⲩⲡⲣⲟⲥⲩⲗⲏⲧⲟⲥ ⲉⲧⲣϥ̅ϯ ⲟⲉⲓⲕ ⲛⲁϥ ϩⲓ̈",
+      "ϩⲃ̅ⲥⲱ· Ⲉ ⲧⲃⲉ ⲧⲙⲛ̅ⲧϭⲁⲃ ϩⲏⲧ ⲇⲉ ⲟⲛ ⲉⲧⲟⲩϯ ⲛⲙ̅-",
+      "ⲙⲁⲛ ⲉ ⲧⲃⲏⲏⲧⲥ̅ ϫⲉ ⲥⲱⲟⲩϩ ⲉ ϩⲟⲩⲛ ⲉ ⲧⲃⲉ ⲟⲩⲛⲁⲙ",
+      "ⲛ̅ ⲟⲩⲭⲣⲓ̈ⲁ· ⲁⲣⲓ̈ ⲡⲙⲉⲉⲩⲉ ϫⲉ ϥⲥⲏϩ· ϫⲉ ⲥⲉⲛⲁ-",
+      "ϣⲱⲡⲉ ⲉⲩⲥϩⲟⲩⲟⲣⲧ̅ ⲛ̅ϭⲓ ⲛⲉⲕⲁⲡⲟⲑⲩⲕⲏ· ⲁⲩⲱ ⲡⲉⲧ",
+      "ϣⲟⲟⲡ ⲛ̅ ϩⲏⲧⲟⲩ· Ⲉ ⲧⲃⲉ ⲡⲛⲟⲩⲃ ⲇⲉ ⲟⲛ ⲙⲛ̅ ⲡϩⲟⲙⲛ̅ⲧ·",
+      "ⲡⲉϫⲁϥ ⲛ̅ϭⲓ ⲓⲁⲕⲱⲃⲟⲥ· ϫⲉ ⲡⲉⲩϣⲓ̈ⲃⲉ ⲛⲁⲣ̅ⲙⲛ̅ⲧⲣⲉ",
+      "ⲉ ⲣⲱⲧⲛ̅ ⲛ̅ⲧⲉ ⲡϣⲓⲃⲉ ⲟⲩⲱⲙ ⲛ̅ ⲛⲉⲧⲛ̅ⲥⲁⲣⲝ̅ ⲛ̅ⲑⲉ ⲙ̅",
+      "ⲡⲕⲱϩⲧ̅· Ⲁⲩⲱ ϫⲉ ϥⲥⲟⲧⲡ̅ ⲛ̅ϭⲓ ⲟⲩⲣⲱⲙⲉ ⲛ̅ⲇⲓⲕⲁⲓ̈ⲟⲥ",
+      "ⲉⲙⲛ̅ⲧⲁϥ ⲉⲓⲇⲱⲗⲟⲛ ⲉϥⲛⲁⲩ ⲉ ⲡⲉⲩⲛⲟϭⲛⲉϭ· ⲧⲃ̅ⲃⲟⲕ",
+      "ⲟⲛ ⲉ ⲁⲛⲁⲑⲉⲙⲁ ⲙ̅ⲡⲁⲧⲉ ⲡϫⲥ̅ ⲧⲱϩⲙ̅ ⲉ ⲣⲟⲕ· ⲕⲁⲓ",
+      "ⲅⲁⲣ ⲁⲕⲕⲁ ⲧⲉⲕϩⲉⲗⲡⲓⲥ | ϩⲓ̈ ⲡⲛⲟⲩⲧⲉ· ⲉ ⲃⲟⲗ ϫⲉ ϥⲥⲏϩ ⟦i⟧Fol. 45b ϥ̅⟦/i⟧",
+      "ϫⲉ ⲙⲁⲣⲉ ⲛⲉⲧⲛ̅ϩⲏⲧ ϣⲱⲡⲉ ⲉⲩⲧⲃ̅ⲃⲏⲩ ⲉⲩϫⲏⲕ ⲉ ⲃⲟⲗ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲡⲛⲟⲩⲧⲉ·",
+      "Ϯϣⲓⲛⲉ ⲉ ⲣⲟⲕ ⲡⲁ ⲙⲉⲣⲓ̈ⲧ ϩⲙ̅ ⲡϫⲟⲉⲓⲥ· ⲕⲁⲓ ⲅⲁⲣ ⲁⲕⲕⲁ",
+      "ⲡⲛⲟⲩⲧⲉ ⲛⲁⲕ ⲛ̅ ⲃⲟⲏⲑⲟⲥ· ⲁⲕϣⲱⲡⲉ ⲛⲁϥ ⲙ̅ ⲙⲉⲣⲓ̈ⲧ",
+      "ⲁⲕϯ ⲡⲉⲕϩⲏⲧ ⲉ ⲙⲟⲟϣⲉ ϩⲛ̅ ⲛ̅ⲟⲩⲉϩⲥⲁϩⲛⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲛⲟⲩⲧⲉ ⲉϥⲉⲥⲙⲟⲩ ⲉ ⲣⲟⲕ ⲛ̅ⲧⲉ ⲧⲉⲕⲡⲩⲅⲏ",
+      "ϣⲱⲡⲉ ⲛⲁⲕ ⲛ̅ⲉⲓⲉⲣⲟ̅· ⲛ̅ⲧⲉ ⲡⲕ̅ⲉⲓⲉⲣⲟ ϣⲱⲡⲉ ⲛⲁⲩ",
+      "ⲛ̅ⲑⲁⲗⲁⲥⲥⲁ· Ⲕⲁⲓ ⲅⲁⲣ ⲛ̅ⲧⲕ̅ ⲟⲩϩⲁⲣⲙⲁ· ⲉⲕϣⲟⲟⲡ ⲛ̅",
+      "ϩⲩⲡⲡⲉⲩⲥ ⲛ̅ⲧⲉⲅⲕⲣⲁϯⲁ· ⲉⲣⲉ ⲡϩⲏⲃⲥ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲙⲟⲩϩ ϩⲁ ϫⲱⲕ ⲉⲕϯ ⲟⲩⲟⲉⲓⲛ ϩⲙ̅ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲑ ⲏⲡ",
+      "ⲛ̅ⲧⲉ ⲡⲉⲡⲛⲁ̅· ⲉⲕⲟⲓⲕⲟⲛⲟⲙⲉⲓ̈ ⲛ̅ ⲛⲉⲕϣⲁϫⲉ ϩⲛ̅ ⲟⲩϩⲁⲡ·",
+      "Ⲡⲛⲟⲩⲧⲉ ⲉϥⲉⲭⲁⲣⲓⲍⲉ ⲛⲁⲕ ⲛ̅ ⲧⲙⲛ̅ⲧϣⲟⲉⲓϫ ⲛ̅ⲛⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ⲛ̅ⲥⲉ ⲧⲙ̅ ϩⲉ ⲉ ⲉⲓⲇⲱⲗⲟⲛ ϩⲛ̅ ⲧⲉⲕⲡⲟⲗⲓ̈ⲥ· ⲛⲅ̅",
+      "ⲟⲩⲉϩ ⲣⲁⲧⲕ̅ ⲉϫⲙ̅ ⲡⲙⲁⲕϩ̅ ⲛ̅ ⲛ̅ⲁⲣⲭⲱⲛ ⲙ̅ ⲡⲕⲁⲕⲉ·"
+     ]
+    }
+   ],
+   "ours": [
+    "Likewise: he gathers in, and does not know for whom he gathers.",
+    "Contend, my beloved, and fight the passion, and say: I will do as Abraham did. I will stretch out my hand to the most high God, who created heaven and earth, that I will take nothing of all that is yours, from a thread to a sandal strap. It is a great good thing to be a humble stranger; and Christ loves a stranger, to give him bread and clothing. Because of the faintheartedness they command us about — that you gather in for some use of need — remember that it is written: Your storehouses will be cursed, and what is in them.",
+    "As for gold and silver, Iakōbos (James) said: Their rust will be a witness against you, and the rust will eat your flesh like fire. And: Choice is a righteous man with no idol, who sees their insults. Keep yourself also from anything accursed, before Christ calls you. For you have set your hope on God, because it is written: Let your hearts be pure, completely turned toward God.",
+    "I greet you, my beloved, in the Lord. For you have set God before you as your helper; you have become his beloved; you have given your heart to walk in the commandments of God. May God bless you, and may your spring become a river for you, and your river become a sea for them. For you are a chariot, and you are the horseman of self-control, with the veil of God filling you, giving light in the hidden light of the Spirit, ordering your words with judgment. May God grant you the worthiness of the saints, and may they not find an idol in your city, and may you set your foot on the neck of the rulers of the darkness,"
+   ]
+  },
+  {
+   "n": "27",
+   "label": "Page 27",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲅ̅ ⲛⲁⲩ ⲉ ⲡⲁⲣⲭⲏⲥⲧⲣⲁϯⲅⲟⲥ ⲛ̅ ⲧϭⲟⲙ ⲙ̅ ⲡϫⲟⲉⲓⲥ·",
+      "⟦i⟧Fol. 46a ϥ̅ⲁ̅⟦/i⟧ ⲉϥⲁϩⲉ ⲣⲁⲧϥ̅ ⲛ̅ⲥⲁ ⲟⲩ|ⲛⲁⲙ ⲙ̅ⲙⲟⲕ· ⲛⲅ̅ ⲱⲙⲥ̅ ⲙ̅",
+      "ⲫⲁⲣⲁⲱ ⲙⲛ̅ ⲡⲉϥⲙⲏⲏϣⲉ· ⲛⲅ̅ ϫⲓ̈ⲟⲟⲣ ⲙ̅ ⲡⲕ̅ⲗⲁⲟⲥ",
+      "ⲛ̅ ⲧⲉⲑⲁⲗⲗⲁⲥⲁ ⲙ̅ ⲙⲉⲗϩ̅· ⲉⲧⲉ ⲡⲉⲓ ⲃⲓⲟⲥ ⲛⲉ ϩⲁ-",
+      "ⲙⲏⲛ :—",
+      "Ⲙ̅ⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ̈ ⲟⲛ ϯϩⲱⲛ ⲉ ⲧⲟⲟⲧⲕ̅ ⲉ ⲧⲙ̅ ⲕⲁ ⲡⲉⲕϩⲏⲧ ⲉ",
+      "ⲃⲟⲗ· ϫⲉ ⲡⲣⲁϣⲉ ⲛ̅ ⲛ̅ⲇⲁⲓ̈ⲙⲟⲛⲓⲟⲛ ⲡⲉ ⲡⲁⲓ̈ ⲉ ⲧⲣⲉ",
+      "ⲡⲣⲱⲙⲉ ⲕⲁ ⲡϥ̅ϩⲏⲧ ⲉ ⲃⲟⲗ ⲛ̅ⲥⲉ ⲉⲛⲧϥ̅ ⲉ ⲧϭⲟⲣϭⲥ̅",
+      "ⲙ̅ⲡⲁⲧ ϥ̅ⲉⲓⲙⲉ· Ⲙ̅ⲡⲣ̅ ⲁⲙⲉⲗⲉⲓ ⲟⲩⲛ· ⲉ ϫⲓ̈ ⲥⲃⲱ ⲉ",
+      "ⲑⲟⲧⲉ ⲙ̅ ⲡϫⲥ̅· ⲛⲅ̅ ⲡⲣⲟⲕⲟⲡⲧⲉⲓ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲓ̈ⲧⲱⲱϭⲉ·",
+      "ⲛ̅ⲃⲣ̅ⲣⲉ· ⲁⲩⲱ ⲕⲛⲁⲣ̅ⲁⲛⲁϥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲙⲁⲥ",
+      "ⲛ̅ ⲃⲣ̅ⲣⲉ· ⲉϥⲛⲉϫ ⲧⲁⲡ ⲉ ⲃⲟⲗ ϩⲓ̈ⲉⲓⲃ· Ϣⲱⲡⲉ ⲟⲛ ⲛ̅",
+      "ⲟⲩⲣⲱⲙⲉ ⲛ̅ ϫⲱⲱⲣⲉ ϩⲙ̅ ⲡϩⲱⲃ ⲙⲛ̅ ⲡϣⲁϫⲉ· Ⲙ̅ⲡⲣ̅",
+      "ϯϩⲟ ⲉ ⲃⲟⲗ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲓϩⲩⲡⲟⲕⲣⲏⲧⲏⲥ· ⲙⲏⲡⲟⲧⲉ ⲛ̅ⲥⲉⲕⲟ̅",
+      "ⲛ̅ⲧⲉⲕⲧⲟ̅ ⲉ ⲛⲙ̅ⲙⲁⲩ· Ⲙ̅ⲡⲣ̅ ⲧⲁⲕⲉ ⲟⲩϩⲟⲟⲩ ⲛ̅ ⲟⲩⲱⲧ",
+      "ϩⲙ̅ ⲡⲉⲕⲁϩⲉ· Ⲉⲓⲙⲉ ϫⲉ ⲉⲕⲛⲁϯ ⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲙ̅",
+      "ⲙⲏⲏⲛⲉ ⲙ̅ ⲙⲏⲏⲛⲉ· Ϩⲙⲟⲟⲥ ⲉ ⲣⲟⲕ ⲟⲩⲁⲁⲕ ⲛ̅ⲑⲉ ⲛ̅",
+      "⟦i⟧Fol. 46b ϥ̅ⲃ̅⟦/i⟧ ⲟⲩϩⲏⲅⲉⲙⲱⲛ ⲛ̅ ⲥⲁⲃⲉ ⲛⲅ̅ ⲕⲣⲓ̈|ⲛⲉ ⲙ̅ ⲡⲉⲕⲗⲟⲅⲓⲥⲙⲟⲥ·",
+      "ⲉⲓ̈ⲧⲉ ⲉⲕⲁⲛⲁⲭⲱⲣⲉⲓ̈· ⲉⲓ̈ⲧⲉ ⲉⲕ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ·",
+      "Ⲡⲗⲏⲛ ϯ ϩⲁⲡ ⲉ ⲣⲟⲕ ⲙ̅ ⲙⲏⲏⲛⲉ· ⲕⲁⲓ̈ ⲅⲁⲣ ⲛⲁⲛⲟⲩⲥ·",
+      "ⲉⲕ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ̅ ⲟⲩϣⲟ̅ ϩⲛ̅ ⲑⲃ̅ⲃⲓ̈ⲟ ⲛⲓ̈ⲙ ⲛ̅ ϩⲟⲩⲟ̅ ⲉ",
+      "ⲟⲩⲁ ⲉϥϩⲛ̅ ⲟⲩⲃⲏⲃ ⲛ̅ϩⲟⲓⲧⲉ· ⲉϥϣⲟⲟⲡ ϩⲛ̅ ⲟⲩⲙⲛ̅ⲧ̅-",
+      "ϫⲁⲥⲓϩⲏⲧ· Ⲁⲩⲣ̅ ⲙⲛ̅ⲧⲣⲉ ϩⲁ ⲗⲱⲧ· ⲉϥϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ̅",
+      "ⲥⲟⲇⲟⲙⲁ· ϫⲉ ⲟⲩⲡⲓⲥⲧⲟⲥ ⲡⲉ ⲉⲛⲁⲛⲟⲩϥ̅ ⲁⲛⲥⲱⲧⲙ̅",
+      "ⲇⲉ ⲟⲛ ⲉ ⲧⲃⲉ ⲕⲁⲉⲓⲛ ϫⲉ ⲙⲛ̅ ⲣⲱⲙⲉ ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ",
+      "ⲛⲙ̅ⲙⲁϥ ⲛ̅ⲥⲁ ⲕⲉ ϣⲟⲙⲛ̅ⲧ ⲛ̅ⲣⲱⲙⲉ· ⲡⲁⲓ̈ ⲁϥϣⲱⲡⲉ",
+      "ⲙ̅ ⲡⲟⲛⲩⲣⲟⲛ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲉⲓⲥ ⲡⲁⲅⲱⲛ ⲕⲏ ⲛⲁⲕ ⲉ ϩⲣⲁⲓ̈· ⲇⲟⲕⲏⲙⲁⲍⲉ",
+      "ⲛ̅ ⲛⲉⲧ ⲛⲏⲩ ⲉ ϫⲱⲕ ⲙ̅ ⲙⲏⲏⲛⲉ· ϫⲉ ⲉⲕⲏⲏⲡ ⲉ ⲣⲟⲛ",
+      "ϫⲓⲛ ⲉⲕⲏⲏⲡ ⲉ ⲛⲉⲧ ϯ ⲛⲙ̅ⲙⲁⲛ· Ⲟⲩ ⲙⲟⲛⲟⲛ ϣⲁⲣⲉ",
+      "ⲛ̅ⲇⲁⲓ̈ⲙⲟⲛⲓ[ⲟⲛ] ⲉⲓ ⲛⲁⲕ ϩⲙ̅ ⲡⲟⲩⲛⲁⲙ· ⲡⲉϩⲃⲟⲩⲣ",
+      "ⲇⲉ ϥⲟⲩⲟⲛϩ̅ ⲉ ⲣⲱⲙⲉ ⲛⲓ̈ⲙ· Ⲕⲁⲓ̈ ⲅⲁⲣ ⲁⲛⲟⲕ ϩⲱ",
+      "ⲁⲗⲏⲑⲱⲥ· ⲁⲩϯ ⲛⲙ̅ⲙⲁⲓ̈ ϩⲙ̅ ⲡⲟⲩⲛⲁⲙ ⲁⲩⲉⲓⲛⲉ ⲛⲁⲓ̈·",
+      "ⲙ̅ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲉϥⲥⲟⲛϩ̅ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲉⲓⲁ ⲛ̅ ⲧⲟⲟⲩ·"
+     ]
+    }
+   ],
+   "ours": [
+    "and see the chief general of the power of the Lord standing at your right hand, and drown Pharaō (Pharaoh) and his multitude, and bring your people across the Red Sea, which is this life. Amen.",
+    "After these things I command you again not to let your heart go. For this is the joy of the demons: that a person lets his heart go, so that they may bring him into the snare before he knows it. So do not neglect to learn the fear of Christ, and to make progress like new plants, and you will please God like a young bull putting out horns and hoofs. Be a strong man, too, in deed and in word. Do not show your face like the hypocrites, lest they cut short your reward with them. Do not waste a single day in your life. Know what you will give to God every day. Sit by yourself like a wise governor and judge your thoughts, whether you are living apart or in the midst of others. Only, give judgment on yourself every day.",
+    "For indeed it is good to be in the midst of a thousand in all humility, rather than to be one alone in a hyena’s cave, in pride. Witness was borne to Lōt that, in the midst of Sodoma (Sodom), he was faithful and good. And we have heard about Kaein (Cain), that there was no one on earth with him but three others, and he became wicked.",
+    "Now look, the contest is set before you. Test what comes upon you every day, so that you may be counted with us from now on, counted with those who fight against us. Not only do the demons come at you on the right; the left also shows itself to everyone. For indeed, in truth, to me too: they fought me on the right; they brought me the devil, bound like a wild ass of the mountain."
+   ]
+  },
+  {
+   "n": "28",
+   "label": "Page 28",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁⲗⲗⲁ ⲁ ⲡϫⲥ̅ ϯⲧⲟⲟⲧ ⲙ̅ⲡⲉ ⲓⲧⲁⲛϩⲟⲩⲧⲟⲩ· ⲟⲩⲇⲉ",
+      "ⲙ̅ⲡ ⲉⲓ̈ⲕⲁ ⲡⲁ ϩⲏⲧ ⲉ ⲃⲟⲗ | ⲛⲙ̅ⲙⲁⲩ· ⲁⲩⲱ ⲁⲩϫⲟ ⟦i⟧Fol. 47a ϥ̅ⲅ̅⟦/i⟧",
+      "ⲛ̅ⲧ ⲛ̅ϩⲁϩ ⲛ̅ⲥⲟⲡ· ϩⲛ̅ ϩⲉⲛϩⲃⲏⲩⲉ ⲛ̅ⲧⲉ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ϩⲙ̅",
+      "ⲡⲟⲩⲛⲁⲙ· Ⲁⲩⲱ ⲁϥϯ ⲡⲉϥⲟⲩⲟⲓ ϩⲁ ⲧⲁϩⲏ ⲁϥⲧⲟⲗⲙⲁ",
+      "ⲟⲛ ⲉ ⲡⲓ̈ⲣⲁⲍⲉ ⲙ̅ ⲡϫⲟⲉⲓ̈ⲥ· ⲁⲗⲗⲁ ⲁϥⲟϫⲛⲉϥ ⲙⲛ̅",
+      "ⲛⲉϥⲡⲁⲛⲟⲩⲣⲅⲓ̈ⲁ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ϣⲏⲣⲉ ⲫⲟⲣⲉⲓ̈ ⲙ̅ ⲡⲉⲑⲃ̅ⲃⲓ̈ⲟ ⲛⲅ̅ ⲕⲁ",
+      "ⲡⲉⲭⲣⲥ̅ ⲛⲁⲕ ⲛ̅ⲣⲉϥϫⲓ̈ ϣⲟϫⲛⲉ· ⲙⲛ̅ ⲡⲉϥⲉⲓⲱⲧ ⲛ̅",
+      "ⲁⲅⲁⲑⲟⲥ· ⲛⲅ̅ ⲣ̅ ϣⲃⲏⲣ· ⲉⲩⲣ̅ⲙ̅ ⲛ̅ ⲛⲟⲩⲧⲉ· Ⲉⲣⲉ",
+      "ⲡⲛⲟⲙⲟⲥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϩⲙ̅ ⲡⲉϥϩⲏⲧ· ⲛⲅ̅ ⲧⲛ̅ⲧⲱⲛⲅ̅ ⲛ̅ⲑⲉ",
+      "ⲛ̅ ⲟⲩϩⲏⲕⲉ ⲉϥϥⲓ̈ ⲙ̅ ⲡⲉϥⲥⲣ̅ⲟ̅ⲥ̅· ⲉϥⲟ̅ ⲛ̅ ϣⲃⲏⲣ ⲉ",
+      "ⲡⲣⲓⲙⲉ· ⲛⲅ̅ ⲣ̅ ϩⲏⲕⲉ ϩⲱⲱⲕ ⲛ̅ ⲟⲩⲥⲟⲩⲇⲁⲣⲓ̈ⲟⲛ· ⲉ",
+      "ⲧⲉⲕⲁⲡⲉ· ⲛ̅ⲧⲉ ⲡⲉⲕⲙⲁ ⲛ̅ ϣⲱⲡⲉ ϣⲱⲡⲉ ⲛⲁⲕ ⲛ̅ⲧⲁⲫⲟⲥ·",
+      "ϣⲁⲛⲧⲉ ⲡⲛⲟⲩⲧⲉ ⲧⲟⲩⲛⲟⲥⲕ̅ ⲛϥ̅ϯ ⲛⲁⲕ ⲛ̅ⲧⲉϭⲣⲏⲏⲡⲉ",
+      "ⲙ̅ ⲡⲉϫⲣⲟ :—",
+      "Ⲉⲕϣⲁⲛⲥⲱϣⲙ̅ ⲛ̅ ⲟⲩⲥⲟⲡ· ⲙⲛ̅ ⲟⲩⲥⲟⲛ· ⲉϥϯ ϩⲓ̈ⲥⲉ ⲛⲁⲕ",
+      "ϩⲛ̅ ⲟⲩϣⲁϫⲉ· ⲏ ⲛ̅ⲧⲉ ⲡⲕ̅ϩⲏⲧ ⲡⲱⲗϩ̅ ⲉⲩⲥⲟⲛ· ⲉⲕϫⲱ",
+      "ⲙ̅ⲙⲟⲥ· ϫⲉ ⲛϥ̅ | ⲙ̅ⲡϣⲁ ⲛ̅ ⲛⲁⲓ̈ ⲁⲛ· ⲏ ⲛ̅ⲧⲉ ⲡϫⲁϫⲉ ⟦i⟧Fol. 47b ϥ̅ⲇ̅⟦/i⟧",
+      "ⲉⲛⲉⲣⲅⲉⲓ ⲛⲁⲕ ⲉ ⲟⲩⲁ· ϫⲉ ⲛϥ̅ⲙ̅ⲡϣⲁ ⲁⲛ ⲛ̅ ⲛⲉⲓ̈",
+      "ⲧⲁⲓ̈ⲟ· ⲛⲅ̅ ϫⲓ̈ ⲙ̅ ⲡϣⲁϫⲉ· ⲏ ⲙⲉⲉⲩⲉ ⲛ̅ⲧⲉ ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ",
+      "ⲛ̅ⲧⲉ ⲡⲡⲟⲗⲩⲙⲟⲥ ⲙ̅ ⲡⲉⲕⲗⲟⲅⲓⲥⲙⲟⲥ ⲣ̅ ⲛⲟϭ ⲛⲅ̅ ⲙⲟⲩⲣ",
+      "ⲙⲛ̅ ⲡⲉⲕⲥⲟⲛ· ⲉⲕⲥⲟⲟⲩⲛ ϫⲉ ⲙⲛ̅ ⲥⲟⲛⲧⲉ ϩⲛ̅ ⲅⲁⲗⲁⲁⲇ·",
+      "ⲁⲩⲱ ϫⲉ ⲙⲛ̅ ⲥⲁⲉⲓⲛ ⲙ̅ ⲡⲉⲕⲕⲱⲧⲉ· Ⲧⲉⲛⲟⲩ ϯ ⲡⲉⲕ-",
+      "ⲟⲩⲟⲓ̈ ⲉ ⲡⲉⲥϭⲣⲁϩⲧ̅· ⲙⲛ̅ ⲧⲥⲩⲛⲏⲇⲏⲥⲓⲥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲛⲅ̅ ⲣⲓⲙⲉ ⲟⲩⲧⲱⲕ ⲙⲛ̅ ⲡⲉⲭⲥ̅· ⲁⲩⲱ ⲡⲉⲡⲛⲁ̅ ⲛ̅ ⲓⲥ̅",
+      "ⲛⲁϣⲁϫⲉ ⲛⲙ̅ⲙⲁⲕ ϩⲙ̅ ⲡⲉⲕⲗⲟⲅⲓⲥⲙⲟⲥ· ⲛϥ̅ϫⲡⲟⲕ·",
+      "ϩⲙ̅ ⲡⲕⲱⲧⲉ ⲛ̅ ⲧⲉⲛⲧⲟⲗⲏ· ϫⲉ ⲟⲩⲧⲉ ⲧⲉⲭⲣⲓ̈ⲁ· ⲉ ⲧⲣⲉ",
+      "ⲕⲁⲅⲱⲛⲓⲍⲉ ⲙⲁⲩⲁⲁⲕ· ⲉⲕⲧⲛ̅ⲧⲱⲛ ⲉⲩⲑⲏⲣⲓ̈ⲟⲛ ϩⲱⲥ ⲉⲣⲉ",
+      "ⲧⲉⲓ ⲙⲁⲧⲟⲩ ⲛ̅ ϩⲏⲧⲕ̅·",
+      "Ⲁⲣⲓ ⲡⲙⲉⲉⲩⲉ ϫⲉ ⲉⲕϩⲏⲩ ϩⲱⲱⲕ ⲛ̅ϩⲁϩ ⲛ̅ⲥⲟⲡ· Ⲙⲏ ⲙ̅ⲡⲉ",
+      "ⲕⲥⲱⲧⲙ̅ ⲉ ⲡⲉⲭⲥ̅ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲕⲱ ⲉ ⲃⲟⲗ ⲙ̅",
+      "ⲡⲉⲕⲥⲟⲛ· ⲛ̅ⲥⲁϣϥ̅ ⲛ̅ⲥϣϥⲉ ⲛ̅ⲥⲟⲡ· Ⲙⲏ ⲛⲅ̅ ⲣⲓⲙⲉ ⲁⲛ",
+      "ⲛ̅ⲧⲟⲕ ⲛ̅ϩⲁϩ ⲛ̅ⲥⲟⲡ ⲉⲕⲥⲟⲡⲥⲡ̅ ϫⲉ ⲕⲱ ⲛⲁⲓ̈ ⲉ ⲃⲟⲗ | ⲙ̅ ⟦i⟧Fol. 48a ϥ̅ⲉ̅⟦/i⟧",
+      "ⲡⲁϣⲁⲓ̈ ⲛ̅ ⲛⲁ ⲛⲟⲃⲉ· Ⲧⲉⲛⲟⲩ ϭⲉ ⲕⲁⲙⲁϩⲧⲉ ⲙ̅ ⲡⲕⲟⲩⲓ̈"
+     ]
+    }
+   ],
+   "ours": [
+    "But the Lord helped me. I did not believe them, nor did I let my heart go with them; and they wounded me many times with the works of the devil on the right. He even gave himself the boldness to tempt the Lord, but he destroyed him with his wiles.",
+    "Now then, my son, put on humility, and make Christ your counselor, with his good Father, and become a friend, a godly man, with the law of God in his heart. Make yourself like a poor man carrying his cross, a friend of weeping. Make yourself poor, with a cloth on your head, and let your dwelling place be a tomb to you, until God raises you up and gives you the trophy of victory.",
+    "If it happens once that you are troubled with a brother who has given you grief in a word, or your heart is wounded by a brother and you say: He does not deserve this; or the enemy works in you against someone: He does not deserve these honors — then take hold of the word. Or think: it is the devil, the war-maker, who is making your thought great, so that you are bound against your brother. You know that there is no balm in Galaad (Gilead), and no physician in your neighborhood.",
+    "Now give yourself to silence and to the conscience toward God, and weep between yourself and Christ, and the Spirit of Iēsous will speak with you in your thought and give you birth in the circle of the commandment. What need is there for you to fight alone, like a wild beast with this poison in you? Remember that you too have been in the wrong many times. Have you not heard Christ saying: Forgive your brother seventy times seven? Do you yourself not weep many times, pleading: Forgive me the multitude of my sins? Now then, take hold of the little"
+   ]
+  },
+  {
+   "n": "29",
+   "label": "Page 29",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉⲧ ⲉⲣⲟϥ ⲙ̅ ⲡⲉⲕⲥⲟⲛ· Ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ ϣⲁⲣⲉ ⲡⲉⲡⲛⲁ̅",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲉⲓ̈ⲛⲉ ⲛ̅ ⲧⲉⲕⲣⲏⲥⲓⲥ ⲙ̅ⲡⲉ ⲕ ⲙ̅ⲧⲟ̅ ⲉ ⲃⲟⲗ",
+      "ⲙⲛ̅ ⲑⲟⲧⲉ ⲛ̅ ⲛ̅ⲕⲟⲗⲁⲥⲓ̈ⲥ· ⲁⲩⲱ ⲛⲅ̅ ⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲛ̅ⲛⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ϫⲉ ⲁⲩⲣ̅ ⲡⲙ̅ⲡϣⲁ ⲛ̅ⲥⲟϣⲟⲩ· ⲁⲩⲱ ⲛⲅ̅ ⲣ̅",
+      "ⲡⲙⲉⲉⲩⲉ ⲙ̅ ⲡⲉⲭⲥ̅· ϫⲉ ⲁⲩⲥⲟϣϥ̅· ⲁⲩⲛⲉϭⲛⲟⲩϭϥ̅·",
+      "ⲁⲩⲥⲣ̅ⲟ̅ⲩ̅ ⲙ̅ⲙⲟϥ ⲉ ⲧⲃⲏⲏⲧⲕ̅· ⲛ̅ⲧⲉⲩⲛⲟⲩ ϣⲁϥⲙⲉϩ",
+      "ⲡⲉⲕϩⲏⲧ ⲙ̅ ⲙⲛ̅ⲧϣⲁⲛϩⲧⲏϥ· ϩⲓ̈ ϩⲟⲧⲉ· ⲛⲅ̅ ⲡⲁϩⲧⲕ̅",
+      "ⲉϫⲙ̅ ⲡⲉⲕϩⲟ̅ ⲉⲕⲣⲓⲙⲉ· ⲉⲕϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲕⲱ ⲛⲁⲓ̈ ⲉ",
+      "ⲃⲟⲗ ⲡⲁ ϫⲥ̅· ϫⲉ ⲁⲓ̈ϯ ϩⲓ̈ⲥⲉ ⲛ̅ ⲧⲉⲕϩⲓ̈ⲕⲱⲛ :—",
+      "Ⲛⲧⲉⲩⲛⲟⲩ ϣⲁⲕⲧⲱⲟⲩⲛ ⲉⲕ ϩⲙ̅ ⲡⲥⲟⲗⲥⲗ̅ ⲛ̅ ⲧⲙⲉⲧⲁ-",
+      "ⲛⲟⲓ̈ⲁ· ⲛⲅ̅ ⲡⲱⲧ ⲉ ⲣⲁⲧϥ ⲙ̅ ⲡⲉⲕⲥⲟⲛ· ⲉⲣⲉ ⲡⲉⲕϩⲏ̀ⲧ",
+      "ⲃⲏⲗ ⲉ ⲃⲟⲗ· Ⲉⲣⲉ ⲡⲉⲕϩⲟ̅ ⲣⲟⲟⲩⲧ· ⲉⲣⲉ ⲣⲱⲕ ⲙⲏϩ ⲛ̅",
+      "ⲣⲁϣⲉ· Ⲉⲣⲉ ϯⲣⲏⲛⲏ ⲕⲱⲧⲉ ⲉ ⲣⲟⲕ· ⲉⲕⲥⲱⲃⲉ ⲉⲕ-",
+      "ⲕⲱⲣϣ̅ ⲉ ⲡⲕ̅ⲥⲟⲛ· ϫⲉ ⲕⲱ ⲛⲁⲓ̈ ⲉ ⲃⲟⲗ ⲡⲁ ⲥⲟⲛ· ϫⲉ",
+      "⟦i⟧Fol. 48b ϥ̅ⲋ̅⟦/i⟧ ⲁⲓ̈ϯ ϩⲓ̈ⲥⲉ ⲛⲁⲕ | ⲛ̅ⲧⲉ ⲡⲣⲓ̈ⲙⲉ· ⲁϣⲁⲓ̈ ⲛ̅ⲧⲉ ⲟⲩⲛⲟϭ ⲛ̅",
+      "ⲣⲁϣⲉ ϣⲱⲡⲉ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲣⲓ̈ⲙⲉ· Ⲛⲧⲉ ϯⲣⲏⲛⲏ ⲧⲉⲗⲏⲗ",
+      "ⲙ̅ⲙⲟⲥ ϩⲛ̅ ⲧⲉⲧⲛ̅ⲙⲏⲏⲧⲉ· ⲛ̅ⲧⲉ ⲡⲉⲡⲛⲁ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ",
+      "ϩⲱⲱϥ ⲣⲁϣⲉ ⲛϥ̅ⲱϣ ⲉ ⲃⲟⲗ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· Ϫⲉ",
+      "ⲛⲁⲓ̈ⲁⲧⲟⲩ ⲛ̅ ⲛ̅ⲣⲉϥⲣ̅ ⲉⲓⲣⲏⲛⲏ ϫⲉ ⲛ̅ⲧⲟⲟⲩ ⲛⲉⲧ ⲟⲩⲛⲁ-",
+      "ⲙⲟⲩⲧⲉ ⲉ ⲣⲟⲟⲩ ϫⲉ ⲛ̅ϣⲏⲣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲣϣⲁⲛ ⲡϫⲁϫⲉ ⲥⲱⲧⲙ̅ ⲉ ⲧⲉⲥⲙⲏ ⲛ̅ ⲧⲉⲫⲱⲛⲏ· ϣⲁϥϫⲓ̈",
+      "ϣⲓⲡⲉ· ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ ϫⲓ̈ ⲉⲟⲟⲩ ⲛ̅ⲧⲉ ⲟⲩⲛⲟϭ ⲛ̅ ⲥⲙⲟⲩ",
+      "ϣⲱⲡⲉ ⲛⲁⲕ Ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ⲥⲟⲛ ⲙⲁⲣⲛ̅ ⲙⲓ̈ϣⲉ ⲉ ⲣⲟⲛ·",
+      "ⲉⲕⲥⲟⲟⲩⲛ ϫⲉ ⲁ ⲡⲉϩⲗⲟⲥⲧⲛ̅ ϣⲱⲡⲉ ⲕⲁⲧⲁ ⲙⲁ ⲁⲛⲉⲕ-",
+      "ⲕⲗⲏⲥⲓ̈ⲁ ⲙⲟⲩϩ ⲛ̅ⲣⲉϥϯⲧⲱⲛ ϩⲓ̈ ⲣⲉϥϭⲱⲛⲧ· Ⲁⲛⲥⲟⲟⲩϩⲥ̅",
+      "ⲛⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ ϣⲱⲡⲉ ⲙ̅ ⲙⲁⲓ̈ ⲣ̅ ⲛⲟϭ· Ⲁ ⲧⲙⲛ̅ⲧ-",
+      "ϫⲁⲥⲓϩⲏⲧ ⲣ̅ ⲣ̅ⲣⲟ̅· ⲙⲛ̅ ⲡⲉⲧ ⲧⲁⲩⲟ̅ ⲛ̅ ⲟⲩⲙⲛ̅ⲧϫⲱⲱⲣⲉ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲡⲉⲧϩⲓ̈ⲧⲟⲩⲱϥ· Ⲁⲗⲗⲁ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ϩⲟϫϩϫ̅",
+      "ⲙ̅ ⲡⲉⲧϩⲓ̈ⲧⲟⲩⲱϥ· Ⲁⲛϩⲉ ⲉ ⲧⲙⲏⲏⲧⲉ ⲛ̅ ⲛⲓϩⲓ̈ⲥⲉ· ⲛϥ̅-",
+      "ϣⲟⲟⲡ ⲁⲛ ⲛ̅ϭⲓ ⲟⲩⲡⲣⲟⲫⲏⲧⲏⲥ ⲟⲩⲇⲉ ⲟⲩⲅⲛⲱⲥϯⲕⲟⲥ·",
+      "⟦i⟧Fol. 49a ϥ̅ⲍ̅⟦/i⟧ ⲙⲛ̅ ⲗⲁⲁⲩ | ϫⲡⲓ̈ⲟ ⲛ̅ⲗⲁⲁⲩ· ⲉ ⲃⲟⲗ ϫⲉ ⲁ ⲧⲙⲛ̅ⲧⲛⲁϣⲧ̅",
+      "ϩⲏⲧ ⲁϣⲁⲓ̈· Ⲡⲉⲧ ⲛⲟⲓ ⲇⲉ ⲛⲁⲕⲁ ⲣⲱϥ ⲉ ⲃⲟⲗ ϫⲉ",
+      "ⲟⲩⲟⲉⲓϣ ⲙ̅ ⲡⲟⲛⲩⲣⲟⲛ ⲡⲉ· Ⲁ ⲡⲟⲩⲁ ⲡⲟⲩⲁ· ⲣ̅ ⲣ̅ⲣⲟ̅",
+      "ⲛⲁϥ ⲙ̅ⲁⲩⲁⲁϥ ϩⲉⲛⲕⲁⲧⲁⲫⲣⲟⲛⲓ̈ⲧⲏⲥ ⲛⲉ· ϩⲙ̅ ⲡⲉⲧ"
+     ]
+    }
+   ],
+   "ours": [
+    "that your brother owes you. And at once the Spirit of God brings your judgment before you, and the fear of the punishments; and you remember the saints, who were counted worthy to be despised; and you remember Christ, how they despised him, reproached him, crucified him for your sake. At once your heart fills with compassion and fear, and you throw yourself on your face weeping, saying: Forgive me, my Lord, for I have troubled your image.",
+    "At once you rise up in the comfort of repentance and run to your brother, your heart loosened, your face eager, your mouth full of joy, peace surrounding you, smiling, entreating your brother: Forgive me, my brother, for I have troubled you. And the weeping multiplies, and a great joy comes out of the weeping, and peace rejoices in your midst, and the Spirit of God also rejoices and cries out: Blessed are the peacemakers, for they will be called children of God. When the enemy hears the sound of the voice, he is put to shame, and God receives glory, and a great blessing comes to you.",
+    "Now then, my brother, let us fight for ourselves, knowing that confusion has come in place after place. The churches are full of quarrelers and angry men. The communities of the monks have come to love greatness. Arrogance reigns, and no one offers a word of strength to his neighbor; instead, each one oppresses his neighbor. We have fallen into the midst of these troubles. There is no prophet, nor anyone with knowledge; no one rebukes anyone, because hardness of heart has multiplied. The one who understands will keep silent, for it is an evil time. Each one has become a king for himself; they are despisers, in what"
+   ]
+  },
+  {
+   "n": "30",
+   "label": "Page 30",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉⲙⲉϣϣⲉ· Ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ⲥⲟⲛ ⲁⲣⲓ ⲉⲓⲣⲏⲛⲏ ⲙⲛ̅",
+      "ⲡⲉⲕⲥⲟⲛ· ⲁⲩⲱ ⲛ̅ⲧⲉⲧⲛ̅ϣⲗⲏⲗ ⲉ ϫⲱⲓ̈ ϩⲱ ϫⲉ ⲛ̅ ϯⲉϣ",
+      "ⲣ̅ ⲗⲁⲁⲩ ⲁⲛ ⲛ̅ϩⲱⲃ ⲁⲗⲗⲁ ϯⲑⲙ̅ⲕⲏⲩ ⲉ ⲧⲃⲉ ⲛⲁ-",
+      "ⲟⲩⲱϣ· Ⲛ̅ⲧⲟⲕ ⲇⲉ ⲛⲏⲫⲉ ⲙ̅ⲙⲟⲕ ϩⲛ̅ ϩⲱⲃ ⲛⲓⲙ· ϣⲡ̅",
+      "ϩⲓⲥⲉ· ⲁⲣⲓ ⲡϩⲱⲃ ⲙ̅ ⲡⲣⲉϥⲧⲁϣⲉⲟⲉⲓϣ ϩⲩⲡⲟⲙⲉⲓⲛⲉ",
+      "ⲉⲡⲡⲓ̈ⲣⲁⲥⲙⲟⲥ· ϫⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲁⲅⲱⲛ ⲛ̅ ⲧⲙⲛ̅ⲧ-",
+      "ⲙⲟⲛⲟⲭⲟⲥ· ⲉⲕⲑⲃ̅ⲃⲓ̈ⲏⲩ· ⲉⲕⲟ̅ ⲛ̅ⲣⲙ̅ⲣⲁϣ· ⲉⲕⲥⲧⲱⲧ",
+      "ϩⲏⲧ ⲟⲩⲛ̅ ⲛ̅ϣⲁϫⲉ· ⲛ̅ⲧⲁⲕⲥⲟⲧⲙⲟⲩ ⲉⲕϩⲁⲣⲉϩ ⲉ ⲧⲉⲕ-",
+      "ⲡⲁⲣⲑⲉⲛⲓ̈ⲁ· Ⲁⲩⲱ ⲉⲕⲥⲓϩⲉ ⲙ̅ⲙⲟⲕ ⲉ ⲧⲉⲕⲡⲁⲣⲁⲙⲉ-",
+      "ⲧⲣⲟⲛ· ⲙⲛ̅ ⲛⲉⲓ̈ ⲥⲙⲏ ⲛ̅ϣⲙ̅ⲙⲟ̅ ⲉ ⲧⲃⲏⲧ· ⲛⲅ̅ ⲙ̅",
+      "ⲡⲃⲟⲗ ⲁⲛ ⲛ̅ ⲛⲉⲅⲣⲁⲫⲏ ⲛ̅ⲛⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲗⲗⲁ ⲉⲕ-",
+      "ⲧⲁϫⲣⲏⲩ ϩⲛ̅ ⲧⲡⲓⲥϯⲥ ⲙ̅ ⲡⲉⲭⲥ̅ ⲓⲥ̅ ⲡⲉⲛϫⲟⲉⲓⲥ· Ⲡⲁⲓ̈ ⲉ",
+      "ⲃⲟⲗ ϩⲓ̈ ⲧⲟⲟⲧϥ̅ ⲡⲉⲟⲟⲩ ⲛⲁϥ | ⲙⲛ̅ ⲡϥ̅ⲉⲓⲱⲧ ⲛ̅ⲁⲅⲁ- ⟦i⟧Fol. 49b ϥ̅ⲏ̅⟦/i⟧",
+      "ⲑⲱⲥ· ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ϣⲁ ⲉⲛⲉϩ ⲛ̅ ⲉⲛⲉϩ ϥ̅ⲏ̅",
+      "ϩⲁⲙⲏⲛ· ⲥⲙⲟⲩ ⲉ ⲣⲟⲛ :—",
+      "—",
+      "ϩⲓⲧⲛ̅ ⲧⲉⲥⲡⲟⲩⲇⲏ ⲙⲛ̅ ⲧⲙⲛ̅ⲧϥⲁⲓⲣⲟⲟⲩϣ ⲙ̅ ⲡⲛ̅",
+      "ⲙⲁⲓⲛⲟⲩⲧ[ⲉ] ⲛ̅ ⲥⲟⲛ ⲭⲁⲏⲗ ⲡϣⲏⲣⲉ ⲙ̅ ⲡⲙⲁⲕⲁⲣⲓⲟ[ⲥ]",
+      "ⲥⲧⲉⲫⲁⲛⲟⲥ ⲡⲟⲩⲟⲉⲓ̈ ⲙ̅ⲙⲟⲩⲓ̅ ⲉⲡⲣⲙ̅ⲧⲡⲉⲇⲓⲁⲥ ⲧⲁϩⲏⲧ ⲛ̅",
+      "ⲧⲡⲟⲗ[ⲓⲥ] ⲥⲛⲏ ⲁϥⲥⲙⲛ̅ ⲡⲉⲓ ϫⲱⲱⲙⲉ ϩⲛ̅ ⲛⲉϥϩⲓⲥⲉ",
+      "ⲙ̅ⲙⲟϥ ⲁϥⲇⲱⲣⲓⲍⲉ ⲙ̅ⲙⲟϥ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲙⲟⲛⲁⲥⲧⲏ-",
+      "ⲣⲓⲟ[ⲛ] ⲙ̅ ⲡϩⲁⲅⲓⲟⲥ ⲙⲉⲣⲕⲟⲩⲣⲓⲟ[ⲥ] ⲙ̅ ⲡⲧⲟ̅ⲟⲩ ⲛ̅ ⲧⲡⲟ-",
+      "ⲗ[ⲓⲥ] ⲧⲃⲱ ⲉ ⲧⲃⲉ ⲡⲟⲩϫⲁⲓ ⲛ̅ ⲧϥ̅ⲯⲩⲭ[ⲏ] ⲉ ⲧⲣⲉ ⲩⲱϣ",
+      "ⲛ̅ ϩⲏⲧϥ̅ ⲉ ⲡⲣⲁⲛ ⲙ̅ ⲡϩⲁⲅⲓⲟ[ⲥ] ⲓ̅ⲱ̅ⲥ̅ ⲙⲛ̅ ⲡⲡⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ⲁⲡⲁ ⲡⲁϩⲱⲙⲱ ϫⲉ ⲕⲁⲥ ⲉⲣⲉ ⲡϩⲁⲅⲓⲟ[ⲥ] ⲙⲉⲣⲕⲟⲩⲣⲓⲟ[ⲥ]",
+      "ⲡⲉⲥⲧⲣⲁϯⲗⲁⲧ[ⲏⲥ] ⲁⲩⲱ ⲡⲙⲁⲣⲧ[ⲩⲣⲟⲥ] ⲛ̅ ϫⲱⲱⲣⲉ",
+      "ⲙⲛ̅ ⲡϩⲁⲅⲓⲟ[ⲥ] ⲓ̅ⲱ̅ⲥ̅ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ ⲁⲩⲱ ⲡⲉⲡⲣⲟⲇⲣⲟ-",
+      "ⲙⲟⲥ ⲙ̅ ⲡⲉⲭⲥ̅ ⲙⲛ̅ ⲡϩⲁⲅⲓⲟ[ⲥ] ⲁⲡⲁ ⲡⲁϩⲟⲙⲱ ⲡⲁⲣ-",
+      "ⲭ[ⲏ]ⲙⲁⲛⲧⲣⲓⲧⲏⲥ ⲛⲁⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ ⲡⲭⲥ̅ ⲉ ϩⲣⲁⲓ ⲉ",
+      "ϫⲱϥ ⲛϥ̅ⲥⲙⲟⲩ ⲉ ⲣⲟϥ ϩⲛ̅ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ ⲛϥ̅ⲧⲟⲩϫⲟϥ",
+      "ⲉⲛϭⲟⲣϭⲥ̅ ⲧⲏⲣⲟⲩ ⲙ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲙⲛ̅ ⲛ̅ⲣⲱⲙⲉ",
+      "ⲛ̅ⲡⲟⲛⲩⲣⲟⲥ ⲛϥ̅ⲧⲓⲧⲟⲟⲧ ϩⲛ̅ ϩⲱⲃ ⲛⲓⲙ ⲉ ⲡⲁⲁ.ⲑⲟⲛ ⲙⲛ̅-",
+      "ⲛ̅ⲥⲁ ⲧⲇⲓⲁⲑⲉⲥⲓⲥ ⲟⲩⲛ ⲙ̅ ⲡⲉⲓ ⲃⲓⲟⲥ ⲉϥⲛⲁⲙ̅ⲡϣⲁ ⲙ̅ ⲡⲕⲱ"
+     ]
+    }
+   ],
+   "ours": [
+    "is fitting. Now then, my brother, make peace with your brother, and pray for me too, for I can do nothing, but I am grieved because of my desires.",
+    "And you, be sober in everything. Bear toil; do the work of the evangelist; endure trial; fulfill the contest of the monastic life, being humble, being gentle, trembling at the words you have heard, guarding your virginity, and pulling yourself back to your measure, and to these voices of the stranger-life for which I have been hit hard; and do not be outside the Scriptures of the saints, but stand firm in the faith of Christ Iēsous our Lord, through whom be glory to him and his good Father and the Holy Spirit forever and ever. Amen. Bless us.",
+    "[The copyist’s note:] Through the zeal and the generosity of our God-loving brother Chaēl (Chael), son of the blessed Stephanos (Stephen), of Pmoui, of the plain below the city of Esna, he had this book made at his own expense and gave it to the monastery of Saint Merkourios (Mercurius) on the mountain of the city of Edfu, for the salvation of his soul, that it may be read in the name of Saint Iōhannēs and of the holy Apa Pahōmios (Pachomius); so that Saint Merkourios the general and strong martyr, and Saint Iōhannēs the Baptist and forerunner of Christ, and Saint Apa Pahōmios the archimandrite, may entreat Christ for him, and he may bless him in this world and save him from all the snares of the devil and of wicked people, and give him a hand in every work toward the good; and after the ending of this life he may be counted worthy of the forgiveness"
+   ]
+  },
+  {
+   "n": "31",
+   "label": "Page 31",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉ ⲃⲟⲗ ⲛ̅ ⲛϥ̅ⲛⲟⲃⲉ ⲛϥ̅ϫⲓ ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ· ⲙⲛ̅ ⲛⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ ⲉⲥⲉϣⲱⲡⲉ ⲁⲙⲛⲏ·",
+      "—",
+      "Ⲁⲣⲓ ⲡⲁ ⲙⲉⲉⲩⲉ ϩⲱ ⲁⲛⲟⲕ ⲑⲉⲟⲡⲓⲥⲧⲟⲥ ⲡⲓⲉⲓⲓⲁⲭ ⲛ̅ⲇⲓⲁ-",
+      "ⲕⲟ[ⲛⲟⲥ] ⲡϣⲏⲣⲉ ⲛ̅ⲥⲉⲩⲏⲣⲟⲥ ⲡⲁⲣⲭ[ⲏ]ⲡⲣⲉⲥⲃⲩⲧ[ⲉⲣⲟⲥ]",
+      "ⲙ̅ ⲡϩⲁⲅⲓⲟ[ⲥ] ⲙⲉⲣⲕⲟⲩⲣⲓⲟ[ⲥ] ⲛ̅ ⲧⲡⲟⲗ[ⲓⲥ] ⲥⲛⲏ ⲁⲓⲥϩⲁⲓ",
+      "ⲡⲁⲓ ϫⲱⲱⲙⲉ ϩⲛ̅ ⲧⲁ ϭⲓϫ· ϣⲗⲏⲗ ⲉϫⲱⲓ ⲛⲧⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲕⲱ ⲡⲉⲡⲗⲩⲑⲟⲥ ⲛ̅ ⲛⲁⲛⲟⲃⲉ ⲛⲁⲓ ⲉ ⲃⲟⲗ ϫⲉ ⲥⲉⲟϣ",
+      "ⲉⲙⲁⲧⲉ ⲉⲥⲉϣⲟⲡⲉ",
+      "—",
+      "Ⲉⲅⲣⲁⲫⲓ ⲙ̅ⲩ̅ⲛ̅ⲉ̅▩▩▩ⲓ̅ⲋ̅ ⲓⲛⲇ ⲓ̅ⲉ̅ ⲁⲡⲟ ⲧⲱⲛ ⲁⲅⲓⲱⲛ",
+      "ⲙⲁⲣⲧ ⲯⲁ ⲉⲧⲟⲩ ⲥⲁⲣⲁⲕⲓⲛⲟⲩ ⲧⲟⲥ",
+      "⟦i⟧At the foot of the page, in a later hand, is the following mutilated inscription:⟦/i⟧ + ⲁⲃⲃⲁ ⲛⲓⲕⲟⲇⲏⲙⲟⲥ ⲉⲕ[....]ⲉⲟ ⲑⲩ̅",
+      "ⲡⲟⲗⲉⲟⲥ ⲁⲡⲟⲗⲗⲱⲛⲓⲟⲩ [....] ⲱⲛ",
+      "ⲥ ⲫⲓⲗ"
+     ]
+    }
+   ],
+   "ours": [
+    "of his sins, and receive an inheritance with all the saints. So be it. Amen.",
+    "Remember me too, I, Theopistos, the very humble deacon, son of Severus, the archpriest of Saint Merkourios of the city of Esna. I wrote this book with my own hand. Pray for me, that God may forgive me the multitude of my sins, for they are very many. So be it.",
+    "[In Greek:] Written in the month of Mesore(?) 16, indiction 15, from the holy martyrs 701, in the year of the Saracens 37[?]. + Abba Nikodēmos (Nicodemus) … of the city of Apollō (Apollo) …"
+   ]
+  }
+ ],
+ "prev": {
+  "id": "ca05",
+  "label": "An Encomium on Saint John the Baptist, attributed to Saint John Chrysostom"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Coptic text, made for this library and free to read, copy and use. It is a first draft: it has been read against the Coptic section by section, and compared with an older English translation in the hard places where one exists, but it has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "Pages 16 and 17: ‘use this world as one who turns it away’ translates ⲧⲥⲧⲟ̅ ⲉⲃⲟⲗ, ‘send back, refuse’; Budge’s reading may differ. ‘Without wavering’ (ⲙⲛ̅ⲧⲁⲧⲟⲡⲕ̅) is also a guess.",
+   "Pages 17–21: the work keeps punning on ⲙⲟⲩⲣ, ‘to bind’: to be ‘bound against’ a brother means holding a grudge, and the punishment is to be ‘bound hand and foot’. We keep the word ‘bound’ so the pun shows.",
+   "Page 19: the start of ‘O wretched one! Fornication and all these things are one road to your soul’ is damaged or garbled in the Coptic (ⲉⲧ ⲑϣ ⲛⲁⲓ ⲉⲧⲟ̅ ⲛ̅ⲟⲩⲁ ⲙⲟⲟⲙⲉ); the sense is a guess.",
+   "Page 20: ‘They spread themselves out in many shapes’ seems to echo Ezekiel 16:25; the Coptic is short and hard. ‘Carry tales’ (ϥⲓ ⲱⲡ) is also uncertain.",
+   "Page 27: ‘a hyena’s cave’ translates ⲟⲩⲃⲏⲃ ⲛ̅ϩⲟⲓⲧⲉ, literally ‘a den of hyenas’. The devil ‘bound like a wild ass of the mountain’ is Pachomius speaking of his own temptation.",
+   "Page 30–31: the colophon is the scribe’s, not Pachomius’s. ‘Pmoui’ and ‘the plain below the city’ are our best reading of place words; ⲧⲃⲱ is Edfu and ⲥⲛⲏ is Esna. The Greek date line is damaged: ‘from the holy martyrs 701’ is about AD 985, which fits the date usually given for this manuscript; the Saracen (Hijra) year is partly lost.",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Isaak (Isaac), Iakōb (Jacob), Israēl (Israel), Iōsēph (Joseph), Abbakoum (Habakkuk), Ioudaia (Judea), Daniēl (Daniel), Hēlias (Elijah), Nabouchodonosor (Nebuchadnezzar), Babylōn (Babylon), Elisaios (Elisha), Lōt (Lot), Mōusēs (Moses), Samouēl (Samuel), Iēsous (Jesus), Iouda (Judah), Ierousalēm (Jerusalem), Iēsous (Joshua), Nauē (Nun), Paulos (Paul), Petros (Peter), Iōhannēs (John), Heua (Eve), Maria (Mary), Ioudas (Judas), Hraab (Rahab), Iōb (Job), Enōch (Enoch), Sousanna (Susanna), Ioudeith (Judith), Sampsōn (Samson), Daueid (David), Ourias (Uriah), Kēme (Egypt), Iōsaphat (Jehoshaphat), Ierēmias (Jeremiah), Dimōtheos (Timothy), Iakōbos (James), Pharaō (Pharaoh), Sodoma (Sodom), Kaein (Cain), Galaad (Gilead), Chaēl (Chael), Stephanos (Stephen), Merkourios (Mercurius), Pahōmios (Pachomius), Nikodēmos (Nicodemus), Apollō (Apollo). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

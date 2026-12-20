@@ -1,0 +1,265 @@
+{
+ "id": "cj01",
+ "title": "Tobit in Coptic",
+ "copt": true,
+ "codex": "Sahidic Coptic Old Testament",
+ "rights": "Coptic text CC BY-SA 4.0 (Coptic SCRIPTORIUM / CoptOT); our English free to read, copy and use",
+ "intro": [
+  "The story of Tōbit, a devout exile in Nineuē who goes blind, and of his son Tōbias, who travels to Mēdia guided by a companion who turns out to be the angel Hraphaēl. The book is part of the Greek Old Testament and the Coptic Bible, though not the Hebrew. It was written by a Jewish author some two centuries before Jesus, and copies in Aramaic and Hebrew were found among the Dead Sea Scrolls.",
+  "Only parts of the Sahidic survive: a few verses of chapters 1, 4, 5 and 11, and chapters 12 to 14 almost whole, with the angel revealing who he is, Tōbit’s song of praise and his last words. Our own English is printed verse by verse. Turn on Coptic to see the Coptic beside it."
+ ],
+ "questions": [
+  "In 12:15 the angel calls himself one of the seven angels who carry up the prayers of the holy ones. Where else in this library do seven great angels or powers stand before God?",
+  "Tōbit’s song (chapter 13) says God “scourges and has mercy”. How does that compare with the way the Gnostic books in this library speak about suffering?",
+  "In 13:11 the Coptic says the nations will come “to the name of the Son of God”, where the Greek has “the name of the Lord God”. What do you make of the change?"
+ ],
+ "license": "The Coptic text is from Coptic SCRIPTORIUM (copticscriptorium.org), Sahidic Old Testament corpus, licensed CC BY-SA 4.0; it may be shared and adapted with credit, under the same licence. Our English translation is the library’s own work and may be freely read, copied and used.",
+ "source_url": "https://github.com/CopticScriptorium/corpora/tree/master/sahidic.ot",
+ "preface": [
+  "The Sahidic text is given verse by verse with the corpus’s own verse numbers. It has not been checked against a printed edition."
+ ],
+ "prev": null,
+ "next": {
+  "id": "cj02",
+  "label": "Sirach"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Sahidic Coptic text, made for this library and free to read, copy and use. It is a first draft: it has been read against the Coptic verse by verse, but it has not yet been reviewed by a second Coptic reader. It follows the Sahidic wherever the Sahidic differs from the Greek.",
+  "notes": [
+   "Source: the Sahidic text of Coptic SCRIPTORIUM’s Sahidic Old Testament corpus (version 6.1.0, 30 June 2025), which comes from the CoptOT project and Crosswire, under the Creative Commons Attribution-ShareAlike 4.0 licence (https://creativecommons.org/licenses/by-sa/4.0/). We copied the words as the corpus gives them from the manuscripts, chapter by chapter, with its verse numbers; “[…]” marks a gap the corpus records. The English is our own translation from that Coptic.",
+   "Names are kept as the Coptic spells them, with the usual English form in parentheses at the first mention: Tōbit, also spelled Tōbid and Dōbit (Tobit); Tōbias, also Dōbias (Tobias); Hraphaēl (Raphael); Gabaēl (Gabael); Hragos (Rages); Mēdia (Media); Nineuē (Nineveh); Sarra (Sarah); Achiacharos (Ahikar); Asbas (Nasbas); Thiēlēm and Thierousolyma (Jerusalem); Ekbatanos (Ecbatana); Hragouēl (Raguel); Souphir (Ophir); Nabouchodonosor (Nebuchadnezzar); Asyēros (Ahasuerus); Adar or Ada or Adas (Nadab); Manassē (Manasses).",
+   "The verses the corpus numbers 5:16–19 tell of Tōbit meeting his daughter-in-law at the gate of Nineuē and of the wedding feast; in the Greek Bible these are 11:16–19, and the single line numbered 11:15 belongs just before them. We keep the corpus’s numbers so the Coptic and English stay side by side.",
+   "13:11: the Coptic has the nations come “to the name of the Son of God”; the Greek has “the name of the Lord God”.",
+   "13:2 uses Amente, the Coptic name for the underworld, where the Greek has Hades.",
+   "14:10–11: the Coptic calls the wicked nephew Adar, Ada and Adas (Greek Nadab, in other copies Aman), and calls Achiacharos also Manassē, as some Greek copies do.",
+   "Gaps: “[words are lost]” marks where the corpus records a gap or a verse breaks off; “(?)” marks a doubtful reading. Words in square brackets are supplied."
+  ]
+ },
+ "sections": [
+  {
+   "n": "1",
+   "label": "Chapter 1",
+   "title": "",
+   "paras": [
+    "⟦v:6⟧ⲁⲛⲟⲕ ⲇⲉ ⲙⲁⲩⲁⲁⲧ ⲛⲉϣⲁⲓⲃⲱⲕ ⲛϩⲁⲓ ⲛⲥⲟⲡ ⲉϩⲣⲁⲓ ⲉⲑⲓ︤ⲗ︦ⲏ︦ⲙ︥ ϩⲛⲛⲉϩⲟⲟⲩ ⲛϣⲁ ⲕⲁⲧⲁⲡⲉⲧⲥⲏϩ ϩⲙⲡⲓ︤ⲏ︦ⲗ︥ ⲧⲏⲣϥ ⲛⲟⲩⲉϩⲥⲁϩⲛⲉ ϣⲁⲉⲛⲉϩ ⲉⲩⲛⲧⲟⲟⲧⲛ ϭⲓⲛⲁ ⲟⲗⲟⲩ ⲉϩⲟⲩⲛ ⲙⲛⲛϩⲁⲁⲕ ϣⲟⲣⲡ ⲛⲛⲁ[...] […]",
+    "⟦v:7⟧ⲁⲩⲱ ⲛⲉϣⲁⲓⲧⲁⲁⲩ ⲛⲟⲩⲏⲏⲃ ⲛϣⲏⲣⲉ ⲛⲁⲁⲣⲱⲛ ϩⲁⲧⲛⲙⲡⲉⲑⲩⲥⲓⲁⲥⲧⲏⲣⲓⲟⲛ ⲁⲩⲱ ⲡⲣⲉⲙⲏⲧ ⲛⲛⲕⲉⲛⲏⲙⲁ ⲧⲏⲣⲟⲩ ⲛⲉϣⲧⲱⲟⲩⲛ ⲛⲧⲁⲧⲁⲁⲩ ⲉⲃⲟⲗ ⲧⲁⲃⲱⲕ ⲧⲁϫⲟⲟⲩ ⲉⲃⲟⲗ ⲛⲛϣⲏⲣⲉ ⲛⲗⲉⲩⲉ ϩⲛⲑⲓ︤ⲗ︦ⲏ︦ⲙ︥ ⲧⲉⲣⲟⲙⲡⲉ",
+    "⟦v:8⟧ⲁⲩⲱ ⲡⲙⲉϩϣⲟⲙⲛⲧ ⲛⲣⲉⲙⲏⲧ ⲛⲉϣⲁⲓⲧⲁⲁⲩ ⲛⲛⲉⲧⲉϣϣⲉ ⲕⲁⲧⲁⲑⲉ ⲛⲧⲁⲥϩⲱⲛ ⲇⲉⲃⲱⲣⲁ"
+   ],
+   "ours": [
+    "⟦v:6⟧ But I alone used to go up to Thiēlēm (Jerusalem) many times at the feasts, as it is written for all Israēl (Israel) as an everlasting commandment, bringing with us the first-fruits, the tithes [words are lost] …",
+    "⟦v:7⟧ and I used to give them to the priests, the sons of Aarōn (Aaron), at the altar (thysiastērion). And the tithe of all the other produce, I used to take it out and give it away. I would go and give it to the sons of Leue (Levi) in Thiēlēm, year by year.",
+    "⟦v:8⟧ And the third tithe I used to give to those to whom it was fitting, as Debōra (Deborah) had commanded."
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Chapter 4",
+   "title": "",
+   "paras": [
+    "⟦v:13⟧[...] […] ⲉⲛⲁϣⲱϥ ⲛⲧⲙⲛⲧϫⲁⲥⲓϩⲏⲧ ⲁⲩⲱ ⲡⲉϭⲣⲱ ϩⲙⲛⲡϣⲱⲱⲧ ⲉⲧⲛⲁϣⲱϥ ϩⲛⲧⲙ̄ⲛⲧⲁⲧϣⲁⲩ ⲅⲁⲣ ⲧⲙⲁⲁⲩ ⲇⲉ ⲙⲡⲗⲟⲓⲙⲟⲥ",
+    "⟦v:14⟧ⲡⲃⲉⲕⲉ ⲛ̄ⲣⲱⲙⲉ ⲛⲓⲙ ⲉⲧⲛⲁⲣϩⲱⲃ ϩⲁϩⲧⲏⲕ ⲙⲡⲣⲧⲣϥⲱⲥⲕ ⲛⲧⲟⲟⲧⲕ ⲁⲗⲗⲁ ⲧⲁⲁϥ ⲛⲁϥ ⲛⲧⲉⲩ[...] […]",
+    "⟦v:16⟧ⲛⲁⲣϩⲟⲩⲟ ⲉⲣⲟⲕ ⲧⲏⲣϥ ⲁⲣⲓϥ ⲙⲙⲛⲧⲛⲁ ⲁⲩⲱ ⲙⲡⲣⲧⲣⲉⲡⲉⲕⲃⲁⲗ ⲫⲑⲟⲛⲉⲓ ⲉⲣⲟⲕ ⲉⲉⲓⲣⲉ ⲛⲟⲩⲙⲛⲧⲛⲁ",
+    "⟦v:17⟧ⲛⲅⲧⲙⲧⲁⲁⲩ ⲛⲛⲣⲉϥⲣⲛⲟⲃⲉ",
+    "⟦v:18⟧ϫⲓϣⲟϫⲛⲉ ⲙⲛⲥⲁⲃⲉ ⲛⲓⲙ ⲁⲩⲱ ⲙⲡⲣⲕⲁⲧⲁⲫⲣⲟⲛⲉⲓ ⲛⲥⲃⲱ ⲛⲓⲙ ⲉⲧⲛⲁⲡⲟⲩⲟⲩ",
+    "⟦v:19⟧ⲛⲅⲥⲙⲟⲩ ⲉⲡϫⲟⲉⲓⲥ ⲡⲛⲟⲩⲧⲉ ⲛⲟⲩⲟⲉⲓϣ ⲛⲓⲙ ⲛⲅⲁⲓⲧⲉⲓ ⲙⲙⲟϥ ϫⲉⲕⲁⲥ ⲉⲣⲉⲛⲉⲕϩⲓⲟⲟⲩⲉ ⲥⲟⲟⲩⲧⲛ ⲁⲩⲱ ⲛⲉⲕⲙⲟⲉⲓⲧ ⲧⲏⲣⲟⲩ ⲙⲛⲛⲉⲕϣⲟϫⲛⲉ ⲧⲏⲣⲟⲩ ⲛⲥⲉⲥⲟⲟⲩⲧⲛ ⲉⲃⲟⲗ ϫⲉϩⲉⲑⲛⲟⲥ ⲛⲓⲙ ⲙⲛⲧϥϣⲟϫⲛⲉ ⲙⲙⲁⲩ ⲁⲗⲗⲁ ⲛⲧⲟϥ ⲡϫⲟⲉⲓⲥ ⲡⲉⲧϯ ⲛⲁⲅⲁⲑⲟⲛ ⲛⲓⲙ ⲁⲩⲱ ⲡⲉⲧⲉϥⲟⲩⲁϣϥ ϥⲛⲁⲑⲃⲃⲓⲟϥ ⲕⲁⲧⲁⲡⲉⲧⲉϩⲛⲁϥ ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁϣⲏⲣⲉ ⲁⲣⲓⲡⲙⲉⲉⲩⲉ ⲛⲛⲉⲛⲧⲟⲗⲏ ⲁⲩⲱ ⲙⲡⲉⲣⲧⲣⲉⲩϥⲱⲧⲉ ⲉⲃⲟⲗ ϩⲙⲡⲉⲕϩⲏⲧ",
+    "⟦v:20⟧ⲧⲉⲛⲟⲩ ϭⲉ ϯⲧⲁⲙⲟ ⲙⲙⲟⲕ ⲉⲡⲙⲏⲧ ⲛϭⲓⲛϭⲱⲣ ⲛϩⲁⲧ ⲛⲧⲁⲓϭⲁⲗⲱⲟⲩ ⲉⲅⲁⲃⲁⲏⲗ ⲡϣⲏⲣⲉ ⲛⲅⲁⲃⲣⲓⲁ ϩⲛϩⲣⲁⲅⲟⲥ ⲛⲧⲉⲧⲙⲏⲇⲓⲁ",
+    "⟦v:21⟧ⲁⲩⲱ ⲙⲡⲣⲣϩⲟⲧⲉ ⲡⲁϣⲏⲣⲉ ϫⲉⲁⲓⲣϩⲏⲕⲉ ⲟⲩⲛϩⲁϩ ⲅⲁⲣ ϣⲟⲟⲡ ⲛⲁⲕ ⲉⲕϣⲁⲛⲣϩⲟⲧⲉ ϩⲏⲧϥ ⲙⲡⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲛⲅⲥⲁϩⲱⲱⲕ ⲉⲃⲟⲗ ⲛⲛⲟⲃⲉ ⲛⲓⲙ ⲉⲕⲉⲓⲣⲉ ⲙⲡⲉⲧⲣⲁⲛⲁϥ ⲙⲡⲉϥⲙⲧⲟ ⲉⲃⲟⲗ"
+   ],
+   "ours": [
+    "⟦v:13⟧ [words are lost] … which will lay waste, of pride; and want, with a lack that will lay waste, is in worthlessness (?); for (gar) [it is] the mother of famine (limos).",
+    "⟦v:14⟧ The wages of every man who works for you, do not let it be delayed with you, but give it to him in its [hour] [words are lost] …",
+    "⟦v:16⟧ … whatever is left over to you, all of it, do it as mercy (that is, as alms), and do not let your eye be envious (phthonein) of you when you do an act of mercy.",
+    "⟦v:17⟧ And do not give to sinners.",
+    "⟦v:18⟧ Take counsel from every wise man, and do not despise (kataphronein) any teaching that will be of use.",
+    "⟦v:19⟧ And bless the Lord God at every time, and ask (aitein) him that your ways may be made straight, and all your paths and all your counsels may come out right. For no nation (ethnos) has counsel of its own; but it is the Lord who gives every good thing (agathon), and whom he wishes he will humble, according to what pleases him. Now then, my son, remember the commandments (entolē), and do not let them be wiped out of your heart.",
+    "⟦v:20⟧ Now then, I am telling you about the ten talents of silver that I deposited with Gabaēl (Gabael), the son of Gabrias, in Hragos (Rages) of Mēdia (Media).",
+    "⟦v:21⟧ And do not be afraid, my son, that I have become poor; for you have much, if you fear God, and keep yourself away from every sin, and do what is pleasing before him."
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Chapter 5",
+   "title": "",
+   "paras": [
+    "⟦v:1⟧ⲁϥⲟⲩⲱϣⲃ ⲇⲉ ⲛϭⲓⲧⲱⲃⲓⲁⲥ ⲉϥϫⲱ ⲙⲙⲟⲥ ϫⲉⲡⲁⲉⲓⲱⲧ ϩⲱⲃ ⲛⲓⲙ ⲛⲧⲁⲕϩⲟⲛⲟⲩ ⲉⲧⲟⲟⲧϯⲛⲁⲁⲁⲩ",
+    "⟦v:2⟧ⲁⲗⲗⲁ ⲉⲓⲛⲁϫⲓ ⲡⲙⲏⲧ ⲛϭⲓⲛϭⲱⲣ ⲛⲁϣⲛϩⲉ ⲛϯⲥⲟⲟⲩⲛ ⲁⲛ ⲙⲡⲣⲱⲙⲉ",
+    "⟦v:3⟧ⲁϥϯ ⲇⲉ ⲛⲁϥ ⲙⲡⲭⲓⲗⲟⲅⲣⲁⲫⲟⲛ ⲁⲩⲱ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉⲕⲱⲧⲉ ⲛⲥⲁⲟⲩⲣⲱⲙⲉ ⲉⲧⲣⲉϥⲉⲓ ⲛⲙⲙⲁⲕ ⲁⲩⲱ ϯⲛⲁϯ ⲡⲁϥ ⲙⲡⲉϥⲃⲉⲕⲉ ϩⲟⲥ ⲟⲛ ϯⲟⲛϩ ⲛⲅⲃⲱⲕ ⲛⲅϫⲓ ⲛⲛϩⲟⲙⲛⲧ",
+    "⟦v:4⟧ⲁⲩⲱ ⲁϥⲃⲱⲕ ⲛϭⲓⲇⲱⲃⲓⲁⲥ ⲉⲕⲱⲧⲉ ⲛⲥⲁⲟⲩⲣⲱⲙⲉ ⲁⲩⲱ ⲁϥϩⲉ ⲉϩⲣⲁⲫⲁⲏⲗ ⲟⲩⲁⲅⲅⲉⲗⲟⲥ ⲡⲉ ⲛϥⲥⲟⲟⲩⲛ ⲁⲛ",
+    "⟦v:5⟧ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉⲉⲛⲉ ϯⲛⲁⲉϣⲉⲓ ⲛⲙⲙⲁⲕ ⲉϩⲣⲁⲅⲟⲥ ⲛⲧⲉⲧⲙⲏⲇⲓⲁ ⲁⲩⲱ ⲉⲛⲉ ⲕⲥⲟⲟⲩⲛ ⲙⲡⲙⲁ ⲉⲧⲙⲙⲁⲩ",
+    "⟦v:6⟧ⲡⲉϫⲉⲡⲁⲅⲅⲉⲗⲟⲥ ϫⲉϯⲛⲏⲩ ⲛⲙⲙⲁⲕ ⲁⲩⲱ ϯⲥⲟⲟⲩⲛ ⲛⲧⲉϩⲓⲏ ⲁⲩⲱ ⲅⲁⲃⲁⲏⲗ ⲡⲉⲧⲛⲥⲟⲛ ⲁⲓϭⲟⲓⲗⲉ ⲉⲣⲟϥ",
+    "⟦v:7⟧ⲡⲉϫⲉⲧⲱⲃⲓⲁⲥ ⲛⲁϥ ϫⲉⲁϩⲉ ⲉⲣⲟⲓ ⲧⲁϫⲓⲡⲟⲩⲱ ⲙⲡⲁⲉⲓⲱⲧ",
+    "⟦v:8⟧ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉⲃⲱⲕ ⲙⲡⲣⲱⲥⲕ",
+    "⟦v:9⟧ⲁⲩⲱ ⲛⲧⲉⲣⲉⲧⲱⲃⲓⲁⲥ ⲃⲱⲕ ⲉϩⲟⲩⲛ ⲁϥϫⲟⲟⲥ ⲙⲡⲉϥⲉⲓⲱⲧ ϫⲉⲁⲓϩⲉ ⲉⲡⲉⲧⲛⲏⲩ ⲛⲙⲙⲁⲓ ⲡⲉϥⲉⲓⲱⲧ [lost text]",
+    "⟦v:16⟧ⲁⲩⲱ ⲇⲱⲃⲓⲧ ⲁϥⲉⲓ ⲉⲃⲟⲗ ϩⲏⲧⲥ ⲛⲧⲉϥϣⲉⲗⲉⲉⲧ ⲉϥⲣⲁϣⲉ ⲁⲩⲱ ⲉϥⲥⲙⲟⲩ ⲉⲡⲛⲟⲩⲧⲉ ϩⲁϩⲧⲛ ⲧⲡⲩⲗⲏ ⲛⲛⲓⲛⲉⲩⲏ ⲁⲩⲱ ⲛⲉⲛⲧⲁⲩⲛⲁⲩ ⲉⲣⲟϥ ⲛⲉⲩⲟ ⲛϣⲡⲏⲣⲉ ⲙⲙⲟϥ ϫⲉⲁϥⲛⲁⲩ ⲉⲃⲟⲗ",
+    "⟦v:17⟧ⲧⲱⲃⲓⲧ ⲇⲉ ⲛⲉϥⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲙⲡⲉⲩⲙⲧⲟ ⲉⲃⲟⲗ ϫⲉⲁⲡⲛⲟⲩⲧⲉ ⲛⲁⲛⲁϥ ⲁⲩⲱ ⲛⲧⲉⲣⲉⲇⲱⲃⲓⲧ ⲡⲱϩ ⲉⲥⲁⲣⲣⲁ ⲧⲉϥϣⲉⲗⲉⲉⲧ ⲁϥⲥⲙⲟⲩ ⲉⲣⲟⲥ ⲉϥϫⲱ ⲙⲙⲟⲥ ϫⲉⲁⲣⲉⲓ ⲉⲣⲟⲩⲟϫ ⲧⲁϣⲉⲉⲣⲉ ϥⲥⲙⲁⲙⲁⲁⲧ ⲛϭⲓⲡⲛⲟⲩⲧⲉ ⲛⲧⲁϥⲛⲧⲉ ⲛⲁⲛ ⲁⲩⲱ ⲡⲟⲩⲉⲓⲱⲧ ⲙⲛⲧⲟⲩⲙⲁⲁⲩ ⲥⲉⲥⲙⲁⲙⲁⲁⲧ ⲁⲩⲱ ⲁⲩⲣⲁϣⲉ ⲛϭⲓⲛⲉϥⲥⲛⲏⲩ ⲧⲏⲣⲟⲩ ⲉⲧϩⲛⲛⲓⲛⲉⲩⲏ",
+    "⟦v:18⟧ⲁϥⲉⲓ ⲇⲉ ⲛϭⲓⲁⲭⲓⲁⲭⲁⲣⲟⲥ ⲁⲩⲱ ⲁⲥⲃⲁⲥ ⲡϣⲉⲛⲡⲉϥⲥⲟⲛ",
+    "⟦v:19⟧ⲁⲩⲉⲓⲣⲉ ⲛⲧϣⲉⲗⲉⲉⲧ ⲛⲧⲱⲃⲓⲁⲥ ϩⲛⲟⲩⲟⲩⲛⲟϥ ⲛⲥⲁϣϥ ⲛϩⲟⲟⲩ"
+   ],
+   "ours": [
+    "⟦v:1⟧ Then Tōbias (Tobias) answered, saying: “My father, everything that you have commanded me, I will do it.",
+    "⟦v:2⟧ But how shall I receive the ten talents of silver, since I do not know the man?”",
+    "⟦v:3⟧ So he gave him the receipt (cheirographon), and said to him: “Look for a man who will go with you, and I will give him his wages, while I am still alive; and go and receive the silver.”",
+    "⟦v:4⟧ And Dōbias (Tobias) went to look for a man, and he found Hraphaēl (Raphael). He was an angel (angelos), and he did not know it.",
+    "⟦v:5⟧ He said to him: “Can I go with you to Hragos of Mēdia, and do you know that place?”",
+    "⟦v:6⟧ The angel said: “I will go with you, and I know the road; and Gabaēl, our brother, I have stayed with him.”",
+    "⟦v:7⟧ Tōbias said to him: “Wait for me, so that I may tell my father.”",
+    "⟦v:8⟧ He said to him: “Go, do not delay.”",
+    "⟦v:9⟧ And when Tōbias went in, he said to his father: “I have found the one who will go with me.” His father [words are lost] …",
+    "⟦v:16⟧ And Dōbit (Tobit) went out to meet his daughter-in-law, rejoicing and blessing God, at the gate (pylē) of Nineuē (Nineveh). And those who saw him were amazed at him, because he could see.",
+    "⟦v:17⟧ And Tōbit gave thanks (exomologein) before them, because God had had mercy on him. And when Dōbit came to Sarra (Sarah), his daughter-in-law, he blessed her, saying: “You have come in health, my daughter. Blessed be God, who has brought you to us, and your father and your mother, blessed are they.” And all his brothers who were in Nineuē rejoiced.",
+    "⟦v:18⟧ And Achiacharos (Ahikar) came, and Asbas (Nasbas), his brother's son.",
+    "⟦v:19⟧ They held the wedding of Tōbias with gladness for seven days."
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Chapter 11",
+   "title": "",
+   "paras": [
+    "⟦v:15⟧ⲛⲧⲁⲩϣⲱⲡⲉ ⲙⲙⲟϥ ϩⲛⲧⲙⲏⲇⲓⲁ"
+   ],
+   "ours": [
+    "⟦v:15⟧ … which had happened to him in Mēdia."
+   ]
+  },
+  {
+   "n": "12",
+   "label": "Chapter 12",
+   "title": "",
+   "paras": [
+    "⟦v:1⟧ⲁⲩⲱ ⲧⲱⲃⲓⲇ ⲁϥⲙⲟⲩⲧⲉ ⲉⲇⲱⲃⲓⲁⲥ ⲡⲉϥϣⲏⲣⲉ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉⲁⲛⲁⲩ ⲡⲁϣⲏⲣⲉ ⲉⲧⲃⲉⲡⲃⲉⲕⲉ ⲉⲧⲁⲁϥ ⲙⲡⲣⲱⲙⲉ ⲛⲧⲁϥⲉⲓ ⲛⲙⲙⲁⲕ ⲁⲩⲱ ϣϣⲉ ⲟⲛ ⲉⲟⲩⲱϩ ⲉϫⲱϥ",
+    "⟦v:2⟧ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉⲡⲁⲉⲓⲱⲧ ϯⲡⲓⲑⲉ ⲉⲧⲣⲉⲕϯ ⲛⲁϥ ⲛⲧⲡⲁϣⲉ ⲛⲛⲉⲛⲧⲁⲓⲛⲧⲟⲩ",
+    "⟦v:3⟧ⲁⲩⲱ ⲁϥⲛⲧ ⲛⲁⲕ ⲉⲓⲟⲩⲟϫ ⲁⲩⲱ ⲧⲁⲥϩⲓⲙⲉ ⲁϥⲧⲁⲗϭⲟⲥ ⲁⲩⲱ ⲡϩⲟⲙⲛⲧ ⲁϥⲛⲧϥ ⲛⲁⲓ ⲛⲧⲟⲕ ϩⲟⲙⲁⲓⲱⲥ ⲁϥⲑⲉⲣⲁⲡⲉⲩⲉ ⲙⲙⲟⲕ",
+    "⟦v:4⟧ⲡⲉϫⲉⲡⲉϥⲉⲓⲱⲧ ⲛⲁϥ ϫⲉⲥⲉⲣⲱϣⲉ ⲙⲙⲟϥ",
+    "⟦v:5⟧ⲁⲩⲱ ⲁϥⲙⲟⲩⲧⲉ ⲉⲡⲁⲅⲅⲉⲗⲟⲥ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉϫⲓ ⲛⲧⲡⲁϣⲉ ⲛⲛⲉⲛⲧⲁⲓⲛⲧⲟⲩ ⲧⲏⲣⲟⲩ ⲛⲧⲟⲕ ⲛⲅⲃⲱⲕ ϩⲛⲟⲩⲟⲩϫⲁⲓ",
+    "⟦v:6⟧ⲧⲟⲧⲉ ⲁϥⲙⲟⲩⲧⲉ ⲉⲣⲟⲟⲩ ⲛϭⲓⲡⲁⲅⲅⲉⲗⲟⲥ ϩⲛⲟⲩϩⲱⲡ ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉⲥⲙⲟⲩ ⲉⲡⲛⲟⲩⲧⲉ ⲛⲧⲉⲧⲛⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲡⲁϥ ⲛⲧⲉⲧⲛϫⲓⲥⲉ ⲙⲙⲟϥ ⲙⲡⲙⲧⲟ ⲉⲃⲟⲗ ⲛⲛⲉⲧⲟⲛϩ ⲧⲏⲣⲟⲩ ⲉⲧⲃⲉⲛⲉⲛⲧⲁϥⲁⲁⲩ ⲛⲏⲧⲛ ⲟⲩⲁⲅⲁⲑⲟⲛ ⲡⲉ ⲥⲙⲟⲩ ⲉⲡⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲉϫⲓⲥⲉ ⲙⲡⲉϥⲣⲁⲛ ⲛϣⲁϫⲉ ⲙⲡⲛⲟⲩⲧⲉ ⲙⲛⲛⲉϥϩⲃⲏⲩⲉ ⲉⲧⲉⲧⲛⲟⲩⲱⲛϩ ⲙⲙⲟⲟⲩ ⲉⲃⲟⲗ ϩⲛⲟⲩⲙⲡϣⲁ ⲁⲩⲱ ⲙⲡⲣϫⲛⲁⲁⲩ ⲉⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲛⲁϥ",
+    "⟦v:7⟧ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲙⲡⲣⲣⲟ ⲛⲁⲛⲟⲩ ϩⲟⲡϥ ⲛⲉϩⲃⲏⲩⲉ ⲙⲡⲛⲟⲩⲧⲉ ⲛⲁⲛⲟⲩ ⲟⲩⲟⲛϩⲟⲩ ⲉⲃⲟⲗ ϩⲛⲟⲩⲉⲟⲟⲩ ⲁⲣⲓⲡⲡⲉⲧⲛⲁⲛⲟⲩϥ ⲁⲩⲱ ⲙⲛⲡⲉⲑⲟⲟⲩ ⲛⲁⲧⲁϩⲱⲧⲛ",
+    "⟦v:8⟧ⲟⲩⲁⲅⲁⲑⲟⲛ ⲡⲉ ⲟⲩϣⲗⲏⲗ ⲙⲛⲟⲩⲛⲏⲥⲧⲓⲁ ⲙⲛⲟⲩⲙⲛⲧⲛⲁ ⲙⲛⲟⲩⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ⲛⲁⲛⲟⲩ ⲡⲕⲟⲩⲓ ⲉⲧⲁⲁϥ ϩⲛⲟⲩⲇⲓⲕⲉⲟⲥⲩⲛⲏ ⲉϩⲟⲩⲉ ⲡⲛⲟϭ ⲉⲧⲁⲁϥ ϩⲛⲟⲩϫⲓⲛϭⲟⲛⲥ ⲛⲁⲛⲟⲩ ⲥⲉⲣ ⲙⲛⲧⲛⲁ ⲛϩⲟⲩⲟ ⲉⲥⲉⲩϩ ⲛⲟⲩⲃ ⲉϩⲟⲩⲛ",
+    "⟦v:9⟧ⲧⲙⲛⲧⲛⲁ ⲅⲁⲣ ϣⲁⲥⲛⲉϩⲙ ⲡⲣⲱⲙⲉ ⲉⲃⲟⲗ ϩⲙⲡⲙⲟⲩ ⲁⲩⲱ ⲛⲧⲟⲥ ϣⲁⲥⲧⲃⲃⲉ ⲛⲟⲃⲉ ⲛⲓⲙ ⲛⲧⲉⲓⲣⲉ ⲛⲧⲙⲛⲧⲛⲁ ⲙⲛⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ⲥⲉⲛⲁⲥⲉⲓ ⲙⲡⲱⲛϩ",
+    "⟦v:10⟧ⲛⲉⲧⲣⲛⲟⲃⲉ ⲇⲉ ⲉⲩⲙⲓϣⲉ ⲙⲛⲡⲉⲩⲱⲛϩ",
+    "⟦v:11⟧ⲛϯⲛⲁϩⲉⲡ ⲗⲁⲁⲩ ⲁⲛ ⲛϣⲁϫⲉ ⲉⲣⲱⲧⲛ ⲁⲓϫⲟⲟⲥ ⲇⲉ ϫⲉⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲙⲡⲣⲣⲟ ⲛⲁⲛⲟⲩ ϩⲟⲡϥ ⲛⲉϩⲃⲏⲩⲉ ⲇⲉ ⲙⲡⲛⲟⲩⲧⲉ ⲉϭⲟⲗⲡⲟⲩ ⲉⲃⲟⲗ ϩⲛⲟⲩⲙⲡϣⲁ",
+    "⟦v:12⟧ⲧⲉⲛⲟⲩ ⲇⲉ ⲛⲧⲉⲣⲉⲕϣⲗⲏⲗ ⲛⲧⲟⲕ ⲙⲛⲧⲉⲕϣⲉⲗⲉⲉⲧ ⲥⲁⲣⲣⲁ ⲁⲛⲟⲕ ⲡⲉⲛⲧⲁⲓϫⲓ ⲉϩⲣⲁⲓ ⲙⲡⲣⲡⲙⲉⲉⲩⲉ ⲙⲡⲉⲧⲛϣⲗⲗ ⲙⲡⲙⲧⲟ ⲉⲃⲟⲗ ⲙⲡⲉⲧⲟⲩⲁⲁⲃ ⲁⲩⲱ ⲛⲉϩⲟⲟⲩ ⲉⲕⲧⲱⲙⲥ ⲛⲛⲉⲧⲙⲟⲟⲩⲧ ⲛⲉⲓⲛⲙⲙⲁⲕ ⲟⲛ ⲡⲉ",
+    "⟦v:13⟧ⲁⲩⲱ ⲛⲧⲉⲣⲉⲕⲧⲙϫⲛⲁⲁⲩ ⲉⲧⲱⲟⲩⲛ ⲉⲁⲕⲕⲁ ⲡⲉⲕⲁⲣⲓⲥⲧⲟⲛ ⲛⲥⲱⲕ ϫⲉⲉⲕⲉⲃⲱⲕ ⲛⲅⲱⲗ ⲙⲡⲥⲱⲙⲁ ⲛⲛⲉⲧⲙⲟⲟⲩⲧ ⲙⲡⲉⲕϩⲱⲡ ⲉⲣⲟⲓ ⲉⲕⲉⲓⲣⲉ ⲙⲙⲉⲧⲛⲁⲛⲟⲩϥ ⲁⲗⲗⲁ ⲛⲉⲓⲡⲙⲙⲁⲕ ϩⲛϩⲱⲃ ⲛⲓⲙ ⲉⲧⲉⲕⲉⲓⲣⲉ ⲙⲙⲟⲟⲩ",
+    "⟦v:14⟧ⲁⲩⲱ ⲧⲉⲛⲟⲩ ⲁϥⲧⲛⲡⲟⲟⲩⲧ ⲛϭⲓⲡⲛⲟⲩⲧⲉ ⲉⲑⲉⲣⲁⲡⲉⲩⲉ ⲙⲙⲟⲕ ⲙⲛⲧⲉⲕϣⲉⲗⲉⲉⲧ ⲥⲁⲣⲣⲁ",
+    "⟦v:15⟧ⲁⲛⲟⲕ ⲡⲉ ϩⲣⲁⲫⲁⲏⲗ ⲟⲩⲁ ⲉⲃⲟⲗ ϩⲙⲡⲥⲁϣϥ ⲛⲁⲅⲅⲉⲗⲟⲥ ⲉⲧϥⲓ ⲉϩⲣⲁⲓ ⲁⲩⲱ ⲉⲧⲃⲏⲕ ⲉϩⲟⲩⲛ ⲙⲡⲙⲧⲟ ⲉⲃⲟⲗ ⲙⲡⲉⲟⲟⲩ ⲙⲡⲉⲧⲟⲩⲁⲁⲃ",
+    "⟦v:16⟧ⲁⲩϣⲧⲟⲣⲧⲣ ⲇⲉ ⲙⲡⲉⲥⲛⲁⲩ ⲁⲩϩⲉ ⲉϩⲣⲁⲓ ⲉϫⲙⲡⲉⲩϩⲟ ⲉⲃⲟⲗ ϫⲉⲁⲩⲣϩⲟⲧⲉ",
+    "⟦v:17⟧ⲡⲉϫⲉⲡⲁⲅⲅⲉⲗⲟⲥ ⲇⲉ ⲛⲁⲩ ϫⲉⲙⲡⲣⲣϩⲟⲧⲉ ϯⲣⲏⲛⲏ ⲉⲥⲉϣⲱⲡⲉ ⲛⲏⲧⲛ ⲡⲛⲟⲩⲧⲉ ⲇⲉ ⲥⲙⲟⲩ ⲉⲣⲟϥ ⲛⲛⲉϩⲟⲟⲩ ⲧⲏⲣⲟⲩ ϣⲁⲉⲛⲉϩ",
+    "⟦v:18⟧ϫⲉϩⲛⲧⲁⲭⲁⲣⲓⲥ ⲁⲡⲟⲕ ⲁⲛ ⲉⲓ ⲛⲙⲙⲏⲧⲛ ⲁⲗⲗⲁ ϩⲙⲡⲟⲩⲱϣ ⲙⲡⲛⲟⲩⲧⲉ ⲉⲧⲃⲉⲡⲁⲓ ⲥⲙⲟⲩ ⲉⲣⲟϥ ϣⲁⲉⲛⲉϩ ⲛⲛⲓⲉⲛⲉϩ",
+    "⟦v:19⟧ⲛⲛⲉϩⲟⲟⲩ ⲧⲏⲣⲟⲩ ⲉⲓⲟⲩⲟⲛϩ ⲉⲣⲱⲧⲛ ⲙⲡⲉⲓⲟⲩⲉⲙ ⲗⲁⲁⲩ ⲟⲩⲧⲉ ⲙⲡⲉⲓⲥⲉ ⲗⲁⲁⲩ ⲁⲗⲗⲁ ⲛⲧⲱⲧⲛ ⲉⲧⲉⲧⲛⲛⲁⲩ ⲉⲩⲥⲙⲟⲧ",
+    "⟦v:20⟧ⲧⲉⲛⲟⲩ ϭⲉ ⲛⲧⲱⲧⲛ ⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲙⲡⲛⲟⲩⲧⲉ ϫⲉⲉⲓⲛⲁⲃⲱⲕ ⲉϩⲣⲁⲓ ϣⲁⲡⲉⲛⲧⲁϥⲧⲛⲛⲟⲟⲩⲧ ⲁⲩⲱ ⲛⲧⲉⲧⲛⲥϩⲁⲓ ⲛⲛⲉϩⲃⲏⲩⲉ ⲧⲏⲣⲟⲩ ⲛⲧⲁⲩϣⲱⲡⲉ ⲉⲩϫⲱⲱⲙⲉ",
+    "⟦v:21⟧ⲁⲩϥⲓⲁⲧⲟⲩ ⲇⲉ ⲉϩⲣⲁⲓ ⲁⲩⲱ ⲙⲡⲟⲩⲕⲟⲧⲟⲩ ⲉⲛⲁⲩ ⲉⲣⲟϥ",
+    "⟦v:22⟧ⲛⲉⲩⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲇⲉ ⲛⲛⲉϥⲛⲟϭ ⲛϩⲃⲏⲩⲉ ⲁⲩⲱ ⲛϣⲡⲏⲣⲉ ⲛⲑⲉ ⲛⲧⲁⲡⲁⲅⲅⲉⲗⲟⲥ ⲙⲡⲛⲟⲩⲧⲉ ⲟⲩⲱⲛϩ ⲉⲣⲟⲟⲩ"
+   ],
+   "ours": [
+    "⟦v:1⟧ And Tōbid (Tobit) called Dōbias his son, and said to him: “See, my son, about the wages that are to be given to the man who came with you; and something must be added to them as well.”",
+    "⟦v:2⟧ He said to him: “My father, I agree that you give him half of what I have brought.",
+    "⟦v:3⟧ For he brought me back to you safe, and my wife he healed, and the silver he brought it to me; and you also he has healed (therapeuein).”",
+    "⟦v:4⟧ His father said to him: “It is fitting for him.”",
+    "⟦v:5⟧ And he called the angel and said to him: “Take half of all that I have brought, yourself, and go in safety.”",
+    "⟦v:6⟧ Then the angel called them in secret and said to them: “Bless God, and give him thanks (exomologein), and give him glory before all the living for what he has done for you. It is a good thing (agathon) to bless God and to exalt his name. The words of God and his works, make them known worthily, and do not be slow to give him thanks.",
+    "⟦v:7⟧ The mystery (mystērion) of the king, it is good to hide it; the works of God, it is good to reveal them in glory. Do what is good, and evil will not reach you.",
+    "⟦v:8⟧ Prayer is a good thing, with fasting (nēsteia) and mercy and righteousness (dikaiosynē). Better is a little given in righteousness than much given in injustice. It is better to do mercy than to store up gold.",
+    "⟦v:9⟧ For mercy saves a man from death, and it purifies every sin. Those who do mercy and righteousness will be filled with life.",
+    "⟦v:10⟧ But those who sin are enemies of their own life.",
+    "⟦v:11⟧ I will hide no word from you. I said: ‘The mystery of the king, it is good to hide it; but the works of God, it is right to reveal them worthily.’",
+    "⟦v:12⟧ Now when you prayed, you and your daughter-in-law Sarra, it was I who took up the remembrance of your prayer before the Holy One; and in the days when you buried the dead, I was with you as well.",
+    "⟦v:13⟧ And when you did not hesitate to get up and leave your dinner (ariston) to go and wrap up the bodies (sōma) of the dead, your doing good was not hidden from me; but I was with you in every work that you did.",
+    "⟦v:14⟧ And now God has sent me to heal (therapeuein) you and your daughter-in-law Sarra.",
+    "⟦v:15⟧ I am Hraphaēl, one of the seven angels who carry up and go in before the glory of the Holy One.”",
+    "⟦v:16⟧ And the two of them were shaken, and they fell on their faces, because they were afraid.",
+    "⟦v:17⟧ But the angel said to them: “Do not be afraid; peace (eirēnē) will be with you. Bless God for all days, for ever.",
+    "⟦v:18⟧ For it was not as a favour (charis) of mine that I came with you, but by the will of God; because of this, bless him for ever and ever.",
+    "⟦v:19⟧ All the days that I appeared to you, I did not eat anything nor drink anything; but it was you who were seeing an appearance (?).",
+    "⟦v:20⟧ Now then, give thanks to God, for I am going up to the one who sent me. And write down all the works that have happened, in a book.”",
+    "⟦v:21⟧ And they got up; and they did not see him again.",
+    "⟦v:22⟧ And they gave thanks for his great and wonderful works, and how the angel of God had appeared to them."
+   ]
+  },
+  {
+   "n": "13",
+   "label": "Chapter 13",
+   "title": "",
+   "paras": [
+    "⟦v:1⟧ⲁⲩⲱ ⲧⲱⲃⲓⲇ ⲁϥⲥϩⲁⲓ ⲛⲟⲩⲡⲣⲟⲥⲉⲩⲭⲏ ⲉϥⲧⲉⲗⲏⲗ ⲉϥϫⲱ ⲙⲙⲟⲥ ϫⲉϥⲥⲙⲁⲙⲁⲁⲧ ⲛϭⲓⲡⲛⲟⲩⲧⲉ ⲉⲧⲟⲛϩ ϣⲁⲛⲓⲉⲛⲉϩ ⲁⲩⲱ ⲧⲉϥⲙⲛⲧⲉⲣⲟ ⲥⲥⲙⲁⲙⲁⲁⲧ",
+    "⟦v:2⟧ϫⲉⲛⲧⲟϥ ⲡⲉⲧⲙⲁⲥⲧⲓⲅⲟⲩ ⲁⲩⲱ ⲉⲧⲛⲁⲁⲩⲱ ϥϫⲓ ⲉⲡⲉⲥⲏⲧ ⲉⲁⲙⲛⲧⲉ ⲁⲩⲱ ϥⲉⲓⲛⲉ ⲉϩⲣⲁⲓ ⲙⲙⲛⲡⲉⲧⲛⲁⲣⲃⲟⲗ ⲉⲛⲉϥϭⲓϫ",
+    "⟦v:3⟧ⲟⲩⲱⲛϩ ⲛⲁϥ ⲉⲃⲟⲗ ⲛϣⲏⲣⲉ ⲙⲡⲓ︤ⲏ︦ⲗ︥ ⲙⲡⲙⲧⲟ ⲉⲃⲟⲗ ⲛⲛϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ϫⲉⲛⲧⲟϥ ⲡⲉⲛⲧⲁϥϫⲟⲟⲣⲉⲛ ⲉⲃⲟⲗ ϩⲁϩⲧⲏⲩ",
+    "⟦v:4⟧ⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ⲛⲧⲉϥⲙⲛⲧⲛⲟϭ ⲛⲧⲉⲧⲛϫⲓⲥⲉ ⲙⲙⲟϥ ⲙⲡⲙⲧⲟ ⲉⲃⲟⲗ ⲛⲛⲉⲧⲟⲛϩ ⲧⲏⲣⲟⲩ ϫⲉⲛⲧⲟϥ ⲡⲉ ⲡⲉⲛϫⲟⲉⲓⲥ ⲁⲩⲱ ⲡⲉⲛⲛⲟⲩⲧⲉ ⲛⲧⲟϥ ⲡⲉ ⲡⲉⲓⲱⲧ ⲛⲛⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ",
+    "⟦v:5⟧ϥⲛⲁⲙⲁⲥⲧⲓⲅⲟⲩ ⲙⲙⲟⲛ ϩⲛϩⲉⲛϫⲓⲛϭⲟⲛⲥ ⲁⲛ ⲁⲩⲱ ⲟⲛ ϥⲛⲁⲛⲁⲛ ϥⲥⲟⲟⲩϩⲛ ⲉϩⲟⲩⲛ ⲉⲃⲟⲗ ϩⲛⲛϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ⲡⲙⲁ ⲉⲧⲟⲩⲛⲁϫⲉⲉⲣⲉ ⲧⲏⲩⲧⲛ ⲉⲃⲟⲗ ⲛϩⲏⲧϥ",
+    "⟦v:6⟧ⲉⲧⲉⲧⲛϣⲁⲛⲕⲉⲧⲧⲏⲩⲧⲛ ⲉⲣⲟϥ ϩⲙⲡⲉⲧⲛϩⲏⲧ ⲧⲏⲣϥ ⲁⲩⲱ ϩⲛⲧⲉⲧⲛⲯⲩⲭⲏ ⲧⲏⲣⲥ ⲉⲉⲓⲣⲉ ⲛⲧⲙⲛⲧⲙⲉ ⲙⲡⲉϥⲙⲧⲟ ⲉⲃⲟⲗ ⲛⲧⲟϥ ϩⲱⲱϥ ϥⲛⲁⲕⲟⲧϥ ⲉⲣⲱⲧⲛ ⲁⲩⲱ ⲧⲉⲧⲛⲁⲛⲁⲩ ⲉⲛⲉⲧⲉϥⲛⲁⲁⲁⲩ ⲛⲙⲙⲏⲧⲛ ⲛⲧⲉⲧⲛⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲛⲁϥ ϩⲛⲧⲉⲧⲛⲧⲁⲡⲣⲟ ⲧⲏⲣⲥ ⲛⲧⲉⲧⲛⲥⲙⲟⲩ ⲉⲡϫⲟⲉⲓⲥ ⲛⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ⲛⲧⲉⲧⲛϫⲓⲥⲉ ⲙⲡⲣⲣⲟ ⲛⲛⲁⲓⲱⲛ ⲁⲛⲟⲕ ϩⲱ ϩⲙⲡⲕⲁϩ ⲛⲧⲁⲁⲓⲭⲙⲁⲗⲱⲥⲓⲁ ϯⲛⲁⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲛⲁϥ ⲧⲁⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ⲛⲧⲉϥϭⲟⲙ ⲙⲛⲧⲉϥⲙⲛⲧⲛⲟϭ ⲛϩⲉⲑⲛⲟⲥ ⲛⲣⲉϥⲣⲛⲟⲃⲉ ⲕⲧⲉⲧⲏⲩⲧⲛ ⲕⲧⲉⲧⲏⲩⲧⲛ ⲛⲣⲉϥⲣⲛⲟⲃⲉ ⲛⲧⲉⲧⲛⲉⲓⲣⲉ ⲛⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ⲙⲡⲉϥⲙⲧⲟ ⲉⲃⲟⲗ ⲛⲓⲙ ⲡⲉⲧⲥⲟⲟⲩⲛ ϫⲉϥⲛⲁϣⲉⲡ ⲧⲏⲩⲧⲛ ⲛϥⲉⲓⲣⲉ ⲛⲟⲩⲛⲁ ⲛⲙⲙⲏⲧⲛ",
+    "⟦v:7⟧ⲡⲁⲛⲟⲩⲧⲉ ϯⲛⲁϫⲓⲥⲉ ⲙⲙⲟϥ ⲁⲩⲱ ⲧⲁⲯⲩⲭⲏ ⲛⲁⲥⲙⲟⲩ ⲉⲡⲣⲣⲟ ⲛⲧⲡⲉ ⲛⲧⲉⲧⲛⲧⲉⲗⲏⲗ ϩⲛⲧⲉϥⲙⲛⲧⲛⲟϭ",
+    "⟦v:8⟧ⲙⲁⲣⲟⲩϫⲟⲟⲥ ⲧⲏⲣⲟⲩ ⲛⲥⲉⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲛⲁϥ ϩⲛⲑⲓⲉⲣⲟⲩⲥⲟⲗⲩⲙⲁ",
+    "⟦v:9⟧ⲑⲓⲉⲣⲟⲩⲥⲟⲗⲩⲙⲁ ⲧⲡⲟⲗⲓⲥ ⲛⲛⲉⲧⲟⲩⲁⲁⲃ ϥⲛⲁⲙⲁⲥⲧⲓⲅⲟⲩ ⲛⲛⲉⲩϣⲏⲣⲉ ⲉⲧⲃⲉⲛⲉⲩϩⲃⲏⲩⲉ ⲁⲩⲱ ⲟⲛ ϥⲛⲁⲛⲁ ⲛⲛϣⲏⲣⲉ ⲛⲛⲇⲓⲕⲁⲓⲟⲥ",
+    "⟦v:10⟧ⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲙⲡϫⲟⲉⲓⲥ ϩⲛⲟⲩⲙⲛⲧⲁⲅⲁⲑⲟⲥ ⲛⲧⲉⲧⲛⲥⲙⲟⲩ ⲉⲡⲣⲣⲟ ⲛⲛⲁⲓⲱⲛ ϫⲉⲕⲁⲥ ⲧⲉϥⲥⲕⲩⲛⲏ ⲉⲩⲉⲕⲟⲧⲥ ⲛⲉ ϩⲛⲟⲩⲣⲁϣⲉ ⲛϥⲉⲩⲫⲣⲁⲛⲉ ⲛⲟⲩⲁⲓⲭⲙⲁⲗⲱⲧⲟⲥ ⲁⲩⲱ ⲛⲉⲛⲧⲁⲩⲧⲁⲗⲁⲓⲡⲱⲣⲉⲓ ⲛϥⲙⲉⲣⲓⲧⲟⲩ ϩⲣⲁⲓ ⲛϩⲏⲧⲉ ⲉⲛⲅⲉⲛⲉⲁ ⲧⲏⲣⲟⲩ ⲙⲡⲁⲓⲱⲛ",
+    "⟦v:11⟧ⲟⲛ ⲟⲩⲙⲏⲏϣⲉ ⲛϩⲉⲑⲛⲟⲥ ⲛⲁⲉⲓ ⲙⲡⲟⲩⲉ ⲉⲣⲁⲧϥ ⲙⲡⲣⲁⲛ ⲙⲡϣⲏⲣⲉ ⲙⲡⲛⲟⲩⲧⲉ ⲉⲣⲉϩⲉⲛⲇⲱⲣⲟⲛ ϩⲛⲛⲉⲩϭⲓϫ ⲉⲧⲣⲉⲩⲧⲁⲁⲩ ⲛⲇⲱⲣⲟⲛ ⲙⲡⲣⲣⲟ ⲛⲧⲡⲉ ⲉⲛϫⲱⲙ ⲙⲛⲛϫⲱⲙ ⲥⲉⲛⲁⲥⲙⲟⲩ ⲉⲣⲟϥ ϩⲛⲟⲩⲧⲉⲗⲏⲗ ⲛϩⲏⲧⲉ",
+    "⟦v:12⟧ⲥⲉⲛⲁϣⲱⲡⲉ ⲉⲩⲥϩⲟⲩⲟⲣⲧ ⲛϭⲓⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧⲙⲟⲥⲧⲉ ⲙⲙⲟⲁⲩⲱ ⲥⲉⲛⲁϣⲱⲡⲉ ⲉⲩⲥⲙⲁⲙⲁⲁⲧ ⲛϭⲓⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧⲙⲉ ⲙⲙⲟϣⲁⲉⲛⲉϩ",
+    "⟦v:13⟧ⲣⲁϣⲉ ⲛⲧⲉⲧⲛⲧⲉⲗⲏⲗ ⲉϫⲛⲛϣⲏⲣⲉ ⲛⲛⲇⲓⲕⲁⲓⲟⲥ",
+    "⟦v:14⟧ⲛⲁⲓⲁⲧⲟⲩ ⲛⲛⲉⲧⲙⲉ ⲙⲙⲟⲥⲉⲛⲁⲣⲁϣⲉ ⲉϫⲛⲧⲟⲩⲉⲓⲣⲏⲛⲏ ⲛⲁⲓⲁⲧⲟⲩ ⲛⲛⲉⲛⲧⲁⲩⲙⲕⲁϩ ⲛϩⲏⲧ ⲉϫⲛⲛⲟⲩⲙⲁⲥⲧⲓⲅⲝ ⲧⲏⲣⲟⲩ ϫⲉⲥⲉⲛⲁⲣⲁϣⲉ ⲉϩⲣⲁⲓ ⲉϫⲱ ⲉⲁⲩⲛⲁⲩ ⲉⲡⲟⲩⲉⲟⲟⲩ ⲧⲏⲣϥ ⲁⲩⲱ ⲥⲉⲛⲁⲉⲩⲫⲣⲁⲛⲉ ϣⲁⲉⲛⲉϩ",
+    "⟦v:15⟧ⲧⲁⲯⲩⲭⲏ ⲥⲙⲟⲩ ⲉⲡⲁⲛⲟⲩⲧⲉ ⲡⲛⲟϭ ⲛⲣⲣⲟ ⲛⲧⲡⲉ ⲙⲛⲡⲕⲁϩ",
+    "⟦v:16⟧ϫⲉⲥⲉⲛⲁⲕⲱⲧ ⲛⲑⲓ︤ⲗ︦ⲏ︦ⲙ︥ ϩⲛⲟⲩⲱⲛⲉ ⲛⲥⲁⲡⲡⲓⲣⲟⲛ ⲁⲩⲱ ⲛⲟⲩⲥⲟⲃⲧ ϩⲛⲟⲩⲱⲛⲉ ⲉϥⲧⲁⲉⲓⲏⲩ ⲁⲩⲱ ⲛⲟⲩⲡⲩⲣⲅⲟⲥ ⲙⲛⲛⲟⲩⲡⲣⲟⲙⲁⲭⲟⲛ ϩⲛⲟⲩⲛⲟⲩⲃ ⲉϥⲥⲟⲧⲡ",
+    "⟦v:17⟧ⲁⲩⲱ ⲛⲟⲩⲡⲩⲗⲏ ⲙⲛⲛⲟⲩⲡⲗⲁⲧⲓⲁ ⲥⲉⲛⲁⲧⲟϭⲥⲟⲩ ⲛⲱⲛⲉ ⲃⲩⲣⲓⲗⲗⲟⲥ ϩⲓⲁⲛⲑⲣⲁⲝ ϩⲓⲱⲛⲉ ⲛⲓⲙ ⲉⲃⲟⲗ ϩⲛⲥⲟⲩⲫⲓⲣ",
+    "⟦v:18⟧ⲁⲩⲱ ⲛⲉⲥϩⲓⲣ ⲧⲏⲣⲟⲩ ⲥⲉⲛⲁϫⲟⲟⲥ ϫⲉⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲉⲩϫⲱ ⲙⲙⲟⲥ ϫⲉϥⲥⲙⲁⲙⲁⲁⲧ ⲛϭⲓⲡⲛⲟⲩⲧⲉ ⲡⲉⲛⲧⲁϥϫⲓⲥⲉ ⲉⲛⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ"
+   ],
+   "ours": [
+    "⟦v:1⟧ And Tōbid wrote a prayer (proseuchē), rejoicing, saying: “Blessed be God who lives for ever, and blessed be his kingdom.",
+    "⟦v:2⟧ For it is he who scourges (mastigoun) and who has mercy; he brings down to Amente (Hades), and he brings up; and there is none who will escape his hands.",
+    "⟦v:3⟧ Give thanks to him, sons of Israēl, before all the nations (ethnos); for it is he who has scattered us among them.",
+    "⟦v:4⟧ Make known his greatness, and exalt him before all the living; for he is our Lord, and he is our God, he is the Father of all the aeons (aiōn).",
+    "⟦v:5⟧ He will scourge us for our injustices; and again he will have mercy, he will gather us in out of all the nations where you will be scattered among them.",
+    "⟦v:6⟧ If you turn to him with all your heart and with all your soul (psychē), to do the truth before him, he too will turn to you, and you will see what he will do with you. Give thanks to him with all your mouth, and bless the Lord of righteousness, and exalt the King of the aeons. I too, in the land of my captivity (aichmalōsia), will give thanks to him, and make known his power and his greatness to a nation of sinners. Turn, you sinners, turn, and do righteousness before him. Who knows whether he will receive you and have mercy on you?",
+    "⟦v:7⟧ My God, I will exalt him, and my soul will bless the King of heaven; and rejoice in his greatness.",
+    "⟦v:8⟧ Let them all speak and give thanks to him in Thierousolyma (Jerusalem).",
+    "⟦v:9⟧ Thierousolyma, the city (polis) of the holy ones, he will scourge your children for their works, and again he will have mercy on the children of the righteous (dikaios).",
+    "⟦v:10⟧ Give thanks to the Lord in goodness, and bless the King of the aeons, so that his tent (skēnē) may be built again in you with joy, and he may make glad (euphrainein) in you those who are captives (aichmalōtos), and love those who are wretched (talaipōrein) in you, to all the generations (genea) of the age.",
+    "⟦v:11⟧ Again, a multitude of nations will come from far off to the name of the Son of God, with gifts (dōron) in their hands, to give them as gifts to the King of heaven. Generation after generation will bless him with rejoicing.",
+    "⟦v:12⟧ Cursed shall be everyone who hates you; and blessed shall be everyone who loves you, for ever.",
+    "⟦v:13⟧ Rejoice and be glad over the children of the righteous.",
+    "⟦v:14⟧ Blessed are those who love you; they will rejoice over your peace. Blessed are those who have grieved over all your scourges (mastix); for they will rejoice over you, having seen all your glory, and they will be glad for ever.",
+    "⟦v:15⟧ My soul, bless my God, the great King of heaven and earth.",
+    "⟦v:16⟧ For Thiēlēm will be built with sapphire (sappeiros) stone, and a wall of precious stone, and towers (pyrgos) and battlements (promachōn) of choice gold.",
+    "⟦v:17⟧ And gates (pylē) and streets (plateia): they will set them with beryl (bēryllos) stones and carbuncle (anthrax) and every stone from Souphir (Ophir).",
+    "⟦v:18⟧ And all her streets will say “Alleluia,” saying: ‘Blessed be God, who has exalted all the aeons.’”"
+   ]
+  },
+  {
+   "n": "14",
+   "label": "Chapter 14",
+   "title": "",
+   "paras": [
+    "⟦v:1⟧ⲁⲩⲱ ⲁϥⲟⲩⲱ ⲉϥⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲛϭⲓⲇⲱⲃⲓⲧ",
+    "⟦v:2⟧ⲛⲉϥϩⲛⲧⲁⲓⲟⲩϣⲙⲏⲛⲉ ⲛⲣⲟⲙⲡⲉ ⲛⲧⲉⲣⲉϥⲗⲟ ⲉϥⲛⲁⲩ ⲉⲃⲟⲗ ⲁⲩⲱ ⲙⲛⲛⲥⲁϣⲙⲟⲩⲛⲉ ⲛⲣⲟⲙⲡⲉ ⲁϥⲛⲁⲩ ⲉⲃⲟⲗ ⲁⲩⲱ ⲛⲉϥⲣⲙⲛⲧⲛⲁ ⲉϥⲟⲩⲱϩ ⲉⲧⲟⲟⲧϥ ⲉⲣⲣϩⲟⲧⲉ ϩⲏⲧϥ ⲙⲡⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲉϥⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲛⲁϥ",
+    "⟦v:3⟧ⲁϥⲣϩⲗⲗⲟ ⲉⲙⲁⲧⲉ ⲁⲩⲱ ⲁϥⲙⲟⲩⲧⲉ ⲉⲡⲉϥϣⲏⲣⲉ ⲙⲛⲡⲉϥⲥⲟⲟⲩ ⲛϣⲏⲣⲉ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉⲡⲁϣⲏⲣⲉ ϫⲓ ⲛⲛⲉⲕϣⲏⲣⲉ ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲅⲁⲣ ⲁⲓⲣϩⲗⲗⲟ ⲁⲩⲱ ⲁⲓϩⲱⲛ ⲉⲥⲱⲕ ⲉⲃⲟⲗ",
+    "⟦v:4⟧ⲛⲅⲃⲱⲕ ⲡⲁϣⲏⲣⲉ ⲉⲧⲙⲏⲇⲓⲁ ϫⲉⲁⲓⲡⲓⲑⲉ ⲉϫⲛⲛⲉⲛⲧⲁ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ ⲓⲱⲛⲁⲥ ϫⲟⲟⲩ ⲉⲧⲃⲉⲛⲓⲛⲉⲩⲏ ϫⲉⲥⲉⲛⲁⲧⲁⲕⲟⲥ ⲟⲩⲛ ⲟⲩⲉⲓⲣⲏⲛⲏ ⲇⲉ ⲛⲁϣⲱⲡⲉ ⲛϩⲟⲩⲟ ϩⲛⲧⲙⲏⲇⲓⲁ ϣⲁⲟⲩⲟⲩⲟⲉⲓϣ ⲉⲃⲟⲗ ϫⲉⲛⲉⲛⲥⲛⲏⲩ ⲥⲉⲛⲁϫⲟⲟⲣⲟⲩ ⲉⲃⲟⲗ ϩⲙⲡⲕⲁϩ ⲉⲧⲛⲁⲛⲟⲩϥ ⲁⲩⲱ ⲑⲓ︤ⲉ︦ⲗ︦ⲏ︦ⲙ︥ ⲛⲁϣⲱϥ ⲁⲩⲱ ⲡⲏⲓ ⲙⲡⲛⲟⲩⲧⲉ ⲥⲉⲛⲁⲣⲟⲕϩϥ ϩⲣⲁⲓ ⲛϩⲏⲧⲥ ⲛⲥⲣϫⲁⲓⲉ ϣⲁⲟⲩⲟⲩⲟⲉⲓϣ",
+    "⟦v:5⟧ⲁⲩⲱ ⲟⲛ ⲡⲛⲟⲩⲧⲉ ⲛⲁⲛⲁ ⲛⲁⲥ ⲛϥⲕⲟⲧⲟⲩ ⲉϩⲟⲩⲛ ⲉⲣⲟⲥ ⲛϥⲕⲟⲧⲟⲩ ⲉϩⲟⲩⲛ ⲉⲣⲟⲥ ⲛϥⲕⲱⲧ ⲙⲡⲏⲓ ⲛⲑⲉ ⲟⲛ ⲛϣⲟⲣⲡ ϣⲁⲛⲧⲉⲡⲟⲩⲟⲉⲓϣ ⲙⲡⲁⲓⲱⲛ ϫⲱⲕ ⲉⲃⲟⲗ ⲁⲩⲱ ⲟⲛ ⲙⲛⲛⲥⲁⲛⲁⲓ ⲥⲉⲛⲁⲕⲟⲧⲟⲩ ⲉⲃⲟⲗ ϩⲛⲛⲉⲭⲙⲁⲗⲱⲥⲓⲁ ⲛⲥⲉⲕⲱⲧ ⲛⲑⲓ︤ⲗ︦ⲏ︦ⲙ︥ ϩⲛⲟⲩⲉⲟⲟⲩ ⲁⲩⲱ ⲡⲏⲓ ⲙⲡⲛⲟⲩⲧⲉ ⲥⲉⲛⲁⲕⲟⲧϥ ϩⲣⲁⲓ ⲛϩⲏⲧⲥ ⲉⲛⲅⲉⲛⲉⲁ ⲧⲏⲣⲟⲩ ⲙⲡⲁⲓⲱⲛ ⲛⲟⲩⲕⲱⲧ ⲉϥⲧⲙⲁⲉⲓⲏⲩ ⲕⲁⲧⲁⲑⲉ ⲛⲧⲁⲩϣⲁϫⲉ ⲛϩⲏⲧⲥ ⲛϭⲓⲛⲉⲡⲣⲟⲫⲏⲧⲏⲥ",
+    "⟦v:6⟧ⲁⲩⲱ ⲛϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ⲥⲉⲛⲁⲕⲟⲧⲟⲩ ϩⲛⲟⲩⲙⲉ ⲉⲣϩⲟⲧⲉ ϩⲏⲧϥ ⲙⲡϫⲟⲉⲓⲥ ⲡⲛⲟⲩⲧⲉ ⲥⲉⲛⲁⲧⲱⲙⲥ ⲇⲉ ⲛⲛⲉⲩⲉⲓⲇⲱⲗⲟⲛ",
+    "⟦v:7⟧ⲛⲥⲉⲥⲙⲟⲩ ⲉⲡϫⲟⲉⲓⲥ ⲛϭⲓⲛϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ⲁⲩⲱ ⲡⲉϥⲗⲁⲟⲥ ϥⲛⲁⲉⲝⲟⲙⲟⲗⲟⲅⲉⲓ ⲙⲡⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲡⲉϥⲗⲁⲟⲥ ⲛⲁⲥⲙⲟⲩ ⲉⲡϫⲟⲉⲓⲥ ⲡϫⲟⲉⲓⲥ ⲇⲉ ⲛⲁϫⲓⲥⲉ ⲙⲡⲉϥⲗⲁⲟⲥ ⲛⲥⲉⲣⲁϣⲉ ⲛϭⲓⲟⲩⲟⲛ ⲛⲓⲙ ⲛⲧⲁⲩⲙⲉⲣⲉⲡϫⲟⲉⲓⲥ ⲡⲛⲟⲩⲧⲉ ϩⲛⲟⲩⲙⲉ ⲙⲛⲟⲩⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ⲉⲩⲉⲓⲣⲉ ⲙⲡⲛⲁ ⲙⲛⲛⲉⲩⲥⲛⲏⲩ",
+    "⟦v:8⟧ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁϣⲏⲣⲉ ⲡⲱⲧ ⲉⲃⲟⲗ ⲛⲛⲓⲛⲉⲩⲏ ϫⲉⲡⲁⲛⲧⲱⲥ ⲥⲉⲛⲁϫⲡⲓ ϣⲱⲡⲉ ⲛϭⲓⲛⲉⲛⲧⲁⲛⲉⲡⲣⲟⲫⲏⲧⲏⲥ ϫⲟⲟⲩ ⲧⲏⲣⲟⲩ",
+    "⟦v:9⟧ⲛⲧⲟⲕ ⲇⲉ ⲡⲁϣⲏⲣⲉ ϩⲁⲣⲉϩ ⲉⲡⲛⲟⲙⲟⲥ ⲙⲡⲛⲟⲩⲧⲉ ⲙⲛⲛⲉϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛⲅϣⲱⲡⲉ ⲛⲛⲁⲏⲧ ⲁⲩⲱ ⲛⲇⲓⲕⲁⲓⲟⲥ ϫⲉⲕⲁⲥ ⲉⲣⲉⲡⲡⲉⲧⲛⲁⲛⲟⲩϥ ϣⲱⲡⲉ ⲙⲙⲟⲕ",
+    "⟦v:10⟧ⲛⲅⲧⲟⲙⲥⲧ ⲕⲁⲗⲱⲥ ⲁⲩⲱ ⲧⲉⲕⲙⲁⲁⲩ ⲛⲅⲧⲟⲙⲥⲥ ⲛⲙⲙⲁⲓ ⲛⲧⲉⲧⲛⲧⲙⲟⲩⲱϩ ⲉⲧⲟⲟⲧⲧⲏⲩⲧⲛ ⲉϭⲱ ϩⲛⲛⲓⲛⲉⲩⲏ ⲡⲁϣⲏⲣⲉ ⲁⲛⲁⲩ ϫⲉⲛⲧⲁⲁⲇⲁⲣ ⲣⲟⲩ ⲛⲁⲭⲓⲁⲭⲁⲣⲟⲥ ⲡⲉⲛⲧⲁϥⲥⲁⲛⲟⲩϣϥ ⲛⲑⲉ ⲛⲧⲁϥⲛⲧϥ ⲉⲃⲟⲗ ϩⲙⲡⲟⲩⲟⲉⲓⲛ ⲉϩⲟⲩⲛ ⲉⲡⲕⲁⲕⲉ ⲁⲩⲱ ⲡⲛⲟⲩⲧⲉ ⲁϥⲧⲟⲩϫⲟ ⲛⲁⲭⲓⲁⲭⲁⲣⲟⲥ ⲡⲏ ⲇⲉ ⲁϥⲧⲱⲱⲃⲉ ⲛⲁϥ ⲛⲟⲩⲧⲱⲱⲃⲉ ⲁⲩⲱ ⲛⲧⲟϥ ⲡⲉⲛⲧⲁϥⲃⲱⲕ ⲉⲡⲉⲥⲏⲧ ⲉⲡⲕⲁⲕⲉ ⲙⲁⲛⲁⲥⲥⲏ ⲁϥⲉⲓⲣⲉ ⲛⲟⲩⲙⲛⲧⲛⲁ ⲁϥⲟⲩϫⲁⲓ ⲉⲧϭⲟⲣϭⲥ ⲙⲡⲙⲟⲩ ⲧⲁⲓ ⲛⲧⲁⲁⲇⲁ ⲥⲙⲛⲧⲥ ⲛⲁϥ ⲁⲇⲁⲥ ⲇⲉ ⲛⲧⲟϥ ⲁϥⲥⲱϩⲡ ⲉϩⲣⲁⲓ ⲉⲧϭⲟⲣϭⲥ ⲁⲩⲱ ⲁϥⲙⲟⲩ",
+    "⟦v:11⟧ⲧⲉⲛⲟⲩ ϭⲉ ⲛⲁϣⲏⲣⲉ ϯϩⲧⲏⲧⲛ ϫⲉϣⲁⲣⲉⲧⲙⲛⲧⲛⲁ ⲣⲟⲩ ⲁⲩⲱ ⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ϫⲉϣⲁⲥⲛⲉϩⲙⲛⲓⲙ ⲛⲉⲓϣⲁϫⲉ ⲇⲉ ⲉϥϫⲱ ⲙⲙⲟⲟⲩ ⲁϥϯ ⲙⲡⲉⲡ︤ⲛ︦ⲁ︥ ϩⲓϫⲙⲡⲉϥⲙⲁⲛⲛⲕⲟⲧⲕ ⲛⲉϥϩⲛϣⲉ ⲧⲁⲓⲟⲩϣⲙⲏⲛⲉ ⲛⲣⲟⲙⲡⲉ ⲁⲩⲱ ⲁⲩⲧⲟⲙⲥϥ ϩⲛⲟⲩⲧⲙⲁⲓⲟ",
+    "⟦v:12⟧ⲛⲧⲉⲣⲉⲥⲙⲟⲩ ⲇⲉ ϩⲱⲱⲥ ⲛϭⲓⲁⲛⲛⲁ ⲁϥⲧⲟⲙⲥⲥ ϩⲁϩⲧⲙ ⲡⲉϥⲉⲓⲱⲧ ⲁϥⲃⲱⲕ ⲇⲉ ⲛϭⲓⲧⲱⲃⲓⲁⲥ ⲙⲛⲧⲉϥⲥϩⲓⲙⲉ ⲙⲛⲛⲉϥϣⲏⲣⲉ ⲉϩⲣⲁⲓ ⲉⲉⲕⲃⲁⲧⲁⲛⲟⲥ ⲉⲣⲁⲧϥ ⲛϩⲣⲁⲅⲟⲩⲏⲗ ⲡⲉϥϣⲟⲙ",
+    "⟦v:13⟧ⲁϥⲁⲗⲉ ⲉϩⲣⲁⲓ ϩⲛⲛⲉϥϩⲟⲟⲩ ϩⲛⲟⲩⲙⲛⲧϩⲗⲗⲟ ⲉⲛⲁⲛⲟⲩⲥ ⲛⲉϥϣⲙⲟⲩⲓ ⲇⲉ ⲁⲩⲧⲟⲙⲥⲟⲩ ϩⲛⲟⲩⲧⲓⲙⲏ ⲁⲩⲱ ⲁϥⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲛⲧⲉⲩⲟⲩⲥⲓⲁ ⲙⲛⲧⲁⲧⲱⲃⲓⲇ ⲡⲉϥⲉⲓⲱⲧ",
+    "⟦v:14⟧ⲁⲩⲱ ⲁϥⲙⲟⲩ ϩⲱⲱϥ ⲛϭⲓⲧⲱⲃⲓⲁⲥ ⲉϥϩⲛϣⲉ ⲥⲁϣϥⲉ ⲛⲣⲟⲙⲡⲉ ϩⲛⲉⲕⲃⲁⲧⲁⲛⲟⲥ ⲛⲧⲉⲧⲙⲏⲇⲓⲁ",
+    "⟦v:15⟧ⲁϥⲥⲱⲧⲙ ⲇⲉ ⲙⲡⲁⲧⲉϥⲙⲟⲩ ⲉⲡⲧⲁⲕⲟ ⲛⲛⲓⲛⲉⲩⲏ ⲧⲁⲓ ⲛⲧⲁϥⲁⲓⲭⲙⲁⲗⲱⲧⲓⲍⲉ ⲙⲙⲟⲥ ⲛϭⲓⲛⲁⲃⲟⲩⲭⲟⲇⲟⲛⲟⲥⲟⲣ ⲙⲛⲁⲥⲩⲏⲣⲟⲥ ⲁⲩⲃⲱⲕ ⲉⲣⲱⲥ ⲛⲛⲓⲛⲉⲩⲏ"
+   ],
+   "ours": [
+    "⟦v:1⟧ And Dōbit finished giving thanks.",
+    "⟦v:2⟧ He was fifty-eight years old when he ceased to see; and after eight years he saw again. And he did mercy, and kept on fearing God and giving thanks to him.",
+    "⟦v:3⟧ He grew very old, and he called his son and his six sons, and said to him: “My son, take your sons; for behold, I have grown old, and I am near to departing.",
+    "⟦v:4⟧ And go, my son, to Mēdia, for I believe (peithein) what the prophet Iōnas (Jonah) said about Nineuē, that they will perish. But there will be peace (eirēnē) more in Mēdia until a time; for our brothers will be scattered out of the good land, and Thiēlēm will be desolate, and the house of God they will burn in her, and it will be deserted until a time.",
+    "⟦v:5⟧ And again God will have mercy on her, and turn them back to her, and turn them back to her, and build the house as before, until the time of the age is fulfilled. And after this they will return from the captivities (aichmalōsia) and build Thiēlēm in glory; and the house of God they will build in her for all the generations of the age, a glorious building, as the prophets (prophētēs) spoke of her.",
+    "⟦v:6⟧ And all the nations will turn in truth to fear the Lord God, and they will bury their idols (eidōlon).",
+    "⟦v:7⟧ And all the nations will bless the Lord, and his people (laos) will give thanks to God, and his people will bless the Lord; and the Lord will exalt his people, and all who have loved the Lord God in truth and righteousness, doing mercy with their brothers, will rejoice.",
+    "⟦v:8⟧ Now then, my son, flee out of Nineuē, for all that the prophets have said will surely (pantōs) happen.",
+    "⟦v:9⟧ But you, my son, keep the law (nomos) of God and his commandments, and be merciful and righteous (dikaios), so that good may be with you.",
+    "⟦v:10⟧ And bury me well, and your mother, bury her with me; and do not stay any longer in Nineuē. My son, see what Adar (Nadab) did to Achiacharos who had brought him up, how he brought him out of the light into the darkness; and God saved Achiacharos, but that one he repaid with a repayment, and it was he who went down into the darkness. Manassē (Manasses) did an act of mercy, and was saved from the snare of death that Ada had set for him; but Adas himself was swept into the snare and died.",
+    "⟦v:11⟧ Now then, my children, I tell you what mercy does, and that righteousness saves everyone.” As he was saying these words, he gave up his spirit upon his bed. He was a hundred and fifty-eight years old, and they buried him with honour.",
+    "⟦v:12⟧ And when Anna too had died, he buried her beside his father. And Tōbias went with his wife and his sons up to Ekbatanos (Ecbatana), to Hragouēl (Raguel), his father-in-law.",
+    "⟦v:13⟧ He grew old in his days in a good old age; and his fathers-in-law he buried with honour (timē), and he inherited (klēronomein) their property (ousia) and that of Tōbid his father.",
+    "⟦v:14⟧ And Tōbias also died, being a hundred and twenty-seven years old, in Ekbatanos of Mēdia.",
+    "⟦v:15⟧ But before he died he heard of the destruction of Nineuē, which Nabouchodonosor (Nebuchadnezzar) and Asyēros (Ahasuerus) took captive (aichmalōtizein); they went against Nineuē."
+   ]
+  }
+ ]
+}

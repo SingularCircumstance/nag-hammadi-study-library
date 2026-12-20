@@ -1,0 +1,477 @@
+{
+ "id": "cm04",
+ "title": "The Life of Apa Cyrus",
+ "copt": true,
+ "codex": "British Museum MS Oriental 6783",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Martyrdoms (1914), public domain",
+ "intro": [
+  "The priest Pambo of Shiet (Scetis) is sent in a vision into the inner desert. He passes two hermits, Hierax and Pamoun, and reaches a third, Cyrus, who says he is the brother of the emperor Theodosius and fled the court. Pambo stays with him through the Lord’s day, sees Christ visit the cave, and is with Cyrus when he dies.",
+  "Our own English translation is printed below, section by section. Turn on Coptic to see the Coptic beside it."
+ ],
+ "questions": [
+  "The hermit leaves the world behind with his body; the Gnostic leaves it with knowledge. How far are these the same wish?",
+  "Cyrus says that even after his ascetic labours he fears the river of fire that everyone must cross (pages 7–8). Compare the Gnostic texts in the library on the soul’s ascent past the powers. How do the two pictures differ?",
+  "On page 6 the punished souls are given rest on the Lord’s day. Where else does this idea of a weekly respite appear, and what does it say about how the writer thought of judgment?",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic.",
+  "This work comes from the same Egypt, and the same language, as the Nag Hammadi books, but from the church that rejected them. What would its writer and the writer of the Gospel of Truth agree on, and where would they part?"
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Martyrdoms etc. in the Dialect of Upper Egypt (London: British Museum, 1914), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s volume also has an English translation; the English here is our own. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 23a ⲙ̅ⲉ̅]⟦/i⟧ ⲠⲂⲒⲞⲤ ⲀⲨⲰ ⲦⲠⲞⲖⲨϮⲀ Ⲙ̅ ⲠⲈⲚ ⲠⲈⲦ",
+      "ⲞⲨⲀⲀⲂ Ⲛ̅ ⲈⲒⲰⲦ ⲈⲦ ⲦⲀⲒⲎⲨ ⲔⲀⲦⲀ",
+      "ⲤⲘⲞⲦ ⲚⲒⲘ ⲪⲀⲄⲒⲞⲤ ⲀⲠⲀ ⲔⲨⲢⲞⲤ· ⲠⲦⲈ-",
+      "ⲖⲒⲞⲤ ⲚⲀⲘⲈ Ⲛ̅ⲦⲀϤϨⲒⲤⲦⲞⲢⲒⲌⲈ Ⲙ̅ⲘⲞϤ· Ⲛ̅ϬⲒ",
+      "ⲀⲠⲀ ⲠⲀⲘⲂⲰ ⲠⲈ ⲠⲢⲈⲤⲂⲨⲦⲈⲢⲞⲤ ⲚⲦⲈⲔ-",
+      "ⲔⲖⲎⲤⲒⲀ Ⲛ ϢⲒⲎⲦ ⲚⲦⲀϤⲘ̅ⲦⲞⲚ Ⲙ̅ⲘⲞϤ ⲚϬⲒ",
+      "ⲠⲈⲦ ⲞⲨⲀⲀⲂ· ⲀⲠⲀ ⲔⲨⲢⲞⲤ ϨⲚ ⲤⲞⲨ",
+      "ϢⲘⲞⲨⲚ Ⲙ̅ ⲠⲈⲂⲞⲦ ⲈⲠⲈⲒⲪ ϨⲚ ⲞⲨⲈⲒⲢⲎⲚⲎ",
+      "ⲚⲦⲈ ⲠⲚⲞⲨⲦⲈ· ⲈⲢⲈ ⲚϤ̅ⲤⲘⲞⲨ ⲈⲦ ⲞⲨⲀⲀⲂ",
+      "ⲚⲀⲈⲒ Ⲉ ϨⲢⲀⲒ Ⲉ ϪⲰⲚ ⲚⲦⲚⲞⲨϪⲀⲒ",
+      "ϨⲀⲘⲎⲚ ⁛",
+      "—",
+      "ⲀⲤϣⲱⲡⲉ ⲇⲉ ⲙ̅ ⲡⲉⲟⲩⲟⲉⲓϣ ⲛ̅ ⲁⲡⲁ ⲡⲁⲙⲃⲱ ⲡⲉ ⲡⲣⲉⲥ-",
+      "ⲃⲩⲧⲉⲣⲟⲥ ⲛ̅ ⲧⲕ̅ⲕⲗⲏⲥⲓⲁ ⲛ̅ ϣⲓⲏⲧ· ⲙⲛ̅ⲛ̅ⲥⲁ ⲧⲣϥ̅ⲥⲕⲉ-",
+      "ⲡⲁⲍⲉ ⲙ̅ ⲡⲥⲱⲙⲁ ⲛ̅ ⲧⲙⲁⲕⲁⲣⲓⲁ ϩⲉⲗⲗⲁⲣⲓⲁ ⲧϣⲉⲉⲣⲉ",
+      "ⲙ̅ ⲡⲣ̅ⲣⲟ ⲍⲏⲛⲱⲛ· ⲁⲩϩⲟⲣⲟⲙⲁ ϭⲱⲗⲡ̅ ⲛⲁϥ ⲉ ⲃⲟⲗ·",
+      "ϫⲉ ⲧⲱⲟⲩⲛ ⲛⲅ̅ ⲙⲟⲟϣⲉ ⲉ ϩⲟⲩⲛ ϩⲙ̅ ⲡⲥⲁ ⲙ̅ ⲡⲟⲅⲉⲁ-",
+      "ⲛⲟⲥ· ⲕⲛⲁϭⲓⲛⲉ ⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ⲁⲛⲁⲛⲁⲭⲱⲣⲓⲧⲏⲥ ⲡⲁⲓ",
+      "ⲉⲧⲉ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅ ⲙ̅ⲡϣⲁ ⲁⲛ ⲛ̅ⲟⲩⲥϣ ⲛ̅ⲧⲁϭⲥⲉ",
+      "ⲛ̅ ⲟⲩⲱⲧ ⲛ̅ⲧⲉ ⲛϥ̅ⲟⲩⲟⲩⲣⲏⲏⲧⲉ ⟦i⟧(sit)⟦/i⟧ · ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲙⲁⲕⲁ-",
+      "⟦i⟧[Fol. 23b ⲙ̅ⲋ̅]⟦/i⟧ ⲣⲓⲟⲥ | ⲁⲡⲁ ⲡⲁⲙⲃⲱ· ⲁϥⲧⲱⲟⲩⲛ ⲁϥⲙⲟⲟϣⲉ ⲉ ϩⲟⲩⲛ",
+      "ϩⲙ̅ ⲡⲧⲟⲟⲩ ϩⲓⲧⲛ̅ ⲧϭⲟⲙ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉⲧ ϣⲟⲟⲡ",
+      "ⲛⲙ̅ⲙⲁϥ ⲛ̅ⲑⲉ ⲙ̅ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲛⲧⲱⲛⲓⲟⲥ· ϩⲙ̅",
+      "ⲡⲉⲟⲩⲟⲉⲓϣ ⲛ̅ⲧⲁϥⲙⲟⲟϣⲉ ⲁϥⲃⲱⲕ ϣⲁ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ",
+      "ⲁⲡⲁ ⲡⲁⲩⲗⲟⲥ ⲡⲙⲉϩ ⲥⲛⲁⲩ· ⲛ̅ⲧⲟϥ ⲇⲉ Ⲡⲙⲁⲕⲁⲣⲓⲟⲥ"
+     ]
+    }
+   ],
+   "ours": [
+    "The life and conduct of our holy father, honoured in every way, the holy Apa Kyros (Cyrus), the truly perfect one, which Apa Pambō (Pambo), the priest of the church of Shiet (Scetis), set down in writing. In his presence the holy Apa Kyros went to his rest, on the eighth of the month Epeiph, in the peace of God. May his holy blessings come upon us and save us. Amen.",
+    "It happened in the time of Apa Pambō, the priest of the church of Shiet, after he had buried the body of the blessed Hellaria (Hilaria), the daughter of the emperor Zēnōn (Zeno), that a vision was revealed to him: “Rise and walk inward, toward the Ocean (?). You will find a great anchorite, of whom the whole world is not worthy, not even of a single footprint of his feet.” The blessed Apa Pambō rose and walked into the mountain, by the power of God that was with him, like the blessed Antōnios (Antony) at the time he walked to the blessed Apa Paulos (Paul) — a second Antōnios. The blessed"
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁⲡⲁ ⲡⲁⲙⲃⲱ ⲡⲉⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ ⲁϥⲧⲱⲟⲩⲛ ⲁϥⲙⲟⲟϣⲉ",
+      "ⲉ ϩⲟⲩⲛ ϩⲙ̅ ⲡϫⲁⲓⲉ· ⲁϥⲉⲓ ⲉϩⲣⲁⲓ ⲉϫⲛ̅ ⲟⲩⲕⲁⲧⲁⲅⲓⲟⲛ·",
+      "ⲁϥⲁϩⲉ ⲣⲁⲧϥ̅ ⲁϥⲕⲱⲗϩ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲣⲟ ⲛ̅ ⲁⲡϣⲁⲩ",
+      "ⲛ̅ ⲟⲩⲟⲩⲛⲟⲩ ⲁϥⲙⲟⲩⲧⲉ ⲛ̅ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ⲥⲟⲡ· ⲕⲁⲧⲁ",
+      "ⲡⲕⲁⲛⲱⲛ ⲛ̅ ⲛⲉⲥⲛⲏⲩ ⲙ̅ⲙⲟⲛⲟⲭⲟⲥ· ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ",
+      "ϫⲉ ⲥⲙⲟⲩ ⲉ ⲣⲟⲓ̈· ⲁⲩⲱ ⲉⲧⲉⲓ ⲉⲓⲁϩⲉ ⲣⲁⲧ ϩⲓ̅ ⲡⲣⲟ ⲁⲛⲟⲕ",
+      "ⲡⲁⲙⲃⲱ· ⲁ ⲡⲥⲟⲛ ⲣ̅ ⲟⲩⲱ ⲛⲁⲓ ϩⲙ̅ ⲡⲥⲁ ⲛ ϩⲟⲩⲛ",
+      "ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲭⲁⲓⲣⲉ ⲡⲁⲙⲃⲱ ⲡⲉⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ",
+      "ⲛ̅ ⲧⲕ̅ⲕⲗⲏⲥⲓⲁ ⲛ̅ ϣⲓⲏⲧ ⲡⲛⲟϭ ⲛ̅ ϫⲟⲓ ⲉⲧ ⲣ̅ ϩⲱⲧ ϩⲙ̅",
+      "ⲡϫⲁⲓⲉ ⲛ̅ ⲁⲧ ⲙⲟⲟⲩ· Ⲉⲓⲥ ⲛⲟϭ ⲅⲁⲣ ⲛ̅ ⲟⲩⲟⲉⲓϣ",
+      "ϯⲉⲡⲉⲓⲑⲩⲙⲉⲓ ⲉ ⲛⲁⲩ ⲉ ⲣⲟⲕ· ⲉⲓⲥ ⲡⲁ ⲟⲩⲱϣ ⲁ",
+      "ⲡⲛⲟⲩⲧⲉ ϫⲟⲕϥ̅ ⲛⲁⲓ ⲉ ⲃⲟⲗ· ⲙ̅ ⲡⲟⲟⲩ· ⲁⲙⲟⲩ ⲉ ϩⲟⲩⲛ",
+      "ⲡⲣⲱⲙⲉ ⲉⲧ ⲥⲙⲁⲙⲁⲁⲧ ⁛—",
+      "Ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲁⲡⲁ ⲡⲁⲙⲃⲱ· ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ",
+      "ⲭⲁⲓⲣⲉ· ⲁⲡⲁ ϩⲓⲉⲣⲁⲝ· ⲡⲉ ⲛ̅|ⲧⲁϥⲣ̅ ϣⲃⲏⲣ ⲉ ⲛⲁⲅ- ⟦i⟧[Fol. 24a ⲙ̅ⲍ̅]⟦/i⟧",
+      "ⲅⲉⲗⲟⲥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉ ⲧⲃⲉ ⲡⲉϥⲧⲃ̅ⲃⲟ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲟⲛ",
+      "ⲁⲡⲁ ϩⲓⲉⲣⲁⲝ ⲁϥⲟⲩⲱⲛ ⲙ̅ ⲡⲣⲟ· ⲁϥϫⲓⲧϥ̅· ⲉ ϩⲟⲩⲛ",
+      "ⲁⲩϩⲙⲟⲟⲥ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ· ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̅ϭⲓ ⲁⲡⲁ",
+      "ⲡⲁⲙⲃⲱ ϫⲉ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲥⲟⲛ ⲁⲡⲁ ϩⲓⲉⲣⲁⲝ· ⲉⲓⲥ ⲁ",
+      "ⲟⲩⲏⲣ ⲛ̅ⲣⲟⲙⲡⲉ· ϫⲓⲛ ⲛ̅ⲧⲁⲕⲉⲓ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲉⲓ ⲙⲁ·",
+      "Ⲡⲉϫⲁϥ ϫⲉ ⲉⲓⲥ ⲙⲛ̅ⲧ̅ϣⲙⲏⲛ ⲛ̅ⲣⲟⲙⲡⲉ ϯ ⲙ̅ ⲡⲉⲓ ⲙⲁ·",
+      "ⲁⲩⲱ ⲙ̅ⲡ ⲉⲓⲟⲩⲉⲙ ⲗⲁⲁⲩ ⲛ̅ ⲧⲣⲟⲫⲏ ⲉ ⲡⲁ ⲡⲉⲓ ⲕⲟⲥ-",
+      "ⲙⲟⲥ ⲡⲉ ⲁⲗⲗⲁ ⲉⲓⲟⲛϩ̅ ⲛ̅ⲕⲁⲣⲡⲟⲥ ⲛ̅ ⲛ̅ϣⲏⲛ· ⲛⲉⲩ",
+      "ⲛ̅ⲟⲩⲃⲛ̅ⲛⲉ· ⲇⲉ ⲣⲏⲧ· ⲛ̅ⲥⲁ ⲃⲟⲗ ⲙ̅ ⲡⲉϥⲙⲁ ⲛ̅ ϣⲱⲡⲉ·",
+      "ⲉⲥⲧⲁⲩⲟ ⲉ ⲃⲟⲗ ⲙ̅ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ⲗⲟⲟⲩ ⲟⲩⲗⲟⲟⲩ",
+      "ⲕⲁⲧⲁ ⲉⲃⲟⲧ· ⲉϥⲟⲛϩ̅ ⲉ ⲡⲉⲥⲕⲁⲣⲡⲟⲥ· ⲁⲛⲟⲕ ⲇⲉ",
+      "ⲡⲁⲙⲃⲱ ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲉⲓⲱⲧ ⲁⲣⲁ",
+      "ⲟⲩⲛ̅ ⲥⲟⲛ ⲙ̅ ⲡⲉⲕϩⲟⲩⲛ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲟⲩⲛ̅ ⲟⲩⲟⲛ",
+      "ⲥⲙⲟⲩ ⲉ ⲣⲟⲓ ⲛⲅ̅ ⲃⲱⲕ ϣⲁ ⲣⲟⲟⲩ· ⲛⲅ̅ ϫⲓ ⲥⲙⲟⲩ ⲉ ⲃⲟⲗ",
+      "ϩⲓⲧⲟⲟⲧⲟⲩ· ⲛ̅ ⲧⲉⲣ ⲉⲓⲙⲟⲟϣⲉ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧϥ̅ ⲉ ϩⲟⲩⲛ",
+      "ϩⲙ̅ ⲡⲧⲟⲟⲩ ⲁⲓⲉⲓ ⲉ ϩⲣⲁⲓ ⲉϫⲛ̅ ⲟⲩⲕⲟⲩⲓ ⲛ̅ ⲕⲁⲧⲁⲅⲓⲟⲛ·",
+      "ⲁⲓⲙⲟⲩⲧⲉ ⲉ ϩⲟⲩⲛ ⲕⲁⲧⲁ ⲡⲕⲁⲛⲱⲛ ⲛ̅ ⲛⲉⲥⲛⲏⲩ ⲙ̅-",
+      "ⲙⲟⲛⲟⲭⲟⲥ· ⲉⲧⲉⲓ ⲉⲓⲁϩⲉ ⲣⲁⲧ ϩⲓ ⲡⲥⲁ ⲛ ⲃⲟⲗ ⲁ ⲡⲥⲟⲛ",
+      "ⲣ̅ⲟⲩⲱ ⲛⲁⲓ ϩⲙ̅ ⲡⲥⲁ ⲛ ϩⲟⲩⲛ | ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⟦i⟧[Fol. 24b ⲙ̅ⲏ̅]⟦/i⟧"
+     ]
+    }
+   ],
+   "ours": [
+    "Apa Pambō the priest rose and walked into the desert, and came up to a cave. He stood and knocked at the door for about an hour, and called three times, as is the rule among the monk brothers, saying, “Bless me.” And while I, Pambō, was still standing at the door, the brother answered me from inside, saying, “Hail, Pambō, priest of the church of Shiet, the great ship that sails in the waterless desert! For a long time I have longed to see you, and behold, God has fulfilled my wish for me today. Come in, blessed man.”",
+    "Apa Pambō answered, saying, “Hail, Apa Hierax, who has become the companion of the angels of God through his purity.” Then Apa Hierax opened the door and brought him in, and they sat down together. Apa Pambō said to him, “My beloved brother, Apa Hierax, how many years is it since you came in to this place?” He said, “Behold, it is eighteen years that I have been in this place, and I have eaten no food that belongs to this world; I live on the fruit of the trees.” For there was a date-palm outside his dwelling, which brought forth twelve clusters, one cluster each month, and he lived on its fruit. I, Pambō, said to him, “My beloved father, is there a brother further in than you?” He said to me, “There is one. Bless me, and go to him and receive a blessing from him.”",
+    "When I had walked on from him into the mountain, I came up to a little cave. I called inside, as is the rule among the monk brothers. While I was still standing outside, the brother answered me from inside, saying,"
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲭⲁⲓⲣⲉ ⲁⲡⲁ ⲡⲁⲙⲃⲱ· ⲡⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ ⲛ̅ ⲧⲉⲕⲕⲗⲏⲥⲓⲁ·",
+      "ⲛ̅ ϣⲓⲏⲧ· ⲁⲩⲱ ⲡⲛⲟϭ ⲛ̅ ϫⲟⲓ ⲉⲧ ⲣ̅ ϩⲱⲧ ϩⲙ̅ ⲡϫⲁⲓⲉ",
+      "ⲛ̅ ⲁⲧ ⲙⲟⲟⲩ· ⲉⲓ̈ⲥ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ϩⲟⲟⲩ ϯⲉⲡⲉⲓⲑⲩⲙⲉⲓ",
+      "ⲉ ⲛⲁⲩ ⲉ ⲣⲟⲕ· ⲗⲟⲓⲡⲟⲛ Ⲁ ⲡϫⲟⲉⲓⲥ ϫⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲁ",
+      "ⲟⲩⲱϣ ⲛⲁⲓ ⲙ̅ ⲡⲟⲟⲩ· ⲁⲙⲟⲩ ⲉ ϩⲟⲩⲛ ⲙ̅ⲡⲣ̅ ⲁϩⲉ ⲣⲁⲧⲕ̅",
+      "ϩⲓ ⲡⲥⲁ ⲛ ⲃⲟⲗ· ⲁⲓⲟⲩⲱϣⲃ̅ ⲛⲁϥ· ⲁⲛⲟⲕ ⲡⲁⲛⲃⲱ ϫⲉ",
+      "ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲉⲓⲱⲧ ⲁⲡⲁ ⲡⲁⲙⲟⲩⲛ· ⲡⲁⲙⲡⲟⲣⲕ̅ ⲕⲩⲣⲓ",
+      "ⲭⲁⲓⲣⲉ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲥⲟⲛ ⲡⲁ ⲧⲉϣⲧⲏⲛ ⲛ̅ⲁⲩⲁⲛⲁⲩⲁⲛ",
+      "ⲛ̅ⲑⲉ ⲛ̅ ⲧⲉϣⲧⲏⲛ· ⲛ̅ ⲓⲱⲥⲏⲫ ⲡⲇⲓⲕⲁⲓⲟⲥ· ⲛ̅ ⲛⲁϩⲣⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ ⲇⲉ ⲥⲧⲁⲓⲏⲩ ⲛ̅ ϩⲟⲩⲟ ⲉ ⲡⲟⲣⲫⲩⲣⲁ ⲛⲓⲙ ⲛ̅",
+      "ⲣ̅ⲣⲟ ⲛ̅ⲧⲉ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ· ⲡⲓⲥⲧⲉⲩⲉ ⲛⲁⲓ ⲛⲁ ⲥⲛⲏⲩ",
+      "ⲁⲩⲱ ⲛⲁ ⲉⲓⲟⲟⲧⲉ· ⲁⲛⲟⲕ ⲡⲁⲙⲃⲱ ⲡⲉⲓ ⲉⲗⲁⲭⲉⲓⲥⲧⲟⲥ",
+      "ⲁⲓϣⲱⲗⲙ̅ ⲙ̅ ⲡⲉⲥϯ ⲛⲟⲩϥⲉ ⲙ̅ ⲡⲥⲟⲛ ⲉⲧ ⲙ̅ⲙⲁⲩ",
+      "ⲛ̅ⲁ ⲟⲩⲙⲏⲗⲓⲟⲛ ⲙ̅ⲡⲁ· ϯⲡⲱϩ ⲉ ⲣⲟϥ·",
+      "Ⲛ̅ ⲧⲉⲣ ⲛ̅ⲁⲥⲡⲁⲍⲉ ⲇⲉ ⲛ̅ⲛⲉⲛⲉⲣⲏⲩ ⲁⲛϣⲗ̅ⲗ̅ ⲁⲛϩⲙⲟⲟⲥ",
+      "ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲡⲁ ⲉⲓⲱⲧ ⲉⲓⲉⲙⲉ ⲕⲱϭⲃ̅ ⲛ̅ⲧⲉⲡⲣⲱ·",
+      "ⲟⲩⲇⲉ ⲙⲉⲕⲥⲱϣⲙ̅ ϩⲙ̅ ⲡϣⲱⲙ ⲉⲕⲫⲟⲣⲉⲓ· ⲛ̅ ⲧⲉϣ-",
+      "ⲧⲏⲛ ⲛ̅ ⲧⲉⲓ ⲙⲓⲛⲉ· ⲡⲉϫⲁϥ ⲛⲁⲓ ⲛ̅ϭⲓ ⲁⲡⲁ ⲡⲁⲙⲟⲩⲛ·",
+      "ⲡⲁⲙⲡⲟⲣⲕ̅ ⲉ ⲃⲟⲗ ϫⲉ ⲡⲁⲓ ⲙ̅ⲙⲁⲧⲉ· ⲡⲉ ⲡⲉϥⲣⲁⲛ· |",
+      "⟦i⟧[Fol. 25a ⲙ̅ⲑ̅]⟦/i⟧ ϫⲉ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲥⲟⲛ ⲁⲡⲁ ⲡⲁⲙⲃⲱ· ⲡⲓ̈ⲥⲧⲉⲩⲉ ⲛⲁⲓ",
+      "ⲱ̅ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲉⲓⲱⲧ ϫⲉ ⲉⲓⲥ ϫⲟⲩⲱⲧⲉ ⲛ̅ⲣⲟⲙⲡⲉ·",
+      "ϫⲓⲛ ⲛ̅ⲧⲁⲓⲉⲓ ⲉ ⲡⲉⲓ ⲙⲁ ⲧⲉⲓ ϩⲃ̅ⲥⲱ ⲛ̅ ⲟⲩⲱⲧ ⲧⲉⲧ ⲉⲓϭⲓⲛⲉ",
+      "ⲛ̅ⲧⲁ ϩⲙ̅ⲙⲉ ⲛ̅ ϩⲏⲧⲥ̅· ⲛ̅ⲧⲉⲡⲣⲱ· ⲁⲩⲱ ⲧⲕⲉⲕⲣⲁⲥⲓⲥ",
+      "ⲙ̅ ⲡⲁⲏⲣ ⲙ̅ ⲡϣⲱⲙ· ⲁⲩⲱ ϯϩⲟⲙⲟⲗⲟⲅⲉⲓ ⲛⲁⲕ· ϫⲉ",
+      "ⲧⲁⲓ ⲣⲱϣⲉ ⲉ ⲣⲟⲓ ϣⲁ ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡⲁ ⲙⲟⲩ· ⲁⲩⲱ ϩⲙ̅",
+      "ⲡⲁ ⲕⲉ ⲙⲟⲩ ⲟⲛ ⲥⲣⲱϣⲉ ⲉ ⲣⲟⲓ ⲛ̅ⲥⲉⲥⲟⲩⲗ̅ⲟⲩⲱⲗⲧ̅",
+      "ⲙ̅ⲙⲟⲥ ϣⲁ ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡϩⲁⲡ ⲙ̅ ⲙⲉ·",
+      "Ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲉⲓⲱⲧ ϫⲉ ⲁⲣⲁ ⲟⲩⲛ̅ ⲥⲟⲛ",
+      "ⲙ̅ ⲡⲉⲕⲥⲁ ⲛ ϩⲟⲩⲛ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲥⲉⲟⲩⲛ̅ ⲟⲩⲁ",
+      "ⲙ̅ⲙⲁⲩ· ⲉⲣⲉ ⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅ ⲙ̅ⲡϣⲁ ⲁⲛ ⲛ̅ⲟⲩⲥϣ",
+      "ⲛ̅ⲧⲁϭⲥⲉ ⲛ̅ ⲟⲩⲱⲧ· ⲛ̅ⲧⲉ ⲛϥ̅ⲟⲩⲣⲏⲏⲧⲉ· ⲁⲓⲃⲱⲕ ϣⲁ ⲣⲟϥ",
+      "ⲛ̅ϩⲁϩ ⲛ̅ⲥⲟⲡ ⲉⲓⲟⲩⲱϣ ⲉϭⲙ̅ ⲡϣⲓⲛⲉ· ⲁⲩⲱ ⲛⲉ ϣⲁϥⲣ̅",
+      "ⲟⲩⲱ ⲛⲁⲓ ϩⲙ̅ ⲡⲥⲁ ⲛ ϩⲟⲩⲛ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲁⲗⲟⲕ",
+      "ⲉⲕϯ ϩⲓⲥⲉ ⲛⲁⲕ ⲉⲕⲛⲏⲩ· ⲉ ⲡⲉⲓ ⲙⲁ ⲉ ⲡⲉⲓ ⲙⲛ̅ϭⲟⲙ"
+     ]
+    }
+   ],
+   "ours": [
+    "“Hail, Apa Pambō, priest of the church of Shiet, the great ship that sails in the waterless desert! For many days I have longed to see you, and at last the Lord has fulfilled my wish for me today. Come in; do not stand outside.” I, Pambō, answered him, “My beloved father, Apa Pamoun Pamporkh (?), hail, my beloved brother, whose many-coloured patched garment is like the garment of Iōsēph (Joseph) the righteous, but before God it is more honoured than all the purple of the kings of this world!” Believe me, brothers and fathers: I, Pambō the least, smelled the fragrance of that brother a mile before I reached him.",
+    "When we had greeted one another, we prayed and sat down. I said to him, “My father, I see that you are not shrivelled by the winter, nor do you suffer in the summer, though you wear a garment like this.” Apa Pamoun Pamporkh — for that was his name — said to me, “My beloved brother, Apa Pambō, believe me, my beloved father: it is twenty years since I came to this place, and this single garment is all I have found to wear in the winter and in the air of the summer. And I confess to you that it is enough for me until the day of my death; and in my death too it will be enough for me, and they will wrap me in it until the day of the true judgment.”",
+    "I said to him, “My beloved father, is there a brother further in than you?” He said to me, “There is one, of whom the whole world is not worthy, not even of a single footprint of his feet. I have gone to him many times, wanting to visit him, and he would answer me from inside, saying, ‘Stop troubling yourself to come to this place, for no"
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ ⲣⲙ̅ ⲛ̅ ⲥⲁⲣⲝ̅ ⲉ ⲛⲁⲩ ⲉ ⲡⲁϩⲟ· ⲉⲓ ⲙⲏ ⲧⲉⲓ ⲡⲉⲡⲣⲉⲥ-",
+      "ⲃⲩⲧⲉⲣⲟⲥ ⲛ̅ ⲧⲕ̅ⲕⲗⲏⲥⲓⲁ· ⲛ̅ ϣⲓⲏⲧ· ⲧⲉⲛⲟⲩ ⲇⲉ ⲙⲉϣⲁⲕ",
+      "ⲱ̅ ⲡⲁ ⲉⲓⲱⲧ ⲡⲧⲱϣ ⲡⲉ ⲡⲁⲓ ⲉ ⲧⲣⲁⲉⲓ ⲛⲙ̅ⲙⲁⲕ ⲛ̅ⲧⲁⲛⲁⲩ",
+      "ⲉ ⲣⲟϥ ⲁⲩⲱ ⲛ̅ⲧⲁϫⲓ ⲥⲙⲟⲩ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧϥ̅ ⲙ̅ⲡⲁⲧ",
+      "ⲉⲓⲙⲟⲩ ⁛— |",
+      "Ⲡⲉϫⲁⲓ ⲛⲁϥ· ϫⲉ ⲙ̅ⲙⲟⲛ· ⲡⲧⲱϣ ⲁⲛ ⲡⲉ ⲡⲁⲓ· ⲉ ⲧⲃⲉ ⟦i⟧[Fol. 25b ⲛ̅]⟦/i⟧",
+      "ⲡⲁⲓ ⲣⲱ· ⲛⲧ ⲁⲓⲉⲓ ϣⲁ ⲣⲟⲕ ⲉ ⲡⲉⲓ ⲙⲁ· ⲁⲗⲗⲁ ϯⲛⲁⲣ̅",
+      "ⲡⲉⲕⲙⲉⲉⲩⲉ ⲣ̅ϣⲁⲛ ⲡϫⲥ̅ ⲥⲟⲟⲩⲧⲛ̅ ⲛ̅ⲧⲁϩⲓⲏ ⲛⲧⲁ-",
+      "ⲁⲡⲁⲛⲧⲁ· ⲉ ⲡⲥⲟⲛ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲡⲗⲏⲛ ⲱ̅ ⲡⲁ ⲉⲓⲱⲧ",
+      "ⲁⲣⲓ ⲡⲁ ⲙⲉⲉⲩⲉ ϣⲁⲛ ϯⲁⲡⲟⲗⲁⲩⲉ ⲙ̅ ⲡⲉⲥⲙⲟⲩ ⲙ̅",
+      "ⲡⲥⲟⲛ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲛ̅ ⲧⲉⲣ ⲓⲙⲟⲟϣⲉ ⲉ ϩⲟⲩⲛ ϩⲙ̅",
+      "ⲡⲧⲟⲟⲩ ⲡⲁⲣⲁ ⲟⲩⲙⲏⲗⲓⲟⲛ· ϯⲱⲣⲕ̅ ⲛⲏⲧⲛ̅ ⲙ̅ ⲡⲃⲏⲙⲁ·",
+      "ⲉⲧ ϩⲁ ϩⲟⲧⲉ· ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲁⲛⲟⲕ ⲡⲁⲙⲃⲱ ⲡⲉⲓ ⲉⲗⲁ-",
+      "ⲭⲉⲓⲥⲧⲟⲥ· ϫⲉ ⲛ̅ ϯϫⲓ ϭⲟⲗ ⲁⲛ ϩⲙ̅ ⲡⲉ ϯⲛⲁϫⲟⲟϥ·",
+      "ⲧⲉⲛⲟⲩ ϫⲉ ⲡⲉ ⲛⲧⲁϥⲁⲙⲁϩⲧⲉ ⲛ̅ ⲁⲃⲃⲁⲕⲟⲩⲙ ⲡⲉⲡⲣⲟ-",
+      "ⲫⲏⲧⲏⲥ ⲙ̅ ⲡⲉⲟⲩⲟⲉⲓϣ ⲁϥⲉⲓⲛⲉ ⲙ̅ⲙⲟϥ ⲙⲛ̅ ⲡⲁⲣⲓⲥⲧⲟⲛ",
+      "ⲉⲧ ⲛ̅ⲧⲟⲟⲧϥ̅· ⲁϥⲛ̅ⲧϥ̅ ⲉϫⲙ̅ ⲡϣⲏⲓ̈ ⲛ̅ ⲙ̅ⲙⲟⲩⲓ̈· ⲁϥ-",
+      "ⲧⲁⲁϥ ⲛ̅ ⲇⲁⲛⲓⲏⲗ· ϩⲙ̅ ⲡϣⲏⲓ ⲛ̅ ⲙ̅ⲙⲟⲩⲓ· ⲛ̅ⲧⲟϥ ⲟⲛ",
+      "ⲡⲉ ⲛⲧⲁϥⲁⲙⲁϩⲧⲉ ⲙ̅ⲙⲟⲓ ϩⲛ̅ ⲑⲟⲣⲙⲏ ⲙ̅ ⲡⲉⲡⲛⲁ̅",
+      "ⲁϥⲉⲓⲛⲉ ⲙ̅ⲙⲟⲓ̈ ⲉϫⲙ̅ ⲡⲕⲁⲧⲁⲅⲓⲟⲛ ⲙ̅ ⲡⲥⲟⲛ ⲉⲧ ⲙ̅-",
+      "ⲙⲁⲩ· ⲁⲩⲱ ⲁⲓⲕⲱⲗϩ̅ ⲉ ⲡⲣⲟ ⲕⲁⲧⲁ ⲡⲕⲁⲛⲱⲛ ⲛ̅",
+      "ⲛⲉⲥⲛⲏⲩ ⲙ̅ⲙⲟⲛⲟⲭⲟⲥ· ⲁⲩⲱ ⲛⲉⲓⲁϩ· ⲉ ⲣⲁⲧ ϩⲓⲣⲙ̅",
+      "ⲡⲣⲟ· ⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲛⲁⲩ",
+      "Ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲁ ⲡⲥⲟⲛ ⲣ̅ ⲟⲩⲱ ⲛⲁⲓ ϩⲙ̅ ⲡⲥⲁ ⲛ ϩⲟⲩⲛ·",
+      "ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ | ⲭⲁⲓⲣⲉ ⲁⲡⲁ ⲡⲁⲙⲃⲱ ⲡⲉⲡⲣⲉⲥ- ⟦i⟧[Fol. 26a ⲛ̅ⲁ̅]⟦/i⟧",
+      "ⲃⲩⲧⲉⲣⲟⲥ ⲛ̅ ⲧⲉⲕⲕⲗⲏⲥⲓⲁ· ⲛ̅ ϣⲓⲏⲧ ⲁⲩⲱ ⲡⲛⲟϭ ⲛ̅ ϫⲟⲓ",
+      "ⲉⲧ ⲣ̅ ϩⲱⲧ ϩⲙ̅ ⲡϫⲁⲓⲉ ⲛ̅ ⲁⲧ ⲙⲟⲟⲩⲧ · ⲉⲓⲥ ⲟⲩⲙⲏⲏϣⲉ",
+      "ⲛ̅ϩⲟⲟⲩ ⲧⲓⲉⲡⲉⲓⲑⲩⲙⲉⲓ ⲉⲛⲁⲩ ⲉ ⲣⲟⲕ· ⲉⲓⲥ ⲡⲁ ⲟⲩⲱϣ",
+      "ⲁ ⲡⲛⲟⲩⲧⲉ ϫⲟⲕϥ̅ ⲛⲁⲓ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲟⲟⲩ· ⲁⲙⲟⲩ ⲉ",
+      "ϩⲟⲩⲛ ⲙ̅ⲡⲣ̅ ⲁⲁϩ ⲉ ⲣⲁⲧⲕ̅ ϩⲓ ⲡⲥⲁ ⲛ ⲃⲟⲗ· ⲛ̅ ⲧⲉⲣⲓ",
+      "ⲣ̅ ⲡϩⲟⲩⲛ ⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲕⲁⲧⲁⲅⲓⲟⲛ ⲁⲓϭⲱϣⲧ̅ ⲁⲓⲛⲁⲩ",
+      "ⲉⲩⲛⲟϭ ⲛ̅ ⲱⲛⲉ ⲙⲟⲅⲓⲥ· ⲛ̅ⲧⲉ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ ⲣⲱⲙⲉ",
+      "ⲉϣⲧⲱⲟⲩⲛ ⲙ̅ⲙⲟϥ ⲉ ⲡⲟⲛϥ̅· ⲁϥϯ ⲡϥ̅ⲟⲩⲟⲓ ⲛ̅ϭⲓ ⲡⲥⲟⲛ",
+      "ⲉⲧ ⲙ̅ⲙⲁⲩ ⲁϥⲥⲕⲟⲣⲕⲣ̅ ⲙ̅ ⲡⲱⲛⲉ· ⲁϥⲧⲟϭϥ̅ ⲉ ⲡⲣⲟ"
+     ]
+    }
+   ],
+   "ours": [
+    "man of flesh can see my face, except the priest of the church of Shiet.’ So now, my father, has the time come for me to go with you, and see him, and receive a blessing from him before I die?”",
+    "I said to him, “No, the time has not come. That is why I came to you here. But I will remember you, if the Lord makes my way straight and I meet that brother. Only, my father, remember me until I have enjoyed the blessing of that brother.” When I had walked on into the mountain about a mile — I swear to you by the fearful judgment-seat of God, I, Pambō the least, that I do not lie in what I am about to say — he who once seized Abbakoum (Habakkuk) the prophet, and brought him with the meal that was in his hand, and set him over the lions’ den and gave it to Daniēl (Daniel) in the lions’ den, he too seized me in a rush of the Spirit and brought me to the cave of that brother. I knocked at the door, as is the rule among the monk brothers, and I stood at the door a long while.",
+    "After this the brother answered me from inside, saying, “Hail, Apa Pambō, priest of the church of Shiet, and the great ship that sails in the waterless desert! For many days I have longed to see you, and behold, God has fulfilled my wish for me today. Come in; do not stand outside.” When I had come inside the door of the cave, I looked and saw a great stone, which twelve men could hardly have lifted into place. That brother turned and rolled the stone and set it against the door"
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙ̅ ⲡⲕⲁⲧⲁⲅⲓⲟⲛ· ⲛ̅ ⲧⲉⲣ ⲉⲓⲛⲁⲩ ⲉ ⲣⲟϥ ⲁⲓⲣ̅ϣⲡⲏⲏⲣⲉ",
+      "ⲉⲙⲁⲧⲉ·",
+      "Ⲡⲗⲏⲛ ⲁⲓⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲙ̅ ⲡⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ· ⲓⲁⲕⲱⲃ ϫⲉ",
+      "ⲛ̅ⲧⲟϥ ϩⲱⲱϥ ⲟⲛ ⲙ̅ ⲡⲉⲟⲩⲟⲉⲓϣ ⲛ̅ⲧⲁϥⲡⲱⲧ· ϩⲁ ⲡϩⲟ",
+      "ⲛ̅ ⲏ̅ⲥⲁⲩ· ⲡⲉϥⲥⲟⲛ ⲁϥⲃⲱⲕ ⲉ ⲧⲙⲉⲥⲟⲡⲟⲧⲁⲙⲓ̈ⲁ ⲛ̅",
+      "ⲧⲥⲩⲣⲓⲁ ⲁϥⲉⲓ ⲉϫⲙ̅ ⲡⲙⲁ ⲉⲧⲉⲣⲉ ⲛⲉⲥⲟⲟⲩ ⲛ̅ ⲗⲁⲃⲁⲛ",
+      "ⲛ̅ ϩⲏⲧϥ̅· ⲁϥϯ ⲡⲉϥⲟⲩⲟⲓ ⲉ ⲧϣⲱⲧⲉ ⲁϥⲥⲕⲟⲣⲕⲣ̅ ⲡⲱⲛⲉ",
+      "⟦i⟧[Fol. 26b ⲛ̅ⲃ̅]⟦/i⟧ ⲉⲧ ϩⲓϫⲛ̅ ⲣⲱⲥ | ⲭⲱⲣⲓ̈ⲥ ⲧⲣⲉ ⲣⲱⲙⲉ ϯ ⲧⲟⲟⲧϥ̅· ⲁϥⲧⲥⲟ",
+      "ⲛ̅ ⲛⲉⲥⲟⲟⲩ ⲛ̅ ⲗⲁⲃⲁⲛ ⲁϥⲕⲁⲁⲩ ⲉ ⲃⲟⲗ ⲁⲩⲙⲟⲟⲛⲉ·",
+      "ⲧⲟⲧⲉ ⲗⲟⲓⲡⲟⲛ ⲁⲓⲉⲓⲙⲉ ⲉ ⲡⲁⲓ ϫⲉ ϩⲱⲃ ⲛⲓⲙ ⲉⲧ ⲉⲣⲉ",
+      "ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ ⲡⲛⲟⲩⲧⲉ ϯ ⲛ̅ⲧⲟⲟⲧⲟⲩ·",
+      "ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲡⲁ ⲉⲓⲱⲧ ⲉⲧ ⲟⲩⲁⲁⲃ ⲙⲁⲧⲁⲙⲟⲓ̅ ⲉ",
+      "ⲡⲉⲕⲣⲁⲛ ⲉⲧ ⲟⲩⲁⲁⲃ· ϫⲉ ⲁ ⲡϫⲥ̅ ϩⲉⲡ ⲡⲁⲓ ⲉ ⲣⲟⲓ·",
+      "ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ϫⲉ ⲕⲩⲣⲟⲥ· ⲡⲉ ⲡⲁ ⲣⲁⲛ· ⲁⲛⲟⲕ",
+      "ⲡⲉ ⲡⲥⲟⲛ ⲛ̅ ⲑⲉⲟ̅ⲇⲱⲥⲓⲟⲥ ⲡⲣ̅ⲣⲟ· ⲁⲩⲱ ⲛ̅ⲧⲁⲩⲥⲁⲛⲟⲩϣⲧ̅",
+      "ⲙⲛ̅ ⲁⲣⲅⲁⲇⲓⲟⲥ · ⲙⲛ̅ ⲟⲛⲛⲟⲣⲓⲟⲥ ϩⲓϫⲛ̅ ⲟⲩⲧⲣⲁⲡⲉⲍⲁ",
+      "ⲛ̅ ⲟⲩⲱⲧ ⲛⲙ̅ⲙⲁⲩ ⲁⲩⲱ ⲛⲁⲙⲉ· ⲁ ⲱⲛⲛⲱⲣⲓⲟⲥ ϫⲟⲟⲥ",
+      "ⲉ ⲣⲟⲓ ⲛ̅ ϩⲁϩ ⲛ̅ ⲥⲟⲡ ϫⲉ ϫⲓⲧ ⲉ ⲧⲉⲣⲏⲙⲟⲥ· ⲛⲙ̅ⲙⲁⲕ",
+      "ⲧⲁⲣ̅ ⲙⲟⲛⲟⲭⲟⲥ· ⲁⲛⲟⲕ ⲇⲉ ⲙ̅ⲡ ⲉⲓⲉϣϫⲓⲧϥ̅ ⲇⲉ ϫⲉ",
+      "ⲡϣⲏⲣⲉ ⲡⲉ ⲙ̅ ⲡⲣ̅ⲣⲟ ⲡⲉ· ⲛ̅ ⲧⲉⲣ ⲛ̅ⲛⲁⲩ ⲇⲉ ϫⲉ ⲁ",
+      "ⲡϫⲓⲛϭⲟⲛⲥ̅· ⲁϣⲁⲓ ⲁⲛⲣ̅ⲣⲱⲟⲩ ⲡⲁⲣⲁⲛⲟⲙⲉⲓ ⲁⲛⲁⲣ-",
+      "ⲭⲱⲛ ϫⲓ ⲛ̅ ⲛ̅ϩⲏⲕⲉ ⲛ̅ ϭⲟⲛⲥ̅ ⲁ ⲟⲩⲟⲛ ⲛⲓⲙ ⲣⲓⲕⲉ ⲉ",
+      "ⲃⲟⲗ ⲁⲩⲧⲁⲕⲟ ⲛⲧⲉⲩϩⲓⲏ ⲙ̅ ⲡ ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲛⲟⲩⲧⲉ",
+      "ⲁⲓⲧⲱⲟⲩⲛ ⲁⲓⲕⲁ ⲣⲁⲁⲧ ⲉ ⲃⲟⲗ ⲁⲓⲉⲓ ⲉ ⲡⲉⲓ ϫⲁⲓⲉ ⲁⲓⲟⲩⲱⲛϩ·",
+      "ⲛ̅ ϩⲏⲧϥ̅ ⲉ ⲧⲃⲉ ⲡⲁϣⲁⲓ ⲛ̅ ⲛⲁ ⲛⲟⲃⲉ ⲧⲁⲣⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲕⲁⲁⲩ ⲛⲁⲓ ⲉ ⲃⲟⲗ |",
+      "⟦i⟧[Fol. 27a ⲛ̅ⲅ̅]⟦/i⟧ Ⲡⲉϫⲁⲓ ⲛⲁϥ ⲁⲛⲟⲕ ⲡⲁⲙⲃⲱ ϫⲉ ⲡⲁ ⲙⲉⲣⲓ̈ⲧ ⲛ̅ ⲉⲓⲱⲧ",
+      "ⲉϣⲁⲕϭⲡ̅ ⲣⲱⲙⲉ ⲧⲱⲛ ϩⲛ̅ ⲧⲉⲓ ⲉⲣⲏⲙⲁ· ⲛϥ̅ⲥⲗ̅ⲥⲱⲗⲕ̅",
+      "ϩⲛ̅ ⲛⲉⲕϩⲓⲥⲉ· ⲡⲉϫⲁϥ ⲛⲁⲓ ⲁⲡⲁ ⲕⲩⲣⲟⲥ ϫⲉ ⲡⲓⲥⲧⲉⲩⲉ",
+      "ⲛⲁⲓ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲥⲟⲛ ⲁⲡⲁ ⲡⲁⲙⲃⲱ· ⲡⲁ ⲛⲟⲩⲧⲉ",
+      "ⲁⲩⲱ ⲡⲁ ϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅ ⲡⲉⲧ ϭⲓⲛⲉ ⲙ̅ ⲡⲁ ϣⲓⲛⲉ ϩⲙ̅",
+      "ⲡⲉⲓ ϫⲁⲓⲉ ⲉⲧ ⲉⲓϣⲟⲟⲡ ⲛ̅ ϩⲏⲧϥ̅ ⲙ̅ⲡ ⲉⲓⲛⲁⲩ ⲅⲁⲣ ⲉ",
+      "ⲣⲱⲙⲉ ⲉϥⲛⲏⲩ ϣⲁ ⲣⲟⲓ ⲉⲓ ⲙⲏ ⲧⲉⲓ ⲉⲩⲥⲟⲛ ⲙ̅ⲙⲟⲛⲟ-",
+      "ⲭⲟⲥ ⲉϥⲛⲏⲩ ϣⲁ ⲣⲟⲓ ⲉϥⲱϣ ⲉ ⲛⲁⲩ ⲉ ⲡⲁ ϩⲟ ⲁⲩⲱ"
+     ]
+    }
+   ],
+   "ours": [
+    "of the cave. When I saw it I was greatly astonished.",
+    "But I remembered the patriarch Iakōb (Jacob): at the time when he fled from the face of Ēsau (Esau) his brother, he went to Mesopotamia of Syria and came to the place where Laban’s sheep were. He turned to the well and rolled away the stone that was on its mouth, without anyone helping him, and watered Laban’s sheep and let them go, and they went to graze. Then I understood this: everything that the saints do, God puts it into their hands. I said to him, “My holy father, tell me your holy name, for the Lord has hidden it from me.” He said, “Kyros is my name. I am the brother of Theodōsios (Theodosius) the emperor, and I was brought up with Argadios (Arcadius) and Ōnnōrios (Honorius), at the same table with them. And truly, Ōnnōrios said to me many times, ‘Take me into the desert with you, so that I may become a monk.’ But I could not take him, because he was the emperor’s son. When we saw that violence had increased, that the emperors broke the law, that the rulers took from the poor by force, and that everyone had turned aside and ruined their way before God, I rose, left everything behind me, and came to this desert, and I have lived in it because of the multitude of my sins, so that God may forgive me.”",
+    "I, Pambō, said to him, “My beloved father, do you find anyone here in this desert to comfort you in your hardships?” Apa Kyros said to me, “Believe me, my beloved brother, Apa Pambō: my God and my Lord Iēsous (Jesus) Christ is the one who visits me in this desert in which I live. I have not seen anyone come to me, except a monk brother who came to me, crying out to see my face; and"
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙ̅ⲡⲉ ⲡⲉⲓ ⲕⲉⲧ ⲛⲁⲩ ⲉ ⲣⲟⲓ· ⲁⲗⲗⲁ ϩⲓⲧⲛ̅ ⲑⲉ ⲉⲧ ϥ̅ⲙⲏⲛ",
+      "ⲉ ⲃⲟⲗ ⲉϥⲛⲏⲩ ϣⲁ ⲣⲟⲓ ⲁⲓϩⲱⲛ ⲉ ⲧⲟⲟⲧϥ̅ ϩⲙ̅ ⲡⲥⲁ ⲛ",
+      "ϩⲟⲩⲛ ⲉⲓϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲁⲗⲟⲕ ⲉⲕϯ ϩⲓⲥⲉ ⲛⲁⲕ· ⲉⲕⲛⲏⲩ",
+      "ϣⲁ ⲣⲟⲓ ⲙ̅ⲙⲟⲛ ⲙⲛ̅ϣϭⲟⲙ ⲛ̅ ⲣⲙ̅ ⲛ̅ ⲥⲁⲣⲝ̅ ⲉ ⲛⲁⲩ ⲉ",
+      "ⲡⲁ ϩⲟ ⲉⲓ ⲙⲏ ⲧⲉⲓ ⲁⲡⲁ ⲡⲁⲙⲃⲱ· ⲡⲉⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ ⲛ̅",
+      "ⲧⲕ̅ⲕⲗⲏⲥⲓⲁ ⲛ̅ ϣⲓⲏⲧ ⁛—",
+      "Ⲉⲡⲉⲓ ⲇⲏ ⲉⲣⲉ ⲡⲉⲓ ϩⲱⲃ ⲕⲏ ⲉ ϩⲣⲁⲓ ⲉⲩⲟⲓⲕⲟⲛⲟⲙⲓⲁ ⲛ̅ⲧⲉ",
+      "ⲡⲛⲟⲩⲧⲉ· ⲧⲉⲛⲟⲩ ⲇⲉ ⲉⲓⲥ ⲡⲁ ⲟⲩⲱϣ ⲁ ⲡⲛⲟⲩⲧⲉ ϫⲟⲕϥ̅",
+      "ⲛⲁⲓ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲟⲟⲩ· ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ Ⲁⲣⲁ ⲡⲁ ⲥⲟⲛ",
+      "ⲟⲩⲛ̅ ⲥⲟⲛ ⲙ̅ ⲡⲉⲕϩⲟⲩⲛ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲙⲛ̅ ⲗⲁⲁⲩ",
+      "ⲙ̅ ⲡⲁ ϩⲟⲩⲛ ⲛ̅ⲥⲁ ⲡⲕⲁⲕⲉ ⲙⲛ̅ ⲛ̅ⲕⲟⲗⲁⲥⲓⲥ ⲉⲣⲉ ⲛ̅ⲣϥ̅ⲣ̅",
+      "ⲛⲟⲃⲉ ⲛ̅ ϩⲏⲧⲟⲩ· ϩⲙⲟⲟⲥ ⲛⲁⲕ ⲙ̅ | ⲡⲉⲓ ⲙⲁ ⲱ̅ ⲡⲁ ⟦i⟧[Fol. 27b ⲛ̅ⲇ̅]⟦/i⟧",
+      "ⲥⲟⲛ· ⲙ̅ ⲡⲉⲓ ⲛⲁⲩ· ⲁⲩⲱ ⲕⲛⲁⲛⲁⲩ ⲉ ϩⲉⲛⲛⲟϭ ⲛ̅",
+      "ϣⲡⲏⲣⲉ· ⲛⲉⲧⲉⲩϣⲏ ⲅⲁⲣ ⲛ̅ ⲧⲕⲩⲣⲓⲁⲕⲏ ⲡⲉ ⲡⲉϩⲟⲟⲩ",
+      "ⲉⲧ ⲙ̅ⲙⲁⲩ· ϩⲙ̅ ⲡ ⲧⲣⲉ ⲡⲟⲩⲟⲉⲓⲛ ⲇⲉ ⲛ̅ ⲧⲕⲩⲣⲓⲁⲕⲏ",
+      "ⲥⲱⲣ ⲉ ⲃⲟⲗ· ⲁⲓⲥⲱⲧⲙ̅ ⲉ ϩⲉⲛϩⲣⲟⲟⲩ ⲉⲩⲱϣ ⲉ ⲃⲟⲗ",
+      "ϫⲉ ⲧⲉⲕⲁⲅⲁⲡⲏ ϣⲏⲡ ⲡⲉⲭⲥ̅ ϫⲉ ⲁⲕⲣ̅ ⲡⲛⲁ ⲛⲙ̅ⲙⲁⲛ·",
+      "ⲁⲛⲟⲕ ⲇⲉ ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲉⲓⲱⲧ ⲉⲛⲣ̅",
+      "ⲟⲩ· ϩⲓ̈ ⲛⲁⲓ· ⲉⲣⲉ ⲡⲧⲟⲟⲩ ⲛⲁⲥⲱϩⲙ̅ ϩⲁ ⲣⲟⲛ ⁛—",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲙ̅ⲡⲣ̅ ⲣ̅ ϩⲟⲧⲉ ⲡⲁ ϣⲏⲣⲉ· ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ",
+      "ⲉⲓ ⲉ ⲡⲉⲥⲏⲧ ⲉϫⲛ̅ ⲛ̅ⲕⲟⲗⲁⲥⲓⲥ· ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛ̅ ⲛ̅ϯ-",
+      "ⲙⲱⲣⲓⲥⲧⲏⲥ· ⲉⲧ ⲧⲟ ⲉ ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲉ ⲧⲣⲉ ⲩϯ ⲁⲛⲁ-",
+      "ⲡⲁⲩⲥⲓⲥ ⲛⲁⲩ ϫⲉ ⲧⲕⲩⲣⲓⲁⲕⲏ ⲧⲉ ⲁⲩⲱ ⲧⲁⲛⲁⲥⲧⲁⲥⲓⲥ",
+      "ⲙ̅ ⲡϫⲥ̅ ⲡⲟⲟⲩ· ⲡⲉϫⲁϥ ⲛⲁⲓ ⲟⲛ ϫⲉ ϩⲁⲡⲥ̅ ⲡⲉ ⲉ ⲧⲣⲉ",
+      "ⲡⲉⲭⲣⲥ̅ ⲉⲓ ⲉ ⲡⲉⲓ ⲙⲁ ⲙ̅ ⲡⲟⲟⲩ ⲕⲁⲧⲁ ⲧⲉϥⲥⲩⲛⲏⲑⲓⲁ·",
+      "ⲧⲁⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟϥ ⲛ̅ ⲧⲁⲡⲣⲟ ϩⲓ ⲧⲁⲡⲣⲟ· ⲉⲧⲉⲓ ⲇⲉ",
+      "ⲉϥϫⲱ ⲛ̅ ⲛⲁⲓ̈ ⲉⲓⲥ ⲡⲉⲭⲥ̅ ⲁϥⲟⲩⲱⲛ ⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲕⲁⲧⲁ-",
+      "ⲅⲓⲟⲛ· ⲁϥⲉⲓ ⲉ ϩⲟⲩⲛ· ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁ ⲡⲣⲟ ⲟⲩⲱⲛ",
+      "ⲙⲁⲩⲁⲁϥ ⁛ ⲁⲩⲱ | ⲛ ⲧⲉⲣ ϥ̅ⲉⲓ ⲉ ϩⲟⲩⲛ ⲡⲓⲥⲧⲉⲩⲉ ⲛⲁⲓ̈ ⟦i⟧[Fol. 28a ⲛ̅ⲉ̅]⟦/i⟧",
+      "ⲛⲁ ⲥⲛⲏⲩ ⲁⲩⲱ ⲛⲁ ⲉⲓⲟⲟⲧⲉ· ⲁⲛⲟⲕ ⲡⲁⲙⲃⲱ ⲡⲉⲓ ⲉⲗⲁ-",
+      "ⲭⲉⲓⲥⲧⲟⲥ ⲁⲓⲛⲁⲩ ⲉ ⲡⲉⲭⲥ̅ ⲉ ⲁϥϯ ⲙ̅ ⲡⲉϥⲟⲩⲟⲓ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲡⲥⲟⲛ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲁϥⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟϥ ⲛ̅ ⲧⲁⲡⲣⲟ ϩⲓ",
+      "ⲧⲁⲡⲣⲟ· ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲥⲟⲛ ⲛ̅ⲧⲁϥⲉⲓ ϩⲓ ⲡϣⲙ̅ⲙⲟ· ⲁϥⲁ-",
+      "ⲡⲁⲛⲧⲁ ⲉ ⲡⲉϥϣⲃⲏⲣ· ⲁⲛⲟⲕ ⲇⲉ ⲡⲁⲙⲃⲱ ⲡⲉⲓ ⲉⲗⲁⲭ"
+     ]
+    }
+   ],
+   "ours": [
+    "even he did not see me. But because he kept on coming to me, I answered him from inside, saying, ‘Stop troubling yourself to come to me; for no man of flesh can see my face, except Apa Pambō, the priest of the church of Shiet.’",
+    "“Since this matter was laid up by the ordering of God, now, behold, God has fulfilled my wish for me today.” I said to him, “My brother, is there a brother further in than you?” He said to me, “There is no one further in than I, except the darkness and the punishments in which the sinners are. Sit down here, my brother, at this hour, and you will see great wonders.” For it was the eve of the Lord’s day. As the light of the Lord’s day was dawning, I heard voices crying out, “Thanks be to your love, O Christ, for you have had mercy on us!” And I said to him, “My beloved father, what shall we do about these things? The mountain is going to fall on us!”",
+    "He said to me, “Do not be afraid, my son. God has come down upon the punishments, and has commanded the punishers who are over the souls to give them rest, for it is the Lord’s day and the day of the Lord’s resurrection today.” He also said to me, “Christ is to come to this place today, as is his custom, and kiss me mouth to mouth.” While he was still saying these things, behold, Christ opened the door of the cave and came in; and at that moment the door opened of itself. And when he had come in — believe me, brothers and fathers — I, Pambō the least, saw Christ turn to that brother and kiss him mouth to mouth, like a brother who has come from a foreign land and meets his friend. But I, Pambō the least,"
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙ̅ⲡ ⲉⲓⲣ̅ ⲡⲙ̅ⲡϣⲁ ⲉ ⲧⲣ̅ϥ̅ⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟⲓ ⲙ̅ ⲡⲛⲁⲩ ⲉⲧ",
+      "ⲙ̅ⲙⲁⲩ ⲁⲗⲗⲁ ⲁϥⲉⲓ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧⲛ̅ ⲙ̅ⲡ ⲉⲛⲉⲓⲙⲉ·",
+      "ϫⲉ ⲛ̅ⲧⲁϥⲃⲱⲕ ⲉ ⲧⲱⲛ· ⲁⲛⲟⲕ ⲇⲉ ⲛⲉⲓ̈ⲙⲉⲉⲩⲉ ϫⲉ",
+      "ⲟⲩⲥⲟⲛ ⲙ̅ⲙⲟⲛⲟⲭⲟⲥ ⲡⲉ· ⲡⲉϫⲁⲓ̈ ⲛⲁϥ ϫⲉ ⲡⲁ ⲙⲉⲣⲓⲧ",
+      "ⲛ̅ ⲉⲓⲱⲧ ⲙⲏ ⲙ̅ⲡ ⲉⲕϫⲟⲟⲥ ⲛⲁⲓ ϫⲉ ⲙ̅ ⲡⲉⲓ ⲛⲁⲩ ⲉ ⲣⲙ̅",
+      "ⲛ̅ ⲥⲁⲣⲝ̅· ⲉϥⲛⲏⲩ ϣⲁ ⲣⲟⲓ ⲉ ⲡⲉⲓ ⲙⲁ· ⲛ̅ⲥⲁⲃⲗ̅ⲗⲁⲕ",
+      "ⲙ̅ⲙⲁⲧⲉ",
+      "Ⲡⲗⲏⲛ ⲙⲁⲧⲁⲙⲟⲓ ϫⲉ ⲛⲓⲙ ⲡⲉ ⲡⲉⲓ ⲥⲟⲛ ⲙ̅ⲙⲟⲛⲟⲭⲟⲥ·",
+      "ⲛ̅ⲧⲁϥⲉⲓ ⲉ ϩⲟⲩⲛ ⲁϥⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟⲕ ⲙ̅ⲡ ⲉⲓⲙ̅ⲡϣⲁ",
+      "ⲁⲛⲟⲕ ⲉ ⲧⲣϥ̅ⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟⲓ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲙ̅ⲡⲉ",
+      "ⲕⲥⲟⲩⲱⲛϥ̅· ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲙ̅ⲡⲉ ⲡⲁ ⲉⲓⲱⲧ ⲉⲓⲛⲁⲥⲟⲩ-",
+      "⟦i⟧[Fol. 28b ⲛ̅ⲋ̅]⟦/i⟧ ⲱⲛϥ̅ ⲛ̅ ⲁϣ ⲛ̅ ϩⲉ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲡⲁⲓ | ⲡⲉ ⲡϫⲥ̅ ⲛ̅ ⲛⲁ",
+      "ⲧⲡⲉ ⲙⲛ̅ ⲛⲁ ⲡⲕⲁϩ· ⲡⲁⲓ̈ ⲡⲉ ⲡϣⲏⲣⲉ ⲙ̅ ⲙⲁⲣⲓⲁ ⲛ̅ ⲧⲡⲁⲣ-",
+      "ⲑⲉⲛⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲡⲁⲓ ⲡⲉⲧ ⲙⲟⲩϩ ⲛ̅ ⲧⲉⲣⲏⲙⲟ̅ ⲉⲧ ϣⲟⲟⲡ",
+      "ⲙⲛ̅ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧ ⲛⲁⲉⲡⲉⲓⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟϥ· ⲡⲉϫⲁϥ ⲛⲁⲓ",
+      "ⲟⲛ ϫⲉ ⲁⲩⲛⲟϭ ⲙ̅ ⲡⲣⲟⲫⲏⲧⲏⲥ ⲁⲩⲱ ⲛ ⲁⲣⲭⲏⲙⲁⲛⲇⲣⲓ-",
+      "ⲧⲏⲥ ⲙ̅ⲧⲟⲛ ⲙ̅ⲙⲟϥ ⲙ̅ ⲡⲟⲟⲩ ⲉⲧⲉ ⲁⲡⲁ ϣⲉⲛⲟⲩⲧⲉ ⲡⲉ-",
+      "ⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ· ⲟⲛⲧⲱⲥ ⲁ ⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅ ⲧⲓⲟⲥⲉ ⲙ̅",
+      "ⲡⲟⲟⲩ ⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲣⲉϥϯⲥⲃⲱ ⲛⲉ ⲥⲟⲩ ⲥⲁϣϥ̅ ⲅⲁⲣ ⲛ̅",
+      "ⲉⲡⲏⲫ ⲡⲉ ⲡⲉϩⲟⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲡⲉϫⲁϥ ⲟⲛ ⲛⲁⲓ ϫⲉ ⲡⲁⲓ",
+      "ⲡⲉ ⲡⲣⲱⲙⲉ ⲙ̅ⲡⲉ ϥⲛ̅ⲕⲟⲧⲕ̅ ⲟⲩⲇⲉ ⲙ̅ⲡⲉ ϥⲱⲃϣ̅ ⲟⲩⲇⲉ",
+      "ⲙ̅ⲡⲉ ϥϫⲓ ⲣⲉⲕⲣⲓⲕⲉ ϣⲁⲛⲧⲉ ϥϭⲛ̅ ⲟⲩⲙⲁ ⲙ̅ ⲡϫⲥ̅",
+      "ⲟⲩⲙⲁ ⲛ̅ ϣⲱⲡⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅ ⲓⲁⲕⲱⲃ ⲡⲉϥⲃⲟⲏⲑⲟⲥ·",
+      "ⲟⲛⲧⲱⲥ ⲡⲁⲓ ⲙⲓϣⲉ ⲕⲁⲗⲱⲥ ⲁϥϫⲣⲟ ⲉ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ",
+      "ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲁϥⲃⲱⲕ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲉϥϫⲥ̅ ⲉϥⲟ ⲛ̅",
+      "ⲧⲉⲗⲓⲟⲥ ϩⲛ̅ ⲧⲙⲛ̅ⲧⲉⲣⲟ· ⲛ̅ ⲙ̅ ⲡⲏⲩⲉ· ⲉⲣⲉ ⲛϥ̅ⲥⲙⲟⲩ",
+      "ⲙⲛ̅ ⲛϥ̅ϣⲗⲏⲗ· ⲛⲁϣⲱⲡⲉ ⲛⲙ̅ⲙⲁⲛ ϩⲁⲙⲏⲛ·",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲓ ⲟⲛ ϫⲉ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲥⲟⲛ ⲡⲁⲙⲃⲱ·",
+      "ϯϣⲱⲛⲉ ⲙ̅ ⲡⲟⲟⲩ ⲁⲣⲓ ⲧⲁⲅⲁⲡⲏ ⲛⲅ̅ ϣⲗⲏⲗ ϩⲁ ⲣⲟⲓ",
+      "ϣⲁⲛ ϯⲡⲁⲣⲁⲅⲉ· ⲛ̅ ⲧⲉ ϩⲓⲏ ⲛ̅ ϩⲟⲧⲉ ϩⲓ ⲥⲧⲱⲧ· Ⲡⲉϫⲁⲓ",
+      "ⲛⲁϥ· ϫⲉ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲉⲓⲱⲧ ⲉⲓⲉ ⲕⲣ̅· ϩⲟⲧⲉ ϩⲱⲱⲕ",
+      "⟦i⟧[Fol. 29a ⲛ̅ⲍ̅]⟦/i⟧ ⲙⲛ̅ⲛ̅ⲥⲁ ϯⲁϣⲏ | ⲛ̅ ⲁⲥⲕⲏⲥⲓⲥ ⲛ̅ⲧⲁⲕϥⲓ ϩⲁ ⲣⲟⲟⲩ ϩⲙ̅",
+      "ⲡⲕⲟⲥⲙⲟⲥ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲛ̅ ⲁⲥⲕⲏⲥⲓⲥ ⲙⲉⲛ ⲡⲣⲟⲥ",
+      "ⲑⲉ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲟϣⲥ̅ ⲛⲁⲓ ⲁⲓⲣ̅ ϩⲉⲛⲕⲟⲩⲓ· ⲁⲗⲗⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "was not worthy for him to kiss me at that time; he went out from us, and we did not know where he had gone. I thought he was a monk brother. I said to him, “My beloved father, did you not tell me that you had not seen any man of flesh coming to you here, except me alone?",
+    "“But tell me, who is this monk brother who came in and kissed you? I was not worthy for him to kiss me.” He said to me, “Did you not recognise him?” I said to him, “No, my father. How could I have recognised him?” He said to me, “This is the Lord of those in heaven and those on earth. This is the son of Maria (Mary), the holy virgin. This is he who fills the desert, who is with everyone who calls upon him.” He also said to me, “The great prophet and archimandrite has gone to his rest today: that is, Apa Shenoute the priest. Truly the whole world has suffered the loss today of a great teacher.” For that day was the seventh of Epeiph. He also said to me, “This is the man who did not sleep nor slumber nor give rest to his temples, until he found a place for the Lord, a dwelling for the God of Iakōb, his helper. Truly this man walked well. He overcame the devil in the world, and went to his Lord, made perfect in the kingdom of heaven. May his blessings and his prayers be with us. Amen.”",
+    "He also said to me, “My beloved brother Pambō, I am sick today. Do me a kindness and pray for me, until I have passed along the road of fear and trembling.” I said to him, “My beloved father, are you afraid too, after all the ascetic labours you have borne in the world?” He said to me, “As for ascetic labours, I did a few, as God appointed for me. But"
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉ ⲧⲃⲉ ⲟⲩ ⲛ̅ⲧⲛ̅ⲛⲁⲣ̅ ϩⲟⲧⲉ ⲁⲛ ϩⲓⲧⲛ̅ ⲧϭⲓⲛⲥⲩⲙⲁⲛⲉ ⲛⲁⲛ",
+      "ϩⲓⲧⲛ̅ ϩⲁϩ ⲙ̅ ⲙⲛⲧ̅ⲣⲉ ϫⲉ ⲟⲩⲛ̅ ⲟⲩⲉⲓⲉⲣⲟ ⲛ̅ ⲕⲱϩⲧ̅ ⲛ̅ⲥⲱⲕ",
+      "ϩⲓ ϩⲏ ⲙ̅ ⲡⲉⲕⲣⲓⲧⲏⲥ· Ⲁⲩⲱ ⲡⲉⲓⲉⲣⲟ ⲉⲧ ⲙ̅ⲙⲁⲩ ϣⲁⲣⲉ",
+      "ⲟⲩⲟⲛ ⲛⲓⲙ ϫⲡⲉ ⲡⲉⲣⲁ ⲙ̅ⲙⲟϥ· ⲉⲓⲧⲉ ⲇⲓⲕⲁⲓⲟⲥ· ⲉⲓⲧⲉ",
+      "ⲣⲉϥⲣ̅ⲛⲟⲃⲉ· ⲡⲉⲧ ⲉϣϣⲉ ⲡⲉ ⲉ ⲧⲣⲉ ⲕϣⲗⲏⲗ ϩⲁ ⲣⲟⲓ",
+      "ϣⲁⲛ ϯⲡⲁⲣⲁⲅⲉ ⲛ̅ ⲧⲉϩⲓⲏ ⲉⲧ ϩⲁ ϩⲟⲧⲉ ⲉⲧ ⲙ̅ⲙⲁⲩ·",
+      "ϥϫⲱ ⲟⲛ ⲙ̅ⲙⲟⲥ ϫⲉ ⲕⲁⲛ ⲟⲩϩⲟⲟⲩ ⲛ̅ ⲟⲩⲱⲧ ⲡⲉ ⲡⲁϩⲉ",
+      "ⲙ̅ ⲡⲣⲱⲙⲉ ϩⲓϫⲙ̅ ⲡⲕⲁϩ· ⲛϥ̅ⲟⲩⲁⲁⲃ ⲁⲛ ⲉ ⲛⲟⲃⲉ·",
+      "ⲁⲩⲱ ⲟⲛ ϫⲉ ⲥⲁⲣⲝ̅ ⲛⲓⲙ ⲥⲉⲛⲁϫⲟⲕⲣⲟⲩ ϩⲛ̅ ⲟⲩⲥⲁⲧⲉ·",
+      "Ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲛ̅ ϫⲡ̅ Ϣⲟⲙⲧⲉ ⲛ̅ⲥⲟⲩ ϣⲙⲟⲩⲛ ⲛ̅ ⲉⲡⲏⲫ·",
+      "ⲁϥϣⲱⲛⲉ ⲉ ⲡⲉϩⲟⲩⲟ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ϯϣⲓⲛⲉ ⲉ ⲣⲟⲕ",
+      "ϩⲙ̅ ⲡϫⲥ̅· ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ⲥⲟⲛ ⲁⲩⲱ ⲛ̅ ϯϩⲉ ⲁϥϣⲗⲏⲗ",
+      "ⲁϥϫⲱ ⲙ̅ ⲡⲉϣⲗⲏⲗ ⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲁϥⲟⲩⲱⲛ ⲛ̅",
+      "ⲣⲱϥ ⲁϥϯ ⲙ̅ ⲡⲉϥⲡⲛⲁ̅· ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲁ ⲉϥⲛⲁⲛⲕⲟⲧⲕ̅ ϩⲛ̅",
+      "ⲟⲩϩⲓⲛⲏⲃ· ⲁⲛⲟⲕ ⲇⲉ ⲁⲓϩⲙⲟⲟⲥ ⲁⲓϭⲱ ⲉⲓⲣⲓⲙⲉ ⲉ ϩⲣⲁⲓ",
+      "ⲉ ϫⲱϥ ⲛ̅ ϩⲟⲥⲟⲛ ⲉⲓⲣⲓⲙⲉ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱϥ· ⲉⲓⲥ ⲡⲉⲭⲥ̅",
+      "ⲁϥⲟⲩⲱⲛ ⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲕⲁⲧⲁⲅⲓⲱⲛ ⲁϥⲉⲓ ⲉ ϩⲟⲩⲛ",
+      "ⲁϥⲁϩⲉ ⲣⲁⲧϥ̅ ⲉϫⲙ̅ ⲡⲥⲱⲙⲁ | ⲙ̅ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ ⟦i⟧[Fol. 29b ⲛ̅ⲏ̅]⟦/i⟧",
+      "ⲕⲩⲣⲟⲥ ⲁϥⲣⲓⲙⲉ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱϥ· ⲁⲛⲟⲕ ⲇⲉ ⲁⲓⲣⲓⲙⲉ",
+      "ⲉ ϩⲣⲁⲓ ⲉ ϫⲱϥ· ⲁⲓⲛⲁⲩ ⲛ̅ ⲣⲙ̅ⲉⲓⲟⲟⲩⲉ ⲙ̅ ⲡⲉⲭⲥ̅",
+      "ⲛ̅ⲧⲁⲩⲉⲓ ⲉϫⲙ̅ ⲡⲥⲱⲙⲁ ⲙ̅ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ ⲕⲩⲣⲟⲥ·",
+      "ⲁϥⲕⲟⲧϥ̅ ⲟⲛ ⲉ ⲣⲟⲓ ⲛ̅ϭⲓ ⲡⲉⲭⲥ̅ ϫⲉ ⲁⲛⲁⲭⲱⲣⲉⲓ ⲛⲁⲕ",
+      "ⲛ̅ ⲥⲁ ⲃⲟⲗ ⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲕⲁⲧⲁⲅⲓⲟⲛ·",
+      "Ⲛ̅ ⲧⲉⲣⲉ ⲓⲣ̅ ⲡⲉϥⲃⲟⲗ Ⲇⲉ ⲁⲓⲛⲁⲩ ⲉⲩⲙⲏⲏϣⲉ ⲛ̅ ⲁⲅⲅⲉⲗⲟⲥ",
+      "ϩⲓ ⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ⲙⲛ̅ ⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲙⲛ̅ ⲛ̅ⲇⲓⲕⲁⲓⲟⲥ",
+      "ⲧⲏⲣⲟⲩ ⲉⲩⲥⲟⲟϩ ⲧⲏⲣⲟⲩ ⲉⲩⲁϩⲉ ⲣⲁⲧⲟⲩ· ⲁ ⲟⲩⲁ ⲛ̅",
+      "ϩⲏⲧⲟⲩ· ⲙⲟⲟϣⲉ ⲉ ⲣⲟⲓ ⲉⲩϭⲁⲗⲟⲩⲃⲟⲥ ⲡⲉ· ⲡⲉϫⲁϥ",
+      "ⲛⲁⲓ ϫⲉ ⲁⲕⲥⲟⲩⲱⲛⲧ̅ ϫⲉ ⲁⲛⲅ̅ ⲛⲓⲙ· ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ",
+      "ⲙ̅ⲡⲉ ⲡⲁ ϫⲥ̅· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲥⲱⲧⲙ̅ ⲛ̅ⲧⲁⲧⲁⲙⲟⲕ·",
+      "ⲁⲛⲟⲕ ⲕⲏⲫⲁ ⲡⲉ ⲛⲧⲁⲩϯ ⲣⲁⲛϥ̅ ϫⲉ ⲡⲉⲧⲣⲟⲥ· ⲁⲛⲟⲕ",
+      "ⲡⲉ ⲛⲧⲁ ⲡⲉⲭⲥ̅ ϫⲟⲟⲥ ⲉ ⲣⲟⲓ ϩⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ϫⲉ",
+      "ⲃⲁⲣ ⲓⲱⲛⲁ ⲉⲧⲉ ⲡⲁⲓ ⲡⲉ ⲡϣⲏⲣⲉ ⲛ̅ ⲧⲉϭⲣⲟⲙⲡⲉ· ⲛ̅ⲧⲁ",
+      "ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ ϣⲉⲛⲟⲩⲧⲉ ⲙ̅ⲧⲟⲛ ⲙ̅ⲙⲟϥ ⲛ̅ⲥⲁϥ·",
+      "ⲁϥϫⲓ ⲛ̅ ⲧⲉⲯⲩⲭⲏ ⲙ̅ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ ⲕⲩⲣⲟⲥ ⲙⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "why should we not be afraid, when it has been made known to us by many witnesses that there is a river of fire before the Judge, and that everyone crosses that river, whether righteous or sinner? So you must pray for me until I have passed along that fearful road.” He also says, “Even if a man’s life on earth is but a single day, he is not pure from sins”; and again, “All flesh will be seasoned with fire.”",
+    "At the third hour of the eighth of Epeiph he became very sick. He said to me, “I greet you in the Lord, my beloved brother”; and at once he prayed. He said the prayer of the Gospel, opened his mouth, and gave up his spirit, like someone falling asleep. I sat weeping over him. And while I was weeping over him, behold, Christ opened the door of the cave and came in, and stood over the body of the blessed Apa Kyros, and wept over it. I too wept over it; and I saw the tears of Christ, which fell upon the body of the blessed Apa Kyros. Then Christ turned to me and said, “Go outside the door of the cave.”",
+    "When I had gone out, I saw a multitude of angels and archangels and apostles, and all the righteous, all standing in their ranks. One of them, a short man (?), walked over to me and said to me, “Do you know who I am?” I said to him, “No, my lord.” He said to me, “Listen, and I will tell you. I am Kēpha (Cephas), who was given the name Petros (Peter). I am the one to whom Christ said in the Gospel, ‘Bar-Iōna (Jona),’ that is, ‘son of the dove.’ The blessed Apa Shenoute went to his rest yesterday.” And he took the soul of the blessed Apa Kyros, and of"
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁⲡⲁ ϣⲉⲛⲟⲩⲧⲉ ⲡⲁⲣⲭⲏⲙⲁⲛⲇⲣⲓⲧⲏⲥ ⲉⲛⲧⲟⲡⲟⲥ ⲛ̅",
+      "ⲧⲁⲛⲁⲡⲁⲩⲥⲓⲥ· ⲛ̅ⲑⲉ ⲉⲧ ⲥⲏϩ ϫⲉ ⲟⲩⲛ̅ ϩⲁϩ ⲙ̅ ⲙⲁ ⲛ̅",
+      "⟦i⟧[Fol. 30a ⲛ̅ⲑ̅]⟦/i⟧ ϣⲱⲡⲉ· ϩⲙ̅ ⲡⲏⲓ̈ | ⲙ̅ ⲡⲁ ⲉⲓⲱⲧ· ⲉⲣⲉ ⲛⲉⲩⲥⲙⲟⲧ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲛⲁϣⲱⲡⲉ ⲛⲙ̅ⲙⲁⲛ ϩⲁⲙⲏⲛ ⁛—",
+      "Ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲁⲓⲁⲡⲟⲣⲉⲓ ϩⲣⲁⲓ ⲛ̅ ϩⲏⲧ ϫⲉ ⲉⲓⲛⲁⲣ̅ ⲡⲥⲱⲙⲁ",
+      "ⲙ̅ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲛ̅ ⲁϣ ⲛ̅ ϩⲉ· ⲏ̅ ⲉⲓⲛⲁϭⲛ̅ⲕⲁⲓⲥⲉ· ⲧⲱⲛ",
+      "ⲛ̅ⲧⲁϯ ⲉ ⲣⲟϥ· ⲁ ⲡⲥ̅ⲏ̅ⲣ̅ ⲉⲓ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲣⲟ ⲙ̅",
+      "ⲡⲕⲁⲧⲁⲅⲓⲟⲛ ⲁϥϣⲧⲁⲙ ⲙ̅ ⲡⲣⲟ· ⲁ ⲡⲥ̅ⲏ̅ⲣ̅ ϫⲉ ⲧⲟⲟⲧϥ̅",
+      "ⲉ ⲃⲟⲗ ⲉϫⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲕⲁⲧⲁⲅⲓⲟⲛ· ⲁϥⲥⲱϩⲙ̅· ⲉϫⲙ̅",
+      "ⲡⲥⲱⲙⲁ ⲙ̅ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ· ⲁϥϣⲱⲡⲉ ⲛⲁϥ ⲙ̅ ⲙⲁ ⲛ̅",
+      "ⲥⲕⲉⲡⲁⲍⲉ ϣⲁ ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡϩⲁⲡ ⲙ̅ ⲙⲉ· ⲁ ⲡⲥ̅ⲏ̅ⲣ̅",
+      "ⲃⲱⲕ ⲉ ϩⲣⲁⲓ ⲉ ⲧⲡⲉ ⲙⲛ̅ ⲛϥ̅ⲁⲅⲅⲉⲗⲟⲥ· ⲁⲛⲟⲕ ⲇⲉ",
+      "ⲁⲓⲙⲟⲟϣⲉ· ⲁⲓⲉⲓ ⲉ ⲃⲟⲗ ϣⲁ ⲛⲉⲥⲛⲏⲩ ⲁⲡⲁ ⲡⲁⲙⲟⲩⲛ·",
+      "ⲙⲛ̅ ⲁⲡⲁ ϩⲓⲉⲣⲁⲝ· ⲁⲓϫⲱ ⲉ ⲣⲟⲟⲩ· ⲛ̅ ⲛⲉ ⲛⲧⲁⲓⲛⲁⲩ",
+      "ⲉ ⲣⲟⲟⲩ ⲁⲩϯⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲁⲛⲟⲕ ⲇⲉ ⲁⲓϭⲱ ϩⲁ",
+      "ϩⲧⲏⲩ ⲛ̅ ϩⲉⲛⲕⲟⲩⲓ ⲛ̅ϩⲟⲟⲩ·",
+      "Ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲁⲓⲃⲱⲕ ⲉ ⲡⲁ ⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ ϩⲛ̅ ϣⲓⲏⲧ",
+      "ⲁⲓⲥϩⲁⲓ ⲙ̅ ⲡⲃⲓⲟⲥ ⲙ̅ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ ⲕⲩⲣⲟⲥ·",
+      "ⲁⲓⲕⲁⲁϥ ϩⲛ̅ ⲧⲕ̅ⲕⲗⲏⲥⲓⲁ ⲛ̅ ϣⲓⲏⲧ· ⲉⲩϩⲏⲩ ⲙⲛ̅ ⲟⲩ-",
+      "ⲥⲟⲗⲥⲗ̅ ⲛ̅ ⲛⲉⲧ ⲛⲁⲥⲱⲧⲙ̅ ⲉ ⲣⲟϥ· ⲉⲩⲉⲟⲟⲩ ⲛ̅ ⲧⲉⲧⲣⲓⲁⲥ",
+      "ⲉⲧ ⲟⲩⲁⲁⲃ ⲡⲓⲱⲧ· ⲙⲛ̅ ⲡϣⲏⲣⲉ· ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ϣⲁ ⲉⲛⲉϩ ⲛ̅ ⲉⲛⲉϩ ϩⲁⲙⲏⲛ ⁛—:—",
+      "ⲍ̅ ◈ ⲍ̅ ◈ ⲍ ◈ ⲍ̅ ◈ ⲍ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "Apa Shenoute the archimandrite, to the places of rest; as it is written, “There are many dwelling-places in my Father’s house.” May their holy blessings be with us. Amen.",
+    "After this I was at a loss within myself how I should deal with the body of the blessed one, or where I could find grave-clothes to put on him. Then the Saviour came out of the door of the cave and shut the door. The Saviour stretched out his hand over the door of the cave, and the cave fell in upon the body of the blessed one, and it became for him a place of shelter until the day of the true judgment. Then the Saviour went up to heaven with his angels. And I walked on and came out to the brothers Apa Pamoun and Apa Hierax, and told them the things I had seen, and they glorified God. I stayed with them for a few days.",
+    "After this I went to my monastery in Shiet, and wrote the life of the blessed Apa Kyros, and placed it in the church of Shiet, for the profit and comfort of those who will hear it, to the glory of the holy Trinity, the Father and the Son and the Holy Spirit, for ever and ever. Amen."
+   ]
+  }
+ ],
+ "prev": {
+  "id": "cm03",
+  "label": "The Life of Saints Eustathius and Theopiste and their Two Children"
+ },
+ "next": {
+  "id": "cm05",
+  "label": "The Encomium of Flavianus, Bishop of Ephesus, on Demetrius, Archbishop of Alexandria"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Coptic text, made for this library and free to read, copy and use. It has been read a second time against the Coptic, word by word, and corrected where the first draft had strayed; the notes point out Coptic words and readings worth noticing. It has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "This is the Sahidic Coptic Life of Apa Cyrus, from British Museum MS Oriental 6783, as published by E. A. Wallis Budge in Coptic Martyrdoms (1914). Our English is our own, made from the Coptic. Pages follow the manuscript pages as printed.",
+   "The story is told in the voice of Pambo, and moves between “he” and “I”; we keep this. It belongs to a group of Coptic tales of hermits found deep in the desert, modelled on Antony’s visit to Paul the first hermit, which the text itself mentions on page 1.",
+   "The history in it does not hold together: Cyrus calls himself the brother of Theodosius and says he grew up with Arcadius and Honorius (Theodosius’s sons); the date ties his death to the day after the death of Shenoute of Atripe (died about 465); and Hilaria, “daughter of the emperor Zeno” (reigned 474–491), is the heroine of another Coptic legend. Read it as legend.",
+   "On page 3 the second hermit’s name is given as “Pamoun Pamporkh”; the second word may be a nickname, and is uncertain. On page 8 the apostle who speaks to Pambo is called ϭⲁⲗⲟⲩⲃⲟⲥ, which we take to be the Greek kolobos, ‘short’ (?).",
+   "Pambo calls himself “the great ship that sails in the waterless desert” when the hermits greet him; this is their praise of him, repeated as a formula.",
+   "Corrections made on the second reading: the cry of the souls on page 6 is “Thanks be (ϣⲏⲡ, ‘it is accepted’) to your love, O Christ”, not “Your love is a wonder”; Cyrus falls ill “at the third hour” of the eighth of Epeiph (page 8); on page 3 the Coptic contrasts winter (ⲡⲣⲱ) and summer (ϣⲱⲙ), which the first draft had turned into heat and cold.",
+   "Words worth noticing: on page 1 the vision sends Pambo “toward the Ocean” (ⲡⲥⲁ ⲙ̅ⲡⲟⲅⲉⲁⲛⲟⲥ), the world’s edge in ancient geography; the tormentors of the souls are ϯⲙⲱⲣⲓⲥⲧⲏⲥ (Greek timōristēs, ‘punisher’); the souls are given ⲁⲛⲁⲡⲁⲩⲥⲓⲥ, ‘rest’, on the Lord’s day, an old Christian belief about Sunday relief for the damned that also appears in the Apocalypse of Paul.",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Shiet (Scetis), Kyros (Cyrus), Pambō (Pambo), Hellaria (Hilaria), Zēnōn (Zeno), Antōnios (Antony), Paulos (Paul), Iōsēph (Joseph), Abbakoum (Habakkuk), Daniēl (Daniel), Iakōb (Jacob), Ēsau (Esau), Theodōsios (Theodosius), Argadios (Arcadius), Ōnnōrios (Honorius), Iēsous (Jesus), Maria (Mary), Kēpha (Cephas), Petros (Peter), Iōna (Jona). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

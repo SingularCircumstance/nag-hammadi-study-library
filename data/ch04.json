@@ -1,0 +1,721 @@
+{
+ "id": "ch04",
+ "title": "A Discourse on Repentance and Continence, attributed to Theophilus of Alexandria",
+ "copt": true,
+ "codex": "British Museum MS Oriental 5001",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Homilies (1910), public domain",
+ "intro": [
+  "Budge’s heading for it reads: “The Discourse of Archbishop Theophilus, which he pronounced on Repentance and Continence, and also how a man must not neglect to repent before the last times come upon him”.",
+  "A sermon under the name of Theophilus of Alexandria that praises repentance almost as a person, then turns to the terror of death and the punishing angels, and ends with a string of beatitudes for the merciful and the watchful. The attribution should not be taken as certain.",
+  "Our own English translation is printed below, section by section. Turn on Coptic to see the Coptic beside it."
+ ],
+ "questions": [
+  "Repentance is addressed again and again with “O repentance…”. What does the preacher gain by speaking of it as if it were a person or an angel?",
+  "Why does he think the punishment will be worse for priests and monks than for ordinary sinners?",
+  "Near the end he lists the many disguises in which the enemy comes. Which of them seems most aimed at people living a religious life?",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic.",
+  "This work comes from the same Egypt, and the same language, as the Nag Hammadi books, but from the church that rejected them. What would its writer and the writer of the Gospel of Truth agree on, and where would they part?"
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Homilies in the Dialect of Upper Egypt (London: British Museum, 1910), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s volume also has an English translation; the English here is our own. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 86b col. 2]⟦/i⟧ ⲞⲨⲖⲞⲄⲞⲤ Ⲛ̅ⲦⲈ ⲠⲈⲚ ⲠⲈⲦ ⲞⲨⲀⲀⲂ Ⲛ",
+      "ⲈⲒ̈ⲰⲦ̅ ⲀⲠⲀ ⲐⲈⲞⲪⲒⲖⲞⲤ ⲠⲀⲢⲬⲎⲈⲠⲒⲤⲔⲞ-",
+      "ⲠⲞⲤ Ⲉ ⲀϤⲦⲀⲨⲞϤ ⲈⲦⲂⲈ ⲦⲘⲈⲦⲀⲚⲀⲒ̈Ⲁ",
+      "ⲘⲚ̅ ⲦⲈⲔⲢⲀⲦⲒⲀ· ⲀⲨⲰ ⲞⲚ Ⲉ ⲦⲘ ⲦⲢⲈ",
+      "ⲠⲢⲰⲘⲈ ⲀⲘⲈⲖⲈⲒ Ⲉ ⲢⲞϤ· Ⲉ ⲘⲈⲦⲀⲚⲞⲒ̈",
+      "ⲈⲘⲠⲀⲦ ⲞⲨⲦⲀϨⲞϤ Ⲛ̅ϬⲒ ⲚⲈⲬⲢⲞⲚⲞⲤ Ⲛ",
+      "ϨⲀⲈ·",
+      "◈◈ — ◈◈◈ — ◈◈",
+      "Ⲡⲉϫⲁϥ ⲛ̅ϭⲓ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ ϫⲉ ⲁ ⲛⲁ ⲣⲙ̅ⲉⲓ̈ⲟⲟⲩⲉ",
+      "⟦i⟧[Fol. 87a col. 1 ⲕ̅ⲁ̅]⟦/i⟧ ϣⲱⲡⲉ ⲛⲁⲓ̈ | ⲛ ⲟⲉⲓⲕ ⲙ̅ ⲛ̅ ⲉϩⲟⲟⲩ ⲙⲛ̅ ⲧⲉⲩϣⲏ· ⲁⲩⲱ",
+      "ⲟⲛ ϫⲉ ⲟⲩϩⲏⲧ ⲉϥⲟⲩⲟϣϥ̅ ⲉϥⲑⲃ̅ⲃⲓⲏⲩ ⲡⲛⲟⲩⲧⲉ ⲛ ⲁⲧ",
+      "ⲥⲧⲟϥ ⲉ ⲃⲟⲗ ⲁⲛ:",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲛⲉⲥⲛⲏⲩ ⲙⲁⲣⲛ̅ ⲑⲙ̅ⲕⲟ̅ ⲛ̅ ⲛⲉⲛⲯⲩⲭⲏ ϩⲛ̅",
+      "ϩⲉⲛⲛⲏⲥⲧⲓⲁ ⲉⲛϯ ⲛ ⲛⲉⲛⲥⲱⲙⲁ ⲉ ⲡⲙⲟⲩ ϩⲛ̅ ϩⲉⲛϩⲓⲥⲉ",
+      "ⲉⲛⲁϣⲱⲟⲩ· ϣⲁⲛⲧ ⲛ̅ⲣ̅ ϣⲃⲏⲣ ⲉ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲛ ⲧ̅ⲙⲉⲧⲁ-",
+      "⟦i⟧[Fol. 87a col. 2]⟦/i⟧ ⲛⲟⲓⲁ | ϫⲉ ⲕⲁⲥ ⲉϥⲉⲕⲁ ⲧⲉϥϩⲓⲏ ϣⲁⲁ ⲣⲟⲛ· ⲛ̅ⲧⲁ ⲛⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ϯ ⲛ ⲛⲉⲩⲥⲱⲙⲁ ⲉ ⲡⲙⲟⲩ ϣⲁⲛⲧⲟⲩϫⲣⲟ̅ ⲉ ⲡⲁⲛ-",
+      "ⲧⲓⲕⲓⲙⲉⲛⲟⲥ ⲕⲁⲧⲁ ⲡⲉⲧ ⲥⲏϩ ϫⲉ ⲉⲧⲃⲏⲏⲧⲕ̅ ⲥⲉⲙⲟⲩⲟⲩⲧ",
+      "ⲙ̅ⲙⲟⲛ̅ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲧⲏⲣϥ̅· ⲁⲩⲟⲡⲛ̅ ⲛ ⲑⲉ ⲛⲉⲓ̈ ⲉⲥⲟⲟⲩ ⲉ",
+      "ⲕⲟⲟⲛⲥⲟⲩ·",
+      "Ⲁⲩⲱ ⲟⲛ ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ ϯⲥⲃⲱ̅ ⲛⲁⲛ ϫⲉ ⲙⲟⲩⲟⲩⲧⲛ |",
+      "⟦i⟧[Fol. 87b col. 1]⟦/i⟧ ⲛ̅ ⲛⲉⲧ ⲙ̅ ⲙⲉⲗⲟⲥ ⲉⲧ ϩⲓϫⲙ̅ ⲡⲕⲁϩ· ⲧⲡⲟⲣⲛⲓⲁ ⲧⲁⲕⲁ-",
+      "ⲑⲁⲣⲥⲓⲁ· ⲡ̅ⲡⲁⲑⲟⲥ ⲧⲉⲡⲏⲑⲩⲙⲓⲁ ⲉⲑⲟⲟⲩ·",
+      "Ϩⲟⲧⲁⲛ ⲇⲉ ⲉⲛϣⲁⲛⲧⲁⲁⲛ ⲉ ⲧⲙⲟⲕϩⲥ̅ ϩⲛ̅ ϩⲉⲛⲛⲏⲥⲧⲓⲁ",
+      "ⲙⲛ̅ ϩⲉⲛϣⲗⲏⲗ ⲙⲛ̅ ϩⲉⲛⲟⲩϣⲏ̅ ⲛ̅ ⲣⲟⲉⲓⲥ· ⲛ̅ⲧⲛ̅ⲥ⳨ⲟ̅ⲩ̅",
+      "ⲙ̅ ⲡⲉⲛⲥⲱⲙⲁ ⲙⲛ̅ ⲧⲉⲛⲯⲩⲭⲏ̅· ⲧⲛ̅ⲛⲁⲣ̅ ϣⲁ̅ ϩⲱⲱⲛ ⲛ̅",
+      "⟦i⟧[Fol. 87b col. 2]⟦/i⟧ ⲉϣ ⲉ ⲃⲟⲗ ⲙⲛ̅ ⲡⲣⲉϥⲯⲁⲗⲗⲉⲓ̈ | ⲇⲁⲩⲉⲓⲇ ϫⲉ ⲁⲕⲡⲁⲥⲧ̅ ϩⲙ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "A discourse of our holy father Apa Theophilos (Theophilus), the archbishop, which he spoke on repentance and continence, and also that a man should not neglect himself, but repent before the times of the end overtake him.",
+    "The prophet said, “My tears have become bread to me day and night”; and again, “A broken and humbled heart God will not turn away.” Now then, brothers, let us humble our souls with fasts, giving our bodies up to death through severe labours, until we become friends of the angel of repentance, so that he may make his way to us. The saints gave their bodies up to death until they overcame the adversary, as it is written: “For your sake we are put to death all the day long; we are reckoned as sheep for the slaughter.” And the apostle also teaches us: “Put to death your members that are on the earth: fornication, impurity, passion, evil desire.”",
+    "When we give ourselves to the yoke of fasts and prayers and night watches, and purify our body and our soul, we too shall be able to cry out with Daueid (David) the psalmist, “You have spread out your feet into the narrow place”"
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉⲕϩⲉ ⲉ ϫⲓⲛϭⲟⲛⲥ̅ ⲛ̅ ϩⲏⲧ̅: ⲧⲟⲧⲉ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲛ ⲧ̅ⲙⲉ-",
+      "ⲧⲁⲛⲟⲓⲁ ⲛ̅ⲏⲩ ⲛϥ̅ⲡⲱⲣϫ̅ ⲛ̅ ⲛⲉⲛⲧⲏϭ ⲉⲑⲟⲟⲩ· ⲉⲛⲧⲁϥ-",
+      "ϫⲟⲟⲩ ϩⲣⲁⲓ̈ ⲛ̅ ϩⲏⲧⲛ̅ ⲛ̅ϭⲓ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲛϥ̅ⲧⲱϭⲉ ⲉ",
+      "ⲡⲉⲩⲙⲁ̅ ⲛ ⲛ̅ ⲕⲁⲣⲡⲟⲥ ⲙ̅ ⲡⲉⲡⲛ̅ⲁ̅·",
+      "Ⲕⲁⲧⲁ ⲑⲉ ⲉⲛⲧ ⲁϥϫⲟⲟⲥ ⲛ̅ϭⲓ ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ ϫⲉ ⲡⲕⲁⲣ|",
+      "ⲡⲟⲥ ⲙ̅ ⲡⲉⲡⲛⲁ̅ ⲡⲉ ⲧⲁⲅⲁⲡⲏ· ⲡⲣⲁϣⲉ· ϯⲣⲏⲛⲏ· ⟦i⟧[Fol. 88a col. 1 ⲕ̅ⲅ̅]⟦/i⟧",
+      "ⲧⲙⲛⲧ̅ϩⲁⲣϣ̅ ϩⲏⲧ̅· ⲡⲧⲃ̅ⲃⲟ̅ ⲙⲛ̅ ⲛⲉⲧ ⲛⲏⲩ ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ̈:",
+      "Ⲧⲟⲧⲉ ⲥⲛⲏⲩ ⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲛ̅ϭⲓ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ ⲛⲥ̅ⲟⲩⲱϩ",
+      "ϩⲣⲁⲓ̈ ⲛ̅ ϩⲏⲧⲛ̅· ⲛⲥ̅ⲙⲟⲩϩ ⲛ̅ ⲛⲉⲛⲙⲉⲗⲟⲥ ⲧⲏⲣⲟⲩ· ⲛⲥ̅-",
+      "ⲕⲁⲑⲁⲣⲓⲍⲉ ⲛ̅ ⲛⲉⲛⲛⲟⲃⲉ ⲧⲏⲣⲟⲩ· ⲛⲥ̅ⲣⲱⲕϩ̅ ϩⲣⲁⲓ̈ ⲛ̅ ϩⲏⲧⲛ̅",
+      "ⲙ̅ | ⲙⲛⲧ̅ϫⲁⲥⲓ ϩⲏⲧ̅ ⲛⲓⲙ· ⲙⲛ̅ ϭⲱⲛⲧ ⲛⲓⲙ· ⲙⲛ̅ ⲕⲁⲕⲓⲁ ⟦i⟧[Fol. 88a col. 2]⟦/i⟧",
+      "ⲛⲓⲙ· ⲙⲛ̅ ϩⲱⲃ ⲛⲓⲙ ⲉⲑⲟⲟⲩ· ⲙⲛ̅ ⲙⲉⲉⲩⲉ ⲛⲓⲙ ⲙ ⲡⲟ-",
+      "ⲛⲏⲣⲟⲛ· ⲛⲥ̅ⲁⲛⲁⲅⲕⲁⲍⲉ ⲛ ⲛ̅ ⲁⲣⲉⲧⲏ ⲉ ⲧⲣⲉ ⲩⲉⲓ ⲛ̅ ⲥⲉⲟⲩⲱϩ",
+      "ϩⲛ̅ ⲧⲉⲛⲯⲩⲭⲏ· ⲛⲥ̅ⲧⲱϭⲉ ⲛ̅ ⲧⲟⲩⲉⲓ̈ ⲧⲟⲩⲉⲓ̈ ⲉ ⲡⲉⲥⲙⲁ̅·",
+      "Ⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲥⲛⲁⲡⲱⲣⲕ̅ ⲙ̅ ⲡϭⲱⲛ̅ⲧ̅ ⲛⲥ̅ⲧⲱϭⲉ ⲉ ⲡⲉϥⲙⲁ",
+      "ⲛ ⲧ̅|ⲙⲛⲧ̅ϩⲁⲣϣ̅ ϩⲏⲧ̅· ⲥⲛⲁⲡⲱⲣⲕ̅ ⲛ ⲧ̅ⲙⲛⲧ̅ ϫⲁⲥⲓϩⲏⲧ ⟦i⟧[Fol. 88b col. 1]⟦/i⟧",
+      "ⲛⲥ̅ⲧⲱϭⲉ ⲙ̅ ⲡⲉⲑⲃ̅ⲃⲓⲟ̅ ⲉ ⲡⲉϥⲙⲁ̅· ⲥⲛⲁⲡⲱⲣⲕ̅ ⲛ ⲧⲙⲛⲧ̅-",
+      "ϫⲁϫⲉ ⲛⲥ̅ⲧⲱϭⲉ ⲛ̅ ϯⲣⲏⲛⲏ̅ ⲉ ⲡⲉⲥⲙⲁ̅·",
+      "Ⲥⲛⲁⲡⲱⲧⲛ̅ ⲥⲁ ⲡⲕⲱϩ ⲙⲛ̅ ⲡⲙⲟⲥⲧⲉ ⲛⲥ̅ⲛⲟϫⲟⲩ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ϩⲏⲧⲛ̅· ⲛⲥ̅ ⲧⲣⲉ ϯⲣⲏⲛⲏ ⲙⲛ̅ ⲧⲁⲅⲁⲡⲏ ⲣ̅ ⲟⲩⲕⲗⲟⲙ ⲉϫⲛ̅",
+      "ⲧⲉⲛⲁⲡⲉ̅· ⲥⲛⲁϥⲓ̅ | ⲉ ⲃⲟⲗ ⲙ̅ⲙⲟⲛ ⲛ̅ ⲧⲁⲙⲉⲗⲓⲁ ⲙⲛ̅ ⟦i⟧[Fol. 88b col. 2 ⲕ̅ⲇ̅]⟦/i⟧",
+      "ⲧⲙⲛⲧ̅ⲣⲉϥϫⲛⲁⲁⲩ· ⲛⲥ̅ⲛⲉϩⲥⲉ ⲙ̅ⲙⲟⲛ ⲉ ⲡⲉϣⲗⲏⲗ ⲙⲛ̅",
+      "ϩⲉⲛⲟⲩϣⲏ̅ ⲛ̅ ⲣⲟⲉⲓⲥ· ⲙⲛ̅ ϩⲉⲛⲙⲉⲗⲉⲧⲁ̅ ⲙⲛ̅ ϩⲉⲛⲯⲁⲗ-",
+      "ⲙⲟⲥ· ⲙⲛ̅ ϩⲉⲛϩⲱⲇⲏ ⲙ̅ ⲡⲛⲁ̅ⲧⲓⲕⲟⲛ·",
+      "Ⲁⲛⲁⲩ ϭⲉ ⲱ̅ ⲛⲉⲥⲛⲏⲩ ⲉ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ ϫⲉ ϣⲁⲥ ⲧⲣⲉ",
+      "ⲟⲩⲏⲣ ⲕⲁⲣⲡⲟⲥ ⲟⲩⲱϩ ϩⲙ̅ ⲡⲣⲱⲙⲉ | ⲉⲧ ⲛⲁⲙⲉⲧⲁⲛⲟⲓ̈· ⟦i⟧[Fol. 89a col. 1 ⲕ̅ⲉ̅]⟦/i⟧",
+      "ϣⲁⲥ ⲧⲣⲉ ⲙ̅ ⲙⲉⲗⲟⲥ ⲧⲏⲣⲟⲩ ⲛⲉϫ ϯ ⲟⲩⲱ̅ ⲉ ⲃⲟⲗ· ⲛ̅",
+      "ⲑⲉ ⲛ̅ ⲟⲩϣⲏⲛ̅ ⲉϥⲣⲟⲟⲩⲧ̅ ϩⲓϫⲛ̅ ⲟⲩⲙⲟⲟⲩ·",
+      "Ⲱ̅ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ ϩⲉⲛⲛⲟϭ ⲛⲉ ⲛⲟⲩⲥⲟⲗⲥⲗ̅· ⲟⲩⲣⲁϣⲉ",
+      "ⲡⲉⲧ ϣⲟⲟⲡ̅ ϩⲛ̅ ⲧⲟⲩⲗⲩⲡⲏ· ⲁⲩⲱ ⲟⲩⲉⲩⲫⲣⲟⲥⲩⲛⲏ ⲡⲉⲧ",
+      "ϣⲟⲟⲡ̅ ϩⲛ̅ ⲛⲟⲩⲣⲙ̅ⲉⲓⲟⲟⲩⲉ· ⲛ̅ ⲕⲁⲣⲡⲟⲥ ⲛ ⲧ̅|ⲙⲉⲧⲁⲛⲟⲓⲁ ⟦i⟧[Fol. 89a col. 2]⟦/i⟧",
+      "ⲉⲩⲙⲏϩ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧϭⲟⲙ ⲙ̅ ⲡⲉⲡⲛ̅ⲁ̅· ⲡⲣⲱⲙⲉ ⲅⲁⲣ ⲉⲧ",
+      "ⲛⲁⲙⲉⲧⲁⲛⲟⲓ̈· ⲕⲁⲛ ⲉϥⲕⲁⲣⲁⲉⲓⲧ· ⲛ̅ ⲕⲁⲣⲡⲟⲥ ⲛ ⲧ̅ⲙⲉ-",
+      "ⲧⲁⲛⲟⲓⲁ̅ ⲟⲩⲟⲛϩ̅ ⲉ ⲃⲟⲗ ϩⲓ ⲡⲉϥϩⲟ:"
+     ]
+    }
+   ],
+   "ours": [
+    "— a broad place, out of injustice (?). Then the angel of repentance comes and pulls out the evil weeds that the devil has sown in us, and plants in their place the fruits of the Spirit, as the apostle said: “The fruit of the Spirit is love, joy, peace, long-suffering, purity,” and the rest after these. Then repentance comes at once and dwells in us; it fills all our members; it purifies all our sins; it burns up in us every pride, every anger, every wickedness, every evil deed and every wicked thought. And it compels the virtues to come and dwell in our soul, and it plants each one in its place. At once it will root out anger and plant long-suffering in its place; it will root out pride and plant humility in its place; it will root out enmity and plant peace in its place. It will overturn envy and hatred and throw them out of us, and it will make peace and love a crown upon our head. It will drive away from us carelessness and sloth, and rouse us to prayer and night watches, to meditations and psalms and spiritual songs.",
+    "See, then, O brothers, how repentance makes many fruits dwell in the man who will repent. It makes all the members give fruit, like a tree planted by water. O repentance, great are your consolations! Joy is what is in your grief, and gladness is what is in your tears. The fruits of repentance are full of the power of the Spirit; for the man who repents, even though he is silent, the fruits of repentance show in his face."
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲛⲉⲥⲱ· ⲱ̅ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ̅ ϩⲛ̅ ⲧⲟⲩⲙⲛ̅ⲧ̅ⲣⲙ̅ⲣⲁϣ ⲉⲧ ϭⲏⲛ",
+      "ⲙⲛ̅ ⲟⲩϣⲁϫⲉ ⲉⲧ ϩⲟⲣⲕ̅· ϩⲙ̅ ⲡⲟⲩⲥⲙⲟⲧ̅ ⲉⲣⲉ ⲟ̅ ⲛ̅ϫⲡⲓⲏⲧ̅",
+      "⟦i⟧[Fol. 89b col. 1]⟦/i⟧ ϩⲁⲧⲛ̅ ⲟⲩⲟⲛ ⲛⲓⲙ· ⲛ̅ⲧⲥ̅ | ⲛ̅ⲧⲟ̅ ⲅⲁⲣ ⲡⲉ ⲛⲧⲁ ⲣ ϫⲓ ⲙⲟⲉⲓⲧ",
+      "ϩⲏⲧⲟⲩ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲁⲅⲱⲛ ⲛ",
+      "ⲛ̅ ϩⲓⲥⲉ·",
+      "Ⲧⲟⲩ ⲛ̅ⲧⲏⲩⲧⲛ̅ ϭⲉ ⲉ ϩⲣⲁⲓ̈ ⲱ ⲛⲁ ⲙⲉⲣⲁⲧⲉ ⲛ̅ⲧⲉⲧⲛ̅-",
+      "ⲕⲟⲥⲙⲉⲓ ⲛ ⲧ̅ⲙⲉⲧⲁⲛⲟⲓⲁ ϩⲛ̅ ⲛ̅ ⲕⲟⲥⲙⲏⲥⲓⲥ ⲛ̅ ⲛⲉⲧⲛ̅-",
+      "ⲛⲏⲥⲧⲓⲁ· ⲛ̅ⲧⲉⲧⲛ̅ⲧⲱϩⲥ̅ ⲙ̅ⲙⲟⲥ ϩⲙ̅ ⲡⲉⲥϯ ⲛⲟⲩϥⲉ ⲛ̅",
+      "⟦i⟧[Fol. 89b col. 2]⟦/i⟧ ⲛⲉⲧⲛ̅ϣⲗⲏⲗ· ⲁⲩⲱ ⲛ̅ⲧⲉⲧⲛ̅ⲥⲧⲉⲫⲁⲛⲟⲩ ⲙ̅ⲙⲟⲥ | ϩⲙ̅",
+      "ⲡⲉⲑⲃ̅ⲃⲓⲟ̅ ⲛ̅ ⲛⲉⲧⲛ̅ⲣⲙ̅ⲉⲓ̈ⲟⲟⲩⲉ· ϫⲉ ⲕⲁⲥ ⲉⲣϣⲁⲛ ⲛ̅ ⲕⲉ",
+      "ⲁⲣⲉⲧⲏ ⲧⲏⲣⲟⲩ ⲛⲁⲩ ⲉ ⲡⲥⲁ̅ ⲛ ⲧ̅ⲕⲟⲥⲙⲏⲥⲓⲥ ⲉⲛⲧⲁ ⲧⲉⲧⲛ̅-",
+      "ⲕⲟⲥⲙⲉⲓ ⲙ̅ⲙⲟⲥ ⲛ̅ ϩⲏⲧϥ̅·",
+      "Ⲧⲟⲧⲉ ⲥⲉⲛⲁⲥⲱⲟⲩϩ ϩⲓ ⲟⲩⲥⲟⲡ ⲛ̅ ⲥⲉⲉⲓ̈ ⲛ̅ⲥⲉⲭⲟⲣⲉⲩⲉ",
+      "ϩⲛ̅ ⲛⲉⲧ ⲙ̅ ⲯⲩⲭⲏ· ϩⲙ̅ ⲡⲧⲣⲉ ⲛⲁⲓ̈ ϭⲉ ⲟⲩⲱϩ ⲛ̅ ϩⲏⲧ",
+      "⟦i⟧[Fol. 90a col. 1 ⲕ̅ⲍ̅]⟦/i⟧ ⲧⲏⲩⲧⲛ̅· ⲥⲉⲛⲁⲣ̅ ⲧⲏⲩⲧⲛ̅ | ⲛ ⲁⲧ ⲛⲟⲃⲉ· ⲉⲥⲧⲱⲛ ϭⲉ",
+      "ⲧⲉⲛⲟⲩ ⲧⲁⲙⲉⲗⲓⲁ ⲙⲛ̅ ⲡⲉϩⲣⲟϣ ⲙ̅ ⲡⲥⲱⲙⲁ· ⲉⲩⲧⲱⲛ",
+      "ⲛⲉ ϣⲧⲟⲣⲧⲣ̅ ⲛⲙ̅ ⲡⲁⲑⲟⲥ· ⲙⲛ̅ ⲙ̅ ⲙⲉⲉⲩⲉ ⲉⲧ ϫⲁϩⲙ̅",
+      "ⲙⲛ̅ ϩⲱⲃ ⲛⲓⲙ ⲉⲑⲟⲟⲩ·",
+      "Ⲉⲩⲧⲱⲛ ⲛ̅ ⲕⲱϩ ⲙⲛ̅ ⲙ̅ ⲙⲟⲥⲧⲉ ⲙⲛ̅ ⲛ̅ ϯ ⲧⲱⲛ·",
+      "ⲉⲩⲧⲱⲛ ⲛ̅ ϭⲱⲛⲧ̅ ⲙⲛ̅ ⲙ̅ ⲡⲟⲛⲏⲣⲓⲁ· ⲉⲩⲧⲱⲛ ⲙ̅ ⲙⲛ̅ⲧ̅-",
+      "⟦i⟧[Fol. 90a col. 2]⟦/i⟧ ϫⲁⲥⲓϩⲏⲧ̅· ⲙⲛ̅ ⲛ̅ϭⲓ ⲛ̅ ϣⲁ|ϫⲉ ⲉⲧ ⲛⲁϣⲧ̅· ⲉⲩⲧⲱⲛ ⲙ̅",
+      "ⲡⲟⲣⲛⲓⲁ ⲙⲛ̅ ⲛ̅ ϫⲱϩⲙ̅ ⲙⲛ̅ ⲙ ⲙⲛ̅ⲧ̅ⲛⲟⲉⲓⲕ· ⲉⲩⲧⲱⲛ ⲛ",
+      "ⲉⲟⲟⲩ ⲉⲧ ϣⲟⲩⲉⲓⲧ̅ ⲙⲛ̅ ⲛ̅ ϩⲃ̅ⲥⲟⲟⲩⲉ ⲉⲧ ⲡⲣ̅ⲉⲓⲱⲟⲩ· ⲉⲩⲧⲱⲛ",
+      "ⲙ̅ ⲙⲛⲧ̅ϣⲛⲁ ⲙⲛ̅ ⲛ̅ ⲟⲩⲱⲙ ⲙⲛ̅ ⲛ̅ ⲥⲱ ⲙⲛ̅ ⲛ̅ ϯϩⲉ̅·",
+      "Ⲉⲩⲧⲱⲛ ⲙ̅ ⲙⲛ̅ⲧ̅ⲁⲣⲅⲟⲥ ⲙⲛ̅ ⲛ̅ ϫⲓϩⲣⲁϥ ϩⲛ̅ ⲟⲩⲡⲁ-",
+      "⟦i⟧[Fol. 90b col. 1]⟦/i⟧ ⲧⲁⲗⲓⲁ· ⲛⲓⲙ ⲡⲉⲧⲉ ⲛϥ̅ⲛⲁⲟⲩⲱϣ ⲁⲛ ⲉ ⲣ̅ ϣⲃⲏⲣ | ⲉ ⲧⲙⲉ-",
+      "ⲧⲁⲛⲟⲓⲁ ⲛϥ̅ ⲣ̅ ϣⲙ̅ⲙⲟ̅ ⲉ ⲛⲉⲓ̈ ⲡⲉⲑⲟⲟⲩ ⲧⲏⲣⲟⲩ· ⲛⲁⲓ̈ ⲉⲧ",
+      "ⲧⲱⲙ ⲛ ⲛ̅ ⲃⲁⲗ ⲙ̅ ⲡⲉⲛϩⲏⲧ̅ ϫⲉ ⲉⲛⲉⲩⲛⲁⲩ ⲉ ⲡⲟⲩⲟⲉⲓⲛ",
+      "ⲉⲧ ϩⲁ ϣⲡⲏⲣⲉ·",
+      "Ⲧⲙⲉⲧⲁⲛⲟⲓⲁ ⲅⲁⲣ ϣⲁⲥⲧⲣⲉ ⲡⲣⲱⲙⲉ ⲣⲉⲧ ⲧⲛ̅ϩ ⲛ̅ ⲑⲉ",
+      "ⲛ̅ ⲟⲩⲁⲉⲧⲟⲥ· ⲁⲩⲱ ϣⲁⲥⲧⲣⲉϥϩⲱⲗ ⲉ ⲡϫⲓⲥⲉ ϩⲓⲧⲛ̅ ⲛⲉ-",
+      "ⲥⲁⲣⲉⲧⲏ· ⲡⲉⲧ ⲙⲉⲧⲁⲛⲟⲓ̈ ⲅⲁⲣ ⲉⲧ ⲁⲥⲕⲉⲓ ϩⲛ̅ ⲟⲩ-",
+      "⟦i⟧[Fol. 90b col. 2]⟦/i⟧ ⲙⲛⲧ̅ϫⲱⲱⲣⲉ | ϩⲛ̅ ⲟⲩϩⲕⲟ̅ ⲙⲛ̅ ⲟⲩⲉⲓ̈ⲃⲉ ⲉϥϭⲱⲛⲧ̅ ⲙ̅ⲙⲁⲧⲉ",
+      "ⲉ ⲛⲁⲅⲁⲑⲟⲛ ⲛⲧ̅ⲡⲉ ⲛⲁⲓ̈ ⲉⲧ ⲛⲁⲙⲟⲩⲛ ⲉ ⲃⲟⲗ ⲛ̅ ϣⲁ ⲉⲛⲉϩ·"
+     ]
+    }
+   ],
+   "ours": [
+    "How beautiful is repentance in its gentle sobriety and its steadfast word; in its form it is humble before everyone. For it is it that guided all the saints into the contest of toils. So rise up, my beloved, and adorn repentance with the ornaments of your fasts; anoint it with the sweet smell of your prayers; and crown it with the humility of your tears; so that when all the other virtues see the beauty of the adornment with which you have adorned it, they will gather together at once and come and dance in your souls. And when these dwell in you, they will make you sinless.",
+    "Where now are carelessness and the softness of the body? Where are the troubles of passion, and the impure thoughts, and every evil deed? Where are envy and hatred and strife? Where are anger and wickedness? Where are pride and harsh words? Where are fornication and defilement and adultery? Where are vainglory and costly clothes? Where are gluttony and eating and drinking and drunkenness? Where are idleness and being dragged down (?) into gluttony (?)? Who is there that will not wish to be a friend of repentance and become a stranger to all these evils — these which blind the eyes of our heart, so that they could not see the wonderful light? For repentance makes a man grow wings like an eagle, and makes him fly to the height through its virtues. For the one who repents and practises asceticism with courage, in hunger and thirst, finds the good things of heaven, which last for ever."
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲉⲧⲃⲉ ⲡⲁⲓ̈ ϭⲉ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ ⲙⲁⲣⲛ̅ ⲱϥⲉ ⲙ̅ ⲡⲉ-",
+      "ⲛⲥⲱⲙⲁ ϩⲛ̅ ϩⲉⲛⲛⲏⲥⲧⲓⲁ ⲙⲛ̅ ϩⲉⲛϣⲗⲏⲗ· ⲙⲛ̅ ϩⲉ-",
+      "ⲛⲟⲩϣⲏ̅ ⲛ̅ ⲣⲟⲉⲓⲥ· ϫⲉ ⲕⲁⲥ ⲉⲛⲁⲙⲉⲧⲉⲭⲉ̅ ⲉ ⲛⲉϥ|ⲉⲣⲏⲧ̅ ⟦i⟧[Fol. 91a col. 1 ⲕ̅ⲑ̅]⟦/i⟧",
+      "ⲉⲧ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ· ⲛ̅ⲑⲉ ⲉⲛⲧ ⲁϥϫⲟⲟⲥ ϫⲉ ⲛ̅ⲧⲱⲧⲛ̅ ⲛⲉ",
+      "ⲛⲧⲁⲩϩⲩⲡⲟⲙⲓⲛⲉ ⲛⲙ̅ⲙⲁⲓ̈ ϩⲛ̅ ⲛⲁ ⲡⲓⲣⲁⲥⲙⲟⲥ· ⲁⲛⲟⲕ",
+      "ϩⲱ ϯⲥⲙⲓⲛⲉ ⲙ̅ⲙⲟⲥ ⲛⲙ̅ⲙⲏⲧⲛ̅·",
+      "Ⲛ̅ ⲑⲉ ⲉⲛⲧⲁ ⲡⲁ ⲉⲓⲱⲧ ⲥⲙⲓⲛⲉ ⲛⲙ̅ⲙⲁⲓ̈ ⲛ ⲟⲩ-",
+      "ⲙⲛ̅ⲧ̅ⲉⲣⲟ̅· ϫⲉ ⲧⲉⲧⲛⲁⲟⲩⲱⲙ ⲛ̅ⲧⲉⲧⲛ̅ⲥⲱ̅ ⲛⲙ̅ⲙⲁⲓ̈ ϩⲓ|",
+      "ϫⲛ̅ ⲧⲁ ⲧⲣⲁⲡⲉⲍⲁ̅ ϩⲛ̅ ⲧⲁ ⲙⲛ̅ⲧ̅ⲉⲣⲟ̅· ⟦i⟧[Fol. 91a col. 2]⟦/i⟧",
+      "Ⲙⲁⲣⲛ̅ⲉⲓ̈ⲙⲉ ϭⲉ ⲱ̅ ⲛⲉⲥⲛⲏⲩ ⲉ ⲡⲧⲁⲓ̈ⲟ ⲛ ⲧ̅ⲙⲉⲧⲁⲛⲟⲓⲁ",
+      "ⲛ̅ⲧⲛ̅ ⲥⲟⲩⲛ̅ ⲛⲉϩⲙⲟⲧ̅ ⲉⲛⲧ ⲁⲥⲁⲁⲩ ⲛⲙ̅ⲙⲁⲛ· ⲱ̅ ⲧⲙⲉ-",
+      "ⲧⲁⲛⲟⲓⲁ ⲧⲉⲛ̅ⲧⲁⲥϣⲱⲡⲉ ⲛ ⲧ̅ⲣⲟⲫⲏ ⲛ̅ ⲛⲉⲧϣⲟⲟⲡ̅ ϩⲁ",
+      "ⲡⲉϩⲕⲟ̅· ⲁⲩⲱ ⲁⲥϣⲱⲡⲉ ⲛ̅ ⲟⲩⲡⲏⲅⲏ ⲙ̅ ⲙⲟⲟⲩ ⲛ ⲱⲛϩ̅",
+      "ⲛ̅ ⲛⲉⲧ ϣⲟⲟⲡ̅ ϩⲛ̅ ⲟⲩⲉⲓ̈ⲃⲉ· ⲱ̅ ⲧⲙⲉ|ⲧⲁⲛⲁⲓⲁ̅ ⲧⲥⲟⲗⲥⲗ̅ ⟦i⟧[Fol. 91b col. 1]⟦/i⟧",
+      "ⲛ̅ ⲛⲉⲧⲟ̅ ⲛ ⲟⲩϣⲏ ⲛ̅ ⲣⲟⲉⲓⲥ ⲉⲧ ⲥⲟⲗⲥⲗ̅ ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ ⲛ̅",
+      "ⲕⲁⲣⲡⲟⲥ ⲛ̅ ⲛⲉⲩϩⲓⲥⲉ·",
+      "Ⲱ̅ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ ⲧⲉ ⲛ̅ⲧⲁ ⲛⲉⲥⲣⲙ̅ⲉⲓ̈ⲟⲟⲩⲉ ϣⲱⲡⲉ ⲛ",
+      "ⲟⲩϩⲏⲇⲟⲛⲏ̅ ⲛⲥ̅ϯ ⲛⲟⲩϥⲉ ⲛ ⲛ̅ ⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲱ̅ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ̅ ⲧⲃⲟⲏⲑⲟⲥ ⲛ̅ ⲛⲉ ⲛⲧⲁⲩⲉⲓ̈ⲁ ⲧⲟⲟⲧⲟⲩ",
+      "ⲛ̅ⲥⲱⲟⲩ· ⲙⲁⲣⲛ̅ ⲛⲁⲩ ⲉ ⲧⲙⲛⲧ̅ϣⲃⲏⲣ̅ ⲉⲛⲧ ⲁⲥⲁⲁⲥ | ⲙⲛ̅ ⟦i⟧[Fol. 91b col. 2]⟦/i⟧",
+      "ⲛ̅ ⲣⲱⲙⲉ ⲛ̅ ⲛⲓⲛⲉⲩⲏ·",
+      "Ϩⲙ̅ ⲡⲧⲣⲉⲥⲧⲱϩⲙ̅ ⲉ ⲣⲟⲟⲩ ϩⲛ̅ ⲧⲉⲥ ⲙⲛⲧ̅ⲙⲁⲓ̈ⲣⲱⲙⲉ·",
+      "ⲛ̅ ⲑⲉ ⲛ̅ⲧ ⲁⲩϭⲉⲡⲏ ⲁⲩⲟⲩⲱⲛ ⲛⲁⲥ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲑⲑⲃ̅ⲓⲟ̅",
+      "ⲙⲛ̅ ϩⲉⲛⲣⲙ̅ⲉⲓ̈ⲟⲟⲩⲉ· ⲙⲛ̅ ⲟⲩϭⲟⲟⲩⲛⲉ· ⲟⲩ ⲙⲟⲛⲟⲛ ⲛ̅",
+      "ⲣⲱⲙⲉ ⲙ̅ⲙⲁⲧⲉ· ⲁⲗⲗⲁ ⲛ̅ ⲕⲉ ⲧⲃ̅ⲛⲟⲟⲩⲉ ⲟⲛ ⲉⲩϭⲟⲟⲗⲉ",
+      "ⲛ ⲛ̅ ϭⲟⲟⲩⲛⲉ· |",
+      "Ⲛ̅ⲧ ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲇⲉ ⲡ̅ⲡⲁⲛⲧⲱⲕⲣⲁⲧⲱⲣ ⲡⲁⲕⲁⲑⲟⲥ ⲛ̅ ⟦i⟧[Fol. 92a col. 1 ⲗ̅ⲁ̅]⟦/i⟧",
+      "ϣⲁⲛⲁϩⲧⲏϥ ⲙ̅ ⲙⲁⲓ̈ⲣⲱⲙⲉ ⲛⲁⲩ ⲉ ⲛⲉⲓ ⲛⲟϭ ⲛ ⲕⲁⲣⲡⲟⲥ",
+      "ⲛ̅ ⲧⲉⲓ ⲙⲓⲛⲉ ϩⲛ̅ ⲛ̅ϭⲓϫ ⲛ ⲧ̅ⲙⲉⲧⲁⲛⲟⲓ̈ⲁ ⲉⲥⲡⲁϩⲧ̅ ⲙ̅ⲡⲉ",
+      "ⲙⲧⲟ̅ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲑⲣⲟⲛⲟⲥ ⲙ̅ ⲡⲛⲁⲏⲧ̅· ⲟⲩ ⲙⲟⲛⲟⲛ ϫⲉ",
+      "ⲁϥⲕⲧⲟ̅ ⲉ ⲡⲁϩⲟⲩ ⲛ̅ ⲧⲉϥⲁⲡⲟⲫⲁⲥⲓⲥ· ⲁⲗⲗⲁ ⲁϥⲣ̅",
+      "ⲡϣⲁϫⲉ ⲟⲛ ⲙ̅ ⲡⲉⲡ|ⲣⲟⲫⲏⲧⲏⲥ ⲓ̈ⲱⲛⲁⲥ ⲛ̅ ϭⲟⲗ ⲙ̅ ⟦i⟧[Fol. 92a col. 2]⟦/i⟧",
+      "ⲡϥ̅ⲧⲁⲕⲉ ⲧⲡⲟⲗⲓⲥ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ ⲙ̅ⲡⲣ̅ ⲕⲁ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "That is why, my beloved, let us wear down our body with fasts and prayers and night watches, so that we may share in his promises that are in heaven, as he said: “You are those who have endured with me in my trials; and I appoint for you, as my Father appointed for me, a kingdom, that you may eat and drink with me at my table in my kingdom.”",
+    "So let us know, O brothers, the honour of repentance, and recognise the graces it has done for us. O repentance, which has become nourishment for those who are in hunger, and a fountain of the water of life for those who are in thirst! O repentance, the comfort of those who keep watch, comforting them with the fruits of their labours! O repentance, whose tears have become a delight and give fragrance to the angels of God! O repentance, the helper of those who have been abandoned!",
+    "Let us look at the friendship it showed with the men of Nineuē (Nineveh). When it called them in its love of mankind, how quickly they opened to it, in great humility and with tears and sackcloth — not only the men, but the beasts too clothed in sackcloth. And when God, the Almighty, the good, the compassionate, the lover of mankind, saw these great fruits in the hands of repentance, as it lay prostrate before the throne of the merciful one, not only did he turn back his sentence, but he even made the word of the prophet Iōnas (Jonah) a lie, and did not destroy the city. So now, my beloved, do not leave repentance"
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ⲥⲁ ⲧⲏⲩⲧⲛ̅· ⲉⲧⲉⲧⲛⲁϩⲉ ⲅⲁⲣ ⲉ ⲛⲓⲙ ⲉϥⲛ̅ⲁⲕⲟⲥⲙⲉⲓ",
+      "ⲙ̅ⲙⲱⲧⲛ̅ ϩⲛ̅ ⲛⲉⲧⲛ̅ ϩⲓⲥⲉ ⲛ̅ ⲑⲉ ⲛ ⲧ̅ⲙⲉⲧⲁⲛⲟⲓⲁ̅· ⲁⲗⲗⲁ",
+      "ⲙⲁⲣⲛ̅ϯ ⲛⲁⲥ ⲛ̅ ϩⲉⲛⲧⲁⲓ̈ⲟ̅ ⲉ ⲡⲙⲁ̅ ⲛ ⲛ̅ ⲁⲅⲁⲑⲟⲛ ⲉⲛⲧ-",
+      "⟦i⟧[Fol. 92b col. 1]⟦/i⟧ ⲁⲥⲛ̅ⲧⲟⲩ ⲛⲁⲛ ⲉ ⲃⲟⲗ | ϩⲙ̅ ⲡϫⲓⲥⲉ· ⲁϣ ⲛⲉ ⲛ ⲁⲅⲁⲑⲟⲛ",
+      "ⲛ̅ⲧⲁⲥⲛ̅ⲧⲟⲩ ⲛⲁⲛ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡϫⲓⲥⲉ·",
+      "Ⲁϣ ⲟⲛ ⲛⲉ ⲛ ⲁⲅⲁⲑⲟⲛ ⲉⲛⲁⲧⲁⲁⲩ ⲛⲁⲥ· ⲟⲩⲛⲏⲥⲧⲓⲁ",
+      "ⲟⲩϣⲗⲏⲗ ⲉϥⲟⲩⲁⲁⲃ· ⲉⲣⲉ ⲛⲉⲛϭⲓϫ ⲡⲟⲣϣ̅ ⲉ ⲃⲟⲗ· ⲉⲣⲉ",
+      "ⲛⲉⲛϩⲏⲧ ϩⲙ̅ ⲡϫⲓⲥⲉ· ϯ ⲛⲁⲥ ⲛ̅ ⲟⲩⲑⲃ̅ⲃⲓⲟ̅ ⲙⲛ̅ ϩⲉⲛⲁ-",
+      "ϣⲁϩⲟⲙ ⲛⲁⲓ̈ ⲉϣⲁⲣⲉ ⲛ ⲁⲅⲅⲉⲗⲟⲥ ⲣ̅ ϣⲃⲏⲣ ⲉ ⲡⲣⲱⲙⲉ",
+      "⟦i⟧[Fol. 92b col. 2]⟦/i⟧ ⲉⲧⲃⲏⲏⲧⲟⲩ· ϯ ⲛⲁⲥ ⲛ̅ ϩⲉⲛⲣⲙ̅ⲉⲓ̈ⲟ|ⲟⲩⲉ· ⲛⲁⲓ̈ ⲉ",
+      "ϣⲁⲩⲱϣⲙ̅ ⲛ ⲛ̅ⲁⲡⲓⲗⲏ ⲛ ⲧ̅ⲕⲉϩⲉⲛⲛⲁ̅· ϯ ⲛⲁⲥ ⲛ̅",
+      "ⲟⲩⲡⲓⲥⲧⲓⲥ ⲙⲛ̅ ⲟⲩϩⲉⲗⲡⲓⲥ· ⲛⲁⲓ̈ ⲉϣⲁⲩ ⲧⲣⲉ ⲡⲣⲱⲙⲉ ϩⲱⲛ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲡⲛⲟⲩⲧⲉ·",
+      "Ϯ ⲛⲁⲥ ⲛ̅ ⲟⲩⲙⲛⲧ̅ϣⲁⲛⲁϩⲧⲏϥ̅ ⲙⲛ̅ ⲟⲩⲁⲅⲁⲡⲏ̅ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲛⲉⲛⲉⲣⲏⲩ· ⲁⲩⲱ ⲟⲩⲛⲁ̅ ⲛⲁⲓ̈ ⲉⲧⲉ ϣⲁⲩϩⲱⲃⲥ̅ ⲉ ⲃⲟⲗ",
+      "⟦i⟧[Fol. 93a col. 1 ⲗ̅ⲅ̅]⟦/i⟧ ⲉϫⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ ⲛⲟⲃⲉ· ⲁⲩⲱ ⲟⲛ ϣⲁⲩϣⲟⲩ | ⲙ̅ⲙⲟⲟⲩ",
+      "ⲉϫⲛ̅ ⲧⲉⲕⲣⲓⲥⲓⲥ· ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲉⲓ̈ ⲁⲅⲁⲑⲟⲛ ϭⲉ ⲧⲏⲣⲟⲩ ⲛ̅",
+      "ⲧⲉⲓ̈ ϭⲟⲧ̅ ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲩⲁⲡⲁⲧⲁ̅ ⲛ̅ ⲟⲩⲁ̅ ⲙ̅ⲙⲟⲛ ⲛϥ̅ⲕⲧⲟϥ ⲉ",
+      "ⲡⲗⲱⲙⲥ̅ ⲙ̅ ⲡⲛⲟⲃⲉ ⲛ̅ ⲕⲉ ⲥⲟⲡ̅· ⲙⲛ̅ⲛ̅ⲥⲁ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ· ⲛ̅",
+      "ⲑⲉ ⲙ̅ ⲡⲉⲩϩⲟⲣ̅ ⲉϣⲁϥⲕⲟⲧϥ̅ ⲉ ⲡⲉϥ ⲕⲁ ⲃⲟⲗ ⲛ̅ⲥⲉ ⲙⲉⲥⲧⲱϥ·",
+      "Ⲁⲗⲗⲁ ϯⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ⲙⲱⲧⲛ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ· ϫⲉ",
+      "⟦i⟧[Fol. 93a col. 2]⟦/i⟧ ⲕⲁⲥ | ⲉⲧⲉⲧⲛⲁϩⲁⲣⲉϩ ⲙ̅ⲙⲁⲧⲉ ⲛ̅ⲧⲉⲧⲛ̅ ⲧⲙ̅ ⲕⲁ ⲗⲁⲁⲩ",
+      "ⲉⲧⲉⲣ ⲡ̅ⲗⲁⲁⲩ ϩⲛ̅ ⲛⲉⲧⲛ̅ⲁϩⲱⲣ· ⲥⲉϫⲓϣⲟϫⲛⲉ ⲅⲁⲣ ⲉ",
+      "ⲣⲟⲛ ⲛ̅ ⲛⲁⲩ ⲛⲓⲙ ⲛ̅ϭⲓ ⲛⲉⲛϫⲁϫⲉ· Ⲁⲩⲱ ϣⲁⲣⲉ",
+      "ⲛ̅ⲥⲟⲟⲛⲉ ⲉⲡⲓⲃⲟⲩⲗⲉⲩⲉ ⲛ̅ ⲛⲁⲩ ⲛⲓⲙ· ⲉ ⲡⲙⲁ̅ ⲉⲧ ⲉⲣⲉ",
+      "ⲡⲉⲭⲣⲏⲙⲁ ⲛ̅ ϩⲏⲧϥ̅·",
+      "Ⲉⲛ ϩⲟⲥⲟⲛ ⲇⲉ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ ⲉⲣⲉ ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲥ",
+      "⟦i⟧[Fol. 93b col. 1]⟦/i⟧ ⲙⲛ̅ ⲡⲛⲁ̅ ϭⲱϣⲧ̅ | ⲉ ϫⲱⲛ ϩⲛ̅ ⲟⲩⲙⲛⲧ̅ϣⲁⲛⲁϩⲧⲏϥ·",
+      "ⲙⲁⲣⲛ̅ϯ ⲛ̅ ⲛⲉⲛⲣⲙ̅ⲉⲓ̈ⲟⲟⲩⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙ̅ ⲙⲏⲏⲛⲉ·",
+      "ϫⲉ ⲕⲁⲥ ⲉⲩⲛⲁϣⲱⲡⲉ ⲛⲁⲛ ⲙ̅ ⲡⲣⲉⲥⲃⲉⲩⲧⲏⲥ ϩⲁ ⲧⲉⲛϩⲏ",
+      "ⲉⲙⲡⲁⲧ ⲛ̅ⲉⲓ̈ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲥⲱⲙⲁ· ⲙⲁⲣⲛ̅ ⲙⲉⲧⲁⲛⲟⲓ̈",
+      "ϩⲟⲥⲟⲛ ⲧⲛ̅ⲕⲏ ⲉ ⲃⲟⲗ· ⲁⲩⲱ ⲉⲣⲉ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲟ̅ ⲛ̅",
+      "ϣⲃⲏⲣ̅ ⲣ̅ ϩⲱⲃ ⲛⲙ̅ⲙⲁⲛ ϩⲙ̅ ⲡⲥⲟⲡⲥ̅· ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲩⲟ-",
+      "⟦i⟧[Fol. 93b col. 2]⟦/i⟧ ⲧⲡⲛ̅ | ⲉ ϩⲟⲩⲛ· ⲛ̅ⲧⲛ̅ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ· ⲛ̅ⲧⲛ̅ ⲧⲙ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "behind you; for whom will you find to adorn you in your toils as repentance does? Rather, let us give it honours in return for the good things it has brought us from on high. What good things has it brought us from on high? And what good things shall we give it? A fast; a pure prayer, with our hands spread out and our hearts on high. Give it humility and sighs, for whose sake the angels become friends of a man. Give it tears, which quench the threats of Gehenna. Give it faith and hope, which bring a man near to God. Give it long-suffering and love toward one another, and mercy — the things that cover a multitude of sins and also boast over judgement (compare James 2:13, “mercy triumphs over judgement”).",
+    "After all these good things, then, let no one deceive any one of us and turn him back to the mire of sin again after repentance, like the dog that returns to its vomit and they hate it. But I urge you, my beloved, to keep yourselves above all, and not to leave anything unguarded among your treasures. For our enemies lie in wait for us at all times, and robbers plot at all times against the place where the money is.",
+    "While, my beloved, the Paraclete and the Spirit look down upon us in long-suffering, let us give our tears to God every day, so that they may be ambassadors for us before we go out of the body. Let us repent while we are still able, while the saints are our fellow workers in supplication. Let us not be shut in, and then seek repentance and not"
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϩⲉ̅ ⲉ ⲣⲟⲥ· ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲛϩⲉ ⲉ ϩⲣⲁⲓ̈ ⲉ ⲡ̅ϩⲓⲥⲉ ⲛϥ̅ ⲧⲙ̅",
+      "ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲛ ϩⲙ̅ ⲡⲙⲁ ⲉⲧⲙ̅ⲙⲁⲩ·",
+      "Ⲙ̅ⲡⲣ̅ ⲧⲣⲉⲛⲉⲓ̈ⲉ ⲧⲟⲟⲧⲟⲩ ⲛ̅ ϩⲉⲛⲁⲧⲛⲁ̅ ⲛ̅ⲧⲛ̅ϩⲓⲥⲉ",
+      "ⲉⲛϫⲓϣⲕⲁⲕ ⲉ ⲃⲟⲗ· ⲥⲉ ⲧⲙ̅ ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲛ· ⲙ̅ⲡⲣ̅ ⲧⲣⲉ",
+      "ⲩⲛⲟϫⲛ̅ ⲉ ⲧ|ⲕⲉϩⲉⲛⲛⲁ ⲛ̅ⲧⲛ̅ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ· ⟦i⟧[Fol. 94a col. 1 ⲗ̅ⲉ̅]⟦/i⟧",
+      "ⲙⲛ̅ ⲙⲉⲧⲁⲛⲟⲓⲁ ϩⲙ̅ ⲡⲙⲁ̅ ⲉⲧⲙ̅ⲙⲁⲩ· ⲥⲉⲛⲁⲟⲩⲱϣⲃ̅ ⲛ̅",
+      "ⲥⲉϫⲟⲟⲥ ⲛⲁⲛ ⲛ̅ϭⲓ ⲛⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ ⲣⲉϥⲧⲓⲙⲱⲣⲉⲓ ϩⲛ̅",
+      "ⲟⲩϭⲱⲛⲧ̅ ⲙⲛ̅ ⲟⲩⲁⲡⲓⲗⲏ̅ ϫⲉ ⲉⲧⲃⲉ ⲟⲩ ⲧⲉⲧⲛ̅ⲱϣ ⲉ ⲃⲟⲗ",
+      "ⲉ ⲡϫⲓⲛϫⲏ·",
+      "Ⲡⲙⲁ̅ ⲁⲛ ⲡⲉ ⲡⲁⲓ̈ ⲛ ⲱϣ ⲉ ⲃⲟⲗ· ⲁⲩϫⲟⲟⲩ",
+      "ⲉ ⲣⲱⲧⲛ̅ | ⲙ̅ ⲡⲉⲧ ⲛ̅ⲁⲁⲩ· ⲁⲩⲟϣⲟⲩ ⲉ ⲣⲱⲧⲛ̅ ⲙ̅ⲡⲉⲧ ⟦i⟧[Fol. 94a col. 2]⟦/i⟧",
+      "ⲛ̅ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲟⲩ· ⲁ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲉⲛⲕⲁϭⲉⲓ ⲉⲩⲥⲙ̅ⲙⲉ̅ ⲉ",
+      "ϩⲣⲁⲓ̈ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϩⲁ ⲣⲟⲛ ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲁⲛϩⲓⲥⲉ",
+      "ⲉⲛϫⲓϣⲕⲁⲕ ⲉ ⲃⲟⲗ ⲧⲉⲛϣⲟⲩⲱⲃⲉ ⲧⲉⲛⲧⲁⲥϩⲱⲱⲗⲉ·",
+      "Ⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲉⲧⲙ̅ⲙⲁⲩ ϣⲁⲣⲉ ⲛ̅ ⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ ⲧⲟⲣⲅⲏ",
+      "ⲉⲧ ϩⲓϫⲛ̅ ⲛ̅ ⲕⲟ|ⲗⲁⲥⲓⲥ ϣⲁⲩⲥⲱⲛϩ̅ ⲛ̅ ⲛⲉⲯⲩⲭⲏ ⲛ ⲛ̅ ⟦i⟧[Fol. 94b col. 1]⟦/i⟧",
+      "ⲣⲉϥⲣ̅ⲛⲟⲃⲉ ⲛ̅ ⲥⲉⲛⲟϫⲟⲩ ⲉⲛ ⲧⲁⲣⲧⲁⲣⲟⲥ ⲛ ⲁⲙⲛ̅ⲧⲉ·",
+      "ⲛ̅ⲥⲉⲧⲁϣⲟ̅ ⲛ̅ ⲛⲉⲩⲃⲁⲥⲁⲛⲟⲥ ⲉ ⲡⲉϩⲟⲩⲟ· ⲁⲩⲱ ⲉⲛ",
+      "ϣⲁⲛϩⲓⲥⲉ ⲉⲛ ⲣⲓⲙⲉ ⲛⲓⲙ ⲡⲉⲧ ⲛⲁⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲛ· ⲏ̅",
+      "ⲛⲓⲙ ⲡⲉⲧ ⲛⲁϣⲁⲛⲁϩⲧⲏϥ ϩⲁ ⲣⲟⲛ ⲙ̅ ⲡⲙⲁ̅ ⲉⲧⲙ̅ⲙⲁⲩ·",
+      "ⲏ̅ ⲛⲓⲙ ⲡⲉⲧ ⲛⲁϫⲓ ⲛ̅ ⲛⲉⲛⲣⲙ̅ⲉⲓⲟⲟⲩⲉ ⲛ̅ ⲧⲟⲟⲧⲛ̅ ⲛϥ̅ϫⲓ-",
+      "ⲧⲟⲩ ⲉⲛ ⲧⲟⲡⲟⲥ ⲛ̅ | ⲧⲙⲛⲧ̅ϣⲁⲛⲁϩⲧⲏϥ· ⲏ̅ ⲛⲓⲙ ϩⲛ̅ ⟦i⟧[Fol. 94b col. 2]⟦/i⟧",
+      "ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲡⲉⲧ ⲛⲁⲡⲁϩⲧϥ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉϫⲛ̅ ⲧⲉⲛ-",
+      "ⲑⲗⲓⲯⲓⲥ ⲙⲛ̅ ⲧⲉⲛⲁⲛⲁⲅⲕⲏ ⲉⲧⲛ̅ ⲛ̅ ϩⲏⲧⲥ̅· ⲉϣⲱⲡⲉ ⲉⲛ-",
+      "ϣⲁⲛⲙⲟⲩ ⲉⲙⲡ ⲛ̅ⲙⲉⲧⲁⲛⲟⲓ̈ ⲉϫⲛ̅ ⲛⲉⲛⲛⲟⲃⲉ·",
+      "Ⲛⲉⲧⲉ ⲙ̅ⲡ ⲛ̅ⲣ̅ ϩⲱⲃ ⲇⲉ ⲉ ⲣⲟⲟⲩ ⲙ̅ ⲡⲓ ⲙⲁ̅ ⲉⲛϣⲟⲟⲡ̅",
+      "ϩⲙ̅ ⲡⲥⲱⲙⲁ· ⲉⲛⲁ|ϩⲉ ⲉ ⲣⲟⲟⲩ ⲧⲱⲛ ⲉⲧⲣⲉⲩⲃⲟⲏⲑⲉⲓ ⟦i⟧[Fol. 95a col. 1 ⲗ̅ⲍ̅]⟦/i⟧",
+      "ⲉ ⲣⲟⲛ ϩⲙ̅ ⲡⲙⲁ̅ ⲉⲧⲙ̅ⲙⲁⲩ· ⲙⲛ̅ ϩⲁⲧ̅ ⲟⲩⲇⲉ ⲙⲛ̅",
+      "ⲛⲟⲩⲃ ⲙⲛ̅ ⲙⲁ̅ ⲛ ⲉⲗⲟⲟⲗⲉ ⲟⲩⲇⲉ ϭⲉ ⲕⲧⲏⲥⲓⲥ ⲛⲁϣ-",
+      "ⲃⲟⲏⲑⲉⲓ ⲉ ⲣⲟⲛ ⲙ̅ ⲡⲙⲁ̅ ⲉⲧⲙ̅ⲙⲁⲩ·",
+      "Ⲟⲩⲇⲉ ⲙⲛ̅ ⲟⲩⲉⲓ̈ⲱⲧ̅ ⲛⲁϣⲓⲛⲉ ⲛ̅ⲥⲁ ϣⲏⲣⲉ ⲙ̅ ⲡⲙⲁ̅",
+      "ⲉⲧⲙ̅ⲙⲁⲩ· ⲟⲩⲇⲉ ⲙⲛ̅ ⲙⲁⲁⲩ ⲛⲁϣⲓⲛⲉ ⲛ̅ⲥⲁ ϣⲉⲉⲣⲉ |",
+      "ⲟⲩⲇⲉ ⲙⲛ̅ ϣⲏⲣⲉ ⲛⲁϣⲃⲟⲏⲑⲉⲓ̈ ⲉⲛⲉϥⲉⲓ̈ⲟⲧⲉ· ⲟⲩⲇⲉ ⲙⲛ̅ ⟦i⟧[Fol. 95a col. 2]⟦/i⟧",
+      "ⲟⲩⲥⲟⲛ ⲛⲁϣⲃⲟⲏⲑⲉⲓ̈ ⲉ ⲡⲉϥⲥⲟⲛ· ⲙⲛ̅ ⲗⲁⲁⲩ ϩⲛ̅ ⲛⲁⲓ̈"
+     ]
+    }
+   ],
+   "ours": [
+    "find it. Let us not fall into toil, and he not hear us in that place. Let us not fall into the hands of merciless ones, and toil, crying out, and they not hear us. Let us not be thrown into Gehenna, and then seek repentance; there is no repentance in that place. The punishing angels will answer and say to us, in anger and threat, “Why do you cry out in vain? This is not the place for crying out. They told you what to do; they read it to you many times, and you did not listen to them. The saints used to pray to God for you, saying, ‘We have laboured, crying out; our voice has grown hoarse.’”",
+    "In that hour the angels of wrath who are over the punishments bind the souls of the sinners and throw them into the Tartarus of Amente, and multiply their torments still more. And when we labour, weeping, who will hear us? Or who will have compassion on us in that place? Or who will take our tears from us and carry them to the places of compassion? Or who among the saints will entreat God for our affliction and the distress in which we are, if we die without having repented of our sins? Those we did not work for here while we were in the body — where shall we find them to help us in that place? Neither silver nor gold nor vineyards nor possessions can help us in that place. No father can seek out a son in that place; no mother can seek out a daughter; no son can help his fathers; no brother can help his brother. None of these"
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲁϣⲱⲡⲉ ⲛ̅ ⲥⲱⲧⲉ ⲛ̅ ⲧⲉⲛⲯⲩⲭⲏ ⲛ̅ ⲉⲃⲓⲏⲛ· ⲁⲗⲗⲁ ⲉⲣⲉ",
+      "ⲡⲟⲩⲁ̅ ⲡⲟⲩⲁ̅ ⲛⲁϥⲓ ϩⲁ ⲧⲉϥ ⲉⲧⲡⲱ̅· ϩⲛ̅ ⲛ̅ ⲕⲟⲗⲁⲥⲓⲥ ⲉⲧ",
+      "ϥ̅ ⲛ̅ ϩⲏⲧⲟⲩ·",
+      "Ⲁⲩⲱ ⲟⲛ ⲁϥⲟⲩⲱ̅ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ⲛ̅ϭⲓ ⲡⲥⲱⲧⲏⲣ ϫⲉ |",
+      "⟦i⟧[Fol. 95b col. 1]⟦/i⟧ ⲡⲉⲧ ⲙⲉ̅ ⲛ̅ ⲉⲓ̈ⲱⲧ ϩⲓ ⲙⲁⲁⲩ ⲛ̅ ϩⲟⲩⲉ ⲉ ⲣⲟⲓ̈· ϥ̅ⲙ̅ϣⲁ̅",
+      "ⲙ̅ⲙⲟⲓ̈ ⲁⲛ· ⲁⲩⲱ ⲡⲉⲧ ⲛⲁⲕⲁ ϣⲏⲣ̅ⲉ ⲁⲛ ⲛ̅ⲥⲱϥ ϩⲓ",
+      "ϣⲉⲉⲣⲉ ⲛϥ̅ϥⲓ ⲙ̅ ⲡⲉϥⲥ⳨ⲟ̅ⲥ̅ ⲛϥ̅ ⲟⲩⲁϩϥ̅ ⲛ̅ⲥⲱⲓ̈ ϥ̅ ⲙ̅ϣⲁ̅",
+      "ⲙ̅ⲙⲟⲓ̈ ⲁⲛ· ⲁⲩⲱ ϥⲛⲁⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲁⲛ ⲛ̅ ⲧⲙⲛ̅ⲧⲉⲣⲟ̅",
+      "ⲛ ⲙ̅ ⲙⲏⲩⲉ:",
+      "Ⲱ̅ ϫⲉ ⲟⲩϩⲟⲧⲉ ⲛ ⲁϣ ⲛ̅ ϭⲟⲧ̅ ⲡⲉ ϩⲉ̅ ⲉ ϩⲣⲁⲓ̈ ⲉⲛϭⲓϫ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉⲧ ⲟⲛϩ̅· ⲙ̅ ⲡⲛⲁⲩ ⲙ̅ ⲡⲉⲛϭⲙ̅ ⲡϣⲓⲛⲉ· |",
+      "⟦i⟧[Fol. 95b col. 2]⟦/i⟧ Ϥ̅ϩⲉⲣⲙⲏⲛⲉⲩⲉ ⲛⲁⲛ ⲙ̅ ⲡϣⲁϫⲉ ⲛ̅ϭⲓ ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ",
+      "ⲉⲧ ⲟⲩⲁⲁⲃ· ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲡ ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ ⲁⲛⲟⲕ",
+      "ⲡⲣⲱⲙⲉ ⲛⲓⲙ ⲡⲉⲧ ⲛⲁϣⲛⲁϩⲙⲉⲧ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲥⲱⲙⲁ",
+      "ⲙ̅ ⲡⲉⲓ ⲙⲟⲩ· ⲱ̅ ⲧⲉⲓ̈ ⲛⲟϭ ⲛ̅ ϩⲟⲧⲉ ⲙⲛ̅ ⲧⲉⲓ̈ ⲛⲟϭ ⲛ̅",
+      "ⲑⲗⲓⲯⲓⲥ ⲉⲧ ⲛⲁϣⲱⲡⲉ ⲙ̅ ⲯⲩⲭⲏ ⲛⲓⲙ ⲙ̅ ⲡⲛⲁⲩ ⲉⲧ",
+      "⟦i⟧[Fol. 96a col. 1 ⲗ̅ⲑ̅]⟦/i⟧ ⲟⲩⲛⲁⲉⲓⲛⲉ ⲙ̅ⲙⲟⲟⲩ ⲉ ϩⲣⲁⲓ̈ | ϩⲛ̅ ⲛⲉⲛⲙⲉⲗⲟⲥ·",
+      "Ⲙ̅ ⲡⲛⲁⲩ ⲉⲣⲉ ⲡⲛⲟϭ ⲛ̅ ϩⲗⲟⲥⲧⲛ̅ ⲛ̅ ⲕⲁⲕⲉ ⲛⲁϩⲱⲃⲥ̅",
+      "ⲉ ⲃⲟⲗ ⲉ ϫⲱⲛ· ⲉϥⲟ̅ ⲛ̅ ⲕⲁⲕⲉ ϩⲓⲣⲛ̅ ⲛⲉⲛⲃⲁⲗ· ⲉϥ-",
+      "ⲡⲟⲣϣ̅ ⲉ ⲃⲟⲗ ⲉϫⲙ̅ ⲡⲟⲩⲟⲉⲓⲛ ⲧⲏⲣϥ̅· ⲙ̅ ⲡⲉⲛϩⲏⲧ̅ ⲡⲉ",
+      "ϣⲧⲟⲣⲧⲣ̅ ⲙ̅ⲙⲁⲧⲉ ⲛ̅ ⲛⲉ ⲛⲧⲁⲩⲉⲓ̈ ⲛ̅ⲥⲱⲛ ⲙⲛ̅ ⲑⲟⲧⲉ ⲛ̅",
+      "ⲧⲉⲩⲙⲟⲣⲫⲏ· ⲥⲉⲣⲱϣⲉ ⲉ ⲣⲟⲛ· ⲙⲛ̅ ⲡⲉⲕⲣⲟⲙⲣⲙ̅ ⲛ̅",
+      "⟦i⟧[Fol. 96a col. 2]⟦/i⟧ ⲧⲉⲩϩⲓⲕⲱⲛ· ⲁⲩⲱ | ⲡⲉϩⲣⲟϫⲣⲉϫ ⲛ̅ ⲛⲉⲩⲟⲃϩⲉ· ⲙⲛ̅",
+      "ⲡϭⲱⲛⲧ̅ ⲛ̅ ⲛⲉⲩⲃⲁⲗ· ⲙⲛ̅ ⲡⲛⲟⲉⲓⲛ ⲛ̅ ⲛⲉⲩⲙⲉⲗⲟⲥ· ⲙⲛ̅",
+      "ⲧϭⲓⲛⲙⲟⲟϣⲉ ⲛ̅ ⲛⲉⲩⲟⲩⲉⲣⲏⲧⲉ· ⲙⲛ̅ ⲡϩⲙ̅ϩⲙ̅ ⲛ̅ ⲛⲉⲩ-",
+      "ⲥⲡⲟⲧⲟⲩ· ⲙⲛ̅ ⲑⲉ ⲧⲏⲣⲥ̅ ⲉⲧⲟⲩⲟ̅ ⲛ ⲟⲩⲁϩⲉⲓ̈ⲏⲧ̅ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲣⲟⲛ· ⲉϩⲛⲁⲩ ⲉ ⲟⲙⲕⲛ̅·",
+      "Ⲉⲛϣⲁⲛⲛⲁⲩ ⲉ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ⲙ̅ⲡⲉⲛ ⲙ̅ⲧⲟ̅ ⲉ ⲃⲟⲗ· ⲟⲩ",
+      "⟦i⟧[Fol. 96b col. 1 ⲙ̅ⲁ̅ (sic)]⟦/i⟧ ⲡⲉ ⲧⲛ̅ⲛⲁϫⲟⲟϥ ⲏ̅ ⲟⲩ ⲡⲉ ⲧⲛ̅|ⲛⲁⲧⲁⲩⲟϥ· ⲏ̅ ⲉⲣⲉ",
+      "ⲧⲉⲛⲧⲁⲡⲣⲟ̅ ⲛⲁϣⲁϫⲉ ⲛ ⲁϣ ⲛ̅ϩⲉ· ⲉⲛⲁϣⲡⲱⲧ̅ ⲉ ⲧⲱⲛ·",
+      "ⲏ̅ ⲉⲛⲁϩⲟⲡⲛ̅ ⲛ ⲁϣ ⲙ̅ ⲙⲁ̅· ⲙⲛ̅ ⲑⲉ ⲅⲁⲣ ⲛ ⲣ̅ ⲃⲟⲗ ⲉ",
+      "ⲛⲉⲩϭⲓϫ· ⲟⲩⲇⲉ ⲙⲛ̅ ⲑⲉ ⲙ̅ ⲡⲱⲧ̅ ⲥⲁ ⲗⲁⲁⲩ· ⲛ̅ⲥⲁ̅",
+      "ⲛⲁϩⲣⲙ̅ ⲡϩⲟ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "Ϥⲥⲏϩ ⲅⲁⲣ ϫⲉ ⲉⲓ̈ⲛⲁⲡⲱⲧ̅ ⲉ ⲧⲱⲛ ⲥⲁ ⲃⲟⲗ ⲙ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "can become a redeemer of our poor soul; but each one will carry his own burden in the punishments that are there. And again the Saviour said, “Whoever loves father or mother more than me is not worthy of me; and whoever does not leave son or daughter and take up his cross and follow me is not worthy of me, and will not inherit the kingdom of heaven.”",
+    "O, what a fearful thing it is to fall into the hands of the living God at the hour of our visitation! The holy apostle interprets the word for us, saying, “Wretched man that I am! Who will save me from the body of this death?” O, this great fear and this great affliction that will come upon every soul at the hour when they will be brought out of our members! At the hour when the great cloud of darkness will cover us over, being darkness before our eyes, spreading out over all the light; when our heart is greatly troubled at those who have come for us, and at the terror of their form, and they look at us, with the gloom of their faces, and the gnashing of their teeth, and the anger of their eyes, and the shaking of their limbs, and the gait of their feet, and the muttering of their lips, and their whole manner, being merciless toward us, ready to swallow us up. When we see all these before us, what shall we say, or what shall we tell? How will our mouth be able to speak? Where shall we flee? Or where shall we hide? For there is no way to escape their hands, nor any way to flee anywhere from the face of God. For it is written, “Where shall I flee from your face? Or where shall I flee from your Spirit?”"
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉⲕϩⲟ̅· ⲏ̅ ⲉⲓ̈ⲛⲁⲡⲱⲧ̅ ⲉ ⲧⲱⲛ ⲥⲁ ⲃⲟⲗ ⲙ̅ ⲡⲉⲕⲡⲛⲁ̅·",
+      "ⲙⲁⲣⲛ̅ ⲉⲓ̈ⲙⲉ ϭⲉ ⲟⲩⲛ ϫⲉ ⲁϣ | ⲛⲉ ⲛⲡⲁϩⲣⲉ ⲉⲧ ⲛⲁⲑⲉ- ⟦i⟧[Fol. 96b col. 2]⟦/i⟧",
+      "ⲣⲁⲡⲉⲩⲉ ⲙ̅ ⲡⲉⲓ̈ ⲛⲟϭ ⲛ̅ ϣⲱⲛⲉ· ⲏ̅ ⲟⲩ ⲡⲉ ⲧⲛⲁϩⲱⲃⲥ̅",
+      "ⲉ ⲃⲟⲗ ⲉϫⲛ̅ ⲧⲉⲓ ⲛⲟϭ ⲙ̅ ⲡⲗⲏⲅⲏ̅ ⲛ̅ ⲧⲉⲓ ⲙⲓⲛⲉ·",
+      "Ⲙⲛ̅ ϩⲁⲧ̅ ⲟⲩⲇⲉ ⲙⲛ̅ ⲛⲟⲩⲃ· ⲙⲛ̅ ⲭⲣⲏⲙⲁ ⲙⲛ̅",
+      "ⲙⲛⲧ̅ⲣⲙ̅ⲙⲁⲟ̅· ⲙⲛ̅ ⲗⲁⲁⲩ ⲅⲁⲣ ϩⲛ̅ ⲛⲁⲓ̈ ⲛⲁϣⲣ̅ ⲡⲁϩⲣⲉ",
+      "ⲉ ⲣⲟⲛ· ⲟⲩⲇⲉ ⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅ ⲙⲛ̅ ⲛⲉ|ⲧ ⲛ̅ ϩⲏⲧϥ̅ ⟦i⟧[Fol. 97a col. 1 ⲗ̅ⲓ̅ⲅ̅]⟦/i⟧",
+      "ⲛⲁϣⲃⲟⲏⲑⲉⲓ ⲉ ⲣⲟⲛ ⲁⲛ· ⲧⲛ̅ⲛⲁϩⲉ ⲅⲁⲣ ⲁⲛ ⲉ ⲡⲁϩⲣⲉ",
+      "ⲉⲑⲉⲣⲁⲡⲉⲩⲉ ⲙ̅ⲙⲟⲛ ⲉⲙⲏⲧⲧⲉⲓ ⲉ ⲡⲉϣⲗⲏⲗ ⲙⲛ̅ ⲧⲛⲏⲥ-",
+      "ⲧⲓⲁ ⲙⲛ̅ ⲡⲧⲃ̅ⲃⲟ̅· ⲛⲁⲓ̈ ⲅⲁⲣ ⲛ̅ ⲧⲉⲓ̈ ⲙⲓⲛⲉ ⲛⲉⲧ ⲉⲩⲛ̅ϣ-",
+      "ϭⲟⲙ ⲙ̅ⲙⲟⲟⲩ ⲉ ϩⲱⲃⲥ̅ ⲉ ⲃⲟⲗ ⲉ ϫⲱⲛ ⲙ̅ ⲡⲛⲁⲩ ⲛ̅",
+      "ⲧⲉⲛⲁⲛⲁⲅⲕⲏ̅·",
+      "Ⲙⲁⲣⲛ̅ ⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲙ̅ ⲡϫⲟⲉⲓⲥ ⲙ̅ ⲡⲧⲏⲣϥ̅ ⲓ̅ⲥ̅ ⲡϣⲏⲣⲉ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉⲧ ⲟⲛϩ̅· ⲡⲉⲛ|ⲧⲁϥⲡⲗⲁⲥⲥⲉ ⲛ̅ ⲛⲓϥⲉ ⟦i⟧[Fol. 97a col. 2]⟦/i⟧",
+      "ⲛⲓⲙ· ⲁⲩⲱ ⲙ̅ ⲡⲏⲩⲉ ⲙⲛ̅ ⲡⲕⲁϩ· ⲑⲁⲗⲁⲥⲥⲁ̅ ⲙⲛ̅",
+      "ⲛⲓ̈ⲉⲣⲱⲟⲩ· ⲡϫⲟⲉⲓⲥ ⲛ̅ ⲛⲉⲧ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ ⲙⲛ̅ ⲛⲉⲧ",
+      "ϩⲓϫⲙ̅ ⲡⲕⲁϩ ⲡⲉⲧⲉ ⲧⲱϥ ⲧⲉ ⲧⲉⲝⲟⲩⲥⲓⲁ ⲙⲁⲩⲁⲁϥ·",
+      "ⲉϥϣⲟⲟⲡ̅ ϩⲙ̅ ⲡⲓⲱⲧ̅· ⲉⲣⲉ ⲡⲓⲱⲧ̅ ϣⲟⲟⲡ̅ ⲛ̅ ϩⲏⲧϥ̅·",
+      "Ⲉϥⲱϣ ⲉ ⲃⲟⲗ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ̅ ⲙⲁ ⲧⲟⲩ-",
+      "ϫⲟⲓ̈ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲉⲓ̈ ⲟⲩⲛⲟⲩ· ⲁⲩⲱ ⲟⲛ ϫⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ̅",
+      "ⲉϣϫⲉ ⲟⲩⲛϣϫⲟⲙ ⲙⲁⲣⲉ | ⲡⲉⲓ̈ ⲁⲡⲟⲧ̅ ⲥⲁⲁⲧ̅· ⲡⲗⲏⲛ ⟦i⟧[Fol. 97b col. 1]⟦/i⟧",
+      "ⲙⲁⲣⲉ ⲡⲉⲕⲟⲩⲱϣ ϣⲱⲡⲉ ⲡⲱⲓ̈ ⲁⲛ· ⲉⲛⲉϥϣⲗⲏⲗ ⲇⲉ",
+      "ϣⲁⲁ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ ⲥⲟⲡ̅ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲉϣϫⲉ ⲡⲉⲕⲟⲩⲱϣ",
+      "ⲡⲉ ⲡⲁⲓ̈ ⲙⲁⲣⲉϥϣⲱⲡⲉ·",
+      "Ϭⲱϣ̅ⲧ̅ ⲛ̅ⲧⲉⲧⲛ̅ⲛⲁⲩ ⲉ ⲡⲉⲓ̈ ϣⲁϫⲉ ⲛ̅ ϩⲟⲧⲉ ⲛ̅ⲧⲁ",
+      "ⲡϫⲟⲉⲓⲥ ⲙ̅ ⲡⲧⲏⲣϥ̅ ϫⲟⲟϥ ⲉⲛ ⲉϥⲣ̅ ϩⲟⲧⲉ ⲁⲛ ϩⲏⲧϥ̅ ⲙ̅",
+      "ⲡⲙⲟⲩ· ⲛ̅ⲧⲟϥ ⲅⲁⲣ ⲡⲉⲧⲟ̅ ⲛ ⲉⲝⲟⲩⲥⲓⲁ ⲙ̅ ⲡⲙⲟⲩ·",
+      "ⲁⲩⲱ ⲛ̅ⲧⲟϥ ⲡⲉⲧⲟ̅ ⲛ̅ ϫⲟⲉⲓⲥ ⲉ|ⲣⲟϥ· ⲁⲗⲗⲁ ⲉ ⲃⲟⲗ ⟦i⟧[Fol. 97b col. 2]⟦/i⟧",
+      "ϫⲉ ⲟⲩⲛⲟⲩⲧⲉ ⲉϥϣⲟⲟⲡ̅ ϩⲛ̅ ⲟⲩⲉⲟⲟⲩ ⲉϥϫⲟⲥⲉ· ⲉ ⲁϥ-",
+      "ϣⲱⲡⲉ ϩⲛ̅ ⲟⲩⲥⲙⲟⲧ ⲛ̅ ⲑⲃ̅ⲃⲓⲟ̅ ⲛ̅ ⲣⲱⲙⲉ· ⲉ ⲧⲣⲉ ϥϫⲓ",
+      "ϯⲡⲉ ⲙ̅ ⲡⲙⲟⲩ ϩⲁ ⲡⲧⲏⲣϥ̅· ⲛⲉⲥⲡⲣⲉⲡⲉⲓ ⲅⲁⲣ ⲛⲁϥ",
+      "ⲡⲉ· ⲁⲩⲱ ⲥⲉⲛⲁⲡⲁⲣⲁⲇⲓⲇⲟⲩ ⲙ̅ⲙⲟϥ ⲉⲛϭⲓϫ ⲛ ⲛ̅",
+      "ⲣⲉϥⲣ̅ⲛⲟⲃⲉ·",
+      "Ⲉⲧⲃⲉ ⲡⲁⲓ̈ ⲁϥⲧⲁⲙⲉ ⲟⲩⲟⲛ | ⲛⲓⲙ ϫⲉ ⲟⲩⲛⲟϭ ⲧⲉ ⲧⲁ- ⟦i⟧[Fol. 98a col. 1 ⲙ̅ⲉ̅]⟦/i⟧"
+     ]
+    }
+   ],
+   "ours": [
+    "Let us know, then, what remedies will heal this great sickness, or what will cover over this great wound. Neither silver nor gold, nor money nor riches; for none of these can be a remedy for us, nor can the whole world and what is in it help us. We shall find no remedy to heal us except prayer and fasting and purity; for these are the things that can cover us in the hour of our distress.",
+    "Let us remember the Lord of all, Iēsous (Jesus), the Son of the living God, who formed every breath, and the heavens and the earth, the sea and the rivers; the Lord of what is in heaven and what is on earth, to whom alone authority belongs; who is in the Father, and the Father is in him; who cried out, saying, “My Father, save me from this hour”; and again, “My Father, if it is possible, let this cup pass from me; yet let not my will be done,” and he prayed up to three times, saying, “If this is your will, let it be done.” Look and see this fearful word which the Lord of all spoke — not as one who feared death, for it is he who has authority over death, and he is its lord — but because, being God in exalted glory, he had come to be in the form of the humility of men, to taste death for all; for it was fitting for him, and they were going to hand him over into the hands of sinners. That is why he showed everyone that great is the"
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲁⲅⲕⲏ ⲙ̅ ⲡⲙⲟⲩ ⲉⲧ ⲛⲁⲉⲓ̈ ⲉ ϩⲣⲁⲓ̈ ⲉϫⲙ̅ ⲯⲩⲭⲏ ⲛⲓⲙ",
+      "ⲛ̅ ⲣⲱⲙⲉ ⲙ̅ ⲡⲛⲁⲩ ⲙ̅ ⲡⲉⲩϭⲙ̅ⲡϣⲓⲛⲉ· ⲡⲉϩⲟⲟⲩ ⲅⲁⲣ",
+      "ⲉⲧⲙ̅ⲙⲁⲩ ⲟⲩϩⲟⲟⲩ ⲡⲉ ⲛ̅ ⲑⲗⲓⲯⲓⲥ ϩⲓ ⲁⲛⲁⲅⲕⲏ ϩⲓ",
+      "ⲁϣⲁϩⲟⲙ ϣⲁⲛⲧ ⲛ̅ⲡⲁⲣⲁⲅⲉ ⲙ̅ ⲡⲉⲓ̈ ⲛⲟϭ ⲛ̅ ⲕⲓⲛⲇⲩⲛⲟⲥ",
+      "ⲉⲧ ⲙⲉϩ ⲛ̅ ϩⲟⲧⲉ·",
+      "Ⲉⲛⲉ ⲛⲧⲁⲛⲕⲁ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ ⲅⲁⲣ ⲛⲁⲛ ⲡⲉ ⲛ̅ ϣⲃⲏⲣ",
+      "⟦i⟧[Fol. 98a col. 2]⟦/i⟧ ⲣ̅ ϩⲱⲃ ϣⲁⲁ ⲃⲟⲗ ⲛⲉⲛⲁ|ϩⲉ ⲉ ⲣⲟⲥ ⲡⲉ ⲛ̅ⲧⲉⲩⲛⲟⲩ",
+      "ⲛ̅ⲧⲛ̅ϫⲟⲟⲩⲥ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲡⲉⲓ̈ⲱⲧ ⲛ ⲧ̅ⲙⲛ̅ⲧⲁ-",
+      "ⲅⲁⲑⲟⲥ ⲛϥ̅ⲛⲁϩⲙⲛ̅ ϩⲛ̅ ⲛⲉⲓ̈ ⲁⲛⲁⲅⲕⲏ ⲧⲏⲣⲟⲩ ⲙⲛ̅ ⲛⲉⲓ̈",
+      "ⲑⲗⲓⲯⲓⲥ ⲉⲧ ϩⲓ ϫⲱⲛ· ⲛⲥ̅ϥⲓⲧⲛ̅ ⲛ̅ ⲧⲟⲟⲧⲟⲩ ⲛⲉⲓ̈ ⲁⲅⲅⲉⲗⲟⲥ",
+      "ⲛ ⲟⲩⲁϩⲉⲓ̈ⲏⲧ̅ ⲛ ⲁⲧ ⲛⲁ̅·",
+      "Ⲉⲛⲉ ⲛⲧⲁⲛⲕⲁ ⲡⲉⲑⲃ̅ⲃⲓⲟ̅ ⲛⲁⲛ ⲡⲉ ⲛ̅ ϣⲃⲣ̅ ⲣ̅ ϩⲱⲃ·",
+      "⟦i⟧[Fol. 98b col. 1]⟦/i⟧ ⲉⲛ ⲉϥⲛⲁⲗⲟ̅ ⲁⲛ ⲡⲉ ⲉϥⲡⲁϩⲧ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϣⲁⲛ|ⲧϥ̅",
+      "ⲧⲛ̅ⲛⲟⲟⲩ ⲛϥ̅ϫⲓⲧⲛ̅ ϩⲛ̅ ⲟⲩⲣⲁϣⲉ ⲉ ⲡⲧⲟⲡ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ϩⲙ̅ ⲡⲕⲁϩ ⲛ̅ ⲛⲉⲧ ⲟⲛϩ̅· ⲉⲛⲉ ⲛⲧⲁⲛⲕⲁ ⲧⲁⲅⲁⲡⲏ̅",
+      "ⲛⲁⲛ ⲡⲉ ⲛ̅ ϣⲃⲣ̅ ⲣ̅ ϩⲱⲃ· ⲛⲉⲩⲛⲁⲗⲟ̅ ⲁⲛ ⲡⲉ ⲉⲩⲡⲁⲣⲁ-",
+      "ⲕⲁⲗⲉⲓ ⲙ̅ ⲡⲛⲁⲏⲧ̅ ⲡⲓⲱⲧ̅ ⲛ̅ ⲧⲙⲛ̅ⲧϣⲁⲛⲁϩⲧⲏϥ ϣⲁⲛⲧ ϥ̅",
+      "ϫⲟⲟⲩ ⲛ̅ⲥⲱⲛ ⲛ̅ⲥⲉϫⲓⲧⲛ̅ ϩⲛ̅ ⲟⲩⲣⲁϣⲉ ⲉ ϩⲟⲩⲛ ⲉⲛ ⲧⲟⲡⲟⲥ",
+      "ⲉⲧ ⲧⲁⲓ̈ⲏⲩ ⲛ̅ⲧⲉ ⲉⲓ̈ⲗⲏⲙ̅ ⲛ ⲧ̅ⲡⲉ· ⲛ̅ⲥⲉⲧⲁⲁⲛ ⲛ̅ ⲇⲱⲣⲟⲛ",
+      "ⲙ̅ ⲡⲙⲉⲣⲓⲧ̅·",
+      "⟦i⟧[Fol. 98b col. 2]⟦/i⟧ Ⲉϣⲱⲡⲉ ⲇⲉ ⲙⲛ̅ⲧ ⲁⲛ ⲗⲁ|ⲁⲩ ϩⲛ̅ ⲛⲁⲓ̈ ⲉⲩϣⲟⲟⲡ",
+      "ⲛⲁⲛ ⲛ̅ ϣⲃⲣ̅ ⲣ̅ ϩⲱⲃ· ⲉⲓⲙⲉ ϫⲉ ⲉⲛϣⲁⲛϩⲓⲥⲉ ⲉⲛⲱϣ",
+      "ⲉⲃⲟⲗ ϩⲛ̅ ⲛ̅ ⲕⲟⲗⲁⲥⲓⲥ ⲉⲛⲣⲓⲙⲉ ϩⲛ̅ ⲟⲩⲙⲛⲧ̅ ⲉⲃⲓⲏⲛ̅",
+      "ⲧⲙ̅ ⲧⲉ ⲗⲁⲁⲩ ⲛ̅ⲛⲁ̅ ϣⲱⲡⲉ ⲛⲁⲛ·",
+      "Ⲁⲗⲗⲁ ⲉⲣⲉ ⲛ ⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ ⲣⲉϥⲧⲓⲙⲱⲣⲉⲓ̈ ⲛⲁϭⲱⲛⲧ̅",
+      "ⲉ ⲣⲟⲛ ⲡⲉ ⲛ̅ⲥⲉⲛⲉϭⲛⲟⲩϭⲛ̅ ϩⲛ̅ ⲟⲩⲙⲛⲧ̅ ⲁⲧ ⲛⲁ̅ ⲛ̅ⲥⲉⲧⲓ-",
+      "⟦i⟧[Fol. 99a col. 1 ⲙ̅ⲍ̅]⟦/i⟧ ⲙⲱⲣⲉⲓ ⲙ̅ⲙⲟⲛ ⲉ ⲡⲉϩⲟⲩⲟ̅· ⲉ|ⲡⲓⲇⲏ ⲙⲛ̅ⲧⲁⲩ ⲙ̅ⲙⲁⲩ",
+      "ⲛ ⲧ̅ⲙⲛⲧ̅ⲛⲁⲏⲧ̅ ⲉ ⲧⲣⲉ ⲩϣⲁⲛⲁϩⲧⲏⲩ ϩⲁ ⲛⲉⲯⲩⲭⲟⲟⲩⲉ·",
+      "ⲁⲗⲗⲁ ϩⲉⲛⲟⲩⲁϩⲉⲓ̈ⲏⲧ̅ ⲛⲉ ⲛ ⲁⲧ ⲛⲁ̅· ⲡⲉⲩϩⲱⲃ ϩⲱⲟⲩ",
+      "ⲡⲉ ⲡⲁⲓ̈ ⲉ ⲧⲣⲉ ⲩⲃⲁⲥⲁⲛⲓⲍⲉ ⲛ ⲛⲉⲯⲩⲭⲏ ⲛ ⲛ̅ ⲣⲉϥⲣ̅ⲛⲟⲃⲉ·",
+      "Ⲱ̅ ⲟⲩϩⲟⲧⲉ ⲡⲉ ϩⲉ ⲉϩⲣⲁⲓ̈ ⲉⲛ ⲧⲟⲡⲟⲥ ⲛ ⲁⲧ ϭⲙ̅",
+      "ⲡⲉⲩϣⲓⲛⲉ ⲕⲁⲧⲁ ⲡⲉⲧ ⲥⲏϩ· ϫⲉ ⲉⲣⲉ ⲡⲉⲧⲉ ⲛϥ̅ ⲣ̅ ϩⲟⲧⲉ",
+      "⟦i⟧[Fol. 99a col. 2]⟦/i⟧ ⲁⲛ ⲛⲁϣⲱ|ⲡⲉ ϩⲛ̅ ϩⲉⲛⲙⲁ̅ ⲉⲙⲡϣⲁ ⲉⲛⲉϩ ϭⲓⲛⲉ ⲁⲛ",
+      "ⲙ̅ⲡⲉⲩϣⲓⲛⲉ·"
+     ]
+    }
+   ],
+   "ours": [
+    "distress of death that will come upon every soul of man at the hour of their visitation. For that day is a day of affliction, of distress and of sighing, until we pass through this great danger that is full of fear.",
+    "For if we had made repentance a fellow worker for ourselves to the end, we would find it at once, and send it before God, the Father of goodness, and he would save us from all these distresses and these afflictions that are upon us, and it would take us out of the hands of these merciless angels. If we had made humility a fellow worker for ourselves, it would not cease entreating God until he took us up and brought us with joy to the place of the saints, in the land of the living. If we had made love a fellow worker for ourselves, it would not cease beseeching the merciful one, the Father of compassion, until he sent for us and they brought us with joy into the honoured places of the Ierousalēm (Jerusalem) of heaven and gave us as a gift to the beloved.",
+    "But if we have none of these as fellow workers for us, know that when we toil, crying out from the punishments, weeping in wretchedness, no mercy at all will come to us. Rather, the punishing angels will be angry with us and reproach us without mercy, and punish us still more, since they have no mercy to show compassion on souls; they are merciless ones, and this is their work, to torment the souls of sinners. O, it is a fearful thing to fall into the places that cannot be visited, as it is written: “The one who does not fear will be in places where he will never be visited.”"
+   ]
+  },
+  {
+   "n": "10",
+   "label": "Page 10",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲱ̅ ⲟⲩⲙⲛⲧ̅ⲉⲃⲓⲏⲛ ⲛ ⲁϣ ⲛ̅ ϭⲟⲧ̅ ⲧⲉⲧⲛⲁⲧⲁϩⲉ ⲛⲁⲓ̈",
+      "ⲉⲛⲧⲁⲩⲧⲁⲗⲉ ⲡⲣⲁⲛ ⲉⲧ ⲟⲩⲁⲁⲃ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱⲟⲩ ϫⲉ",
+      "ⲟⲩⲏⲏⲃ ϩⲓ ⲙⲟⲛⲁⲭⲟⲥ· ⲉⲩⲕⲁⲧⲁⲫⲣⲟⲛⲉⲓ ⲛ ⲛ̅ ⲉⲛⲧⲟⲗⲏ̅",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲛ̅ ⲣⲉϥⲣ̅ⲛⲟⲃⲉ ⲉⲧ ϩⲛ̅ ⲛ̅ ⲕⲟⲗⲁⲥⲓⲥ ⲛⲁ-",
+      "ⲛⲉϭⲛⲟⲩϭⲟⲩ ⲛ̅ ⲥⲉϫⲟⲟⲥ ⲛⲁⲩ ϫⲉ ⲉⲥⲧⲱ̅ ⲁⲛⲟⲛ ϫⲉ ⲁⲛ",
+      "ⲣ̅ ⲛⲟⲃⲉ· | ϫⲉ ⲉⲛ ϩⲙ̅ ⲡⲣⲟⲟⲩϣ ⲛ̅ ⲛⲉϩⲃⲏⲩⲉ ⲙ̅ ⲡⲃⲓⲟⲥ· ⟦i⟧[Fol. 99b col. 1]⟦/i⟧",
+      "ⲁⲛⲡⲗⲁⲛⲁ̅ ϩⲙ̅ ⲡⲥⲱⲣⲙ̅ ⲛ̅ ⲑⲩⲗⲩ· ⲛ̅ⲧⲱⲧⲛ̅ ϩⲱⲧ ⲧⲏⲩⲧⲛ̅",
+      "ⲉⲧⲉⲧⲛ̅ ⲣ̅ ⲟⲩ ⲙ̅ ⲡⲉⲓ̈ ⲙⲁ̅ ϩⲛ̅ ⲛⲉⲓ̈ ⲕⲟⲗⲁⲥⲓⲥ ⲛ ⲁⲧ",
+      "ⲱϫⲛ̅· ⲙⲏ̅ ⲛ̅ⲧⲱⲧⲛ̅ ⲁⲛ ⲛⲉⲧ ⲫⲟⲣⲉⲓ̈ ⲙ̅ ⲡⲉⲥⲭⲏⲙⲁ̅ ⲛ",
+      "ⲧⲙⲛ̅ⲧⲉⲩⲥⲉⲃⲏⲥ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ·",
+      "Ⲱ̅ ⲟⲩⲛⲟϭ ⲡⲉ ⲡϣⲓⲡⲉ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲉⲙⲛ̅ ϩⲁⲏ̅ ⲟⲩⲏϩ",
+      "ⲛ̅ⲥⲱϥ· ⲁⲗⲗⲁ ⲉϥⲙⲏⲛ ⲉ ⲃⲟⲗ ⲛ̅ ϣⲁ ⲉⲛⲉϩ· ⲉⲛⲉⲥ-",
+      "ϣⲱⲡⲉ ⲇⲉ ⲱ̅ ⲛⲁⲙⲉⲣⲁⲧⲉ | ⲉ ⲧⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲕⲁ ⲧⲉⲓ̈ ⲛⲟϭ ⟦i⟧[Fol. 99b col. 2]⟦/i⟧",
+      "ⲙ̅ ⲙⲛ̅ⲧⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ ⲉ ⲧⲁϩⲟⲛ· ⲁⲗⲗⲁ ⲙⲁⲣⲛ̅ ⲁⲅⲱ-",
+      "ⲛⲓⲍⲉ ⲛ̅ⲧⲟϥ ϩⲛ̅ ⲧⲉⲛϭⲟⲙ ⲧⲏⲣⲥ̅ ⲉ ⲧⲣⲉ ⲛϫⲡⲟ̅ ⲛⲁⲛ ⲙ̅",
+      "ⲡⲛⲟϭ ⲛ ⲉⲟⲟⲩ ⲙ̅ ⲡⲙⲁ̅ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲡⲁⲓ̈ ⲉⲣⲉ ⲛⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ ⲫⲟⲣⲉⲓ ⲙ̅ⲙⲟϥ·",
+      "Ϣⲗⲏⲗ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ ⲉ ⲧⲣⲉ ⲛϫⲓⲧϥ̅ ⲉ ⲃⲟⲗ ϫⲉ",
+      "ⲟⲩⲉⲟⲟⲩ ⲡⲉ· ⲉϥⲙⲏⲛ | ⲉ ⲃⲟⲗ ⲛ̅ ϣⲁ ⲉⲛⲉϩ· ⟦i⟧[Fol. 100a col. 1 ⲙ̅ⲑ̅]⟦/i⟧",
+      "Ⲙⲁⲣⲛ̅ ⲙⲉⲧⲁⲛⲟⲓ̈ ⲟⲩⲛ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ· ⲁⲩⲱ ⲛⲁ",
+      "ⲥⲛⲏⲩ ⲛ̅ⲧⲛ̅ϭⲱ ⲉⲛⲣⲓⲙⲉ ⲛ̅ ⲛⲁⲩ ⲛⲓⲙ· ⲙ̅ⲡⲉ ⲙⲧⲟ̅ ⲉ",
+      "ⲃⲟⲗ ⲙ̅ ⲡⲥⲱⲧⲏⲣ ϣⲁⲛⲧⲉ ⲧⲉϥⲥⲙⲏ̅ ⲧⲁϩⲟⲛ ϩⲛ̅ ⲟⲩⲣⲁϣⲉ·",
+      "ϫⲉ ⲛⲉⲧⲛ̅ ⲛⲟⲃⲉ ⲕⲏ̅ ⲛⲏⲧⲛ̅ ⲉ ⲃⲟⲗ· ⲡⲣⲓⲙⲉ ⲅⲁⲣ ⲛ",
+      "ⲧ̅ⲙⲉⲧⲁⲛⲟⲓⲁ ϣⲁϥϯ ⲙⲛ̅ⲧ̅ϣⲁⲛⲁϩⲧⲏϥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉ",
+      "ⲧⲣⲉ ϥϭⲱϣⲧ̅ | ⲉ ϫⲱⲕ· ⲛϥ̅ⲛⲁ̅ ⲛⲁⲕ· ⲡⲣⲓⲙⲉ ⲛ ⲧ̅ⲙⲉⲧ- ⟦i⟧[Fol. 100a col. 2]⟦/i⟧",
+      "ⲁⲛⲟⲓⲁ ⲡⲉ ϣⲁϥ ⲧⲣⲉ ⲡⲉ ⲡⲛ̅ⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ⲡⲱⲧ̅ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲡⲣⲱⲙⲉ ⲛϥ̅ⲟⲩⲱϩ ⲛ̅ ϩⲏⲧϥ̅· ϩⲓⲧⲙ̅ ⲡⲣⲓⲙⲉ ⲛ ⲧ̅ⲙⲉⲧ-",
+      "ⲁⲛⲟⲓⲁ ϣⲁⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲧⲣⲉⲕ ⲣ̅ ⲃⲣ̅ⲣⲉ ⲛ̅ ⲕⲉ ⲥⲟⲡ̅·",
+      "ⲛϥ̅ⲕⲧⲟ̅ ⲛⲁⲕ ⲙ̅ ⲡⲕⲁⲣⲡⲟⲥ ⲛ̅ ⲛⲉⲕϩⲓⲥⲉ ⲉϥⲟⲩⲟϫ·",
+      "Ⲙ ⲁⲣⲉ ⲣⲓⲙⲉ ⲅⲁⲣ ϣⲱⲡⲉ ⲭⲱⲣⲓⲥ ⲕⲱⲗϫ̅ ⲛ̅ ϩⲏⲧ̅·",
+      "ⲙ ⲁⲣⲉ ⲕⲱⲗϫ̅ ⲇⲉ ⲛ̅ ϩⲏⲧ̅ ϣⲱⲡⲉ | ⲛ̅ ⲛⲉⲧ ⲉⲓⲣⲉ ⲙ̅ ⟦i⟧[Fol. 100b col. 1]⟦/i⟧",
+      "ⲡⲉⲩⲃⲓⲟⲥ ϩⲛ̅ ⲟⲩⲥⲡⲁⲧⲁⲗⲓⲁ ⲙⲛ̅ ⲟⲩϫⲓ ϩⲣⲁϥ· ⲟⲩⲇⲉ",
+      "ⲙ ⲁⲣⲉ ⲙⲉⲧⲁⲛⲟⲓⲁ ⲟⲩⲱϩ ϩⲙ̅ ⲡⲣⲱⲙⲉ ⲉⲧ ⲥⲁⲛⲁϣⲧ̅",
+      "ϩⲛ̅ ⲧⲁⲡⲁⲧⲏ̅· ⲁⲗⲗⲁ ϩⲓⲧⲙ̅ ⲡϩⲓⲥⲉ ⲛ ⲧ̅ⲛⲏⲥⲧⲓⲁ ⲙⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "O, how great a wretchedness will overtake those on whom the holy name has been laid, whether priest or monk, who despise the commandments of God! The sinners who are in the punishments will reproach them and say to them, “As for us, we sinned because we were in the cares of the affairs of life; we went astray in the error of matter. But you yourselves — what are you doing in this place, in these endless punishments? Were you not the ones who wore the form of piety in the world?” O, great is that shame, with no end following it, but lasting for ever.",
+    "May it not be, my beloved, that God allows this great wretchedness to overtake us. But let us fight with all our strength to gain for ourselves the great glory of that place, which all the saints wear. Pray, my beloved, that we may receive it; for it is a glory that lasts for ever.",
+    "Let us repent, then, my beloved and my brothers, and let us remain weeping at all times before the Saviour, until his voice reaches us with joy: “Your sins are forgiven you.” For the weeping of repentance gives God compassion, so that he looks upon you and has mercy on you. It is the weeping of repentance that makes the Holy Spirit run to a man and dwell in him. Through the weeping of repentance God makes you new again, and returns to you the fruit of your labours whole. For there is no weeping without contrition of heart; and contrition of heart does not come to those who spend their life in luxury and indulgence; nor does repentance dwell in the man who is pleased (?) with deceit; but through the toil of fasting and"
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Page 11",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉⲑ ⲕⲟ̅ ⲛ ⲧ̅ⲥⲁⲣⲝ· ϣⲁⲣⲉ ⲡⲉⲕϩⲏⲧ̅ ⲑⲃ̅ⲃⲓⲟ̅ ⲛⲅ̅ ϣⲓⲛⲉ",
+      "ⲛ̅ⲥⲁ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ· ⲛⲅ̅ ⲁϣⲁϩⲟⲙ ⲉϫⲛ̅ ⲛⲉⲕⲛⲟⲃⲉ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ ⲙⲁⲣⲛ̅ ϥⲓ ⲡⲣⲟⲟⲩϣ ϩⲁ",
+      "⟦i⟧[Fol. 100b col. 2]⟦/i⟧ ⲡⲉⲛⲱⲛ̅ϩ̅ ⲛ̅ ⲛⲁⲩ ⲛⲓⲙ ϩⲱⲥ ⲉⲩⲥⲟⲡⲥ̅ | ⲙ̅ⲙⲟⲛ ⲉ ⲃⲟⲗ",
+      "ϩⲓⲧⲙ̅ ⲡϫⲟⲉⲓⲥ ⲉ ⲣ̅ ⲡⲓⲥⲧⲟⲥ· ϭⲱϣⲧ̅ ⲉ ⲡⲉⲛϫⲟⲉⲓⲥ ⲁⲩⲱ",
+      "ⲡⲉⲛⲥⲱⲧⲏⲣ ⲓⲥ̅ ϫⲉ ⲁϥϣⲡ̅ ⲟⲩⲏⲣ ϩⲓⲥⲉ ϩⲁ ⲣⲟⲛ·",
+      "Ⲟⲩ ⲅⲁⲣ ⲡⲉ ⲡⲡⲉⲑⲟⲟⲩ ⲉⲛⲧ ⲁϥⲁⲁϥ· ⲏ̅ ⲛⲓⲙ ϩⲙ̅",
+      "ⲡⲥⲱⲛⲧ̅ ⲧⲏⲣϥ̅ ⲡⲉⲧ ⲛⲁϫⲡⲓⲟϥ ⲉⲧⲃⲉ ⲛⲟⲃⲉ· ⲁⲗⲗⲁ ⲛ̅",
+      "ⲧⲁϥϣⲉⲡ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ⲉⲧⲃⲏⲏⲧⲛ̅ ⲁⲛⲟⲛ ⲛ̅ ⲣⲉϥⲣ̅ⲛⲟⲃⲉ",
+      "⟦i⟧[Fol. 101a col. 1 ⲛ̅ⲁ̅]⟦/i⟧ ϫⲉ | ϫⲉ ⲕⲁⲥ ⲉϥⲉⲭⲁⲣⲓⲍⲉ ⲛⲁⲛ ⲙ̅ ⲡⲉⲓ̈ ⲛⲟϭ ⲛ ⲟⲩϭⲁⲓ̈",
+      "ⲛ̅ⲧⲉ ⲧⲙⲉⲧⲁⲛⲟⲓⲁ·",
+      "Ⲙⲁⲣⲉ ⲛ̅ ⲃⲁⲗ ⲙ̅ ⲡⲉⲧⲛ̅ ϩⲏⲧ̅ ⲉⲓ̈ⲱⲣϩ̅ ⲛ ⲛ̅ ⲉⲓ̈ϥⲧ̅ ⲉⲧ",
+      "ⲟϥⲧ̅ ⲉⲛⲉϥϭⲓϫ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲉϥⲁϣⲉ ⲉ ⲡϣⲉ ⲙ̅ ⲡⲉⲥ⳨ⲟ̅ⲥ̅",
+      "ϩⲁ ⲛⲉⲛ ⲛⲟⲃⲉ· ⲙⲛ̅ ⲡⲉϥⲥⲡⲓⲣ ⲉⲛⲧ ⲁⲩⲕⲟⲟⲛⲥϥ̅ ⲛ̅",
+      "ⲟⲩⲗⲟⲛⲭⲏ̅ ⲉϥϣⲟⲩⲟ̅ ⲉ ⲃⲟⲗ ⲛ̅ ⲟⲩⲥⲛⲟϥ ⲙⲛ̅ ⲟⲩⲙⲟⲟⲩ·",
+      "⟦i⟧[Fol. 101a col. 2]⟦/i⟧ ⲙⲛ̅ ⲡⲕⲁϣⲉ ⲛ̅|ⲧ ⲁⲩⲣⲱϩⲧ̅ ⲙ̅ⲙⲟϥ ⲉϫⲛ̅ ⲧⲉϥⲁⲡⲉ· ⲙⲛ̅",
+      "ⲡϩⲏⲡⲉⲣⲉⲧⲏⲥ ⲛ ⲁⲧ ϣⲓⲡⲉ ⲉⲛⲧ ⲁϥϩⲓⲟⲩⲉ ⲉ ϩⲟⲩⲛ",
+      "ϩⲙ̅ ⲡⲉϥϩⲟ̅· ⲛⲉϥⲕⲁⲣⲁⲉⲓⲧ ⲡⲉ· ⲁⲩⲱ ⲉⲛⲉϥⲟⲃⲉ ϩⲓ",
+      "ⲡⲉⲥ⳨ⲟ̅ⲥ̅· ⲉⲙⲡ̅ ⲟⲩϣⲁⲛⲁϩⲧⲏⲩ ϩⲁ ⲣⲟϥ·",
+      "Ⲁⲗⲗⲁ ⲛ̅ⲧⲁⲩ ⲣ̅ ⲡ ⲕⲉ ⲥⲟϥ ⲛ̅ ⲟⲩϩⲙ̅ϫ ⲙⲛ̅ ⲟⲩⲥⲓϣⲉ",
+      "ϩⲙ̅ ⲡⲉϥⲉⲓⲃⲉ̅· ϩⲙ̅ ⲡⲧⲣⲉϥ ϫⲉⲕ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ⲉ ⲃⲟⲗ",
+      "⟦i⟧[Fol. 101b col. 1]⟦/i⟧ ⲉϥϥⲓ ⲉ ⲣⲟϥ ϩⲛ̅ ⲟⲩⲙⲛⲧ̅ϩⲁⲣϣ̅ ϩⲏⲧ̅· ⲙⲛ̅ | ⲟⲩⲙⲛⲧ̅-",
+      "ⲙⲁⲓ̈ⲣⲱⲙⲉ ⲉϥⲟⲩⲱϣ ⲉ ⲧⲣⲉ ⲛ ϣⲱⲡⲉ ⲛⲁϥ ⲛ̅ ⲕⲟⲓⲛⲱ-",
+      "ⲛⲟⲥ· ϩⲛ̅ ⲛⲉϥϩⲓⲥⲉ ϫⲉ ⲕⲁⲥ ⲉⲛⲁⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲛⲙ̅ⲙⲁϥ",
+      "ⲉ ⲧⲉϥⲙⲛ̅ⲧⲉⲣⲟ̅ ⲉⲧ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ:",
+      "Ⲡⲉϫⲁϥ ϫⲉ ⲡⲉⲧ ⲙⲉ̅ ⲙ̅ⲙⲟⲓ̈ ⲙⲁⲣⲉϥ ⲁⲡⲁⲣⲛⲁ ⲙ̅ⲙⲟϥ",
+      "ⲛϥ̅ϥⲓ ⲙ̅ ⲡⲉϥ ⲥ⳨ⲟ̅ⲥ̅ ⲛϥ̅ⲟⲩⲁϩϥ̅ ⲛ̅ⲥⲱⲓ̈· ϥⲥⲟⲟⲩⲛ ϩⲱⲱϥ",
+      "ⲟⲛ ⲛ̅ϭⲓ ⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ ⲡⲁⲩⲗⲟⲥ ⲙ̅ ⲡⲧⲁⲓ̈ⲟ̅",
+      "⟦i⟧[Fol. 101b col. 2]⟦/i⟧ ⲙ̅ ⲡⲉⲥ⳨ⲟ̅ⲥ̅· ⲉⲧⲃⲉ ⲡⲁⲓ̈ ϥ̅ ⲱϣ ⲉ ⲃⲟⲗ ⲉϥ|ϫⲱ ⲙ̅ⲙⲟⲥ",
+      "ϫⲉ ⲛⲉ ϣⲱⲡⲉ ⲁⲛⲟⲕ ⲉⲧⲣⲁϣⲟⲩ ⲙ̅ⲙⲟⲓ̈ ⲉⲙⲏⲧⲧⲉⲓ ϩⲙ̅",
+      "ⲡⲉⲥ⳨ⲟ̅ⲥ̅ ⲙ̅ ⲡⲉⲛϫⲟⲉⲓⲥ ⲓⲥ̅ ⲡⲉⲭⲥ̅: ⲡⲁⲓ̈ ⲉⲛⲧ ⲉⲩⲥ⳨ⲟⲩ",
+      "ⲛⲁⲓ̈ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧϥ̅ ⲁⲩⲱ ⲁⲛⲟⲕ ϩⲱⲱⲧ̅",
+      "ⲟⲛ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ· ⲁⲩⲱ ⲟⲛ ϥ̅ϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲁⲩⲥ⳨ⲟⲩ",
+      "ⲙ̅ⲙⲟⲓ̈ ⲙⲛ̅ ⲡⲉⲭ̅ⲥ̅:"
+     ]
+    }
+   ],
+   "ours": [
+    "the wearing down of the flesh, your heart is humbled, and you seek repentance and sigh over your sins.",
+    "Now then, my beloved, let us take care for our life at all times, since the Lord asks us to be faithful. Look at our Lord and Saviour Iēsous, how much suffering he endured for us. For what evil had he done? Or who in all creation could reproach him for sins? But he endured all these things for our sake, we sinners, so that he might grant us this great glory of repentance.",
+    "Let the eyes of your heart see the nails that pierced his holy hands, fixing him to the wood of the cross for our sins; and his side, which was pierced with a spear, pouring out blood and water; and the reed with which they struck him upon his head; and the merciless servant who struck him in his face. He was silent, and he was thirsty on the cross, and they did not pity him, but they gave him in addition vinegar and gall in his thirst. While he endured all these things, he bore them with long-suffering and love of mankind, wishing us to become partners with him in his sufferings, so that we might inherit with him his kingdom that is in heaven. He said, “Whoever loves me, let him deny himself and take up his cross and follow me.”",
+    "The holy apostle Paulos (Paul) too knows the honour of the cross; that is why he cries out, saying, “Far be it from me to boast except in the cross of our Lord Iēsous Christ, through whom the world has been crucified to me, and I to the world”; and again he says, “I have been crucified with Christ."
+   ]
+  },
+  {
+   "n": "12",
+   "label": "Page 12",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁⲛⲟⲕ ⲇⲉ ϯⲟⲛϩ̅ ⲁⲛ ⲡⲉⲭ̅ⲥ̅ ⲇⲉ ⲟ̅ⲛϩ̅ ⲛ̅ ϩⲏⲧ̅· ⲁⲩⲱ",
+      "ⲟⲛ ϫⲉ ⲁϫⲛ̅ ϩⲓⲥⲉ | ⲟⲩⲁⲧϭⲟⲙ ⲡⲉ ⲣ̅ⲁⲛⲁϥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⟦i⟧[Fol. 102a col. 1 ⲛ̅ⲅ̅]⟦/i⟧",
+      "ⲁⲩⲱ ⲟⲛ ϫⲉ ⲉϣϫⲉ ⲧⲉ ⲧⲛ̅ϣⲡ̅ ϩⲓⲥⲉ ⲛⲙ̅ⲙⲁϥ ⲉⲓ̈ⲉ",
+      "ⲧⲛ̅ⲛⲁⲣ̅ ⲣ̅ⲣⲟⲟ ⲛ ⲛⲙ̅ⲙⲁϥ·",
+      "Ⲉⲧⲃⲉ ⲡⲁⲓ̈ ϭⲉ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ ⲙⲁⲣⲛ̅ ⲛⲏⲫⲉ ⲛ̅ⲧⲛ̅-",
+      "ⲣⲟⲉⲓⲥ ϫⲉ ⲡⲉⲛ ⲁⲛⲧⲓⲇⲓⲕⲟⲥ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲙⲟⲟϣⲉ",
+      "ⲉϥⲗ̅ϩⲏⲙ ⲛ̅ ⲑⲉ ⲛⲓⲙⲟⲩⲓ̈· ⲉϥϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲱⲙⲕ̅ ⲛ̅",
+      "ⲛⲉⲛⲯⲩⲭⲏ· ⲉϥⲟⲩⲱϣ ⲉ ⲁⲁⲛ ⲛ̅ ϣⲙ̅ⲙⲟ̅ ⲉ ⲛⲉⲓ̈ ⲛⲟϭ",
+      "ⲛ ⲁ|ⲅⲁⲑⲟⲛ· ⲛⲁⲓ̈ⲁⲧⲟⲩ ϭⲉ ⲛⲉⲧ ⲛⲁⲁϩ ⲉ ⲣⲁⲧⲟⲩ ⲉ ⟦i⟧[Fol. 102a col. 2]⟦/i⟧",
+      "ⲣⲟϥ ⲉⲩϫⲟⲟⲣ· ϩⲛ̅ ⲧⲡⲓⲥⲧⲓⲥ· ϫⲉ ⲛ̅ⲧⲟⲟⲩ ⲛⲉⲧ ⲛⲁϫⲓ",
+      "ⲉⲟⲟⲩ ⲙⲛ̅ ⲓⲥ̅· ⲕⲁⲧⲁ ⲑⲉ ⲉⲛ ⲧ ⲁϥϫⲟⲟⲥ ϫⲉ ⲛ̅ⲧⲱⲧⲛ̅",
+      "ⲛⲉ ⲛⲧ ⲁⲩϩⲩⲡⲟⲙⲓⲛⲉ ⲛⲙ̅ⲙⲁⲓ̈ ϩⲛ̅ ⲛⲁ ⲡⲓⲣⲁⲥⲙⲟⲥ·",
+      "Ⲁⲛⲟⲕ ϩⲱ ϯⲥⲙⲓⲛⲉ ⲙ̅ⲙⲟⲥ ⲛⲙ̅ⲙⲏⲧⲛ̅ ⲕⲁⲧⲁ ⲑⲉ",
+      "ⲛ̅ⲧⲁ ⲡⲁ ⲉⲓ̈ⲱⲧ̅ ⲥⲙⲓⲛⲉ ⲛⲙ̅ⲙⲁⲓ̈ ⲛ̅ ⲟⲩⲙⲛ̅ⲧⲉⲣⲟ̅ ϫⲉ",
+      "ⲧⲉⲧⲛⲁⲟⲩⲱⲙ ⲧⲉⲧⲛ̅ⲥⲱ̅ ⲛⲙ̅ⲙⲁⲓ̈ | ϩⲓϫⲛ̅ ⲧⲁ ⲧⲣⲁⲡⲉⲍⲁ̅ ⟦i⟧[Fol. 102b col. 1]⟦/i⟧",
+      "ϩⲛ̅ ⲧⲁⲙⲛⲧ̅ⲉⲣⲟ̅· ⲱ̅ ⲛⲁⲓ̈ⲁⲧϥ̅ ⲙ̅ ⲡⲉ ⲛⲧⲁϥϣⲡ̅ ϩⲓⲥⲉ ϩⲛ̅",
+      "ϩⲉⲛⲛⲏⲥⲧⲓⲁ ⲙⲛ̅ ϩⲉⲛϣⲗⲏⲗ ⲙⲛ̅ ϩⲉⲛⲟⲩϣⲏ ⲛ̅ ⲣⲟⲉⲓⲥ",
+      "ⲙⲛ̅ ϩⲉⲛⲁϣⲁϩⲟⲙ· ϫⲉ ϥⲛⲁⲛⲟϫϥ̅ ⲛϥ̅ⲟⲩⲱⲙ ⲛϥ̅ⲥⲱ̅",
+      "ϩⲙ̅ ⲡⲇⲓⲡⲛⲟⲛ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅ ⲟⲩⲡⲁⲣϩⲏⲥⲓⲁ·",
+      "Ⲛⲁⲓ̈ⲁⲧϥ̅ ⲙ̅ ⲡⲉ ⲛⲧⲁϥϣⲱⲡⲉ ⲛ̅ ⲛⲁⲏⲧ̅· ⲉϥⲙⲉ̅ ⲙ̅",
+      "ⲡⲉⲧ ϩⲓⲧⲟⲩⲱϥ ϩⲛ̅ ⲟⲩⲁⲅⲁⲡⲏ̅ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ· ϫⲉ ϥ |",
+      "ⲛⲁϣⲱⲡⲉ ⲉⲩⲥⲟⲗⲥⲗ̅ ⲙ̅ⲙⲟϥ ϩⲛ̅ ⲕⲟⲩⲛϥ̅ ⲛ ⲁⲃⲣⲁϩⲁⲙ ⟦i⟧[Fol. 102b col. 2]⟦/i⟧",
+      "ϩⲛ̅ ⲧⲙⲛ̅ⲧⲉⲣⲟ̅ ⲛ ⲙ̅ ⲡⲏⲩⲉ· ⲛⲁⲓ̈ⲁⲧϥ̅ ⲙ̅ ⲡⲉ ⲛⲧⲁϥⲥⲉⲓ",
+      "ⲛ̅ ⲣⲓⲙⲉ ⲉϫⲛ̅ ⲛⲉϥⲛⲟⲃⲉ ⲉⲛⲧ ⲁϥⲁⲁⲩ ϫⲉ ϥⲛⲁⲣ̅ ⲃⲟⲗ ⲉ",
+      "ⲡⲙⲁ̅ ⲙ̅ ⲡⲣⲓⲙⲉ ⲙⲛ̅ ⲡϭϩϭϩ̅ ⲛ ⲛ̅ ⲟⲃϩⲉ·",
+      "Ⲛⲁⲓ̈ⲁⲧϥ̅ ⲙ̅ ⲡⲉⲛⲧⲁϥⲣ̅ ϩⲏⲃⲉ ⲉϫⲛ̅ ⲛⲉϥⲛⲟⲃⲉ ϫⲉ",
+      "ⲉϥⲛⲁⲉⲩⲫⲣⲁⲛⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙⲛ̅ ⲛⲉϥⲁⲅⲅⲉⲗⲟⲥ | ϩⲙ̅ ⟦i⟧[Fol. 103a col. 1 ⲛ̅ⲉ̅]⟦/i⟧",
+      "ⲡⲁⲓⲱⲛ ⲙ̅ ⲡⲟⲩⲟⲉⲓⲛ· ⲛⲁⲓ̈ⲁⲧϥ̅ ⲙ̅ ⲡⲉ ⲛⲧⲁϥϯ ⲙ̅ ⲡⲉϥ-",
+      "ⲟⲉⲓⲕ ⲙ̅ ⲡⲉⲧ ϩⲕⲁⲉⲓⲧ̅ ϫⲉ ϥⲛⲁⲥⲉⲓ ⲙ̅ ⲡⲟⲉⲓⲕ ⲙ̅ ⲡⲱⲛϩ̅",
+      "ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ·",
+      "Ⲛⲁⲓ̈ⲁⲧϥ̅ ⲙ̅ ⲡⲉ ⲛⲧⲁϥϩⲱⲃⲥ̅ ⲙ̅ ⲡⲉⲧ ⲕⲏ ϩⲁ ϩⲏⲩ ϫⲉ",
+      "ⲥⲉⲛⲁϩⲱⲃⲥ̅ ⲉ ⲃⲟⲗ ⲉϫⲛ̅ ⲛⲉϥⲛⲟⲃⲉ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡϩⲁⲡ̅·",
+      "ⲛⲁⲓ̈ⲁⲧϥ̅ ⲙ̅ ⲡⲉⲧ ⲛⲁ̅ ⲛ ⲛ̅ ϩⲏⲕⲉ ϫⲉ ⲛ̅ⲧⲟϥ ⲡ ⲉⲧ ⲟⲩ-",
+      "ⲛⲁ̅ⲛⲁ̅ ⲛⲁϥ· ⲁⲩⲱ ϥⲛⲁⲣ̅ ⲙ̅ϣⲁ̅ ⲛ̅ ⲥⲱⲧⲙ̅ | ⲉ ⲧⲉⲓ̈ ⲥⲙⲏ ⲛ̅ ⟦i⟧[Fol. 103a col. 2]⟦/i⟧"
+     ]
+    }
+   ],
+   "ours": [
+    "It is no longer I who live, but Christ lives in me”; and again, “Without toil it is impossible to please God”; and again, “If we suffer with him, we shall also reign with him.”",
+    "That is why, my beloved, let us be sober and keep watch; for our adversary the devil walks about, roaring like a lion, seeking to swallow our souls, wishing to make us strangers to these great good things. Blessed, then, are those who will stand against him firm in the faith; for they are the ones who will receive glory with Iēsous, as he said: “You are those who have endured with me in my trials; and I appoint for you, as my Father appointed for me, a kingdom, that you may eat and drink with me at my table in my kingdom.”",
+    "O, blessed is the one who has endured toil in fasts and prayers and night watches and sighs, for he will recline and eat and drink at the supper of the saints with boldness. Blessed is the one who has been merciful, loving his neighbour with the love of God, for he will be comforted in the bosom of Abraham in the kingdom of heaven. Blessed is the one who has wept over the sins he has committed, for he will escape the place of weeping and gnashing of teeth. Blessed is the one who has mourned over his sins, for he will rejoice in God and his angels in the age of light. Blessed is the one who has given his bread to the hungry, for he will be filled with the bread of life in heaven. Blessed is the one who has covered the naked, for they will cover his sins on the day of judgement. Blessed is the one who is merciful to the poor, for it is he to whom mercy will be shown, and he will be worthy to hear that voice of"
+   ]
+  },
+  {
+   "n": "13",
+   "label": "Page 13",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲣⲁϣⲉ ϩⲓ ⲟⲩⲟⲩⲛⲟϥ ϫⲉ ⲁⲙⲏⲉⲓⲛ ⲛⲉⲧ ⲥⲙⲁⲙⲁⲁⲧ̅ ⲛ̅ⲧⲉ",
+      "ⲡⲁ ⲉⲓⲱⲧ̅ ⲛ̅ⲧⲉⲧⲛ̅ ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲛ ⲧ̅ⲙⲛⲧ̅ⲉⲣⲟ̅ ⲉⲛⲧ",
+      "ⲁⲩⲥⲃ̅ⲧⲱⲧⲥ̅ ⲛⲏⲧⲛ̅ ϫⲓⲛ ⲛ ⲧ̅ⲕⲁⲧⲁⲃⲟⲗⲏ ⲙ̅ ⲡⲕⲟⲥ-",
+      "ⲙⲟⲥ·",
+      "Ⲁⲩⲱ ⲟⲛ ϥ̅ϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲡⲉⲧ ⲛⲁⲧⲥⲉ ⲟⲩⲁ̅ ⲛ̅ ⲛⲉⲓ̈",
+      "ⲕⲟⲩⲓ̈ ⲛ ⲟⲩϫⲱ̅ ⲙ̅ ⲙⲟⲩ ⲛ ⲱⲣϣ̅ ⲙ̅ⲙⲁⲧⲉ ϩⲁⲙⲏⲛ ϯϫⲱ",
+      "⟦i⟧[Fol. 103b col. 1]⟦/i⟧ ⲙ̅ⲙⲟⲥ ⲛⲏⲧⲛ̅ ϫⲉ ⲛⲉϥⲥⲱ|ⲣⲙ̅ ⲛ̅ϭⲓ ⲡⲉϥⲃⲉⲕⲉ· ⲛⲁⲓ̈ⲁⲧϥ̅",
+      "ⲙ̅ ⲡⲉ ⲛⲧ ⲁϥⲕⲱ̅ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲧ ϩⲓⲧⲟⲩⲱϥ ϩⲙ̅ ⲡ ⲧⲣⲉϥ",
+      "ⲣ̅ ⲛⲟⲃⲉ ⲉ ⲣⲟϥ· ϫⲉ ⲥⲉⲛⲁⲡⲱϩ ⲙ̅ ⲡⲉⲭⲓⲣⲟⲅⲣⲁⲫⲟⲛ",
+      "ⲉⲧ ⲉ ⲣⲟϥ· ⲁⲩⲱ ⲟⲛ ⲉⲧ ⲁ ⲣⲟϥ ⲛ̅ ⲟⲩⲟⲛ ⲛⲓⲙ·",
+      "Ⲛⲁⲓ̈ⲁⲧⲟⲩ ⲛ̅ ⲛⲉⲧ ⲛⲁⲣ̅ ⲁⲙⲁ ⲣ̅ ⲉ ⲧⲉⲕⲕⲗⲏⲥⲓⲁ ⲉ",
+      "ϩⲧⲟⲟⲩⲉ ⲛ̅ ⲣⲟⲩϩⲉ· ⲙ̅ ⲙⲏⲏⲛⲉ· ⲛ̅ ϩⲟⲩⲟ̅ ⲇⲉ ⲙ̅ ⲡⲛⲁⲩ",
+      "ⲛ̅ ϫⲓ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲙ̅ ⲙⲏⲥⲧⲏⲣⲓⲟⲛ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲙ̅",
+      "ⲡⲥⲱⲙⲁ̅ ⲙⲛ̅ ⲡⲉⲥⲛⲟϥ ⲙ̅ ⲡϫⲟⲉⲓⲥ ⲓ̅ⲥ̅ ⲡⲉⲭ̅ⲥ̅: ϫⲉ |",
+      "⟦i⟧[Fol. 103b col. 2]⟦/i⟧ ϥⲛⲁϣⲱⲡⲉ ⲉϥⲧⲏϩ ⲙⲛ̅ ⲛ̅ ⲁⲅⲅⲉⲗⲟⲥ ϩⲣⲁⲓ̈ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ",
+      "ⲉϥⲛⲁⲩ ⲉ ⲣⲟⲟⲩ ⲛ̅ ϩⲟ̅ ϩⲓ ϩⲟ̅· ⲉϥⲟⲩⲱϣⲃ̅ ⲛⲙ̅ⲙⲁⲩ ⲛ̅",
+      "ⲧⲁⲡⲣⲟ̅ ϩⲓ ⲧⲁⲡⲣⲟ̅ ϩⲛ̅ ⲧⲉⲩⲁⲥⲡⲉ ϫⲉ ⲁⲗⲏⲗⲟⲩⲉⲓⲁ·",
+      "Ⲉⲧⲃⲉ ⲡⲁⲓ̈ ϭⲉ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲛϯ ϩⲓⲛⲏⲃ",
+      "ⲛ̅ ⲛⲉⲛⲃⲁⲗ ⲟⲩⲇⲉ ϩⲣⲉⲕⲣⲓⲕⲉ ⲛ̅ ⲛⲉⲛⲃⲟⲩϩⲉ· ⲙ̅ ⲡⲉϩⲟⲟⲩ",
+      "ⲙⲛ̅ ⲧⲉⲩϣⲏ· ϫⲉ ⲕⲁⲥ ⲉⲕⲉ ⲣ̅ ⲃⲟⲗ ⲉ ⲡⲉⲑⲟⲟⲩ ⲛⲓⲙ: |",
+      "⟦i⟧[Fol. 104a col. 1 ⲛ̅ⲍ̅]⟦/i⟧ ϥ̅ϭⲟⲣ̅ϭ̅ ⲅⲁⲣ ⲉ ⲣⲟⲛ ⲛ̅ϭⲓ ⲡϫⲁϫⲉ· ⲁⲩⲱ ϥⲛⲁⲉⲓ̈ ⲛⲁⲛ",
+      "ϩⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ ⲕⲟⲧⲥ̅· ⲉϥ ⲧⲙ̅ ⲉⲓ̈ ϩⲛ̅ ⲟⲩⲁⲙⲉⲗⲓⲁ",
+      "ϥⲛⲁⲉⲓ̈ ϩⲛ ⲟⲩⲟⲃϣ̅ⲥ̅·",
+      "Ⲉϥ ⲧⲙ̅ ⲉⲓ̈ ϩⲛ̅ ⲟⲩⲙⲛⲧ̅ϫⲁⲥⲓ ϩⲏⲧ̅· ϥⲛⲁⲉⲓ̈ ϩⲛ̅ ⲟⲩ-",
+      "ϭⲱⲛⲧ̅· ⲉϥ ⲧⲙ̅ ⲉⲓ̈ ϩⲛ̅ ⲟⲩⲉⲟⲟⲩ ⲉϥϣⲟⲩⲉⲓⲧ̅ ϥⲛⲁⲉⲓ̈ ϩⲛ̅",
+      "ⲟⲩⲡⲟⲣⲛⲓⲁ· ⲉϥ ⲧⲙ̅ ⲉⲓ̈ ϩⲛ̅ ⲟⲩⲕⲱϩ ϥⲛⲁⲉⲓ̈ ϩⲛ̅",
+      "ⲟⲩⲙⲟⲥⲧⲉ·",
+      "Ⲉϥ ⲧⲙ̅ ⲉⲓ̈ ϩⲛ̅ ⲟⲩⲡⲟⲛⲏⲣⲓⲁ ⲉϥⲛⲁⲉⲓ̈ ϩⲛ̅ ⲟⲩⲕⲣⲙ̅· |",
+      "⟦i⟧[Fol. 104a col. 2]⟦/i⟧ ⲉϥ ⲧⲙ̅ ⲉⲓ̈ ϩⲛ̅ ⲟⲩϫⲓⲟⲩⲉ ϥⲛⲁⲉⲓ̈ ϩⲛ̅ ⲟⲩⲁⲛⲁϣ ⲛ̅ ⲛⲟⲩϫ",
+      "ⲙⲛ̅ ϩⲉⲛϭⲟⲗ· ⲉϥ ⲧⲙ̅ ⲉⲓ̈ ϩⲛ̅ ϩⲉⲛⲡⲁⲑⲟⲥ· ϥⲛⲁⲉⲓ̈ ϩⲛ̅",
+      "ϩⲉⲛⲙⲉⲉⲩⲉ ⲉⲩϩⲟⲟⲩ·",
+      "Ϩⲁⲡⲁⲝ ϩⲁⲡⲗⲱⲥ ϥⲛⲁⲕ[ⲁ] ⲧⲟⲟⲧϥ̅ ⲉ ⲃ[ⲟⲗ] ⲁⲛ ⲛ̅ϭⲓ",
+      "ⲡⲥⲁ· [ϥⲛⲁ]ⲕⲟⲧⲥ̅ ⲛ̅ⲥⲁ [ⲥⲱ]ⲣⲙ̅ ϩⲏⲧ̅· ⲉϥ[ⲛⲁ]ⲕⲟⲧⲥ̅ ⲉ",
+      "ϩⲟ[ⲩⲛ] ⲉ ⲧⲙⲛⲧ̅ ⲣϥ[ϭⲱⲱ]ⲙⲉ ϥϫⲟ̅ ⲛ̅ ⲧⲁⲙⲉⲗⲓⲁ ⲉ ϩⲣⲁⲓ̈"
+     ]
+    }
+   ],
+   "ours": [
+    "joy and gladness: “Come, you blessed of my Father, inherit the kingdom that has been prepared for you from the foundation of the world.” And again he says, “Whoever gives one of these little ones only a cup of cold water to drink, amen, I say to you, his reward will not be lost.” Blessed is the one who has forgiven his neighbour when he sinned against him, for they will tear up the bond that is against him, and also against everyone (?). Blessed are those who hold fast to the church morning and evening every day, and above all at the time of receiving the holy mysteries, the Body and the Blood of the Lord Iēsous Christ; for he will be mingled with the angels in heaven, looking at them face to face, answering with them mouth to mouth in their tongue, “Alleluia.”",
+    "That is why, my beloved, let us not give sleep to our eyes nor slumber to our eyelids, day and night, so that you may escape every evil. For the enemy lies in wait for us, and he will come at us with many wiles. If he does not come with carelessness, he will come with forgetfulness; if he does not come with pride, he will come with anger; if he does not come with vainglory, he will come with fornication; if he does not come with envy, he will come with hatred; if he does not come with wickedness, he will come with slander (?); if he does not come with theft, he will come with false oaths and lies; if he does not come with passions, he will come with evil thoughts. In short, the crafty one (?) will not give up; he will turn around to lead the heart astray; he will turn toward a spirit of murmuring (?), and sow carelessness in it,"
+   ]
+  },
+  {
+   "n": "14",
+   "label": "Page 14",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ ϩⲏⲧⲥ̅· ϫⲉ ϩⲓⲧⲛ̅ ⲧⲁⲙⲉⲗⲓⲁ ⲅⲁⲣ ⲉⲣⲉ ⲁⲙⲛ̅ⲧⲉ ϭ[ⲱ]ⲣϭ̅·",
+      "ⲙⲁⲣⲛ̅ ⲣ̅ ⲡ ⲙⲉⲉⲩⲉ ⲟⲩⲛ [ⲛ] ⲛⲉⲓ̈ ⲡⲟⲗⲉⲙ[ⲟⲥ] ⲛ̅ ⲧⲉⲓ̈ ϭⲟⲧ̅",
+      "ⲉⲧ ⲉⲣⲉ ⲡϫⲁϫ[ⲉ] | ⲥⲱⲣ ⲙ̅ⲙⲟⲟⲩ ⲉ ⲃⲟⲗ ⲉ ⲣⲟⲛ· ⲛ̅ⲧⲛ̅ϩⲟⲕ ⟦i⟧[Fol. 104b col. 1 ⲛ̅ⲏ̅]⟦/i⟧",
+      "ⲛ̅ ϩⲱⲱⲛ ϩⲛ̅ ⲛ̅ ϩⲟⲡⲗⲟⲛ ⲛ̅ ⲧ̅ⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ· ⲉⲧⲉ ⲛⲁⲓ̈",
+      "ⲛⲉ ⲟⲩϣⲗⲏⲗ· ⲟⲩⲛⲏⲥⲧⲓⲁ̅· ⲟⲩⲧⲃ̅ⲃⲟ̅· ⲟⲩⲉⲓ̈ⲣⲏⲛⲏ·",
+      "ⲟⲩⲁ[ⲅⲁ]ⲡⲏ· ⲟⲩⲑⲃ̅ⲃⲓⲟ̅· [ⲟⲩ]ⲙⲛⲧ̅ⲛⲁ̅· ⲟⲩ[ⲙ̅ⲛ]ⲧ̅ⲙⲁⲓ̈",
+      "ⲛⲉⲛ[ⲉⲣ]ⲏⲩ· ⲟⲩϭⲓⲛϣⲁ[ϫⲉ] ⲉⲥϩⲟⲗϭ̅ ⲙⲛ̅ [ⲣⲱ]ⲙⲉ ⲛⲓⲙ",
+      "ϩⲛ̅ [ϩⲟ]ⲧⲉ ⲙ̅ ⲡⲛⲟⲩ[ⲧⲉ]· ⲛⲁⲓ̈ ⲅⲁⲣ [ⲛⲉ]ⲧ ϯ ⲟⲩⲃⲉ ⲧⲉ-",
+      "ϥⲙⲛ̅ⲧⲥⲁ[ⲕⲟ]ⲧⲥ̅ ⲛ̅ ⲕⲣⲟϥ· [ⲛ̅] ϩⲟⲩⲟ̅ ⲇⲉ ⲧⲛ̅ [ⲣ̅ ϩ]ⲟⲧⲉ",
+      "ϩⲁ ⲑⲏ . . ⲡⲙⲁ̅ ⲛ̅ ϯϩⲁⲡ [ⲙ̅] ⲡⲛⲟⲩⲧⲉ [ⲉ]ⲧ ϩⲁ",
+      "ϩⲟⲧⲉ ⲛ̅ ⲧⲛ̅ⲕⲱ̅ ⲛ̅ⲥⲱⲛ | ⲛ̅ ⲛⲉϩⲃⲏⲩⲉ ⲙ̅ ⲡⲕⲁⲕⲉ ⲛ̅ⲧⲛ̅ϯ ⟦i⟧[Fol. 104b col. 2]⟦/i⟧",
+      "ϩⲓⲱⲱⲛ ⲛ ⲛ̅ ϩⲟⲡⲗⲟⲛ ⲙ̅ ⲡⲟⲩⲟⲉⲓⲛ· ϫⲉ ⲕⲁⲥ ⲉⲛⲕⲗⲏ-",
+      "ⲣⲟⲛⲟⲙⲉⲓ ⲙ̅ ⲡⲙⲁ ⲛ̅ ϣⲱⲡⲉ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲉⲧ ϩⲛ̅ ⲙ̅",
+      "ⲡⲏⲩⲉ ⲙⲛ̅ ⲛ̅ ϣⲏⲣⲉ ⲙ̅ ⲡⲟⲩⲟⲉⲓⲛ· ϩⲓⲧⲙ̅ ⲓ̅ⲥ̅ ⲡⲉⲭ̅ⲥ̅",
+      "ⲡⲉⲛϫⲟⲉⲓⲥ ⲡⲁⲓ̈ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧϥ̅ ⲡⲉⲟⲟⲩ ⲙ̅ ⲡⲓⲱⲧ",
+      "ⲛⲙ̅ⲙⲁϥ ⲙⲛ̅ ⲡⲉⲡⲛ̅ⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ϣⲁ ⲉⲛⲉⲓ̈ ⲉⲛⲉϩ",
+      "ϩⲁⲙⲏⲛ· ¹",
+      "◈ — ◈ — ◈ — ◈ — ◈",
+      "ⲁⲡⲁ ⲑⲉⲟⲫⲓⲗⲟⲥ ⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲩ·",
+      "⟦i⟧¹ Fol. 104 was broken in several places in ancient days, and was carefully mended; four of the patches, two on the upper edge and two on the lower, still exist. A portion of the outer edge is wanting, and therefore several lines of a col. 2 and b col. 1 are incomplete; the numerous portions of words in brackets represent an attempt to restore the text. Fol. 104 is the last of quire ⲕ̅ⲇ̅, and is much rubbed on the reverse.⟦/i⟧"
+     ]
+    }
+   ],
+   "ours": [
+    "for through carelessness Amente lies in wait. So let us remember these wars, so many of them, which the enemy spreads out against us, and let us arm ourselves with the weapons of righteousness — that is, prayer, fasting, purity, peace, love, humility, mercy, love of one another, and a speech sweet toward everyone in the fear of God. For these are the things that oppose his cunning deceit. And above all let us fear the place of the fearful judgement of God, and leave behind us the works of darkness, and put on the weapons of light, so that we may inherit the dwelling place of the saints in heaven with the children of light; through Iēsous Christ our Lord, through whom be glory to the Father with him and the Holy Spirit, for ever and ever. Amen.",
+    "[Colophon] … of Apa Theophilos, the archbishop."
+   ]
+  }
+ ],
+ "prev": {
+  "id": "ch03",
+  "label": "A Discourse on Mercy and Judgement, attributed to Athanasius"
+ },
+ "next": {
+  "id": "ch05",
+  "label": "A Discourse on a Passage in the Gospel of Matthew, attributed to Athanasius"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Coptic text, made for this library and free to read, copy and use. It has been read a second time against the Coptic, word by word, and corrected where the first draft had strayed; the notes point out Coptic words and readings worth noticing. It has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "Source: the Coptic text printed by E. A. Wallis Budge in Coptic Homilies in the Dialect of Upper Egypt (London, 1910), from British Museum MS Oriental 5001; the electronic text is from the Marcion project. Budge’s book is in the public domain.",
+   "The heading names Apa Theophilus, archbishop (of Alexandria, 385–412), and the closing line names him again; the attribution is not certain.",
+   "“Amente” is the Coptic underworld and “Tartarus” the deepest prison of punishment; the “angel of repentance” and the “punishing angels” are figures common in Coptic sermons.",
+   "The last leaf of the sermon (page 14) was damaged and patched in antiquity; Budge restored a number of letters there, and our English follows his restorations.",
+   "Words or readings we are unsure of are marked “(?)”.",
+   "Second reading, corrections: on page 5 mercy and love do not “pour themselves out” over judgement but “boast over” it (ϣⲟⲩϣⲟⲩ ⲙⲙⲟ, “to boast”) — the sermon is echoing James 2:13, “mercy triumphs over judgement.” On page 7 the angels who come for the dying soul are described down to “the shaking (ⲛⲟⲉⲓⲛ) of their limbs,” not their “rigidity.” On page 13 the enemy who “will not give up” is called ⲡⲥⲁ, a word we cannot pin down; the draft’s “the beautiful one” is now “the crafty one (?).”",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Theophilos (Theophilus), Daueid (David), Nineuē (Nineveh), Iōnas (Jonah), Iēsous (Jesus), Ierousalēm (Jerusalem), Paulos (Paul). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

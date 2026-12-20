@@ -1,0 +1,997 @@
+{
+ "id": "cm05",
+ "title": "The Encomium of Flavianus, Bishop of Ephesus, on Demetrius, Archbishop of Alexandria",
+ "copt": true,
+ "codex": "British Museum MS Oriental 6783",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Martyrdoms (1914), public domain",
+ "intro": [
+  "A sermon in praise of Demetrius, bishop of Alexandria from about 189 to about 232. Coptic manuscripts often put sermons under famous names, so the attribution should not be taken as certain.",
+  "Demetrius led the church of Alexandria in the years when teachers in the line of Valentinus and Basilides were still active in the city, and he is the first bishop there about whom much is known.",
+  "The sermon tells the Coptic legend that Demetrius was married but lived chastely with his wife, and that he proved it by carrying burning coals in his cloak. It then turns to Peter, the martyr-bishop of Alexandria, and to Martyria of Antioch, who baptized her sons in the sea with her own blood.",
+  "Our own English translation is printed below, section by section. Turn on Coptic to see the Coptic beside it."
+ ],
+ "questions": [
+  "The sermon praises a marriage lived without sex as higher than ordinary virginity (pages 3–5 and 9–11). Compare the Gospel of Philip’s “bridal chamber”, and the Gnostic texts that treat the body as something to rise above. Where do they agree, and where not?",
+  "Why does the font turn to stone for Martyria’s sons (page 16)? What does Peter’s answer say about whether a baptism in an emergency is real?",
+  "On page 19 the preacher explains why Christians pray facing east. What reasons does he give, and where else in the library does the east or the dawn carry meaning?",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic.",
+  "This work comes from the same Egypt, and the same language, as the Nag Hammadi books, but from the church that rejected them. What would its writer and the writer of the Gospel of Truth agree on, and where would they part?"
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Martyrdoms etc. in the Dialect of Upper Egypt (London: British Museum, 1914), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s volume also has an English translation; the English here is our own. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲞⲨⲈⲄⲔⲰⲘⲒⲞⲚ Ⲉ ⲀϤⲦⲀⲨⲞⲞϤ Ⲛ̅ϬⲒ ⲠⲈⲚ ⟦i⟧[Fol. 30b ⲝ̅]⟦/i⟧",
+      "ⲠⲈⲦ ⲞⲨⲀⲀⲂ Ⲛ ⲈⲒⲰⲦ ⲪⲖⲀⲂⲒⲀⲚⲞⲤ ⲠⲈⲠⲒ-",
+      "ⲤⲔⲞⲠⲞⲤ Ⲛ ⲈⲪⲈⲤⲞⲤ ⲦⲠⲞⲖⲒⲤ Ⲉ ⲀϤⲦⲀⲨ-",
+      "ⲞⲞϤ Ⲉ ⲠϨⲀⲄⲒⲞⲤ ⲆⲨⲘⲎⲦⲢⲒⲞⲤ ⲠⲀⲢⲬⲎ-",
+      "ⲈⲠⲒⲤⲔⲞⲠⲞⲤ Ⲛ ⲢⲀⲔⲞⲦⲈ ϨⲘ̅ ⲠⲈϨⲞⲞⲨ Ⲙ̅",
+      "ⲠⲈϤⲢ̅ ⲠⲘⲈⲈⲨⲈ ⲈⲦ ⲦⲀⲒⲎⲨ ⲈⲦⲈ ⲤⲞⲨ",
+      "ϪⲞⲨⲦⲎ ⲠⲈ· Ⲙ̅ ⲠⲈⲂⲞⲦ ⲐⲰⲐ· ⲀϤϢⲀϪⲈ",
+      "ⲆⲈ ⲞⲚ Ⲉ ⲦⲂⲈ ⲚⲈϢⲠⲎⲢⲈ Ⲛ̅ⲦⲀ ⲠⲚⲞⲨⲦⲈ",
+      "ⲀⲀⲨ Ⲉ ⲂⲞⲖ ϨⲒ ⲦⲞⲞⲦϤ̅ ⲀϤϢⲀϪⲈ ⲆⲈ",
+      "ⲞⲚ ϨⲘ̅ ⲠⲈⲒ ⲈⲄⲔⲰⲘⲒⲞⲚ Ⲛ ⲞⲨⲰⲦ Ⲉ ⲦⲂⲈ",
+      "ⲠϨⲀⲄⲒⲞⲤ Ⲙ̅ ⲘⲀⲢⲦⲨⲢⲞⲤ ⲀⲨⲰ Ⲙ̅ ⲠⲀⲢ-",
+      "ⲐⲈⲚⲞⲤ ⲀⲠⲀ ⲠⲈⲦⲢⲞⲤ ⲠⲀⲢⲬⲎⲈⲠⲒⲤⲔⲞ-",
+      "ⲠⲞⲤ Ⲛ̅ ⲦⲈⲒ ⲠⲞⲖⲒⲤ Ⲛ ⲞⲨⲰⲦ ⲢⲀⲔⲞⲦⲈ·",
+      "ⲀⲨⲰ Ⲉ ⲦⲂⲈ ⲐⲀⲄⲒⲀ Ⲙ̅ ⲘⲀⲢⲦⲨⲢⲞⲤ Ⲧ",
+      "ⲢⲘ̅ ⲦⲀⲚϮⲞⲬⲒⲀ ⲦⲠⲞⲖⲒⲤ ⲘⲚ̅ ⲠⲈⲤϢⲎⲢⲈ",
+      "ⲤⲚⲀⲨ ⲪⲒⲖⲞⲠⲀⲦⲰⲢ ⲘⲚ̅ ⲈⲨⲦⲢⲞⲠⲒⲞⲤ· Ⲉ",
+      "ⲀϤϢⲀϪⲈ ⲆⲈ ⲞⲚ Ⲉ ⲦⲂⲈ ⲠⲦⲰⲂⲤ̅ Ⲛ̅",
+      "ⲦⲈⲮⲨⲬⲎ ⲀⲨⲰ Ⲉ ⲦⲂⲈ ⲠⲈϨⲢⲎⲦⲞⲚ ⲈⲦ",
+      "ⲤⲎϨ ϨⲚ ⲒⲈⲢⲈⲘⲒⲀⲤ ⲠⲈⲠⲢⲞⲪⲎⲦⲎⲤ ϪⲈ ϨⲘ̅",
+      "ⲠⲈϨⲞⲞⲨ ⲈⲦ Ⲙ̅ⲘⲀⲨ ϮⲚⲀⲦⲀϨⲞ Ⲉ ⲢⲀⲦⲤ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "An encomium which our holy father Phlabianos (Flavianus), bishop of the city of Ephesos (Ephesus), pronounced on the holy Dēmētrios (Demetrius), archbishop of Rakote (Alexandria), on the day of his honoured commemoration, which is the twenty-fifth of the month Thōout (Thoth). He spoke also of the wonders that God did through him; and in this same encomium he spoke also of the holy martyr and virgin Apa Petros (Peter), archbishop of this same city of Rakote; and of the holy martyr, the woman of the city of Antiochia (Antioch), and her two sons Philopatōr (Philopator) and Eutropios (Eutropius). He spoke also of the urging of the soul, and of the saying written in Ieremias (Jeremiah) the prophet: “In that day I will raise up"
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲛ̅ ⲞⲨⲀⲚⲀⲦⲞⲖⲎ Ⲙ̅ ⲘⲈ ϨⲘ̅ ⲠⲎⲒ Ⲛ̅ ⲆⲀ̅Ⲇ̅ ϨⲚ̅",
+      "ⲞⲨⲈⲒⲢⲎⲚⲎ Ⲛ̅ⲦⲈ ⲠⲚⲞⲨⲦⲈ ϨⲀⲘⲎⲚ·",
+      "Ⲡⲕⲁⲓⲣⲟⲥ ⲗⲟⲓⲡⲟⲛ ⲕⲓⲙ ⲉ ⲣⲟⲓ ⲉ ⲧⲣⲁ ⲕⲓⲙ ⲉ",
+      "ⲡⲟⲣⲅⲁⲛⲟⲛ ⲙ̅ ⲡⲁ ⲗⲁⲥ ⲉⲧ ϭⲟϫⲃ̅ ⲁⲩⲱ ⲧⲁ",
+      "⟦i⟧[Fol. 31a ⲝ̅ⲁ̅]⟦/i⟧ ⲧⲁⲡⲣⲟ | ⲛ̅ ⲁⲥⲑⲉⲛⲏⲥ ⲉ ⲧⲣⲁ ϫⲟⲟⲥ ϩⲱⲱⲧ ⲙⲛ̅",
+      "ⲡⲣϥ̅ⲯⲁⲗⲗⲉⲓ ⲇⲁ̅ⲇ̅ ⲁⲩⲱ ⲡⲣϥ̅ϩⲱⲥ ⲉ ⲡⲛⲟⲩⲧⲉ ϫⲉ ⲁⲕ-",
+      "ϭⲙ̅ ⲡϣⲓⲛⲉ ⲙ̅ ⲡⲕⲁϩ ⲁⲕⲧⲣϥ̅ϯϩⲉ ⲁⲕⲧⲁϣⲉ ⲁⲁϥ ⲛ̅",
+      "ⲣⲙ̅ⲙⲁⲟ· ⲁ ⲡⲉⲓⲉⲣⲟ ⲡⲛⲟⲩⲧⲉ ⲙⲟⲩϩ ⲙ̅ⲙⲟⲟⲩ ⲁⲕⲥⲟⲃⲧⲉ",
+      "ⲛ̅ⲧⲉⲩϩⲣⲉ ϫⲉ ⲡⲁⲓ ⲡⲉ ⲡⲛ̅ⲥⲟⲃⲧⲉ ⲛⲁⲙⲉ· ⲁϥϭⲙ̅ ⲡϣⲓⲛⲉ",
+      "ⲙ̅ ⲡⲕⲁϩ ⲁϥⲧⲣϥ̅ϯϩⲉ ⲁϥⲧⲁϣⲉ ⲁⲁϥ ⲛ̅ ⲣⲙ̅ⲙⲁⲟ·",
+      "ⲉϣϫⲉ ⲟⲩ ⲉⲩⲫⲣⲟⲥⲩⲛⲏ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲡⲉ ⲡⲏⲣⲡ̅ ⲛ̅-",
+      "ϩⲩⲗⲏⲕⲟⲥ",
+      "Ⲡⲁⲓ ⲉⲩϣⲁⲛⲣ̅ϩⲟⲩⲟ ⲥⲱ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧϥ̅ ϣⲁⲩϯϩⲉ· ⲁⲩⲱ",
+      "ϣⲁⲣⲉ ⲟⲩⲙⲛ̅ⲧ̅ϣⲛⲁ ϣⲱⲡⲉ ⲛ̅ ϩⲏⲧϥ̅· ⲉⲓⲉ ⲟⲩⲏⲏⲣ ⲧⲉ",
+      "ⲧⲉⲩⲫⲣⲟⲥⲩⲛⲏ ⲙⲛ̅ ⲡⲣⲁϣⲉ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲛ̅ⲧⲁⲩⲥⲱ ⲉ",
+      "ⲃⲟⲗ ϩⲛ̅ ⲧⲡⲩⲅⲏ ⲙ̅ⲙⲟⲩ ⲛ̅ ⲱⲛϩ̅ ⲡⲉⲭⲥ̅· ⲉϣϫⲉ ϣⲁⲣⲉ",
+      "ⲡⲕⲁϩ ⲉⲩⲫⲣⲁⲛⲉ ⲣ̅ϣⲁⲛ ⲡϩⲟⲩ ⲙⲡⲉ· ⲉⲓ ⲉ ϫⲱϥ· ⲉⲓⲉ",
+      "ⲟⲩⲏⲏⲣ ⲧⲉ ⲧⲉⲩⲫⲣⲟⲥⲩⲛⲏ ⲙⲛ̅ ⲡⲣⲁϣⲉ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ·",
+      "ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ⲧⲁ ⲡⲙⲟⲩⲓ ⲛϩⲱⲟⲩ ⲛ̅ ⲛⲟⲏⲧⲟⲛ ⲉⲓ ⲉϫⲛ̅",
+      "ⲧⲥⲟⲣⲧ̅ ⲛ̅ ⲛⲟⲏⲧⲏ· ⲡϩⲱⲟⲩ ⲙⲉⲛ ⲉⲧ ⲟⲩⲟⲛϩ̅ ⲉ ⲃⲟⲗ",
+      "ϣⲁϥϯ ⲛ̅ ⲟⲩⲕⲁⲣⲡⲟⲥ ⲉϥⲟⲩⲟⲛϩ̅ ⲉ ⲃⲟⲗ ⲥⲁⲣⲕⲓⲕⲟⲥ·",
+      "ⲡϩⲱⲟⲩ ⲇⲉ ⲛ̅ⲧⲟϥ ⲙ̅ ⲡⲛ̅ⲓ̅ⲕⲟⲛ· ⲛ̅ ⲧⲉⲣⲉ ϥⲉⲓ ⲉϫⲙ̅",
+      "ⲡⲕⲁϩ ⲁⲛⲣⲱⲙⲉ· ϯⲕⲁⲣⲡⲟⲥ ⲙ̅ ⲡⲛ̅ⲓ̅ⲕⲟⲛ·",
+      "Ⲁϣ ϭⲉ ⲧⲉⲛⲟⲩ ⲛⲉ ⲛ̅ⲕⲁⲣⲡⲟⲥ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲥⲱⲧⲙ̅ ⲁⲛⲟⲕ",
+      "ϯⲛⲁⲧⲁⲙⲟⲕ· ⲟⲩ ⲙⲟⲛⲟⲛ ⲙ̅ⲡⲣ̅ ⲇⲓⲥⲧⲁⲍⲉ ⲟⲩⲇⲉ",
+      "⟦i⟧[Fol. 31b ⲝ̅ⲃ̅]⟦/i⟧ ⲙ̅ⲡⲣ̅ ⲕⲣⲙ̅ⲣⲙ̅ | ⲟⲩ ⲉⲕⲕⲗⲏⲥⲓⲁ ⲛ ⲟⲩⲱⲧ ⲧⲛ̅ⲧⲁⲥϣ-",
+      "ⲧⲁⲙ ⲉⲓϣⲁϫⲉ· ⲉ ⲧⲥⲩⲛⲁⲅⲱⲅⲏ ⲛ̅ ⲛⲓⲟⲩⲇⲁⲓ ⲧⲁⲓ",
+      "ⲙⲉⲛ ⲉⲓⲙⲟⲩⲧⲉ ⲉ ⲣⲟⲥ ⲁⲛ ϫⲉ ⲉⲕⲕⲗⲏⲥⲓⲁ ⲙ̅ ⲡⲛ̅ⲓ̅ⲕⲟⲛ",
+      "ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲣⲱ ⲁⲩϣⲧⲁⲙ ⲙ̅ⲙⲟⲥ· ϩⲓⲧⲙ̅ ⲡⲉ ⲛⲧⲁϥ-",
+      "ⲧⲱⲟⲩⲛ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ ⲁϥϩⲙⲟⲟⲥ ϩⲓ ⲧⲟⲩⲛⲁⲙ",
+      "ⲙ̅ ⲡⲉϥⲉⲓⲱⲧ ⲁϥⲣ̅ ⲣⲱⲙⲉ ϩⲓⲧⲙ̅ ⲡϥ̅ⲟⲩⲉϩⲥⲁϩⲛⲉ· ϩⲉⲛ",
+      "ϣⲟ ⲛ̅ ϣⲟ ⲙⲛ̅ ϩⲉⲛⲧⲃⲁ ⲛ̅ ⲧⲃⲁ· ⲛⲉ ⲛⲧⲁⲩⲟⲩⲱⲛ·",
+      "ⲙ̅ⲙⲟⲟⲩ ⲛⲁⲛ ϩⲓⲧⲙ̅ ⲡⲉϥⲥⲛⲟϥ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲛ̅ⲧⲁⲩ-"
+     ]
+    }
+   ],
+   "ours": [
+    "a true dawn in the house of Daueid (David).” In the peace of God. Amen.",
+    "The time, then, moves me to stir the instrument of my weak tongue and my feeble mouth, so that I too may say with Daueid the psalmist, the singer to God: “You have visited the earth and given it drink; you have made it very rich. The river of God is full of water; you have prepared their food, for so is it prepared.” Truly he has visited the earth, given it drink, and made it very rich. If the wine of this material world is a gladness to men — though when they drink too much of it they become drunk, and shameful things come of it — how much greater is the gladness and the joy of men who have drunk from the spring of the water of life, Christ! If the earth rejoices when the rain of heaven comes upon it, how much greater is the gladness and joy of men at the hour when the rain of the spirit came upon the field of the spirit! The rain that is seen gives a fruit that is seen, a fruit of the flesh; but the spiritual rain, when it came upon the earth of men, gave spiritual fruit.",
+    "What, then, are those fruits? Listen, and I will tell you. Only do not doubt or murmur. There is one assembly that has been shut up, while I speak: I mean the synagogue of the Jews. This I do not call a spiritual church, and that is why it has been shut up, through him who rose from the dead and sat at the right hand of his Father, and became man at his command. Thousands of thousands and myriads of myriads have been opened to us through his holy blood that was"
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲁϩⲧϥ̅ ⲉ ⲃⲟⲗ ϩⲁ ⲣⲟⲛ ⁛— ⲛ̅ⲕⲁⲣⲡⲟⲥ ⲇⲉ ⲛ̅ⲧⲁⲓϣⲣⲡ̅",
+      "ϫⲟⲟⲩ ⲛⲉ ⲛⲁⲓ· ⲧⲉⲅⲕⲣⲁϯⲁ· ⲡⲧⲃ̅ⲃⲟ· ⲧⲡⲁⲣⲑⲉⲛⲓⲁ·",
+      "ⲧⲙⲛ̅ⲧ̅ⲛⲁⲏⲧ· ϯⲣⲏⲛⲏ· ⲑⲉⲗⲡⲓⲥ· ⲧⲙⲛ̅ⲧⲣⲙ̅ⲣⲁϣ·",
+      "ⲧⲙⲛ̅ⲧ̅ⲥ[ⲧ̅]ⲙⲏⲧ· ⲙⲛ̅ ⲛⲉⲧⲛⲏⲩ ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ· ⲛⲁⲓ ⲛⲉ",
+      "ⲛⲧⲁ ϯⲥⲱϣⲉ ⲙ̅ ⲡⲛ̅ⲓ̅ⲕⲟⲛ ⲧⲁⲩⲟⲟⲩ ⲉ ϩⲣⲁⲓ ϩⲓⲧⲙ̅",
+      "ⲡϩⲱⲟⲩ ⲙ̅ ⲡⲛ̅ⲓ̅ⲕⲟⲛ ⲛ̅ⲧⲁϥⲉⲓ ⲉ ϫⲱⲥ·",
+      "Ⲡⲕⲁⲓⲣⲟⲥ ⲗⲟⲓⲡⲟⲛ ⲡⲉ ⲡⲁⲓ ⲉ ⲧⲣⲁϫⲟⲟⲥ· ⲙⲛ̅ ⲡⲉⲡⲣⲟ-",
+      "ⲫⲏⲧⲏⲥ· ⲁⲩⲱ ⲡⲛⲟⲙⲟⲑⲉⲧⲏⲥ ⲙⲱⲩⲥⲏⲥ· ϫⲉ ⲙⲁⲣⲛ̅",
+      "ϫⲱ ⲉ ⲡϫⲥ̅ ϩⲛ̅ ⲟⲩⲉⲟⲟⲩ ⲅⲁⲣ ⲁϥϫⲓ ⲉⲟⲟⲩ ⁛— Ⲉϣϫⲉ",
+      "ⲁ ⲛⲉⲧ ⲙ̅ⲙⲁⲩ ⲣ̅ ϣⲡⲏⲣⲉ ⲉⲩⲛⲁⲩ ⲉ ⲛⲉⲩϫⲁϫⲉ ⲉⲩⲙⲟⲩ",
+      "ϩⲛ̅ ⲑⲁⲗⲗⲁⲥⲁ ⲉⲓⲉ ⲉ ⲧⲃⲉ ⲟⲩ ⲛ̅ ϯⲛⲁⲣ̅ϣⲡⲏⲣⲉ ⲁⲛ ⲁⲛⲟⲕ",
+      "ⲉⲓⲛⲁⲩ ⲉ ⲡⲉⲛⲧⲁϥⲙⲟⲩ | ϩⲁⲣⲟⲛ· ⲁⲩⲱ ⲁϥⲧⲱⲟⲩⲛ ⟦i⟧[Fol. 32a ⲝ̅ⲅ̅]⟦/i⟧",
+      "ϣⲁⲛⲧ ϥ̅ⲑⲃ̅ⲃⲓⲟ ⲙ̅ ⲡϫⲁⲥⲓϩⲏⲧ ⁛— ⲁⲩⲉⲓⲥ ⲗⲟⲓⲡⲟⲛ",
+      "Ⲛⲧⲁⲕⲓⲙ ⲉ ⲡⲟⲣⲅⲁⲛⲟⲛ ⲙ̅ ⲡⲁ ⲗⲁⲥ ⲛ̅ⲧⲁⲧⲁⲩⲟ ⲛ̅",
+      "ϩⲉⲛⲕⲟⲩⲓ ⲛ̅ⲧⲁⲓⲟ· ⲉ ⲡⲉⲓ ⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲉⲧ ⲛ̅ⲥⲟⲟⲩϩ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲡⲉϥⲣⲁⲛ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲟⲩⲉⲓⲱⲧ ⲙ̅ ⲙⲁⲓ",
+      "ⲛϥ̅ϣⲏⲣⲉ ⲡⲉ· ⲟⲩϣⲱⲥ ⲛ̅ ⲣϥ̅ⲙⲟⲟⲛⲉ ⲕⲁⲗⲱⲥ ⲡⲉ",
+      "ⲉϥⲫⲟⲣⲉⲓ ⲛ̅ ⲧⲥⲛ̅ⲧⲉ ⲛ̅ ⲁⲣⲉⲧⲏ·",
+      "Ⲧⲡⲁⲣⲑⲉⲛⲓⲁ· ⲁⲩⲱ ⲡⲅⲁⲙⲟⲥ ⲛ̅ⲥⲉⲙⲛⲟⲛ· ⲁⲗⲗⲁ ⲙⲉϣⲁⲕ",
+      "ⲛ̅ⲧⲉ ⲟⲩⲁ ϫⲟⲟⲥ ⲛⲁⲓ· ϫⲉ ⲙⲛ̅ϣϭⲟⲙ ⲉ ⲧⲣⲉ ⲡⲣⲱⲙⲉ",
+      "ⲣ̅ ⲡⲁⲣⲑⲉⲛⲟⲥ ⲙⲛ̅ⲛ̅ⲥⲁ ⲧⲣϥ̅ϫⲓ ⲥϩⲓⲙⲉ· ⲙⲁⲣⲉ ⲡⲉⲧ",
+      "ⲙ̅ⲙⲁⲩ ⲥⲱⲧⲙ̅ ⲁⲛⲟⲕ ϯⲛⲁϯ ⲛⲁϥ ⲛ̅ ⲟⲩⲁⲡⲟⲇⲓⲝⲓⲥ",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉⲅⲣⲁⲫⲏ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲛ̅ⲧⲁϫⲟⲟⲥ ϩⲱ ⲙⲛ̅",
+      "ⲡⲉⲛⲥⲏ̅ⲣ̅ ϫⲉ ⲟⲩⲛ̅ ϩⲟⲓⲛⲉ ⲉ ⲁⲩⲁⲁⲩ ⲛ̅ⲥⲓⲟⲩⲣ ⲙ̅ⲙⲓⲛ",
+      "ⲙ̅ⲙⲟⲟⲩ ⲉ ⲧⲃⲉ ⲧⲙⲛ̅ⲧ̅ⲉⲣⲟ ⲛ ⲙ̅ ⲡⲏⲩⲉ· ⲛⲉⲥⲓⲟⲩⲣ",
+      "ⲅⲁⲣ ⲉϣⲁⲩϫⲡⲟⲟⲩ ⲉ ⲃⲟⲗ ϩⲛ̅ ϩⲏⲧⲥ̅ ⲛ̅ⲧⲉⲩⲙⲁⲁⲩ ⲉⲩⲟ",
+      "ⲛ̅ⲥⲓⲟⲩⲣ ⲡⲉⲩⲣⲁⲛ ⲙ̅ⲙⲁⲧⲉ· ⲡⲉⲥⲓⲟⲩⲣ ⲡⲉⲧ ⲛⲁⲁϥ ⲇⲉ",
+      "ⲛ̅ⲥⲓⲟⲩⲣ ⲙ̅ⲙⲓ̈ⲛ ⲙ̅ⲙⲟϥ ⲛⲓⲙ ⲡⲉⲧ ⲛⲁϣϣⲁϫⲉ ⲉ",
+      "ⲧϥ̅ⲙⲛ̅ⲧ̅ϫⲱⲱⲣⲉ· ⲉ ⲛⲉ ⲛⲧⲁ ⲇⲁ̅ⲇ̅ ⲅⲁⲣ ⲡⲁⲧⲁⲥⲥⲉ",
+      "ⲛ̅ⲅⲟⲗⲓⲁⲑ· ⲉⲣⲉ ⲛⲉⲥⲕⲉⲩⲉ ⲙ̅ ⲡⲟⲗⲩⲙⲓⲕⲟⲛ ⲧⲟ ϩⲓⲱⲱϥ",
+      "ⲛⲉⲩⲛⲁ ⲉⲡⲁⲓⲛⲟⲩ ⲙ̅ⲙⲟϥ ⲁⲛ ⲡⲉ ⲛ̅ϯϩⲉ ⲧⲏⲣⲥ̅· ⲁⲗⲗⲁ",
+      "ⲛ̅ ⲧⲉⲣ ⲉϥⲡⲁⲧⲁⲥⲥⲉ | ⲙ̅ⲙⲟϥ ⲭⲱⲣⲓⲥ ϩⲟⲡⲗⲟⲛ ϩⲓ ⟦i⟧[Fol. 32b ⲝ̅ⲇ̅]⟦/i⟧",
+      "ⲙⲉⲣⲉϩ ⲛ̅ⲑⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉ ⲛⲧⲁⲩⲙⲟⲩ ⲧⲏⲣⲟⲩ· ⲙⲛ̅",
+      "ⲛ̅ⲉⲡⲓⲛⲏⲕⲓⲟⲛ ⲉⲧⲉ ⲛⲉⲧ ϫⲣⲁⲉⲓⲧ ⲛⲉ· ⲛ̅ ⲧⲉⲓ ϩⲉ ⲟⲛ ⲣ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "poured out for us. And the fruits of which I spoke before are these: self-control, purity, virginity, mercy, peace, hope, gentleness, humility, and those that follow after them. These are what the spiritual field has brought forth, through the spiritual rain that came upon it.",
+    "So the time has come for me to say with the prophet and lawgiver Mōusēs (Moses), “Let us sing to the Lord, for he has triumphed gloriously.” If those men marvelled as they watched their enemies die in the sea, why should I not marvel, as I behold him who died for us and rose again, so that he might bring down the proud? Come, then, let me stir the instrument of my tongue and tell some small part of the honours of this saint, in whose holy name we are gathered. He was a father who loved his children, a shepherd who tended well, who wore the two virtues together:",
+    "virginity and marriage. But perhaps someone will say to me, “It is not possible for a man to be a virgin after he has taken a wife.” Let him listen, and I will give him a proof from the holy Scriptures. Let me say with our Saviour, “There are some who have made themselves eunuchs for the sake of the kingdom of heaven.” For the eunuchs who are born so from their mother’s womb are eunuchs in name only; but the eunuch who makes himself a eunuch — who can tell of his strength? If Daueid had struck Goliath with the weapons of war upon him, they would not have praised him in that way; but he struck him without weapon or shield, as he struck all those who died, and won the victories of the strong. So too,"
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϣⲁⲛ ⲡⲣⲱⲙⲉ· ⲉⲧⲟⲩⲛⲁϫⲡⲟϥ ⲉϥⲟ ⲛ̅ⲥⲓⲟⲩⲣ· ⲁⲅⲱ-",
+      "ⲛⲓⲍⲉ ⲥⲉⲛⲁⲟⲡⲥ̅ ⲉ ⲣⲟϥ ⲁⲛⲉⲩ ⲙⲛ̅ⲧ̅ϫⲱⲱⲣⲉ· ⲛ̅ⲑⲉ ⲙ̅",
+      "ⲡⲉⲧ ⲛⲁⲁⲅⲱⲛⲓⲍⲉ ⲉⲣⲉ ⲛϥ̅ⲙⲉⲗⲟⲥ ⲙ̅ⲙⲟϥ ⁛—",
+      "Ⲇⲁ̅ⲇ̅ ⲙⲉⲛ ⲅⲁⲣ ⲛ̅ⲧⲁϥⲡⲁⲧⲁⲥⲥⲉ ⲙ̅ ⲡⲙⲟⲩⲓ ⲙⲛ̅ ⲧⲁⲣⲝ̅",
+      "ⲛ̅ ⲟⲩⲥⲟⲡ ⲏ̅ ⲥⲛⲁⲩ ⲁⲩⲱ ϣⲁ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ⲥⲟⲡ· ⲇⲓⲙⲏ-",
+      "ⲧⲣⲓⲟⲥ ⲇⲉ ⲛⲧⲟϥ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲛ̅ⲧⲁϥⲡⲁⲧⲁⲥⲥⲉ",
+      "ⲛ̅ ⲛ̅ϩⲩⲇⲟⲛⲏ ⲙ̅ ⲙⲏⲏⲛⲉ ⁛— Ⲡⲉⲧ ⲙⲓϣⲉ ⲙⲛ̅ ⲛⲉⲑⲏ-",
+      "ⲣⲓⲟⲛ ⲛ̅ ⲟⲩⲙⲛ̅ⲧ̅ϫⲱⲱⲣⲉ ⲁⲛ ⲡⲉ· ⲛ̅ⲑⲉ ⲙ̅ ⲡⲉⲧ ⲙⲓϣⲉ",
+      "ⲙⲛ̅ ⲙ̅ ⲡⲁⲑⲟⲥ· ⲣ̅ϣⲁⲛ ⲛⲉⲑⲏⲣⲓⲟⲛ· ⲟⲩⲱⲙ ⲙ̅ ⲡⲣⲱⲙⲉ",
+      "ⲙⲉⲩϩⲉ ⲉ ⲣⲟϥ ⲛ̅ ⲕⲉ ⲥⲟⲡ ⲉⲧⲣ ϥ̅ⲙⲓϣⲉ ⲛⲙ̅ⲙⲁϥ·",
+      "ⲑⲩⲇⲟⲛⲏ ⲇⲉ ⲛ̅ⲧⲟⲥ ⲡⲣⲱⲙⲉ ⲉⲧ ⲛⲁⲕⲁ ⲙⲁ ⲛⲁⲥ ⲛ̅ ϩⲏⲧϥ̅",
+      "ⲙⲉⲥⲗⲟ ⲉⲥⲡⲁⲧⲁⲥⲥⲉ ⲙ̅ⲙⲟϥ ⲙ̅ⲙⲏⲏⲛⲉ ϣⲁⲛⲧ ⲉⲥⲧⲁ-",
+      "ⲕⲟϥ ⲛⲉⲥⲁⲩⲝⲁⲛⲉ ⲛ̅ ϩⲏⲧϥ̅· ⲁⲩⲱ ⲥⲉⲥⲟⲟⲩⲛ ⲙ̅ ⲡⲁⲓ",
+      "ⲛ̅ϭⲓ ⲛ̅ⲥⲟⲫⲟⲥ ⲛ̅ⲉⲅⲕⲣⲁⲧⲏⲥ ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲣⲱ ⲉⲩⲡⲏⲧ",
+      "ⲉ ⲡϫⲁⲓⲉ· ⲡⲗⲏⲛ ⲙⲁⲣⲛ̅ⲕⲧⲉ ⲡϣⲁϫⲉ ⲉϫⲙ̅ ⲡⲉⲓ ⲡⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ⲧⲉⲛⲟⲩ ⲛ̅ⲧⲛ̅ⲧⲁⲙⲱⲧⲛ̅ ⲉ ⲛϥ̅ⲁⲣⲉⲧⲏ ⲙⲛ̅",
+      "⟦i⟧[Fol. 33a ⲝ̅ⲉ̅]⟦/i⟧ ⲛϥ̅ⲙⲛ̅ⲧ̅ϫⲱⲱⲣⲉ· ⲡⲡⲉⲧ ⲟⲩ | ⲧⲟⲩⲁⲁⲃ ϭⲉ ⲟⲩⲛ",
+      "ⲇⲏⲙⲓⲧⲣⲓⲟⲥ ⲛⲉⲩ ⲉ ⲃⲟⲗ ⲡⲉ ϩⲛ̅ ⲛ̅ ⲛⲟϭ ⲙ̅ ⲡⲣⲉⲥⲃⲩ-",
+      "ⲧⲉⲣⲟⲥ ⲉⲧ ϯⲥⲟⲉⲓⲧ ϩⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲣⲁⲕⲟⲧⲉ· ⲙⲛ̅ⲛ̅ⲥⲁ",
+      "ⲧⲣϥ̅ⲙⲟⲩ ⲅⲁⲣ ⲛ̅ϭⲓ ⲡⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲓⲟⲩⲗⲓⲁⲛⲟⲥ",
+      "ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲛ̅ ⲣⲁⲕⲟⲧⲉ ⲁ ⲡⲉⲑⲣⲟⲛⲟⲥ ⲛ̅",
+      "ⲣⲁⲕⲟⲧⲉ ⲣ̅ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ϩⲟⲟⲩ ⲉϥⲕⲏ ⲉ ⲃⲟⲗ ⲛ̅ ⲁⲧ",
+      "ⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲙ̅ⲡⲉ ⲣⲱⲙⲉ ϩⲙⲟⲟⲥ ⲉϫⲙ̅ ⲡⲉⲑⲣⲟⲛⲟⲥ ⲛ̅",
+      "ⲧⲙⲛ̅ⲧ̅ⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲉ ⲃⲟⲗ ϫⲉ ⲡⲕⲁⲓⲣⲟⲥ ⲡⲉ ⲛ̅",
+      "ⲛⲣ̅ⲣⲱⲟⲩ ⲛ̅ⲁⲛⲟⲙⲟⲥ· ⲁⲩⲱ ⲛ̅ⲣⲉϥϣⲙ̅ϣⲉ ⲉⲓⲇⲱⲗⲟⲛ·",
+      "ⲉⲣⲉ ⲟⲩⲛⲟϭ ⲛ̅ ⲇⲓⲱⲅⲙⲟⲥ ϩⲓϫⲛ̅ ⲧⲕ̅ⲕⲗⲏⲥⲓⲁ· ⲁⲩⲱ",
+      "ⲛⲉⲣⲉ ⲡⲗⲁⲟⲥ ⲟ̅ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉⲓⲉⲥⲟⲟⲩ ⲉⲧⲉ ⲙⲛ̅ⲧⲟⲩϣⲱⲥ",
+      "ⲙ̅ⲙⲁⲩ· ϩⲓⲧⲙ̅ ⲡⲟⲩⲱϣ ⲟⲩⲛ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲙⲛ̅ ⲧⲉⲯⲩ-",
+      "ⲫⲟⲥ ⲙ̅ ⲡⲗⲁⲟⲥ ⲧⲏⲣϥ̅ ⲁⲩⲁⲙⲁϩⲧⲉ ⲛ̅ⲓⲱⲥⲏⲫ ⲛ̅ⲃⲣ̅ⲣⲉ·",
+      "ⲉⲓϣⲁϫⲉ ⲁ ⲡϩⲁⲅⲓⲟⲥ ⲇⲓⲙⲏⲧⲣⲓⲟⲥ ⲁⲩⲑⲙ̅ⲥⲟϥ ⲉϫⲙ̅",
+      "ⲡⲑⲣⲟⲛⲟⲥ· ⲙ̅ ⲡϩⲁⲅⲓⲟⲥ ⲙⲁⲣⲕⲟⲥ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ·",
+      "ⲁⲗⲗⲁ ⲡⲟⲗⲗⲁⲕⲏⲥ· ⲕⲛⲁϫⲟⲟⲥ ⲛⲁⲓ ⲱ̅ ⲡⲉⲧ ⲥⲱⲧⲙ̅ ϫⲉ",
+      "ⲉⲥⲧⲱ ⲉⲕⲧⲟⲛⲧⲛ̅ ⲙ̅ ⲡⲉⲓ ⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲉ ⲓⲱⲥⲏⲫ ⲙ̅ⲡⲉ",
+      "ⲕⲧⲟⲛⲧⲛ̅ ⲛ̅ ⲧⲉ̅ⲥϩⲓⲙⲉ ⲙ̅ ⲡⲉⲓ ⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲁⲩⲱ ⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "if a man who is born a eunuch strives, they will not count it to him as strength, as they do for the one who strives while he has his members.",
+    "Daueid struck the lion and the bear once, or twice, or three times; but Dēmētrios the archbishop struck down pleasures every day. To fight with wild beasts is not the same strength as to fight with passions. If the beasts eat a man, they do not find him again to fight with him; but pleasure, once a man gives it room in him, never stops striking him day after day, until it has destroyed him, growing all the while within him. The wise who practise self-control know this, and that is why they flee to the desert. But let us turn our discourse now to this saint, and tell you of his virtues and his strengths.",
+    "The holy Dēmētrios, then, was one of the great elders who were renowned in the city of Rakote. After the death of the holy Ioulianos (Julian), archbishop of Rakote, the throne of Rakote was left for many days without a bishop, and no one sat on the throne of the archbishopric, because it was the time of the lawless kings who worshipped idols. A great persecution lay upon the Church, and the people were like sheep without a shepherd. Then, by the will of God and the vote of all the people, they seized the new Iōsēph (Joseph) — I mean the holy Dēmētrios — and set him on the throne of Saint Markos (Mark) the evangelist. But you may often say to me, O listener, “See, you compare this saint to Iōsēph; but you did not compare this saint’s wife, did"
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϩⲁⲕ ⲉ ⲧⲉⲥϩⲓⲙⲉ ⲛ̅ ⲁⲧ ϣⲁⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲛ̅ⲧⲁⲥ-",
+      "ⲫⲑⲟⲛⲉⲓ ⲉ ⲡⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲓⲱⲥⲏⲫ ⲉⲓϣⲁϫⲉ ⲉ ⲧⲉⲥϩⲓⲙⲉ",
+      "ⲛ̅ ⲣⲙ̅ ⲛ̅ ⲕⲏⲙⲉ· ⲙ̅ⲙⲟⲛ | ⲙ̅ⲙⲟⲛ ⲙⲏ ⲅⲉⲛⲟⲓⲧⲟ ⲁⲗⲗⲁ ⟦i⟧[Fol. 33b ⲝ̅ⲋ̅]⟦/i⟧",
+      "ⲕⲱ ⲛⲁⲓ ⲉ ⲃⲟⲗ ⲱ̅ ⲡⲗⲁⲟⲥ· ⲙ̅ ⲙⲁⲓ̈ ⲡⲉⲭⲥ̅· ⲓⲱⲥⲏⲫ",
+      "ⲅⲁⲣ ⲉⲛⲉ ⲛⲧⲁϥⲛ̅ⲕⲟⲧⲕ̅ ⲙⲛ̅ ⲧⲣⲙ̅ ⲛ̅ ⲕⲏⲙⲉ ⲛⲉ ⲟⲩⲛⲟⲃⲉ",
+      "ⲛⲁϥ ⲡⲉ· ⲟⲩⲡⲟⲣⲛⲓⲁ ⲅⲁⲣ ⲧⲉⲧ ϥ̅ⲛⲁⲁⲥ ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲣⲱ",
+      "ⲁϥϩⲁⲣⲉϩ ⲉ ⲡϥ̅ⲥⲱⲙⲁ ⲉϥⲟⲩⲁⲁⲃ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅ⲧⲁϥ-",
+      "ⲧⲁⲙⲓⲟϥ· ⲡⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲇⲉ ⲛ̅ⲧⲟϥ ⲇⲓⲙⲏⲧⲣⲓⲟⲥ ⲉⲛⲉ",
+      "ⲛⲧⲁϥⲛ̅ⲕⲟⲧⲕ̅ ⲙⲛ̅ ⲧϥ̅ⲥϩⲓⲙⲉ· ⲛⲉ ⲙⲛ̅ ⲛⲟⲃⲉ ⲉ ⲣⲟϥ",
+      "ⲡⲉ ⲛ̅ⲧⲁⲩϣⲟⲛⲃⲟⲩ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ ⲉ ⲃⲟⲗ ϩⲓⲧⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ· ⲁⲗⲗⲁ ⲡⲁⲛⲧⲱⲥ ⲕⲛⲁϫⲟⲟⲥ ϫⲉ ⲟⲩⲉⲡⲓⲥⲕⲟ-",
+      "ⲡⲟⲥ ⲡⲉ· ⲛ ⲉϣϣⲉ ⲛⲉ ⲣⲟϥ ⲉ ϫⲓ ⲥϩⲓⲙⲉ· ⲙ̅ⲡⲣ̅ ϫⲟⲟⲥ",
+      "ⲛ̅ ⲧⲉⲓ ϩⲉ ⲱ̅ ⲡⲥⲟⲛ· ⲕⲁⲓ ⲅⲁⲣ ⲁⲛⲕⲁⲛⲱⲛ ⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ⲛ̅ ⲛ̅ⲁⲡⲟⲥⲧⲟⲗⲟⲥ ϫⲟⲟⲥ ⲛ̅ϯϩⲉ ϫⲉ ⲉϣⲱⲡⲉ ⲟⲩⲁⲡⲉ",
+      "ⲉⲩⲛⲧⲁϥ ⲥϩⲓⲙⲉ ⲙ̅ⲙⲁⲩ ϩⲁ ⲑⲏ ⲙ̅ⲡⲁⲧ ϥ̅ⲣ̅ ⲉⲡⲓ-",
+      "ⲥⲕⲟⲡⲟⲥ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲉϥϣⲁⲛⲣ̅ ⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲛ̅ ⲛϥ̅ⲉϣ",
+      "ⲛⲟϫⲥ̅ ⲉ ⲃⲟⲗ ⲁⲗⲗⲁ ⲙⲁⲣϥ̅ϭⲱ ⲛⲙ̅ⲙⲁⲥ· ϣⲁⲣⲉ",
+      "ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ ϫⲟⲟⲥ ϫⲉ ⲡⲅⲁⲙⲟⲥ ⲧⲁⲓⲏⲩ",
+      "ϩⲛ̅ ϩⲱⲃ ⲛⲓⲙ ⲁⲩⲱ ⲡⲙⲁ ⲛ̅ ⲛ̅ⲕⲟⲧⲕ̅ ⲧⲃ̅ⲃⲏⲩ· ⲙ̅ ⲡⲟⲣⲛⲟⲥ",
+      "ⲙⲛ̅ ⲛ̅ ⲛⲟⲉⲓⲕ ⲛⲉⲧ ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲛⲁⲕⲣⲓⲛⲉ ⲙ̅ⲙⲟⲟⲩ·",
+      "ⲡⲁⲓ ⲡⲉⲧ ⲟⲩⲁⲁⲃ | ϭⲉ ⲁϥⲣ̅ ⲡⲉⲧⲡⲉ ⲙ̅ ⲡⲉ ⲛⲧⲁⲛϫⲟⲟϥ ⟦i⟧[Fol. 34a ⲝ̅ⲍ̅]⟦/i⟧",
+      "ⲛ̅ ⲧⲉⲣ ⲟⲩⲕⲁⲑⲓⲥⲧⲁ ⲟⲩⲛ ⲙ̅ⲙⲟϥ ⲉϫⲙ̅ ⲡⲉⲑⲣⲟⲛⲟⲥ ⲛ̅ⲧ",
+      "ⲉⲡⲓ̈ⲥⲕⲟⲡⲏ ⲟⲩⲁϣ ⲙ̅ ⲙⲓⲛⲉ ⲡⲉ ⲡⲁⲓ ⲙ̅ⲡⲣ̅ ϯ ⲛⲁϥ ⲁⲩⲱ",
+      "ϣⲁϥϫⲟⲟⲥ ⲛⲁϥ ϫⲉ ⲡⲁ ϣⲏⲣⲉ ⲃⲱⲕ ⲥⲁϩⲱⲱⲕ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ ⲁϣ ⲛ̅ ⲛⲟⲃⲉ ⲉⲧ ⲉⲕⲉⲓⲣⲉ ⲙ̅ⲙⲟϥ ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲛⲅ̅ ϫⲓ ⲉ",
+      "ⲃⲟⲗ ϩⲛ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "Ⲛ̅ ⲧⲉⲣ ⲉϥϭⲱ ⲟⲩⲛ ⲉϥⲙⲏⲛ ⲉ ⲃⲟⲗ ⲛ ⲧⲉⲓ ϩⲉ ⲁ ⲧⲡⲟⲗⲓⲥ",
+      "ⲧⲏⲣⲥ̅ ⲥⲁϩⲱⲱⲥ ⲉ ⲃⲟⲗ ⲛ̅ ⲛ̅ⲛⲟⲃⲉ· ϩⲱⲥ ⲇⲉ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ⲛ̅ⲛⲟⲃⲉ· ϩⲱⲥ ⲇⲉ ⲣ̅ϣⲁⲛ ⲟⲩⲁ ⲛⲁⲩ ⲉ ⲟⲩⲁ ⲉϥⲉⲓⲣⲉ",
+      "ⲛ̅ ⲟⲩⲛⲟⲃⲉ ϣⲁϥϫⲡⲓⲟϥ ϫⲉ ⲥⲁϩⲱⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲓ",
+      "ϩⲱⲃ· ⲙⲏⲡⲟⲧⲉ ⲛ̅ⲧⲉ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲇⲓⲁⲧⲣⲉⲡⲉ",
+      "ⲙ̅ⲙⲟⲕ ⲉⲣⲉ ⲡⲗⲁⲟⲥ· ⲧⲏⲣϥ̅ ⲑⲉⲱⲣⲉⲓ ⲙ̅ⲙⲟⲕ ⲁⲩⲱ",
+      "ϣⲁⲣⲉ ⲡⲉⲧ ⲙ̅ⲙⲁⲩ ⲣ̅ ϩⲟⲧⲉ ⲛϥ̅ϭⲱ· ϩⲓⲧⲛ̅ ⲧⲉⲓ ⲁⲓϯⲁ",
+      "ⲟⲩⲛ ϩⲁϩ ⲥⲁϩⲱⲟⲩ ⲉ ⲃⲟⲗ ⲉ ⲧⲙ̅ ⲣ̅ ⲛⲟⲃⲉ· ⲡⲗⲏⲛ"
+     ]
+    }
+   ],
+   "ours": [
+    "you, to that shameless woman who desired the holy Iōsēph?” I mean the Egyptian’s wife. No, no, God forbid! But forgive me, O Christ-loving people. For if Iōsēph had lain with the Egyptian woman, it would have been a sin for him, since it would have been fornication; that is why he kept his body pure for the God who made him. But if the holy Dēmētrios had lain with his wife, there would have been no sin in him, for it was God who had joined them to one another. But perhaps you will say, “He was a bishop; it was not fitting for him to take a wife.” Do not speak so, brother. For the holy canons of the apostles say this: “If a cleric has a wife before he becomes bishop, then after he has become bishop he may not put her away, but let him remain with her.” And the holy apostle says, “Marriage is honoured in all things, and the bed undefiled; but fornicators and adulterers God will judge.” This saint, then, did as we have said.",
+    "When they had set him on the throne of the bishopric, whatever sort of man a sinner was, he would say, “Do not give him the mysteries,” and he would say to that man, “My son, go and keep yourself from such-and-such a sin that you are committing, and after that receive of the holy mysteries.”",
+    "As he went on doing this, the whole city kept itself from sins. If anyone saw another committing a sin, he would rebuke him: “Keep yourself from this thing, lest the archbishop turn you away while all the people are watching you.” And that man would be afraid and stop. In this way many kept themselves from sinning. But"
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϣⲁⲣⲉ ϩⲁϩ ⲛ̅ⲣⲉϥⲧⲱϩ ϫⲟⲟⲥ ϫⲉ ⲙⲏ ⲙⲛ̅ⲧⲉ ⲡⲁⲓ",
+      "ⲧϥ̅ⲥϩⲓⲙⲉ ⲙ̅ⲙⲁⲩ· ⲉϥϫⲱ ⲛ̅ ⲛⲉⲓ ϣⲁϫⲉ ⲛ̅ϯϩⲉ· ⲁⲩⲱ",
+      "ⲛⲉⲩⲥⲕⲁⲛⲇⲁⲗⲓⲍⲉ ⲧⲏⲣⲟⲩ· ⲉⲣⲉ ⲟⲩⲕⲣⲙ̅ⲣⲙ̅ ϣⲟⲟⲡ",
+      "ⲉ ⲧⲃⲏⲏⲧϥ̅ ⲉ ⲃⲟⲗ ϫⲉ ⲙ̅ⲡⲉ ⲣⲱⲙⲉ ϩⲙⲟⲟⲥ ⲉϫⲙ̅ ⲡⲉ-",
+      "ⲑⲣⲟⲛⲟⲥ ⲛ̅ ⲧⲙⲛ̅ⲧⲁⲣⲏⲓⲉ̅ⲡ̅ⲟ̅ⲥ̅ ϫⲓⲛ ⲙ̅ ⲫⲁⲅⲓⲟⲥ",
+      "⟦i⟧[Fol. 34b ⲝ̅ⲏ̅]⟦/i⟧ ⲙ̅ⲁⲣⲕⲟⲥ ⲡⲉⲩ|ⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ· ⲉⲓ ⲙⲏ ⲧⲉⲓ ⲡⲁⲣⲑⲉⲛⲟⲥ·",
+      "Ⲡⲗⲏⲛ ϣⲁⲣⲉ ϩⲟⲓⲛⲉ ⲛ̅ ⲛⲉⲧ ⲛⲟⲓ ⲛ̅ ⲛⲉⲅⲣⲁⲫⲏ ϫⲟⲟⲥ ⲛ̅",
+      "ⲛⲉⲧ ϫⲱ ⲛ̅ ⲛⲉⲓ ϣⲁϫⲉ ϫⲉ ⲡⲅⲁⲙⲟⲥ ⲧⲁⲓⲏⲩ ϩⲛ̅ ϩⲱⲃ·",
+      "ⲁⲩⲱ ⲡⲙⲁ ⲛ̅ ⲛ̅ⲕⲟⲧⲕ̅ ⲧⲃ̅ⲃⲏⲩ· ⲁⲩⲱ ⲡⲛⲟⲩⲧⲉ ⲡⲉ",
+      "ⲛⲧⲁϥⲥⲟⲛⲧϥ̅· ⲁϩⲣⲱ ⲧⲛ̅ ⲉⲧⲉⲧⲛ̅ⲕⲣⲙ̅ⲣⲙ̅ ⲉ ⲡⲁⲣⲭⲏ-",
+      "ⲉⲡⲓⲥⲕⲟⲡⲟⲥ· ⲡⲗⲏⲛ ⲙ̅ⲡⲟⲩⲉϣ ⲡⲓⲑⲉ ⲙ̅ⲙⲟⲟⲩ· ⲉⲩϫⲱ",
+      "ⲙ̅ⲙⲟⲥ ϫⲉ ⲡⲙⲉϩ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲡⲉ ⲡⲁⲓ· ⲛ̅ⲧⲁϥϩⲙⲟⲟⲥ",
+      "ⲉϫⲙ̅ ⲡⲉⲑⲣⲟⲛⲟⲥ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲁⲣⲭⲓⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲩⲱ ⲛ̅ⲥⲁ",
+      "ⲡⲁⲓ ⲙⲁⲩⲁϥ ⲙⲛ̅ⲧⲉ ⲟⲩⲟⲛ ⲥϩⲓⲙⲉ ⲙ̅ⲙⲁⲩ· ⲡⲛⲟⲩⲧⲉ",
+      "ⲇⲉ ϩⲱⲱϥ ⲡⲁⲅⲁⲧⲟⲥ ⲡⲉⲧⲉ ⲛϥ̅ⲟⲩⲱϣ ⲁⲛ ⲉⲧⲣⲉⲛϥ̅ ⲡⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ϭⲱ ⲉⲩϩⲏⲡ ⲁⲗⲗⲁ ⲁϥⲟⲩⲱϣ ⲉ ⲟⲩⲟⲛϩⲟⲩ ⲉ",
+      "ⲃⲟⲗ ⲁⲩⲱ ⲛϥ̅ϫⲓ ⲉⲟⲟⲩ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧⲟⲩ ⲕⲁⲧⲁ ⲡⲉ",
+      "ⲛⲧⲁϥϫⲟⲟϥ ϩⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ϫⲉ ⲙ̅ ⲉⲩϫⲉⲣⲉ ⲟⲩ-",
+      "ϩⲏⲃⲥ̅ ⲛ̅ⲥⲉⲕⲁⲁϥ ϩⲁ ⲟⲩϣⲓ ⲁⲗⲗⲁ ⲉϣⲁⲩⲕⲁⲁϥ ⲉϫⲛ̅",
+      "ⲧⲗⲩⲭⲛⲓⲁ ⲉ ⲧⲣϥ̅ ⲣ̅ ⲟⲩⲟⲉⲓⲛ ⲉ ⲛⲉⲧ ϣⲟⲟⲡ ⲧⲏⲣⲟⲩ ϩⲙ̅",
+      "ⲡⲏⲓ· ⲁⲩⲱ ⲁϥϭⲗⲡ̅ ⲡϩⲱⲃ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟ-",
+      "ⲡⲟⲥ ⲉϥⲛ̅ⲕⲟⲧⲕ̅ ⲛ̅ ⲟⲩⲟⲩϣⲏ· ⲉⲓⲥ ⲟⲩⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ⲧⲉ",
+      "ⲡⲛⲟⲩⲧⲉ ⲁϥⲟⲩⲱⲛϩ̅ ⲛⲁϥ ⲉ ⲃⲟⲗ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ",
+      "ⲇⲓⲙⲏⲧⲣⲓⲟⲥ ⲇⲓⲙⲏⲧⲣⲓⲟⲥ ⲙ̅ⲡⲣ̅ ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲧⲉⲕⲛⲟϥⲣⲉ",
+      "ⲙⲁⲩⲁⲁⲕ· ⲁⲗⲗⲁ ⲛ̅ⲥⲁ ⲡⲉⲧ ϩⲓⲧⲟⲩⲱⲕ· ⲟⲛ ⲁⲩⲱ ⲛⲅ̅",
+      "⟦i⟧[Fol. 35a ⲝ̅ⲑ̅]⟦/i⟧ ⲣ̅ ⲡⲙⲉⲉⲩⲉ· ⲙ̅ ⲡⲉ ⲛⲧⲁ ⲡϫⲥ̅ ϫⲟⲟϥ ϩⲙ̅ ⲡⲉⲩ|ⲁⲅⲅⲉ-",
+      "ⲗⲓⲟⲛ ϫⲉ ⲡϣⲱⲥ ⲉⲧ ⲛⲁⲛⲟⲩϥ ϣⲁϥⲕⲁ ⲧⲉϥⲯⲩⲭⲏ",
+      "ϩⲁ ⲛⲉϥⲉⲥⲟⲟⲩ·",
+      "Ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲡⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲇⲓⲙⲏⲧⲣⲓⲟⲥ ⲡⲉϫⲁϥ ⲙ̅",
+      "ⲡⲁⲅⲅⲉⲗⲟⲥ ϫⲉ ⲟⲩ ⲡⲉⲧ· ϣⲟⲟⲡ ⲡⲁ ϫⲥ̅ ⲏ̅ ⲟⲩ ⲡⲉⲧ",
+      "ⲕ̅ⲟⲩⲉϩⲥⲁϩⲛⲉ ⲙ̅ⲙⲟϥ ⲛⲁⲓ ⲙⲏ ⲉⲕⲧⲛ̅ⲛⲟⲟⲩ ⲙ̅ⲙⲟⲓ̈",
+      "ⲉⲩⲙⲛ̅ⲧ̅ⲙⲁⲣⲧⲩⲣⲟⲥ ϯⲥⲃ̅ⲧⲱⲧ ⲉ ⲡⲱϩⲧ̅ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲁ",
+      "ⲥⲛⲟϥ· ϩⲁ ⲡⲣⲁⲛ ⲙ̅ ⲡⲁ ϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅· ⲡⲉϫⲉ ⲡⲁⲅⲅⲉ-",
+      "ⲗⲟⲥ ⲛⲁϥ ϫⲉ ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲓ ⲱ̅ ⲇⲓⲙⲏⲧⲣⲓⲟⲥ ⲛ̅ⲧⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "many trouble-makers would say, “Does this man not have his wife?” They would say things like this, and they were all offended, and there was murmuring about him, because no one had sat on the throne of the archbishopric since Saint Markos the evangelist except a virgin.",
+    "Some of those who understood the Scriptures would say to those who spoke in this way, “Marriage is honoured in all things, and the bed undefiled, and it is God who created it. Why do you murmur against the archbishop?” But they could not persuade them, for they said, “This is the twelfth who has sat on the throne of the archbishopric, and apart from him alone, none of them had a wife.” But God, who is good, did not wish his saints to remain hidden; he wished to make them known and to receive glory through them, as he said in the Gospel: “They do not light a lamp and put it under a bushel, but they set it on the lampstand, so that it gives light to all who are in the house.” So he revealed the matter to the archbishop as he was sleeping one night. Behold, an angel of God appeared to him and said to him, “Dēmētrios, Dēmētrios, do not seek your own good only, but also the good of those around you; and remember what Christ said in the Gospel: ‘The good shepherd lays down his life for his sheep.’”",
+    "The holy Dēmētrios answered and said to the angel, “What is it, my lord? Or what do you command me? Are you sending me to martyrdom? I am ready to pour out my blood for the name of my Lord Iēsous (Jesus) Christ.” The angel said to him, “Listen to me, O Dēmētrios. Christ"
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉⲭⲥ̅ ⲣ̅ ⲣⲱⲙⲉ ⲉ ⲃⲟⲗ ϫⲉ ⲉϥⲙⲉ ⲙ̅ⲙⲟⲛ· ⲁⲩⲱ ⲟⲛ",
+      "ϫⲉ ⲉϥⲉⲧⲟⲩϫⲉ ⲡϥ̅ⲗⲁⲟⲥ· ⲧⲉⲛⲟⲩ ϭⲉ ⲛ̅ ⲟⲩⲇⲓⲕⲁⲓⲟⲛ",
+      "ⲡⲉ ⲉ̅ⲓ̅ⲣ̅ⲉ̅ ⲕⲥⲕⲁⲛⲇⲁⲗⲓⲍⲉ ⲙ̅ ⲡⲗⲁⲟⲥ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ",
+      "ⲕⲁⲑⲓⲥⲧⲁ ⲙ̅ⲙⲟⲕ ⲉ ϫⲱϥ· ⲡⲉϫⲉ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ",
+      "ⲙ̅ ⲡⲁⲅⲅⲉⲗⲟⲥ ϫⲉ ⲡⲁ ϫⲥ̅ ⲙⲁⲧⲁⲙⲟⲓ ⲉ ⲡⲁ ⲛⲟⲃⲉ",
+      "ⲛ̅ⲧⲁⲥⲁϩⲱⲓ ⲉ ⲃⲟⲗ ⲙ̅ⲙⲟϥ· ⲡⲉϫⲉ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲛⲁϥ",
+      "ϫⲉ ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧ ϩⲛ̅ ⲧⲉⲕⲙⲏⲏⲧⲉ ⲙⲛ̅ ⲧⲉⲕⲥϩⲓⲙⲉ",
+      "ⲟⲩⲟⲛϩϥ̅ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲗⲁⲟⲥ ⲧⲏⲣϥ̅· ⲡⲉϫⲉ ⲇⲓⲙⲏⲧⲣⲓⲟⲥ",
+      "ϫⲉ ϯⲥⲟⲡⲥⲡ̅ ⲙ̅ⲙⲟⲕ ⲡⲁ ϫⲥ̅ ⲙⲁⲣⲓ ⲙⲟⲩ ⲙ̅ ⲡⲉⲕ ⲙ̅ⲧⲟ",
+      "ⲉ ⲃⲟⲗ· ⲟⲩ ⲙⲟⲛⲟⲛ ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲡⲁⲓ ϣⲱⲡⲉ· ⲟⲩⲇⲉ",
+      "ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲣⲱⲙⲉ ⲉⲓⲙⲉ ⲉ ⲣⲟϥ· ⲡⲉϫⲉ ⲡⲁⲅⲅⲉⲗⲟⲥ",
+      "ⲛⲁϥ ϫⲉ ⲕⲥⲟⲟⲩⲛ ϩⲱⲱⲕ ⲱ̅ ⲇⲓⲙⲏⲧⲣⲓⲟⲥ ⲙ̅ ⲡⲉⲧ ⲥⲏϩ",
+      "ϫⲉ ⲡⲁⲧ ⲥⲱⲧⲙ̅ ⲛⲁϣⲱⲡⲉ ϩⲙ̅ ⲡⲧⲁⲕⲟ· ϣⲟⲣⲡⲕ̅ ⲟⲩⲛ |",
+      "ⲉϩⲧⲟⲟⲩⲉ· ⲙⲛ̅ⲛ̅ⲥⲁ ⲧⲣⲉ ⲕⲕⲱⲧ ⲥⲩⲛⲁⲝⲓⲥ ⲉ ⲃⲟⲗ· ⟦i⟧[Fol. 35b ⲟ̅]⟦/i⟧",
+      "ⲥⲱⲟⲩϩ ⲉ ϩⲟⲩⲛ ⲙ̅ ⲡⲉⲕⲗⲏⲣⲟⲥ ⲧⲏⲣϥ̅ ⲙⲛ̅ ⲛⲉⲫⲩⲗⲟ-",
+      "ⲡⲟⲛⲟⲥ ⲛⲅ̅ ⲧⲁⲙⲟⲟⲩ ⲉ ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧ ϩⲛ̅ ⲧⲉⲕ-",
+      "ⲙⲏⲏⲧⲉ ⲙⲛ̅ ⲧⲉⲕⲥϩⲓⲙⲉ· ⲛ̅ ⲧⲉⲣⲉ ϥϫⲉ ⲛⲁⲓ ⲇⲉ ⲛⲁϥ",
+      "ⲛ̅ϭⲓ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲁϥϩⲟⲡϥ̅ ⲉ ⲣⲟϥ·",
+      "Ϩⲧⲟⲟⲩⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣ ⲉϥϣⲱⲡⲉ ⲛⲉ ⲡⲉϩⲟⲟⲩ ⲡⲉ ⲛ̅ ⲧⲡⲉⲛ-",
+      "ⲧⲏⲕⲟⲥⲧⲏ ⲉⲧ ⲟⲩⲁⲁⲃ ⲁ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲉⲓⲣⲉ ⲛ̅",
+      "ⲟⲩⲕⲁⲑⲟⲗⲓⲕⲏ ⲥⲩⲛⲁⲝⲓⲥ· ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲉ",
+      "ⲁϥⲉⲝⲏⲅⲉⲥⲑⲁⲓ ⲉ ⲡⲗⲁⲟⲥ ϩⲛ̅ ⲧϥ̅ⲧⲁⲡⲣⲟ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ⲉⲓⲧⲁ ⲙⲛ̅ⲛ̅ⲥⲁ ⲡϫⲓ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲛϥ̅ϫⲱⲕ ⲉ ⲃⲟⲗ ⲛ̅ ⲧϥ̅ⲗⲩⲧⲟⲩⲣⲅⲓⲁ· ⲁ ⲡⲁⲣⲭⲏ-",
+      "ⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲕⲉⲗⲉⲩⲉ ⲙ̅ ⲡⲁⲣⲭⲏⲇⲓⲁⲕⲱⲛⲟⲥ ⲉ ⲧⲙ̅",
+      "ⲕⲁ ⲗⲁⲁⲩ ⲉ ⲃⲱⲕ ϩⲙ̅ ⲡⲗⲁⲟⲥ ⲧⲏⲣϥ̅ ⲁⲗⲗⲁ ⲉ ⲧⲣⲉ",
+      "ⲩⲥⲱⲟⲩϩ ⲉ ⲡⲥⲩⲛϩⲉⲇⲣⲓⲟⲛ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲡⲁⲣⲭⲏ-",
+      "ⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲡⲉⲧ ⲕⲉⲗⲉⲩⲉ ⲛⲏⲧⲛ̅ ϫⲉ ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲗⲁⲁⲩ",
+      "ⲙ̅ ⲙⲱⲧⲛ̅ ⲁⲛⲁⲭⲱⲣⲉⲓ ⲛⲁϥ ϫⲉ ⲟⲩⲛ̅ⲧⲁⲓ̈ ⲟⲩϣⲁϫⲉ ⲉ",
+      "ϫⲟⲟϥ ⲉ ⲣⲱⲧⲛ̅· ⲛ̅ ⲧⲉⲣ ⲟⲩϩⲙⲟⲟⲥ ⲇⲉ ϩⲙ̅ ⲡⲥⲩⲛ-",
+      "ϩⲉⲇⲣⲓⲟⲛ Ⲁ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲟⲩⲉϩⲥⲁϩⲛⲉ ⲉ ⲧⲣⲉ",
+      "ⲩⲥⲱⲟⲩϩ ⲉ ϩⲟⲩⲛ ⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ ϣⲓ ⲁϥⲧⲣⲉⲩⲉⲓⲛⲉ",
+      "ⲛ̅ ⲟⲩⲕⲱϩⲧ̅ | ⲁϥϫⲉⲣⲱⲟⲩ· ⲡⲗⲁⲟⲥ ⲇⲉ ⲁϥⲣ̅ ϣⲡⲏⲣⲉ ϫⲉ ⟦i⟧[Fol. 36a ⲟ̅ⲁ̅]⟦/i⟧",
+      "ⲟⲩ ⲡⲉ ⲡⲉⲓ ϩⲱⲃ· ⲉⲓⲧⲁ ⲡⲉϫⲉ ⲡⲁⲡⲁⲥ ϫⲉ ⲧⲱⲟⲩⲛ"
+     ]
+    }
+   ],
+   "ours": [
+    "became man because he loves us, and so that he might save his people. Now it is not right for you to give offence to the people over whom God has set you.” The archbishop said to the angel, “My lord, tell me my sin, so that I may keep myself from it.” The angel said to him, “The mystery that is between you and your wife — make it known to all the people.” Dēmētrios said, “I beseech you, my lord, let me die in your presence; only do not let this happen, nor let anyone know of it.” The angel said to him, “You know, O Dēmētrios, what is written: the disobedient will come to destruction. So rise early in the morning, and after you have finished the synaxis, gather the whole clergy and the faithful workers of the church, and tell them the mystery that is between you and your wife.” When the angel had said this to him, he hid himself from him.",
+    "When morning came, it was the day of holy Pentēkostē (Pentecost). The archbishop held a catholic synaxis that day and preached to the people with his holy mouth. Then, after receiving of the holy mysteries and finishing his liturgy, the archbishop ordered the archdeacon not to let anyone of all the people leave, but to have them gather in the council-hall, saying, “The archbishop commands you: let none of you go away, for I have something to tell you.” When they were seated in the council-hall, the archbishop ordered a great heap of wood to be gathered, and had fire brought and lit it. The people were astonished, wondering what this might be. Then the father said, “Rise,"
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ⲧⲛ̅ϣⲗⲏⲗ ⲛ̅ ⲧⲉⲣ ⲟⲩϣⲗⲏⲗ ⲇⲉ ⲁⲩϩⲙⲟⲟⲥ· ⲡⲉϫⲁϥ",
+      "ⲛⲁⲩ ⲛ̅ϭⲓ ⲡⲁⲡⲁⲥ ϫⲉ ϯⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲛ̅ⲧⲉⲧⲛ̅ⲁⲅⲁⲡⲏ",
+      "ϫⲉ ⲕⲁⲥ ⲉⲣⲉ ⲧⲉⲧⲛ̅ϩⲙ̅ϩⲁⲗ ⲉⲧⲉ ⲧⲁ ⲥϩⲓⲙⲉ ⲧⲉ ⲛⲁⲉⲓ",
+      "ⲉ ⲃⲟⲗ ⲛⲥ̅ⲁⲡⲟⲗⲁⲩⲉ ⲙ̅ ⲡⲉⲧⲛ̅ⲥⲙⲟⲩ· ⲛ̅ⲧⲟⲟⲩ ⲇⲉ",
+      "ⲁⲩⲣ̅ ϣⲡⲏⲏⲣⲉ ⲁⲩⲱ ⲡⲉϫⲁⲩ ϫⲉ ϩⲱⲃ ⲛⲓⲙ ⲉⲧ ⲕⲛⲁⲕⲉ-",
+      "ⲗⲉⲩⲉ ⲙ̅ⲙⲟⲟⲩ ⲡⲉⲛⲉⲓⲱⲧ ⲙⲁⲣⲟⲩ ϣⲱⲡⲉ· ⲡⲁⲣⲭⲏ-",
+      "ⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲇⲉ ⲁϥⲙⲟⲩⲧⲉ ⲉ ⲟⲩⲁ ⲛ̅ ⲛⲉϥϩⲙ̅ϩⲁⲗ",
+      "ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲃⲱⲕ ⲛⲅ̅ ⲙⲟⲩⲧⲉ ⲉ ⲑⲙ̅ϩⲁⲗ ⲛ̅ ⲛⲉⲓ",
+      "ⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲉⲧⲉ ⲧⲁ ⲥϩⲓⲙⲉ ⲧⲉ·",
+      "Ⲧⲉⲥϩⲓⲙⲉ ⲇⲉ ⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅ ⲧⲉⲣ ⲉⲥⲥⲱⲧⲙ̅ ⲁⲥⲉⲓ ⲉ",
+      "ⲧⲙⲏⲏⲧⲉ ⲛ̅ ⲛⲉⲥⲛⲏⲩ· ⲁ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲧⲱⲟⲩⲛ",
+      "ⲉⲩϭⲱϣⲧ̅ ⲛ̅ⲥⲱϥ ⲧⲏⲣⲟⲩ ⲁϥⲁϩ ⲉ ⲣⲁⲧϥ̅ ϩⲓϫⲛ̅ ⲛ̅",
+      "ϫⲃ̅ⲃⲥ̅ ⲛ̅ⲥⲁⲧⲉ ⲉⲧ ⲙⲟⲩϩ ⲁϥⲥⲟⲟⲩⲧⲛ̅ ⲙ̅ ⲡⲉϥⲫⲓⲗⲟⲛⲓⲟⲛ",
+      "ⲉ ⲃⲟⲗ ⲁϥϥⲓ ⲛ̅ ϩⲉⲛϫⲃ̅ⲃⲥ̅ ⲉⲩⲙⲟⲩϩ ϩⲛ̅ ⲛⲉϥϭⲓϫ",
+      "ⲁϥⲛⲟϫⲟⲩ ⲉ ⲡϥ̅ⲫⲓⲗⲟⲛⲓⲟⲛ· Ⲛⲉⲥⲛⲏⲩ ⲇⲉ ⲧⲏⲣⲟⲩ ⲉⲧ",
+      "ϩⲙⲟⲟⲥ ϩⲙ̅ ⲡⲥⲩⲛϩⲉⲇⲣⲓ̈ⲟⲛ ⲁⲩⲣ̅ ϣⲡⲏⲣⲉ· ⲉ ⲧⲃⲉ ⲧⲁϣⲉ",
+      "ⲛ̅ ⲛ̅ϫⲃ̅ⲃⲉⲥ ϫⲉ ⲙ̅ⲡⲉ ⲡⲉϥⲫⲓⲗⲱⲛⲓⲟⲛ ⲣⲱⲕϩ̅· ⲉⲓⲧⲁ",
+      "ⲡⲉϫⲁϥ ⲛ̅ ⲧϥ̅ⲥϩⲓⲙⲉ ϫⲉ ⲥⲟⲟⲩⲧⲛ̅ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲟⲩⲫⲓ-",
+      "⟦i⟧[Fol. 36b ⲟ̅ⲃ̅]⟦/i⟧ ⲗⲱⲛⲓⲟⲛ | ⲙⲛ̅ ⲡⲟⲩⲣ̅ϣⲱⲛ· ⲡⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲇⲉ ⲁϥ-",
+      "ⲡⲱⲱⲛⲉ ⲛ̅ ⲛ̅ϫⲃ̅ⲃⲥ̅ ⲉ ⲡⲉⲥⲣ̅ϣⲱⲛ ⲁⲥϭⲱ ϩⲱⲱⲥ ⲉⲥⲁⲁϩ",
+      "ⲉ ⲣⲁⲧⲥ̅ ϩⲁ ϩⲧⲏϥ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲙ̅ ⲡⲕⲱϩⲧ̅ ⲙ̅ⲡ ⲉⲥⲣⲱⲕϩ̅",
+      "ⲟⲩⲇⲉ ⲡⲉⲥⲣ̅ϣⲱⲛ·",
+      "Ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲇⲉ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲙⲉϩ ⲥⲡ̅ ⲥⲛⲁⲩ ϫⲉ",
+      "ⲙⲁⲣⲛ̅ϣⲗⲏⲗ ⲁⲩⲱ ⲛ̅ϫⲃ̅ⲃⲥ̅ ⲛ̅ⲕⲱϩⲧ̅ ⲛⲉⲩ ϩⲙ̅ ⲡⲉⲥⲣ̅-",
+      "ϣⲱⲛ ⲙ̅ⲡⲉ ϥⲣⲱⲕϩ̅· ⲥⲱⲧⲙ̅ ⲛ̅ⲧⲉⲧⲛ̅ ⲧⲛ̅ⲣ̅ϣⲡⲏⲣⲉ ⲛⲙ̅",
+      "ⲙⲁⲓ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ· ⲉⲡⲉⲓ ⲇⲏ ⲁⲓϫⲟⲟⲥ ϫⲉ ⲣ̅ϣⲁⲛ",
+      "ⲡⲣⲱⲙⲉ ⲁⲁϥ ⲛ̅ⲥⲓⲟⲩⲣ ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟϥ· ⲉϥⲧⲁⲓⲏⲩ",
+      "ⲡⲁⲣⲁ ⲡⲉⲧ ⲟⲩⲛⲁϫⲡⲟϥ ⲉϥⲟ ⲛ̅ⲥⲓⲟⲩⲣ· ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲣⲱ",
+      "ⲙ̅ⲡⲉ ⲛⲉⲓ ⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲣⲱⲕϩ̅ ϫⲉ ⲁⲩⲟⲩⲱϣⲙ̅ ⲙ̅",
+      "ⲡϣⲁϩ ⲙ̅ ⲡⲕⲱϩⲧ̅ ⲛ̅ⲧϩⲩⲇⲟⲛⲏ· ⲉⲓⲧⲁ ϫⲉ ⲛ̅ⲛⲉ ⲛϫⲱⲱⲣⲉ",
+      "ⲉ ⲃⲟⲗ ⲙ̅ ⲡϣⲁϫⲉ ⁛— Ⲙⲁⲣⲛ̅ⲕⲧⲟⲛ ⲛ̅ⲧⲛ̅ϫⲱⲕ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ⲑⲓⲥⲧⲟⲣⲓⲁ ⲉⲩⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲛ̅ ⲧⲉⲣ ⲟⲩϣⲗⲏⲗ ⲇⲉ",
+      "ⲁⲩϩⲙⲟⲟⲥ· ⲡⲉϫⲉ ⲛⲉⲕⲗⲏⲣⲓⲕⲟⲥ ⲙ̅ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟ-",
+      "ⲡⲟⲥ ϫⲉ ⲧⲛ̅ⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲛ̅ⲧⲕ̅ ⲙⲛ̅ ⲧⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "and let us pray.” When they had prayed, they sat down, and the father said to them, “I beseech your love: let your servant, who is my wife, come out and enjoy your blessing.” They were astonished, and said, “Everything you command, our father, let it be done.” The archbishop called one of his servants and said to him, “Go and call the servant of these holy ones, who is my wife.”",
+    "When the holy woman heard, she came into the midst of the brothers. The archbishop rose, while they all watched him, and stood on the burning coals of fire. He spread out his cloak, took burning coals in his hands, and put them in his cloak. All the brothers sitting in the council-hall were astonished at the great quantity of coals, and that his cloak did not burn. Then he said to his wife, “Spread out your cloak and your shawl.” The holy man poured the coals into her shawl, and she too stood beside him in the midst of the fire; and she was not burned, nor was her shawl.",
+    "The archbishop said a second time, “Let us pray,” while the coals of fire were in her shawl, and it did not burn. Listen, and marvel with me, my beloved. As I said, when a man makes himself a eunuch he is more honoured than one who is born a eunuch. That is why these saints did not burn: they had quenched the flame of the fire of pleasure. Then, so that we do not draw out the discourse, let us turn and finish the story, to the glory of God. When they had prayed, they sat down, and the clergy said to the archbishop, “We beseech you and the holy woman"
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲣⲉ ⲕⲧⲁⲙⲟⲛ ϫⲉ ⲟⲩ ⲡⲉ ⲡⲉⲓ ⲧⲩⲡⲟⲥ ⲛ̅ⲧⲁⲕⲁⲁϥ ϫⲉ",
+      "ⲁⲛⲣ̅ϣⲡⲏⲣⲉ ⲧⲏⲣⲛ̅ ⲉ ϩⲣⲁⲓ ⲉϫⲙ̅ ⲡϩⲱⲃ· ⲛ̅ⲧⲟϥ ⲇⲉ",
+      "ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉ ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲓ ⲛ̅ⲧⲁⲧⲁⲙⲱⲧⲛ̅ ⲛ̅ⲧⲁⲣ̅",
+      "ⲡⲁⲓ ⲅⲁⲣ ⲁⲛ· ⲉⲓϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲟⲩⲉⲟⲟⲩ ⲛ̅ ⲣⲱⲙⲉ·",
+      "Ⲁⲛⲟⲕ ⲅⲁⲣ ϯ ϩⲛ̅ ⲥⲉ̅ ⲝ ⲛ̅ⲣⲟⲙⲡⲉ ⲙ̅ ⲡⲟⲟⲩ· ⲁⲩⲱ",
+      "ⲧⲉⲥϩⲓⲙⲉ ⲉⲧⲉⲧⲛ̅ⲛⲁⲩ ⲉ ⲣⲟⲥ ⲧⲁ ϣⲛ̅ⲟⲩⲁ ⲧⲉ· ⲁ",
+      "ⲡⲉⲥⲉⲓⲱⲧ ⲙⲟⲩ ⲉⲧⲉⲓ ⲉⲥⲟ ⲛ̅ ⲕⲟⲩⲓ | ⲉⲁ ⲡⲥⲟⲛ ⲙ̅ ⟦i⟧[Fol. 37a ⲟ̅ⲅ̅]⟦/i⟧",
+      "ⲡⲉⲥⲉⲓⲱⲧ ⲉⲧⲉ ⲡⲁ ⲉⲓⲱⲧ ⲡⲉ ⲛ̅ⲧⲥ̅ ⲉ ϩⲟⲩⲛ ϩⲁ ϩⲧⲏⲛ",
+      "ⲉⲛⲉ ⲟⲩϣⲉⲉⲣⲉ ⲅⲁⲣ ⲛ̅ ⲟⲩⲱⲧ ⲧⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲁⲛⲟⲕ ⲉⲁ ⲛⲅ̅",
+      "ⲟⲩⲁ ϩⲱ̅ ⲉⲁⲩⲥⲁⲛⲟⲩϣⲛ̅ ϩⲓ ⲟⲩⲥⲟⲡ ϩⲛ̅ ⲟⲩⲙⲁ ⲛ̅",
+      "ⲟⲩⲱⲧ·",
+      "Ⲛ ⲧⲉⲣ ⲉⲓⲣ̅ ⲙⲛ̅ⲧ̅ⲏ ⲇⲉ ⲛ̅ⲣⲟⲙⲡⲉ ⲁ ⲛⲁ ⲉⲓⲟⲟⲧⲉ ⲟⲩⲱϣ",
+      "ⲉ ϩⲟⲧⲣ̅ⲧ ⲛⲙ̅ⲙⲁⲥ· ϣⲟⲣⲡ̅ ⲙⲉⲛ ϫⲉ ⲁⲛⲟⲛ ⲛⲉⲥⲛⲏⲩ",
+      "ⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲇⲉ ⲟⲛ ⲕⲁⲧⲁ ⲧⲙⲛ̅ⲧ̅ϣⲟⲩϣⲟ",
+      "ⲙ̅ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ· ϫⲉ ⲛ̅ⲛⲉ ⲣⲱⲙⲉ ⲛ ϣⲙ̅ⲙⲟ ⲉⲓ ⲉ ϩⲟⲩⲛ",
+      "ⲛⲙ̅ⲙⲁⲛ ⲛϥ̅ϫⲓ ⲗⲁⲁⲩ ϩⲛ̅ ⲧⲛ̅ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ· Ⲛ ⲧⲉⲣ",
+      "ⲟⲩⲣ̅ ⲧⲛ̅ϣⲉⲗⲉⲉⲧ ⲇⲉ ⲕⲁⲧⲁ ⲡⲉⲧ ⲡⲣⲉⲡⲉⲓ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ",
+      "ⲁⲩⲧⲟϣⲧ̅ ⲉ ⲧⲣⲁ ⲃⲱⲕ ⲉ ϩⲟⲩⲛ ϣⲁ ⲣⲟⲥ· ⲛ̅ ⲧⲉⲣ",
+      "ⲛ̅ ⲛ̅ⲕⲟⲧⲕ̅ ⲇⲉ ⲡⲉϫⲁⲥ ⲛⲁⲓ ϫⲉ ⲡⲁ ⲥⲟⲛ ⲙⲏ ϣⲁⲣⲉ ⲥⲟⲛ",
+      "ϫⲓ ⲥⲱⲛⲉ· ⲁⲛⲟⲕ ⲇⲉ ⲡⲉϫⲁⲓ̈ ⲛⲁⲥ ϫⲉ ⲙⲙⲟⲛ· Ⲛⲧⲟⲥ",
+      "ⲇⲉ ⲡⲉϫⲁⲥ ⲛⲁⲓ ϫⲉ ⲉ ⲧⲃⲉ ⲟⲩ ⲁⲩⲧⲁⲁⲛ ⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ",
+      "ⲙⲏ ⲁⲛⲅ̅ ⲧⲕ̅ⲥⲱⲛⲉ ⲁⲛ· ⲁⲛⲟⲕ ⲇⲉ ⲡⲉϫⲁⲓ ⲛⲁⲥ ϫⲉ",
+      "ⲣ̅ϣⲁⲛ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱⲓ ⲧⲁ ⲥⲱⲛⲉ· ⲧⲛ̅ⲛⲁϣⲱⲡⲉ ϩⲙ̅ ⲡⲙⲁ",
+      "ⲉⲧⲉ ⲙⲉⲩ ⲡⲟⲣϫⲛ̅ ⲉ ⲛⲉⲛⲉⲣⲏⲩ ⲛ̅ ϩⲏⲧϥ̅ ϣⲁ ⲉⲛⲉϩ·",
+      "ⲁⲗⲗⲁ ⲉⲓϣⲁⲛϫⲓⲧⲉ ϩⲙ̅ ⲡⲉⲓ̈ ⲙⲁ· ⲥⲉⲛⲁⲡⲟⲣϫⲧ̅ ⲉⲣⲟ",
+      "ⲁⲩⲱ ⲛ̅ⲥⲉⲡⲟⲣϫⲉ ⲉ ⲣⲟⲓ ϩⲓⲧⲙ̅ ⲡⲙⲟⲩ· ⲉϣⲱⲡⲉ ⲇⲉ",
+      "ϩⲱⲱϥ ⲛ̅ϣⲁⲛϩⲁⲣⲉϩ ⲉ ⲡⲉⲛⲥⲱⲙⲁ ⲉⲩⲟⲩⲁⲁⲃ ϩⲙ̅",
+      "ⲡⲧⲃ̅ⲃⲟ ⲧⲛ̅ⲛⲁⲥⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ⲉ ⲃⲟⲗ ⲁⲛ ϩⲛ̅ ⲑⲓⲉⲗⲏⲙ̅",
+      "ⲛ̅ ⲧⲡⲉ· ⲛ̅ ⲧⲉⲣ ⲉⲥⲥⲱⲧⲙ̅ ⲇⲉ ⲉ ⲛⲉⲓ ϣⲁϫⲉ ⲉ ⲃⲟⲗ ϩⲓ",
+      "ⲧⲟⲟⲧ ⲁⲛⲥⲙⲛ̅ⲧⲥ̅ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ⲉ ⲧⲣⲛ̅ϩⲁⲣⲉϩ ⲉ ⲛⲉⲛ-",
+      "ⲥⲱⲙⲁ | ⲉⲩⲟ ⲛ̅ ⲁⲧⲧⲱⲗⲙ̅· ⲛⲁ ⲉⲓⲟⲟⲧⲉ ⲇⲉ ⲙ̅ⲡ ⟦i⟧[Fol. 37b ⲟ̅ⲇ̅]⟦/i⟧",
+      "ⲟⲩⲉⲓⲙⲉ ⲉ ⲡϣⲁϫⲉ· ⲁⲗⲗⲁ ϣⲁⲩϫⲟⲟⲥ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ",
+      "ⲉⲧ ϩⲛ̅ ⲡⲛⲩⲙⲫⲱⲛ ⲉ ⲧⲣⲉⲩⲉⲓⲛⲉ ⲙ̅ ⲡⲉⲥⲙⲟⲧ ⲛ̅",
+      "ⲧⲙⲛ̅ⲧⲣⲟⲟⲩⲛⲉ ⲛ̅ ⲧϣⲉⲗⲉⲉⲧ ⲕⲁⲧⲁ ⲑⲉ ⲧⲉⲧⲛ̅ⲥⲟⲟⲩⲛ"
+     ]
+    }
+   ],
+   "ours": [
+    "to tell us what this sign is that you have made, for we are all astonished at the matter.” And he said to them, “Listen to me, and I will tell you; for I do not do this seeking glory from men.",
+    "“I am sixty years old today, and the woman you see is my kinswoman. Her father died while she was still small, and her father’s brother, who is my father, took her in to live with us. For she was an only daughter, just as I was an only son, and we were brought up together in one place.",
+    "“When I was fifteen years old, my parents wished to marry me to her: first because we were kin to one another, and also, after the vanity of this world, so that no stranger should come in among us and take anything of our inheritance. When they had held the wedding, as is fitting among men, they shut me in to go in to her. When we had lain down, she said to me, ‘My brother, does a brother take his sister?’ I said to her, ‘No.’ She said to me, ‘Then why have they given us to one another? Am I not your sister?’ I said to her, ‘If you will listen to me, my sister, we shall be in the place where no one is parted from another for ever. But if I take you in this place, they will part you from me, and me from you, by death. If we keep our bodies pure in purity, we shall not be parted from one another in the heavenly Ierousalēm (Jerusalem).’ When she heard these words from me, we agreed together to keep our bodies undefiled. But my parents did not know of it. They would tell the people of the bridal chamber to bring the token of the bride’s virginity, as you know"
+   ]
+  },
+  {
+   "n": "10",
+   "label": "Page 10",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉ ⲛⲉϩⲃⲏⲩⲉ ⲉϣⲁⲣⲉ ⲛ̅ⲣⲱⲙⲉ ⲁⲁⲩ· ⲛⲁⲓ ⲇⲉ ϩⲱⲟⲩ",
+      "ⲉⲩⲉⲡⲉⲓⲑⲉ ⲛ̅ ⲛⲉⲛⲉⲓⲟⲟⲧⲉ ϫⲉ ϩⲉⲛϣⲏⲣⲉ ϣⲏⲙ ⲛⲉ·",
+      "ϩⲓⲧⲛ̅ ⲛⲉⲓ ϣⲁϫⲉ ⲇⲉ ⲁ ⲛⲉⲛⲉⲓⲟⲟⲧⲉ ϭⲱ ⲉ ⲧⲙ̅ ϣⲓⲛⲉ",
+      "ⲛ̅ⲥⲱⲛ· ⲛ̅ ⲧⲉⲣ ⲟⲩⲙⲟⲩ ⲇⲉ ⲛ̅ϭⲓ ⲛⲉⲛⲉⲓⲟⲟⲧⲉ· ⲁⲛϭⲱ",
+      "ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ⲉⲛⲟ ⲛ̅ⲟⲣⲫⲁⲛⲟⲥ· ⲡⲉⲓ ϣⲟⲙⲛ̅ⲧ̅ ϭⲉ",
+      "ⲛ̅ϣⲏⲣⲉ ⲛ̅ⲧⲁⲛⲕⲁⲁⲩ ⲛⲁⲛ ⲡⲛⲟⲩⲧⲉ ⲛⲧⲁϥⲧⲟϣⲟⲩ",
+      "ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· ⲁⲩⲱ ⲡⲉⲡⲣⲏϣ ⲛ ⲟⲩⲱⲧ ⲡⲉⲧ ϩⲟⲃⲥ̅",
+      "ⲉ ⲃⲟⲗ ⲉ ϫⲱⲛ ⲙ̅ⲡⲉⲥⲛⲁⲩ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ⲉⲓ ⲙⲏ ⲧⲉⲓ",
+      "ⲡⲛⲁⲩ ⲉϣⲁⲣⲉ ⲧⲉⲥϩⲓⲙⲉ ⲡⲱⲣϫ̅ ⲉ ⲃⲟⲗ ⲙ̅ ⲡϩⲟⲟⲩⲧ·",
+      "ⲁⲩⲱ ⲡϫⲥ̅ ⲡⲉⲧ ⲥⲟⲟⲩⲛ ⲡⲁⲓ ⲉⲧ ⲛⲁⲕⲣⲓⲛⲉ ⲛ̅ ⲛⲉⲧⲟⲛϩ̅",
+      "ⲙⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ· ⲁⲩⲱ ⲉϥⲥⲟⲟⲩⲛ ⲛ̅ ⲛⲉⲑⲏⲡ ⲙ̅ ⲡϩⲏⲧ·",
+      "ϫⲉ ⲛ̅ ϯⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲟⲩⲥϩⲓⲙⲉ ⲧⲉ ⲟⲩⲇⲉ ⲛ̅ⲧⲟⲥ ϩⲱⲱⲥ",
+      "ⲛⲉⲥⲥⲟⲟⲩⲛ ⲁⲛ· ϫⲉ ⲁⲛⲅ̅ ⲟⲩϩⲟⲟⲩⲧ ⲉⲓ ⲙⲏ ⲧⲉⲓ ⲉ ⲡϩⲟ",
+      "ⲙ̅ⲙⲁⲧⲉ ⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· ⲧⲕⲟⲓⲛⲟⲛⲓⲁ ⲇⲉ ⲙ̅ ⲙⲁ ⲛ̅",
+      "ⲛ̅ⲕⲟⲧⲕ̅ ⲉ ⲡⲁ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ· ⲛ̅ ϯⲛ̅ⲥⲟⲟⲩⲛ ⲙ̅ⲙⲟⲥ ⲁⲛ",
+      "ⲉ ⲡⲧⲏⲣϥ̅· ⲙ̅ ⲡⲛⲁⲩ ⲙⲉⲛ ⲉϣⲁⲛⲕ̅ⲕⲟⲧⲕ̅ ⲙⲛ̅ ⲛⲉⲛⲉ-",
+      "⟦i⟧[Fol. 38a ⲟ̅ⲉ̅]⟦/i⟧ ⲣⲏⲩ ϣⲁⲛⲛⲁⲩ ⲉⲩⲍⲱⲟⲛ | ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲁⲓⲧⲟⲥ ⲉϥϩⲏⲗ",
+      "ϣⲁϥⲉⲓ̈ ⲛϥ̅ϩⲱⲥ ⲉ ⲃⲟⲗ ⲉϫⲙ̅ ⲡⲙ̅ⲙⲁ ⲛ̅ ⲛ̅ⲕⲟⲧⲕ̅ ⲙ̅-",
+      "ⲡⲉⲥⲛⲁⲩ· ⲁⲛⲟⲕ ⲙⲉⲛ ϣⲁϥϩⲱⲥ ⲙ̅ⲙⲟⲓ ϩⲙ̅ ⲡⲉϥⲧⲛϩ̅",
+      "ⲛ̅ ⲟⲩⲛⲁⲙ· ⲧⲁⲓ ⲇⲉ ϩⲱⲱⲥ ⲛϥ̅ϩⲱⲃⲥ̅ ⲙ̅ⲙⲟⲥ ϩⲙ̅",
+      "ⲡⲉϥⲧⲛϩ̅ ⲛ̅ ϩⲛ̅ ϩⲃⲟⲩⲣ",
+      "Ⲙ ⲡⲛⲁⲩ ⲇⲉ ⲙ̅ ⲡⲟⲩⲟⲉⲓⲛ ⲙ̅ ⲙⲏⲏⲛⲉ· ϣⲁϥⲁⲛⲁ-",
+      "ⲭⲱⲣⲉⲓ ⲛⲁϥ ⲉⲛϭⲱ̅ϣⲧ̅ ⲛ̅ⲥⲱϥ· ⲁⲩⲱ ⲙ̅ⲡⲣ̅ ⲙⲉⲉⲩⲉ",
+      "ϫⲉ ⲉⲓϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲟⲩⲉⲟⲟⲩ ⲛ̅ ⲣⲱⲙⲉ ⲙ̅ⲙⲟⲛ· ⲟⲩⲇⲉ",
+      "ⲙ̅ ⲡⲁ ⲟⲩⲱϣ ⲁⲛ ⲡⲉ· ⲉ ⲧⲣⲁ ⲧⲁⲙⲱⲧⲛ̅ ⲉ ⲡⲁⲓ",
+      "ⲛ̅ⲥⲁⲃⲏⲗ ϫⲉ ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛⲁⲓ ⲛ̅ϭⲓ ⲡⲉⲧ ⲟⲩⲱϣ ⲉ",
+      "ⲱⲫⲉⲗⲉⲓ ⲛ̅ ⲟⲩⲟⲛ ⲛⲓⲙ ⲡⲛⲟⲩⲧⲉ ⲡⲙⲁⲓ ⲣⲱⲙⲉ· Ⲛ̅",
+      "ⲧⲉⲣⲉ ϥϫⲉ ⲛⲁⲓ ⲇⲉ ⲁⲩⲡⲁϩⲧⲟⲩ ⲉϫⲛ̅ ⲛϥ̅ⲟⲩⲣⲏⲏⲧⲉ",
+      "ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲟⲛⲧⲱⲥ· ⲡⲉⲛⲉⲓⲱⲧ ⲕⲧⲁⲓⲏⲩ ⲡⲁⲣⲁ",
+      "ⲡⲥⲱⲛ̅ⲧ̅ ⲧⲏⲣϥ̅· ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲁϥⲕⲉⲗⲉⲩⲉ ⲛ̅ ⲧⲉϥⲥϩⲓⲙⲉ",
+      "ⲉ ⲧⲣⲉ ⲥⲁⲛⲁⲭⲱⲣⲉⲓ ⲛⲁⲥ ⲉ ⲡⲉⲥⲙⲁ· ⲛⲁⲓ ⲇⲉ ϩⲱⲟⲩ",
+      "ⲁϥϣⲗⲏⲗ ⲁϥⲕⲁⲁⲩ ⲉ ⲃⲟⲗ ⲉ ⲧⲣⲉ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲃⲱⲕ",
+      "ⲉ ⲡⲉϥⲏⲓ ϩⲛ̅ ⲟⲩⲉⲓⲣⲏⲛⲏ· ⲁⲣⲁ ⲙ̅ⲡⲉ ⲡⲉⲧⲛ̅ϩⲏⲧ ⲕⲓⲙ",
+      "ⲉ ⲣⲱⲧⲛ̅ ⲉⲧⲉⲧⲛ̅ⲥⲱⲧⲙ̅ ⲉ ⲛⲉϣⲡⲏⲣⲉ ⲛ̅ ⲧⲉⲓϭⲟⲧ ⲁⲣⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "the things that people do. But those people persuaded our parents that we were still small children; and through these words our parents stopped pressing us. When our parents died, we stayed with one another as orphans. And it was God who appointed these years (?) that we have kept to ourselves with one another. A single mat is what covers us both, except at the times when the woman keeps apart from the man. And the Lord knows, who will judge the living and the dead, and who knows the hidden things of the heart, that I do not know that she is a woman, nor does she know that I am a man, except by our faces alone. The intercourse of the bed, after the manner of this world, I do not know at all. At the times when we lie down together, we see a creature like a winged eagle come and spread itself over the bed between us: me it covers with its right wing, and her it covers with its left wing.",
+    "“And at the time of the light each day it goes away, while we watch it go. Do not think that I am seeking glory from men — no; nor was it my wish to tell you this, except that he who wishes to profit everyone commanded me: God, the lover of mankind.” When he had said these things, they threw themselves down at his feet, saying, “Truly, our father, you are honoured above all creation.” After this he told his wife to go back to her place; and he prayed over the others and sent them away, each to his house in peace. Did your hearts not move you as you heard wonders like these? Did"
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Page 11",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙ̅ⲡⲉ ⲧⲉⲧⲛ̅ⲑⲁⲩⲙⲁⲍⲉ ⲙ̅ ⲡⲉⲓ ⲡⲉⲧ ⲟⲩⲁⲁⲃ· ⲛ̅ⲧⲁϥⲣ̅",
+      "ⲡⲉϥⲟⲩⲟⲉⲓϣ ⲧⲏⲣϥ̅ ⲙⲛ̅ ⲧⲉϥⲥϩⲓⲙⲉ· ⲉϥⲉⲅⲕⲣⲁⲧⲉⲩⲉ· |",
+      "ⲙ̅ⲙⲟϥ ⲉ ⲣⲟⲥ· ⟦i⟧[Fol. 38b ⲟ̅ⲋ̅]⟦/i⟧",
+      "Ⲉⲩⲧⲱⲛ ⲛⲁⲓ ϩⲱⲟⲩ ⲧⲉⲛⲟⲩ Ⲉⲧ ⲡⲟⲣⲛⲉⲩⲉ ⲉⲩⲛ̅ⲧⲁⲩ",
+      "ⲙ̅ⲙⲁⲩ ⲛ̅ ⲛⲉⲩϩⲓⲟⲟⲙⲉ· ⲙⲁⲗⲓⲥⲧⲁ ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ",
+      "ⲁⲛⲟⲛ ϩⲉⲛⲭⲣⲓⲥϯⲁⲛⲟⲥ· ⲙⲁⲣⲟⲩⲉⲓ ⲧⲉⲛⲟⲩ ⲛ̅ⲥⲉϫⲓ",
+      "ϣⲓⲡⲉ ⲉⲩⲛⲁⲩ ⲉ ⲡⲉⲩⲉⲓⲱⲧ ⲇⲓⲙⲓⲧⲣⲓⲟⲥ ⲡⲁⲣⲭⲏⲉⲡⲓ-",
+      "ⲥⲕⲟⲡⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲛ̅ⲧⲛ̅ⲥⲟⲟⲩⲛ",
+      "ⲁⲛ· ⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ⲉⲓ ⲙⲏ ⲧⲉⲓ ⲉ ⲡϩⲟ ⲙ̅ⲙⲁⲧⲉ· ⲱ̅ ⲡⲁⲅⲱ-",
+      "ⲛⲟⲑⲉⲧⲏⲥ· ⲁⲩⲱ ⲡⲣϥ̅ⲙⲓϣⲉ ⲙⲛ̅ ⲙ̅ ⲡⲁⲑⲟⲥ ⲫⲁⲅⲓⲟⲥ",
+      "ⲇⲏⲙⲓⲧⲣⲓⲟⲥ· ⲱ̅ ⲡⲁ ⲉⲓⲱⲧ ⲁⲣⲁ ⲙ̅ⲡⲉ ⲡⲉⲕϩⲏⲧ ⲕⲓⲙ",
+      "ⲉ ⲣⲟⲕ ⲉⲕⲛⲁⲩ ⲉ ⲧⲉⲥϩⲓⲙⲉ ⲉⲧ ⲛⲉⲥⲱⲥ ⲛ̅ ⲧⲉⲓ ϩⲉ ⲧⲏⲣ̅ⲥ̅·",
+      "Ⲁⲣⲁ ⲙ̅ⲡⲉ ⲡⲉⲥⲗⲟϭⲗϭ̅ ⲙ̅ ⲡⲉⲥⲥⲱⲙⲁ· ⲉⲧ ϭⲏⲛ ϯϩⲃⲁ",
+      "ⲙ̅ ⲡⲉⲕⲗⲟⲅⲓⲥⲙⲟⲥ· ⲉ ⲃⲟⲗ ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩϣⲏⲣⲉ ϣⲏⲙ·",
+      "ⲙ̅ ⲡⲛⲁⲩ ⲟⲛ ⲉⲕϣⲁϫⲉ ⲛⲉⲙⲙⲁⲥ ⲉⲙ ⲛ̅ⲣⲱⲙⲉ",
+      "ϩⲁϩⲧⲏⲕ· ⲁⲣⲁ ⲙ̅ⲡⲉ ⲡⲣϥ̅ⲛⲉϫ ⲥⲟⲟⲧⲉ ⲉⲑⲟⲟⲩ ⲛⲉϫ",
+      "ⲥⲟⲧⲉ ⲉ ⲣⲟⲕ· ⲁϩⲉ ⲡⲉϫⲁϥ ⲁⲛⲅ̅ ⲟⲩⲣⲱⲙⲉ ϩⲱ ⲉⲣⲉ",
+      "ⲟⲩⲥⲁⲣⲝ̅ ⲧⲟ ϩⲓⲱⲱⲧ ⲛ̅ⲑⲉ ⲛ̅ⲣⲱⲙⲉ ⲛⲓⲙ· ⲁⲗⲗⲁ ⲥⲱⲧⲙ̅",
+      "ⲛ̅ⲧⲁⲧⲁⲙⲟⲕ· ⲙ̅ ⲡⲛⲁⲩ ⲉϣⲁⲣⲉ ⲡⲁ ϩⲏⲧ ⲕⲓⲙ ⲉ ⲣⲟⲓ ⲉ",
+      "ϩⲟⲩⲛ ⲉ ⲡⲡⲁⲑⲟⲥ· ϣⲁⲓⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲛ̅ ⲛ̅ⲥⲩⲛⲑⲩⲕⲏ ⲛ̅ⲧ",
+      "ⲁⲓⲥⲙⲛ̅ⲧⲟⲩ ⲙⲛ̅ ⲡⲉⲭⲥ̅ ϫⲉ ⲛⲛⲉ ⲓⲡⲁⲣⲁⲃⲁ ⲙ̅ⲙⲟⲟⲩ·",
+      "ϥⲛⲁⲁⲡⲁⲣⲛⲁ ⲙ̅ⲙⲟⲓ ϩⲱⲱϥ· ⲙ̅ ⲡⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲙ̅",
+      "ⲡⲉϥⲉⲓⲱⲧ ⲙⲛ̅ ⲛϥ̅ | ⲁⲅⲅⲉⲗⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲙ̅ ⲡⲛⲁⲩ ⟦i⟧[Fol. 39a ⲟ̅ⲍ̅]⟦/i⟧",
+      "ⲟⲛ ⲉϣⲁⲓⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲙ̅ ⲡⲉⲥⲗⲟϭⲗϭ̅ ⲙ̅ ⲡⲉⲥⲥⲱⲙⲁ·",
+      "ϣⲁⲓⲣ ⲡⲙⲉⲉⲩⲉ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ϭⲁⲓⲉ ⲛ̅ ⲛ̅ⲥⲱⲙⲁ ϩⲛ̅ ⲛ̅",
+      "ⲧⲁⲫⲟⲥ· ⲙⲛ̅ ⲡⲉⲩⲥϯ ⲃⲱⲱⲛ· ⲁⲩⲱ ϣⲁⲛ ⲕⲁ ⲣⲱⲛ",
+      "ⲉ ⲧⲙ̅ ϫⲉ ϣⲁϫⲉ ⲛ̅ ϣⲙ̅ⲙⲟ ⲉⲛⲣ̅ ϩⲟⲧⲉ ϩⲏⲧⲥ̅ ⲛ̅ⲧⲁ-",
+      "ⲡⲉⲓⲗⲏ ⲙ̅ ⲡⲕⲱϩⲧ̅ ⲙⲛ̅ ⲡϣⲁϩ ⲛ̅ ⲧⲅⲉϩⲉⲛⲛⲁ ⲉⲧ ϣⲟⲟⲡ",
+      "ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ· ⲉⲣⲉ ⲛⲉⲧ ϣⲟⲟⲡ ⲛ̅ ϩⲏⲧϥ̅ ⲟⲩⲉϣ ⲟⲩⲱⲛ",
+      "ⲛ̅ ⲣⲱⲟⲩ ⲉ ⲡⲧⲏⲣϥ̅· ⲁⲩⲱ ⲙⲉⲩⲉϣ ⲟⲩⲱⲛ·",
+      "Ϯⲉⲓⲣⲉ ⲇⲉ ⲙ̅ ⲡⲙⲉⲉⲩⲉ ⲱ̅ ⲡⲥⲩⲛϩⲉⲇⲣⲓⲟⲛ ⲙ̅ ⲙⲁⲓ ⲛⲟⲩⲧⲉ",
+      "ϫⲉ ⲁⲓϫⲟⲟⲥ ϩⲛ̅ ⲧⲁⲣⲭⲏ ⲙ̅ ⲡⲉⲡⲣⲟϩⲟⲓⲙⲓ̈ⲟⲛ ϫⲉ ϥⲥⲟⲧⲡ̅",
+      "ⲛ̅ϭⲓ ⲛⲉⲓ ⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅ ϩⲟⲩⲟ· ⲉ ⲡⲉⲧ ⲛⲁⲡⲁⲧⲁⲥⲥⲉ ⲛ̅",
+      "ⲟⲩⲙⲟⲩⲓ ⲙⲛ̅ ⲟⲩⲁⲣⲝ̅ ⁛— ⲕⲁⲓ ⲅⲁⲣ ⲁⲟⲩⲁ ϫⲟⲟⲥ ϩⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "you not marvel at this saint, who spent all his life with his wife, keeping himself from her?",
+    "Where now are those who commit fornication though they have wives of their own — and above all those who say, “We are Christians”? Let them come now and be ashamed, as they see their father Dēmētrios, the holy archbishop, saying, “We do not know one another, except by our faces alone.” O contender, fighter against the passions, holy Dēmētrios! O my father, did your heart not stir you when you saw the woman so very beautiful? Did the softness of her tender body not overcome your thoughts, since you were a young man? When you talked with her, with no one near you, did the sower of the evil seed not sow it in you? “Yes,” he says, “I too am a man, and I wear flesh like every man. But listen, and I will tell you. When my heart stirred me toward passion, I would remember the covenant I had made with Christ, not to break it; or he too will deny me before his Father and his holy angels. And when I remembered the softness of her body, I would remember the corruption of bodies in the tombs, and their stench. And we kept ourselves from saying shameful words, fearing the threat of the fire and the flame of the Gehenna that is in Amente, where those who are in it long to open their mouths at all, and cannot open them.”",
+    "I remember, O God-loving assembly, that I said at the beginning of my preface that this saint is more excellent than one who strikes down a lion and a bear. For one of"
+   ]
+  },
+  {
+   "n": "12",
+   "label": "Page 12",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲉⲫⲩⲗⲟⲥⲟⲫⲟⲥ· ϫⲉ ⲡⲉⲧ ⲛⲁⲡⲁⲧⲁⲥⲥⲉ ⲛ̅ ⲟⲩⲙⲟⲩⲓ",
+      "ⲛ̅ ⲟⲩϫⲱⲱⲣⲉ ⲁⲛ ⲡⲉ ⁛— ⲁⲩⲱ ⲡⲉⲧ ⲛⲁⲡⲁⲧⲁⲥⲥⲉ ⲛ̅",
+      "ⲟⲩⲡⲁⲛⲑⲏⲣ ⲛ̅ ⲟⲩⲇⲩⲛⲁⲧⲟⲥ ⲁⲛ ⲡⲉ ⁛— Ⲡⲉⲧ ⲛⲁⲙⲟⲩ",
+      "ⲇⲉ ⲛⲧⲟϥ ⲉϥⲟⲩⲁⲁⲃ ⲉ ⲧⲁⲡⲁⲧⲏ ⲛ̅ ⲛⲉϩⲓⲟⲙⲉ ⲡⲁⲓ",
+      "ⲟⲩϫⲱⲱⲣⲉ ⲡⲉ ⲛ̅ ϩⲟⲩⲟ· Ⲓⲱⲥⲏⲫ ⲙⲉⲛ ⲡⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ",
+      "ⲛ̅ϥϣⲟⲟⲡ ⲡⲉ ϩⲙ̅ ⲡⲏⲓ ⲛ̅ ⲧⲣⲙ̅ ⲛ̅ ⲕⲏⲙⲉ ⁛— ⲡϩⲱⲃ",
+      "ⲟⲩⲟⲛϩ̅ ⲉ ⲃⲟⲗ ⁛ ϫⲉ ⲉⲥϩⲟⲟⲩ ⲁⲩⲱ ⲉⲥϩⲟⲙⲟⲓⲗⲉ",
+      "ⲛⲙ̅ⲙⲁϥ ⲙ̅ ⲙⲏⲏⲛⲉ· ⲛ̅ϭⲓ ⲧⲉⲥϩⲓⲙⲉ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲙ̅",
+      "ⲡⲁⲣⲁⲛⲟⲙⲟⲥ ϣⲁⲛⲧ ⲉⲥϭⲛ̅ ⲧⲉⲩⲅⲉⲣⲓⲁ ⲉ ⲣⲟϥ· ⲛ̅ⲧⲟⲕ",
+      "ⲇⲉ ⲱ̅ ⲡⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲇⲓⲙⲏⲧⲣⲓⲟⲥ ⲥⲉⲙⲓϣⲉ ⲛⲙ̅ⲙⲁⲕ",
+      "ⲙ̅ ⲙⲏⲏⲛⲉ ϩⲓⲧⲛ̅ ⲛⲉⲕⲗⲟⲅⲓⲥⲙⲟⲥ ⁛— ⲉⲛⲉⲓⲟⲩⲱϣ ⲙⲛ̅",
+      "ⲉⲱⲥⲕ̅ ⲉⲓϣⲁϫⲉ ⲛⲙ̅ⲙⲏⲧⲛ̅ ⲛ̅ⲧⲁⲧⲁⲩⲟ ⲉ ⲣⲱⲧⲛ̅ ⲛ̅ⲛⲁ-",
+      "ⲣⲉⲧⲏ ⲙⲛ̅ ⲛⲉϣⲡⲏⲣⲉ ⲙⲛ̅ ⲙ̅ ⲙⲛ̅ⲧ̅ϫⲱⲱⲣⲉ ⲙ̅ ⲡⲉⲓ",
+      "⟦i⟧[Fol. 39b ⲟ̅ⲏ̅]⟦/i⟧ ⲡⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲗⲗⲁ ϯⲥⲟⲟⲩⲛ | ϫⲉ ⲉⲣⲉ ⲡⲉϥⲧⲁⲓⲟ ϩⲛ̅",
+      "ⲙ̅ ⲡⲏⲩⲉ ϩⲁϩⲧⲛ̅ ⲡⲉ ⲛⲧⲁϥⲣ̅ ⲣⲱⲙⲉ ⲉ ⲧⲃⲏⲏⲧⲛ̅ ⲉ ⲃⲟⲗ",
+      "ϩⲛ̅ ⲙⲁⲣⲓⲁ ⲧⲡⲁⲣⲑⲉⲛⲟⲥ·",
+      "Ⲁⲗⲏⲑⲱⲥ ⲁⲕϫⲉⲕ ⲡⲱⲧ ⲉ ⲃⲟⲗ ⲁⲕϩⲁⲣⲉϩ ⲉ ⲧⲡⲓⲥϯⲥ·",
+      "ⲁⲩⲱ ⲉⲕⲥⲟⲡⲥⲡ̅ ϩⲁⲣⲟⲛ ⲧⲉⲛⲟⲩ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ ⲕ̅ ⲛ̅",
+      "ϩⲏⲧϥ̅· ⲉⲛⲉⲓⲟⲩⲱϣ ⲙⲉⲛ ⲛ̅ⲧⲁϣⲉ ϣⲁϫⲉ ⲛⲙ̅ⲙⲏⲏⲧⲛ̅",
+      "ⲛ̅ⲧⲁⲧⲁⲩⲟ ⲉ ⲣⲱⲧⲛ̅ ⲛ̅ ⲛⲉϣⲡⲏⲣⲉ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲉⲛⲉⲣ-",
+      "ⲅⲉⲓ ⲙ̅ⲙⲟⲟⲩ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲉⲓ ⲡⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ⲫⲁⲅⲓⲟⲥ ⲇⲓⲙⲏⲧⲣⲓⲟⲥ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ⲁⲗⲗⲁ ϯⲥⲟⲟⲩⲛ ⲛ̅ ⲧⲁ ⲙⲛ̅ⲧ̅ⲁⲥⲑⲉⲛⲏⲥ ⲙⲛ̅ ⲧⲙⲛ̅ⲧ̅ϭⲱⲃ·",
+      "ⲙ̅ ⲡⲁ ϣⲁϫⲉ ⲛ̅ ⲉⲗⲁⲭⲓⲥⲧⲟⲛ· ⲁⲗⲗⲁ ⲙⲁⲣⲛ̅ⲕⲧⲟⲛ",
+      "ⲉ ⲕⲉ ⲥⲁ ⲛ̅ⲧⲛ̅ⲉⲓⲛⲉ ⲉ ⲧⲙⲏⲏⲧⲉ ⲛ̅ ⲟⲩⲣⲱⲙⲉ ⲉϥⲫⲟⲣⲉⲓ",
+      "ⲛ̅ ϣⲟⲙⲧⲉ ⲛ̅ ⲁⲣⲉⲧⲏ· ⲉⲧⲉ ⲛⲁⲓ ⲛⲉ ⲧⲡⲁⲣⲑⲉⲛⲓⲁ",
+      "ⲧⲙⲛ̅ⲧ̅ⲁⲣⲭⲓⲉⲣⲉⲩⲥ· ⲁⲩⲱ ⲧⲙⲛ̅ⲧ̅ⲙⲁⲣⲧⲩⲣⲟⲥ· ⲛⲓⲙ",
+      "ϭⲉ ⲡⲉ ⲡⲁⲓ ⲫⲁⲅⲓⲟⲥ ⲡⲉⲧⲣⲟⲥ ⲡⲉ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ",
+      "ⲡⲉ ⲛ̅ ⲣⲁⲕⲟⲧⲉ· ϩⲙ̅ ⲡⲕⲁⲓⲣⲟⲥ ⲟⲩⲛ ⲉⲣⲉ ⲧⲙⲛ̅ⲧⲣϥ̅-",
+      "ϣⲙ̅ϣⲉ ⲉⲓⲇⲱⲗⲟⲛ· ⲡⲟⲗⲓⲧⲉⲩⲉ ϩⲓⲧⲙ̅ ⲡⲣ̅ⲣⲟ ⲛ̅ ⲁⲛⲟ-",
+      "⟦i⟧[Fol. 40a ⲟ̅ⲑ̅]⟦/i⟧ ⲙⲟⲥ ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ· ⲡⲁⲓ ⲛ̅ⲧⲁϥⲕⲉ|ⲗⲉⲩⲉ ⲉϣⲟⲣϣⲣ̅",
+      "ⲛ̅ ⲛⲉⲕⲕⲗⲏⲥⲓⲁ ⲕⲁⲧⲁ ⲙⲁ ⲁⲩⲱ ⲛⲉ ⲙⲛ̅ ⲗⲁⲁⲩ ⲉϥⲉⲓⲣⲉ",
+      "ⲙ̅ ⲡϣⲙ̅ϣⲉ ⲉⲧ ⲟⲩⲁⲁⲃ ϩⲛ̅ ⲟⲩⲟⲩⲱⲛϩ̅ ⲉ ⲃⲟⲗ ⲛ̅ⲥⲁ",
+      "ⲣⲁⲕⲟⲧⲉ ⲙⲁⲩⲁⲁϥ ⲉ ⲃⲟⲗ ϫⲉ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ"
+     ]
+    }
+   ],
+   "ours": [
+    "the philosophers said, “He who strikes down a lion is no strong man, and he who strikes down a panther is no mighty man; but he who dies pure from the deceit of women, he is the strong man indeed.” Iōsēph the patriarch was in the house of the Egyptian; the matter is plain: that wicked, lawless woman pressed him day after day until she found her chance at him. But you, O holy Dēmētrios, were fought against every day by your own thoughts. I would gladly linger speaking with you and telling you of the virtues and wonders and strengths of this saint; but I know that his honour is in heaven, beside him who became man for us from Maria (Mary) the virgin.",
+    "Truly you have finished the race, you have kept the faith, and now you intercede for us in the place where you are. I would gladly speak with you at length and tell you of the wonders God worked through this holy Dēmētrios, the holy archbishop; but I know my weakness and the feebleness of my poor speech. So let us turn to another side, and bring into our midst a man who wore three virtues: virginity, the high-priesthood, and martyrdom. Who is he, then? The holy Petros, the archbishop of Rakote. In the time when the worship of idols held sway, through the lawless king Dioklētianos (Diocletian), who ordered the churches to be destroyed everywhere, there was no one who performed the holy service openly, except in Rakote alone; for the archbishop"
+   ]
+  },
+  {
+   "n": "13",
+   "label": "Page 13",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉⲧⲣⲟⲥ ⲡⲡⲉⲧ ⲟⲩⲁⲁⲃ· ⲉⲛϥ̅ϭⲱⲛⲧ̅ ⲁⲛ ⲉ ϩⲟ ⲛ̅-",
+      "ⲣⲱⲙⲉ· ⲁⲗⲗⲁ ⲉϥⲕⲱ ⲛ̅ϩⲏⲧϥ ⲉ ⲡⲉ ⲛⲧⲁϥϫⲟⲟⲥ ϫⲉ",
+      "ⲙ̅ⲡⲣ̅ ⲣ̅ ϩⲟⲧⲉ ϩⲏⲧⲟⲩ ⲛ̅ ⲛⲉⲧ ⲛⲁⲙⲟⲩⲟⲩⲧ ⲙ̅ ⲡⲉⲧⲛ̅",
+      "ⲥⲱⲙⲁ ⲉⲙⲛ̅ϭⲟⲙ ⲇⲉ ⲙ̅ⲙⲟⲟⲩ ⲉ ⲙⲟⲩⲟⲩⲧ ⲛ̅ ⲛⲉⲧⲙ̅",
+      "ⲯⲩⲭⲏ· ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲛϥ̅ⲧⲁϫⲣⲏⲩ ⲉ ⲡⲉϩⲟⲩⲟ· ⲁⲩⲱ ⲛⲉ",
+      "ϣⲁϥϫⲟⲟⲥ ⲙ̅ ⲡⲉⲕⲗⲏⲣⲟⲥ ϫⲉ ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ϩⲩⲡⲟⲯⲩⲁ ⲛ̅",
+      "ⲣⲱⲙⲉ ⲡⲉⲣϫ̅ ⲧⲏⲩⲧⲛ̅ ⲉ ⲡⲉⲭⲥ̅·",
+      "Ⲛⲉⲩ ⲛ̅ ⲟⲩⲣⲱⲙⲉ ⲇⲉ ϩⲛ̅ ⲧⲁⲛϯⲟⲭⲓⲁ ⲙ̅ ⲡⲉⲟⲩⲟⲉⲓϣ",
+      "ⲉⲧ ⲙ̅ⲙⲁⲩ ⲉ ⲡϥ̅ⲣⲁⲛ ⲡⲉ ⲍⲱⲕⲣⲁⲧⲱⲣ· Ⲡⲁⲓ ⲇⲉ ⲉⲛⲉ-",
+      "ⲡⲉ ϣⲃⲏⲣ ⲡⲉ ⲛ̅ ⲁⲡⲁⲧⲏⲣ ⲡⲉ· ⲛⲧⲁϥⲃⲱⲕ ⲉ ⲕⲏⲙⲉ",
+      "ⲁϥⲣ̅ ⲙⲁⲣⲧⲩⲣⲟⲥ· Ⲡⲁⲓ ⲇⲉ ⲍⲱⲕⲣⲁⲧⲱⲣ ⲛⲉ ⲟⲩⲭⲣⲓⲥ-",
+      "ϯⲁⲛⲟⲥ ⲡⲉ ⲛ̅ϣⲟⲣⲡ̅ ⲉ ⲁϥϫⲓ ⲃⲁⲡϯⲥⲙⲁ· ⲁⲩⲱ ⲁϥ-",
+      "ⲁⲡⲟⲧⲁⲥⲥⲉ ⲙ̅ⲙⲟϥ· ⲁⲩⲱ ⲛⲉϥⲟ ⲛ̅ ϩⲩⲡⲟⲕⲣⲓⲧⲏⲥ ⲉϥ-",
+      "ⲙⲟⲥⲧⲉ ⲛ̅ ⲛⲉⲭⲣⲓⲥϯⲁⲛⲟⲥ ⲉ ⲡⲉϩⲟⲩⲟ· ⲉⲩⲛ̅ⲧⲁϥ ⲇⲉ",
+      "ⲙ̅ⲙⲁⲩ ⲛ̅ ⲟⲩⲥϩⲓⲙⲉ ⲛ̅ⲭⲣⲓⲥϯⲁⲛⲏ ⲉ ⲡⲉⲥⲣⲁⲛ ⲡⲉ",
+      "ⲙⲁⲣⲧⲩⲣⲓⲁ· ⲉ ⲁⲥϫⲡⲟ ⲛⲁϥ ⲛ̅ϣⲏⲣⲉ ⲥⲛⲁⲩ· ⲡⲛⲟϭ",
+      "ⲙⲉⲛ ⲁϥⲙⲟⲩⲧⲉ ⲉ ⲣⲟϥ ϫⲉ ⲫⲩⲗⲟⲡⲁⲧⲱⲣ· ⲡⲕⲟⲩⲓ",
+      "ⲇⲉ ϫⲉ ⲉⲩⲧⲣⲱⲡⲓⲟⲥ· ⲛ̅ ⲧⲉⲣ ⲟⲩⲣ̅ ⲛⲟϭ ⲇⲉ ⲛ̅ϭⲓ |",
+      "ⲛ̅ϣⲏⲣⲉ ϣⲏⲙ· ⲁⲩⲉⲓⲉⲡⲧⲉⲓ ⲙ̅ⲡⲃⲁⲡϯⲥⲙⲁ· ⲁⲩⲱ ⟦i⟧[Fol. 40b ⲡ̅]⟦/i⟧",
+      "ⲧⲣⲉⲩⲃⲁⲡϯⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲕⲁⲧⲁ ⲡⲃⲁⲑⲙⲟⲥ· ⲛ̅ ⲛⲉⲭⲣⲓⲥ-",
+      "ϯⲁⲛⲟⲥ· ⲁⲥϣⲁϫⲉ ⲙⲛ̅ ⲡⲉⲥϩⲁⲓ ⲛ̅ϭⲓ ⲧⲉⲥϩⲓⲙⲉ ⲉⲥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ ϫⲉ ϯⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲕ ⲡⲁ ⲥⲟⲛ ⲉ ⲧⲣⲕ̅ⲉⲓ",
+      "ⲛⲙ̅ⲙⲁⲓ ⲉ ⲧⲡⲟⲗⲓⲥ ⲣⲁⲕⲟⲧⲉ ⲛ̅ⲧⲛ̅ⲃⲁⲡϯⲍⲉ ⲛ̅ ⲛⲉⲛ-",
+      "ϣⲏⲣⲉ· ⲙⲏⲡⲟⲧⲉ ⲛ̅ⲥⲉⲙⲟⲩ ⲙ̅ⲡ ⲁϫⲓ ⲃⲁⲡϯⲥⲙⲁ",
+      "ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ· ϭⲱⲛⲧ̅ ⲉ ⲣⲟⲛ ϫⲉ ⲁⲛⲟⲃϣⲛ̅ ⲉ ⲧⲉⲯⲩⲭⲏ",
+      "ⲛ̅ ⲛⲉⲛϣⲏⲣⲉ·",
+      "Ⲛⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲥ ϫⲉ ⲕⲁ ⲣⲱ ⲧⲁ ⲥⲱⲛⲉ ⲧⲣ̅ⲥⲟⲟⲩⲛ",
+      "ϫⲉ ⲡⲇⲓⲱⲅⲙⲟⲥ ϣⲟⲟⲡ ⲧⲉⲛⲟⲩ· ⲙⲏⲡⲟⲧⲉ ⲛ̅ⲧⲉ ⲡⲣ̅ⲣⲟ",
+      "ⲥⲱⲧⲙ̅ ⲛϥ̅ⲁⲡⲉⲓⲗⲏ ⲉ ⲣⲟⲛ· ⲛ̅ⲧⲁϥϫⲉ ⲡⲁⲓ ⲇⲉ ϫⲉ",
+      "ⲉⲥⲛⲁⲣ̅ ϩⲟⲧⲉ ⲛⲥ̅ ⲧⲙ̅ⲃⲁⲡϯⲍⲉ ⲛ̅ ⲛⲉⲥϣⲏⲣⲉ· ⲛ̅ ⲧⲉⲣⲉ",
+      "ⲥⲉⲓⲙⲉ ⲇⲉ ϫⲉ ⲛϥ̅ⲛⲁⲡⲉⲓⲑⲉ ⲛⲁⲥ ⲁⲛ· ϩⲙ̅ ⲡⲉ ⲛⲧⲁⲥ-",
+      "ⲙⲉⲉⲩⲉ ⲉ ⲣⲟϥ ⲁⲥⲧⲱⲟⲩⲛ ⲁⲥⲁⲙⲁϩⲧⲉ ⲛ̅ ⲧϭⲓϫ ⲙ̅",
+      "ⲡⲉⲥϣⲏⲣⲉ ⲥⲛⲁⲩ ⲁⲥⲉⲓ ⲉ ⲃⲟⲗ ⲉϫⲛ̅ ⲑⲁⲗⲗⲁⲥⲁ·",
+      "ⲁⲥϣⲗⲏⲗ ⲛ̅ ⲧⲉⲓ ϩⲉ ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡϫⲥ̅ ⲡⲛⲟⲩⲧⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "Petros, the holy one, did not regard the faces of men, but set his heart on what the Lord said: “Do not fear those who kill your body but cannot kill the soul.” Therefore he was exceedingly strong, and he used to say to the clergy, “Do not let the hypocrisy of men separate you from Christ.”",
+    "At that time there was a man in Antiochia named Zōkratōr (Socrator) (?). He was a friend of Apatēr (Apater), who went to Kēme (Egypt) and became a martyr. This Zōkratōr had once been a Christian and had received baptism, but he had renounced it; and he became a hypocrite who hated the Christians bitterly. He had a Christian wife named Martyria, who had borne him two sons; the elder she named Phylopatōr, and the younger Eutrōpios. When the little boys had grown up and reached the age for baptism (?), to be baptized according to the rank of the Christians, the woman spoke with her husband, saying, “I beseech you, my brother, come with me to the city of Rakote, and let us have our sons baptized, lest they die without receiving the baptism of God; and he will be angry with us, because we neglected the souls of our sons.”",
+    "He said to her, “Be quiet, my sister. You know that the persecution is going on now. The king may hear of it and threaten us.” He said this so that she would be afraid and not have her sons baptized. When she knew that he would not do as she asked, she acted on what she had resolved: she rose, took her two sons by the hand, and went out to the sea, and she prayed in this way, saying, “Lord God"
+   ]
+  },
+  {
+   "n": "14",
+   "label": "Page 14",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲡⲁⲛⲧⲱⲕⲣⲁⲧⲱⲣ ⲡⲓⲱⲧ ⲙ̅ ⲡⲁ ϫⲟⲉⲓⲥ ⲓⲥ̅ ⲡⲉⲭⲥ̅·",
+      "ⲉϣϫⲉ ⲕⲛⲁⲥⲟⲟⲧⲛ̅ ⲛ̅ⲧⲁ ϩⲓⲏ· ⲉⲓⲉ ⲙⲁϯⲑⲉ ⲛⲁⲓ ⲉ",
+      "ⲧⲣⲁϭⲓⲛⲉ ⲛ̅ ⲟⲩⲉⲩⲅⲉⲣⲓⲁ· ⲉⲧⲉⲓ ⲇⲉ ⲉⲥϣⲗⲏⲗ ⲁⲥϭⲱϣⲧ̅",
+      "ⲁⲥⲛⲁⲩ ⲉⲩϫⲟⲓ ⲉϥⲣ̅ ϩⲱⲧ ϩⲛ̅ ⲑⲁⲗⲗⲁⲥⲁ ⲁⲩⲱ ⲉ ⲧⲉ-",
+      "ⲥϩⲓⲙⲉ ⲙⲟⲩⲧⲉ ⲉ ⲛⲉⲧ ϩⲙ̅ ⲡϫⲟⲓ ϫⲉ ⲉⲧⲉⲧⲛ̅ⲃⲏⲕ ⲉ",
+      "ⲧⲱⲛ· ⲛ̅ⲧⲟⲟⲩ ⲇⲉ ⲡⲉϫⲁⲩ ⲛⲁⲥ ϫⲉ ⲛ̅ⲃⲏⲕ ⲉ ⲧⲡⲟⲗⲓⲥ |",
+      "⟦i⟧[Fol. 41a ⲡ̅ⲁ̅]⟦/i⟧ ⲣⲁⲕⲟⲧⲉ· ⲛ̅ⲧⲟⲥ ⲇⲉ ⲡⲉϫⲁⲥ ⲛⲁⲩ ϫⲉ ⲧⲉⲧⲛⲁϣⲧⲁⲗⲟⲓ",
+      "ⲛⲙ̅ⲙⲏⲏⲧⲛ̅ ⲛ̅ⲧⲁϯ ⲛⲏⲧⲛ̅ ⲛ̅ⲧⲉⲧⲛ̅ϩⲏⲙⲉ· ⲛ̅ⲧⲟⲟⲩ ⲇⲉ",
+      "ⲡⲉϫⲁⲩ ⲛⲁⲥ ϫⲉ ⲥⲉⲧⲛ̅ⲛⲁⲧⲁⲗⲟ· ⲁⲩⲱ ⲛ̅ ⲧⲉⲓ ϩⲉ",
+      "ⲁⲩⲧⲁⲗⲟⲥ ⲁⲩⲣ̅ ϩⲱⲧ· ⲛ̅ ⲧⲉⲣ ⲟⲩⲟⲩⲉ ⲇⲉ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ⲁϫⲟⲩⲱⲧ ⲛ̅ⲥⲇⲁⲇⲓⲟⲛ ⲁⲩⲛⲟϭ ⲛ̅ⲭⲉⲓⲙⲱⲛ ⲧⲱⲟⲩⲛ",
+      "ⲉ ϩⲣⲁⲓ ⲉϫⲙ̅ ⲡϫⲟⲓ ϩⲱⲥⲧⲉ ⲛ̅ⲧⲉ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧ ⲧⲁⲗⲏⲩ",
+      "ⲉ ⲡϫⲟⲓ ϣⲧⲟⲣⲧⲣ̅· ⲧⲉⲥϩⲓⲙⲉ ⲇⲉ ⲙ̅ⲙⲁⲓ ⲛⲟⲩⲧⲉ ⲉⲧ",
+      "ⲙ̅ⲙⲁⲩ ⲡⲉϫⲁⲥ ϫⲉ ⲙⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲥⲱⲧⲙ̅ ⲉ ⲣϥ̅ⲣ̅",
+      "ⲛⲟⲃⲉ ⲛ̅ ⲧⲁ ⲙⲉⲓⲛⲉ ⲁⲗⲗⲁ ⲡⲉ ⲛⲧⲁϥⲉⲓ ⲉ ⲡⲁ ϩⲏⲧ",
+      "ϯⲛⲁⲁⲁϥ· ⲁⲥⲧⲱⲟⲩⲛ ⲇⲉ ⲁⲥⲁⲁϩⲉ ⲣⲁⲧⲥ̅ ⲁⲥϣⲗⲏⲗ",
+      "ⲉ ⲡⲥⲁ ⲛ̅ ⲧⲁⲛⲁⲧⲟⲗⲏ ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ⲛ̅ϯϩⲉ ϫⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲡⲉⲧ ⲥⲟⲟⲩⲛ ⲛ̅ϩⲱⲃ ⲛⲓⲙ ⲙ̅ⲡⲁⲧ ⲟⲩϣⲱⲡⲉ·",
+      "Ⲛ̅ⲧⲟⲕ ⲉⲧ ⲥⲟⲟⲩⲛ ⲉ ⲡϩⲏⲧ ⲛ̅ ⲟⲩⲟⲛ ⲛⲓⲙ· ⲁⲩⲱ ⲉⲕⲥⲟⲟⲩⲛ",
+      "ⲉ ⲡⲟⲩⲱϣ ⲙ̅ ⲡⲁ ϩⲏⲧ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲕ· ϫⲉ ⲛ̅ ϯⲟⲩⲉϣ",
+      "ϩⲁⲓ ⲁⲛ ⲟⲩⲇⲉ ⲟⲩϩⲱⲃⲥ̅ ⲡⲁ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ ⲡⲉ· ⲟⲩⲇⲉ",
+      "ϩⲩⲡⲁⲣⲭⲟⲛⲧⲁ ⲛ̅ ⲧⲉⲕϩⲉ· ⲁⲩⲱ ϣⲁ ϩⲣⲁⲓ ⲉ ⲧⲁ ⲕⲉ",
+      "ⲯⲩⲭⲏ ⲙⲛ̅ ⲛⲁ ϣⲏⲣⲉ· ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲧⲛ̅ⲛⲁⲙⲟⲩ ϩⲛ̅",
+      "ⲑⲁⲗⲗⲁⲥⲁ ⲉ ⲧⲃⲉ ⲡⲕ̅ⲣⲁⲛ ⲉⲧ ⲟⲩⲁⲁⲃ ⲡⲁ ϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅",
+      "ⲡⲥⲏ̅ⲣ̅ ⲛ̅ ⲧⲁ ⲯⲩⲭⲏ ⲙⲛ̅ ⲡⲁ ⲡⲛⲁ̅ ϭⲱϣⲧ̅ ⲉ ϩⲣⲁⲓ ⲉϫⲱ̅",
+      "ⲙⲛ̅ ⲡⲁ ϣⲏⲣⲉ ⲥⲛⲁⲩ ⲛ̅ⲟⲣⲫⲁⲛⲟⲥ ⲛⲅ̅ ⲛⲁ ⲛⲁⲛ ⁛— ⲛ",
+      "⟦i⟧[Fol. 41b ⲡ̅ⲃ̅]⟦/i⟧ ⲧⲉⲣ ⲉⲥϫⲉ ⲛⲁⲓ ⲇⲉ ⲁⲥϫⲓ ⲛ̅ | ⲟⲩϭⲟⲣⲧⲉ ϩⲛ̅ ⲧⲉⲥϭⲓϫ",
+      "ⲛ̅ ⲟⲩⲛⲁⲙ ⲁⲥⲉⲓⲛⲉ ⲉ ⲃⲟⲗ ⲛ̅ ⲧϭⲟⲣⲧⲉ ⲁⲥⲫⲣⲁⲅⲓⲍⲉ",
+      "ⲙ̅ⲙⲟⲥ· ⲁⲥⲡⲱⲧⲥ̅ ⲛ̅ ⲧⲉⲥⲉⲕⲓⲃⲉ ⲛ̅ ⲟⲩⲛⲁⲙ ⲁⲥⲉⲓⲛⲉ",
+      "ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧⲥ̅ ⲛ̅ ϣⲟⲙⲧⲉ ⲛ̅ ⲧⲗ̅ϯⲗⲉ ⲛ̅ ⲥⲛⲟϥ· ⲁⲥ-",
+      "ⲥⲫⲣⲁⲅⲓⲍⲉ ⲛ̅ ⲧⲧⲉϩⲛⲉ ⲙ̅ ⲡⲉⲥϣⲏⲣⲉ ⲥⲛⲁⲩ ⲙⲛ̅ ⲧⲉⲩ-",
+      "ⲙⲉⲥⲑⲏⲧ ϩⲙ̅ ⲡⲣⲁⲛ ⲙ̅ ⲡⲉⲓⲱⲧ ⲙⲛ̅ ⲡϣⲏⲣⲉ ⲙⲛ̅",
+      "ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ⲉ ⲁⲥⲟⲙⲥⲟⲩ ⲛ̅ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ ⲥⲟⲡ",
+      "ϩⲛ̅ ⲑⲁⲗⲗⲁⲥⲁ ϩⲙ̅ ⲡⲣⲁⲛ ⲛ̅ ⲧⲉⲧⲣⲓⲁⲥ ⲉⲧ ⲟⲩⲁⲁⲃ·"
+     ]
+    }
+   ],
+   "ours": [
+    "Almighty, Father of my Lord Iēsous Christ, if you will make my way straight, grant me to find a good opportunity.” While she was still praying, she looked and saw a ship sailing on the sea, and the woman called to the people on the ship, “Where are you going?” They said to her, “We are going to the city of Rakote.” She said to them, “Will you take me on board with you, and I will pay you your fare?” They said to her, “We will take you on board.” And so they took her on board and set sail. When they had gone out about twenty stades, a great storm rose up against the ship, so that everyone on board was afraid. But that God-loving woman said, “God does not listen to a sinner like me; but what has come into my heart, I will do.” She rose and stood up, and prayed toward the east, saying, “O God, who knows all things before they happen,",
+    "“you who know the heart of everyone, you know the desire of my heart toward you: that I want no husband, nor any garment belonging to this world, nor any possession, but you alone — even to my soul and my sons. Behold, we are going to die in the sea for the sake of your holy name, my Lord Iēsous Christ, the Saviour of my soul and my spirit. Look upon me and my two orphaned sons, and have mercy on us.” When she had said this, she took a knife in her right hand, drew the knife and signed it with the cross, and pierced her right breast, and brought out from it three drops of blood. With it she signed the foreheads of her two sons and their breasts, in the name of the Father and the Son and the Holy Spirit; and she dipped them three times in the sea, in the name of the holy Trinity,"
+   ]
+  },
+  {
+   "n": "15",
+   "label": "Page 15",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ϩⲙ̅ ⲡⲣⲁⲛ ⲛ̅ ⲧⲉⲧⲣⲓⲁⲥ ⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ⲡⲉⲓⲱⲧ ⲙⲛ̅ ⲡϣⲏⲣⲉ ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "Ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲁⲥⲛⲟϫⲟⲩ ⲉ ϩⲟⲩⲛ ϩⲛ̅ ⲕⲟⲩⲟⲛⲥ̅· ⲉⲥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ ϫⲉ ϯⲛⲁⲙⲟⲩ· ⲙⲁⲣⲉⲓⲙⲟⲩ ⲙⲛ̅ ⲛⲁ ϣⲏⲣⲉ·",
+      "ⲡⲛⲟⲩⲧⲉ ⲇⲉ ⲡⲇⲉⲥⲡⲟⲧⲏⲥ ⲙ̅ ⲡⲧⲏⲣϥ̅ ⲛ̅ ⲧⲉⲣ ⲉϥⲛⲁⲩ",
+      "ⲉ ⲧⲉⲥⲡⲓⲥϯⲥ ⲁϥⲕⲁⲧⲁⲥⲇⲓⲗⲉ ⲙ̅ ⲡⲉⲭⲉⲓⲙⲱⲛ ⲁⲩⲛⲟϭ",
+      "ⲛ̅ ϫⲁⲙⲏ ϣⲱⲡⲉ· ⲁⲩⲱ ⲙ̅ ⲡϩⲟⲩⲛ ⲛ̅ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ϩⲟⲟⲩ",
+      "ⲁⲩⲕⲁⲧⲁⲛⲧⲁ ⲉ ⲣⲁⲕⲟⲧⲉ· ⲁⲩⲉⲓ ⲇⲉ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲁⲕⲟⲧⲉ",
+      "ϩⲓⲧⲛ̅ ⲧⲃⲟⲏⲑⲓⲁ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϩⲛ̅ ⲧⲡⲁⲣⲁⲥⲕⲉⲩⲏ ϩⲛ̅",
+      "ⲧⲙⲉϩ ϥⲧⲟⲉ ⲛ̅ϩⲃ̅ⲇⲱⲙⲁⲥ· ⲙ̅ ⲡⲡⲁⲥⲭⲁ ⲧⲁⲓ ⲉϣⲁⲩ-",
+      "ⲃⲁⲡϯⲍⲉ ⲛ̅ ϩⲏⲧⲥ̅ ⲛ̅ ⲛ̅ϣⲏⲣⲉ ϣⲏⲙ ⲕⲁⲧⲁ ⲧⲡⲁⲣⲁ-",
+      "ⲇⲟⲥⲓⲥ ⲛ̅ ⲛ̅ⲣⲙ̅ ⲛ̅ ⲕⲏⲙⲉ·",
+      "Ⲧⲉⲥϩⲓⲙⲉ ⲇⲉ ⲁⲥⲛⲁⲩ ⲉ ⲧⲡⲟⲗⲓⲥ ⲧⲏⲣⲥ̅ | ⲉⲥⲗⲉⲩⲕⲟⲫⲟⲣⲉⲓ̈ ⟦i⟧[Fol. 42a ⲡ̅ⲅ̅]⟦/i⟧",
+      "ⲁⲥϣⲓⲛⲉ ⲇⲉ ϫⲉ ⲟⲩ ⲡⲉⲧϣⲟⲟⲡ ⲁⲩⲧⲁⲙⲟⲥ ϫⲉ ⲛⲉⲭⲣⲓⲥ-",
+      "ϯⲁⲛⲟⲥ ⲧⲏⲣⲟⲩ ⲉⲧ· ϣⲟⲟⲡ ϩⲛ̅ ϯⲡⲟⲗⲓⲥ· ϣⲁⲩⲃⲁⲡϯⲍⲉ",
+      "ⲛ̅ ⲛⲉⲩϣⲏⲣⲉ ⲛ̅ ⲣⲁⲥⲧⲉ· ⲁⲥⲟⲩⲱϣⲃ̅ ⲇⲉ ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ",
+      "ϫⲉ ⲛⲁⲙⲉ ⲁ ⲡϫⲥ̅ ⲥⲟⲟⲩⲧⲛ̅ ⲛ̅ ⲧⲁ ϩⲓⲏ· ⲁⲩⲱ ⲁⲥϯ ⲙ̅",
+      "ⲡⲉⲥⲟⲩⲟⲓ ⲉⲩⲇⲓⲁⲕⲱⲛⲟⲥ ⲡⲉϫⲁⲥ ⲛⲁϥ ϫⲉ ⲡⲁ ⲉⲓⲱⲧ",
+      "ⲉⲓⲟⲩⲱϣ ⲉ ⲁⲡⲁⲛⲧⲁ ⲉ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ· ⲡⲉϫⲁϥ",
+      "ⲛⲁⲥ ϫⲉ ⲟⲩ ⲡⲉ ⲡⲟⲩϩⲱⲃ ⲙⲛ̅ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ·",
+      "ⲡⲉϫⲁⲥ ⲛⲁϥ ϫⲉ ⲁⲛⲅ̅ ⲟⲩϣⲙ̅ⲙⲟ ⲉⲓⲟⲩⲱϣ ⲉ ⲃⲁⲡϯⲍⲉ",
+      "ⲛ̅ ⲛⲁϣⲏⲣⲉ· ⲡⲉϫⲉ ⲡⲇⲓⲁⲕⲱⲛⲟⲥ ⲛⲁⲥ ϫⲉ ⲙⲛ̅ ⲧⲉ",
+      "ⲗⲁⲁⲩ ⲛ̅ ϩⲱⲃ ⲙⲛ̅ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲛ̅ⲥⲁ ⲡⲁⲓ",
+      "ⲙ̅ⲙⲁⲧⲉ· ⲡⲉϫⲁⲥ ϫⲉ ⲙ̅ⲙⲟⲛ· ⲡⲉϫⲉ ⲡⲇⲓⲁⲕⲱⲛⲟⲥ",
+      "ⲛⲁⲥ ϫⲉ ⲉⲥϫⲉ ⲡⲁⲓ ⲙ̅ⲙⲁⲧⲉ ⲡⲉ ⲡⲟⲩϩⲱⲃ ⲣ̅ ⲟⲩⲱϣ",
+      "ⲉ ⲁⲡⲁⲛⲧⲁ ⲉ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ· ⲉ ⲧⲃⲏⲏⲧϥ̅ ⲉⲓⲉ",
+      "ϩⲙⲟⲟⲥ ⲛⲉ ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲥⲉⲛⲁⲃⲁⲡϯⲍⲉ ⲛ̅ ⲛ̅ϣⲏⲣⲉ ϣⲏⲙ",
+      "ⲉⲧ ϩⲛ̅ ⲧⲉⲓ ⲡⲟⲗⲓⲥ· ⲛ̅ ⲣⲁⲥⲧⲉ· ⲥⲉⲛⲁⲃⲁⲡϯⲍⲉ ⲛ̅",
+      "ⲛⲟⲩϣⲏⲣⲉ ϩⲱⲟⲩ ⲛⲙ̅ⲙⲁⲩ·",
+      "Ⲛ ⲧⲉⲣⲉ ⲧⲉⲩϣⲏ ⲇⲉ ϣⲱⲡⲉ ⲁ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ",
+      "ϫⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅ ⲡϣⲙ̅ϣⲉ ⲉⲧ ⲟⲩⲁⲁⲃ ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁϥ-",
+      "ⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲛ̅ ⲛ̅ϣⲏⲣⲉ ⲕⲟⲩⲓ ⲛ̅ⲧⲁⲩⲥⲃ̅ⲧⲱ-",
+      "ⲧⲟⲩ ⲉ ⲃⲁⲡϯⲍⲉ ⲙ̅ⲙⲟⲟⲩ· Ⲁⲩⲱ ⲛ̅ ⲧⲉⲣⲉ ϥⲃⲁⲡϯⲍⲉ",
+      "ⲁⲩⲉⲓⲛⲉ ⲉ ϩⲟⲩⲛ | ⲛ̅ ⲛ̅ϣⲏⲣⲉ ⲛ̅ ⲧⲉⲥϩⲓⲙⲉ ⲛ̅ ⲣⲙ̅ ⲧⲁⲛ- ⟦i⟧[Fol. 42b ⲡ̅ⲇ̅]⟦/i⟧"
+     ]
+    }
+   ],
+   "ours": [
+    "saying, “In the name of the holy Trinity, the Father and the Son and the Holy Spirit.” After this she took them into her bosom, saying, “I am going to die; let me die with my sons.” But God, the Master of all, when he saw her faith, calmed the storm, and there was a great stillness; and within three days they reached Rakote. They came into Rakote through the help of God on the Friday of the fourth week of Easter, the day on which they baptize the little children, according to the tradition of the people of Kēme.",
+    "The woman saw the whole city dressed in white, and she asked what was happening. They told her that all the Christians in the city were to have their sons baptized the next day. She answered, saying, “Truly the Lord has made my way straight.” And she went to a deacon and said to him, “My father, I want to meet the archbishop.” He said to her, “What business have you with the archbishop?” She said to him, “I am a stranger, and I want to have my sons baptized.” The deacon said to her, “Have you any other business with the archbishop besides this?” She said, “No.” The deacon said to her, “If this is your only business, why do you want to meet the archbishop about it? Sit down. Look, they are going to baptize the little children of this city tomorrow; they will baptize your sons too, with them.”",
+    "When evening came, the archbishop finished the holy service, and after that he ordered the little children who had been made ready to be brought to him to be baptized. And when he was baptizing, they brought in the sons of the woman of Antiochia."
+   ]
+  },
+  {
+   "n": "16",
+   "label": "Page 16",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϯⲟⲭⲓⲁ· Ⲡⲛⲟⲩⲧⲉ ⲇⲉ ⲡⲉⲧ ⲉⲓⲣⲉ ⲛ̅ ⲛⲉϣⲡⲏⲣⲉ",
+      "ⲙⲁⲩⲁⲁϥ ⲁϥϩⲉⲡ ⲡϩⲱⲃ ⲉ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ· ⲛ̅",
+      "ⲧⲉⲣⲉ ϥⲁⲙⲁϩⲧⲉ ⲇⲉ ⲛ̅ ⲛ̅ϣⲏⲣⲉ ⲕⲟⲩⲓ ϫⲉ ⲉϥⲛⲁⲃⲁⲡ-",
+      "ϯⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲁ ⲧⲕⲟⲗⲩⲙⲃⲏⲑⲣⲁ ϫⲱⲥ ⲁⲥⲣ̅ ⲱⲛⲉ·",
+      "ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲇⲉ ⲛ̅ ⲧⲉⲣ ϥ̅ⲛⲁⲩ ⲁϥⲣ̅ ϣⲡⲏⲣⲉ",
+      "ⲉⲙⲁⲧⲉ· ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲕⲁⲁⲩ ⲛⲥⲁ ⲟⲩⲥⲁ·",
+      "ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲉ ⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲛⲁϥ ⲉ ϩⲟⲩⲛ ⲛ̅ ⲛ̅ϣⲏⲣⲉ",
+      "ϣⲏⲙ ⲛ̅ ⲛ̅ⲣⲙ̅ ⲣⲁⲕⲟⲧⲉ· ⲁⲩⲱ ⲛ ⲧⲉⲣ ϥ̅ⲁⲣⲭⲉⲓ ⲇⲉ",
+      "ⲛ̅ ⲃⲁⲡϯⲍⲉ· ⲙ̅ⲙⲟⲟⲩ ⲁ ⲧⲕⲟⲗⲩⲙⲃⲏⲑⲣⲁ ⲣ̅ ⲙⲟⲟⲩ",
+      "ⲛ̅ ⲧⲉⲥϩⲉ· ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣ ⲩ̅ⲉⲓⲛⲉ",
+      "ⲛⲁϥ ⲟⲛ· ⲛ̅ ⲛ̅ϣⲏⲣⲉ ⲛ̅ ⲧⲉⲥϩⲓⲙⲉ ⲛ̅ ⲣⲙ̅ ⲧⲁⲛϯⲟⲭⲓⲁ·",
+      "ⲛ̅ ⲧⲉⲣ ⲟⲩⲛ̅ⲧⲟⲩ ⲇⲉ ⲉ ⲑⲏ̅ ⲁ ⲧⲕⲟⲗⲩⲙⲃⲏⲑⲣⲁ ⲣ̅ ⲱⲛⲉ",
+      "ⲛ̅ ⲧⲉⲥϩⲉ· ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲕⲱ ⲛ̅ ⲛ̅ϣⲏⲣⲉ ⲕⲟⲩⲓ",
+      "ⲛ̅ⲥⲁ ⲟⲩⲥⲁ ⲛ̅ ⲕⲉ ⲥⲟⲡ· ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲛ̅",
+      "ⲛ̅ϣⲏⲣⲉ ϣⲏⲙ ⲛ̅ ⲣⲙ̅ ⲣⲁⲕⲟⲧⲉ· ⲛ̅ ⲧⲉⲣ ⲟⲩⲛ̅ⲧⲟⲩ ⲇⲉ",
+      "ⲉ ϩⲟⲩⲛ ϫⲉ ⲁϥⲛⲁⲃⲁⲡϯⲍⲉ ⲙ̅ⲙⲟⲟⲩ· ⲁ ⲧⲕⲟⲗⲩⲙ-",
+      "ⲃⲏⲑⲣⲁ ⲣ̅ ⲙⲟⲟⲩ ⲛ̅ ⲧⲉⲥϩⲉ· ⲉⲓⲧⲁ ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲉ",
+      "ⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲉ ϩⲟⲩⲛ ⲛⲁϥ ⲛ̅ ⲛ̅ϣⲏⲣⲉ ⲛ̅ ⲧⲉⲥϩⲓⲙⲉ ⲛ̅",
+      "ⲣⲙ̅ ⲧⲁⲛϯⲟⲭⲓⲁ ⲙ̅ ⲡⲙⲉϩ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ ⲥⲟⲡ· ⲁⲩⲱ",
+      "ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁ ⲡⲙⲟⲟⲩ ⲛ̅ ⲧⲕⲟⲗⲩⲙⲃⲏⲑⲣⲁ ϫⲱⲥ ⲁϥⲣ̅",
+      "ⲑⲉ ⲛ̅ ⲟⲩⲱⲛⲉ·",
+      "Ⲫⲁⲅⲓⲟⲥ ⲇⲉ ⲡⲉⲧⲣⲟⲥ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲁϥⲕⲉⲗⲉⲩⲉ",
+      "ⲙ̅ ⲡⲁⲣⲭⲏⲇⲓⲁⲕⲱⲛⲟⲥ ⲉ ⲧⲣⲉ ϥⲉⲓⲛⲉ ⲉ ⲑⲏ ⲛ̅",
+      "ⲧⲉⲥϩⲓⲙⲉ ⲛ̅ ⲣⲙ̅ ⲧⲁⲛϯⲟⲭⲓⲁ· ⲁⲩⲱ ⲛ̅ ⲧⲉⲣ ⲟⲩⲧⲁϩⲟⲥ",
+      "⟦i⟧[Fol. 43a ⲡ̅ⲉ̅]⟦/i⟧ ⲉ ⲣⲁⲧⲥ̅ ⲙ̅|ⲡϥ̅ ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ· ⲡⲉϫⲉ ⲡⲁⲣⲭⲏⲉⲡⲓ-",
+      "ⲥⲕⲟⲡⲟⲥ ⲛⲁⲥ ϫⲉ ⲁϫⲓⲥ ⲉ ⲣⲟⲓ ϫⲉ ⲟⲩ ⲡⲉ ⲛⲧⲁϥ-",
+      "ϣⲱⲡⲉ ⲙ̅ⲙⲟ· ⲏ ⲟⲩ ⲁⲣⲁ ⲡⲉ ⲛⲧⲁⲣⲁⲁϥ· ⲁⲩⲱ",
+      "ϫⲉ ⲛ̅ⲧⲟ ⲟⲩ ⲉ ⲃⲟⲗ ⲧⲱⲛ ϩⲛ̅ ⲧⲟⲩⲑⲣⲓⲥⲕⲓⲁ· ⲏ̅ ⲣ̅ⲏ",
+      "ⲡⲉ ⲁϣ ⲙ̅ ⲡⲟⲗⲓⲥ· ⲁⲥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲧⲙⲁⲁⲩ ⲛ̅",
+      "ⲛ̅ϣⲏⲣⲉ ⲕⲟⲩⲓ ⲡⲉϫⲁⲥ ⲙ̅ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ϫⲉ",
+      "ⲁⲛⲅ̅ ⲟⲩⲭⲣⲓⲥϯⲁⲛⲏ· ⲙⲛ̅ ⲛⲁⲉⲓⲟⲟⲧⲉ ⲁⲩⲱ ⲁⲛⲅ̅ ⲟⲩ",
+      "ⲣⲙ̅ ⲧⲁⲛϯⲟⲭⲓⲁ· ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ",
+      "ⲡⲉϫⲁϥ ⲛⲁⲥ ϫⲉ ⲁϫⲓⲥ ⲉ ⲣⲟⲓ ϫⲉ ⲟⲩ ⲡⲉ ⲛⲧⲁⲣⲁⲁϥ·",
+      "ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲅⲁⲣ ⲙ̅ⲡⲉ ⲡⲛⲟⲩⲧⲉ ϫⲓ ⲛ̅ ⲛⲟⲩϣⲏⲣⲉ ⲉⲩ-"
+     ]
+    }
+   ],
+   "ours": [
+    "But God, who alone works wonders, revealed the matter to the archbishop. When he took hold of the little children to baptize them, the font froze and turned to stone. When the archbishop saw it he was greatly astonished, and he ordered them to be set aside, and commanded that the little children of the people of Rakote be brought in to him. And when he began to baptize them, the font became water again as before. At once he ordered the children of the woman of Antiochia to be brought to him again; and when they brought them there, the font turned to stone as before. He ordered the little children to be set aside once more, and commanded that the children of the people of Rakote be brought; and when they brought them in to be baptized, the font became water as before. Then he ordered the children of the woman of Antiochia to be brought in to him a third time; and at once the water of the font froze and became like stone.",
+    "Then the holy Petros, the archbishop, ordered the archdeacon to bring the woman of Antiochia there. And when they had set her before him, the archbishop said to her, “Tell me what has happened to you, or what you have done, and where you come from in your religion, or from what city.” The mother of the little children answered the archbishop, “I am a Christian, with my parents, and I am from Antiochia.” The archbishop answered her, “Tell me what you have done; for see, God has not received your sons for"
+   ]
+  },
+  {
+   "n": "17",
+   "label": "Page 17",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙⲉⲧⲁⲛⲟⲓⲁ· ⲛ̅ⲧⲟⲥ ⲇⲉ ⲧⲉⲥϩⲓⲙⲉ ⲡⲉϫⲁⲥ ϫⲉ ⲥⲱⲧⲙ̅",
+      "ⲉ ⲣⲟⲓ ⲡⲁ ϫⲥ̅ ⲛ̅ ⲉⲓⲱⲧ ϩⲛ̅ ⲟⲩⲙⲛ̅ⲧ̅ⲣⲙ̅ⲛ̅ϩⲏⲧ· ⲕⲥⲟⲟⲩⲛ",
+      "ⲅⲁⲣ ⲛ̅ ⲛ̅ϩⲓⲥⲉ ⲉⲧ ϣⲟⲟⲡ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ· ⲧⲉⲛⲟⲩ",
+      "ⲛ̅ϩⲟⲩⲟ ⲇⲉ ϩⲛ̅ ⲧⲁⲛϯⲟⲭⲓⲁ ⲛⲁϣⲏⲣⲉ ⲇⲉ ⲁⲩⲣ̅ ⲛⲟϭ",
+      "ⲁⲩⲱ ⲙ̅ⲡ ⲉⲓϭⲛ̅ ⲧⲉⲩⲕⲉⲣⲓⲁ ⲉ ⲧⲣⲁ ⲃⲁⲡϯⲍⲉ ⲙ̅ⲙⲟⲟⲩ·",
+      "ⲁⲓϫⲟⲟⲥ ⲙ̅ ⲡⲉⲩⲉⲓⲱⲧ ϫⲉ ⲧⲱⲟⲩⲛ ⲙⲁⲣⲟⲛ [ⲃⲱⲕ] ϣⲁ",
+      "ⲧⲡⲟⲗⲓⲥ ⲣⲁⲕⲟⲧⲉ ⲉ ⲣⲁⲧⲥ̅ ⲛ̅ ⲧⲕ̅ⲙⲛ̅ⲧ̅ ⲡⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ⲛ̅ⲧⲛ̅ⲃⲁⲡϯⲍⲉ ⲛ̅ ⲛⲉⲛϣⲏⲣⲉ· ⲁⲩⲱ ⲙ̅ⲡ ⲉϥⲟⲩⲱϣ ⲉ ⲣ̅",
+      "ⲡⲁⲓ ⲁⲗⲗⲁ ϩⲉⲛ ⲕⲉ ⲕⲓⲛⲇⲩⲛⲟⲥ· ⲛⲉ ⲛⲧⲁϥⲉⲣⲏⲧ",
+      "ⲙ̅ⲙⲟⲟⲩ ⲉⲛ̅ⲧⲟⲩ ⲉ ϫⲱⲓ ⁛—",
+      "Ⲁⲓⲧⲱⲟⲩⲛ ⲇⲉ ⲁⲓⲁⲙⲁϩⲧⲉ ⲛ̅ ⲧϭⲓϫ ⲙ̅ ⲡⲁ ϣⲏⲣⲉ ⲥⲛⲁⲩ",
+      "ⲁⲓⲉⲓ ⲉ ⲃⲟⲗ ⲉϫⲛ̅ ⲑⲁⲗⲗⲁⲥⲁ ⲁⲓϩⲉ ⲉⲩϫⲟⲓ ⲉϥⲛⲏⲩ ⲉ",
+      "ⲣⲁⲕⲟⲧⲉ· ⲁⲓⲁⲗⲉ ⲉ ⲣⲟϥ ⲙⲛ̅ ⲛⲁϣⲏⲣⲉ· ⲛ̅ ⲧⲉⲣ ⲉⲛⲉⲓ",
+      "ⲇⲉ ⲉ ⲧ|ⲙⲏⲏⲧⲉ ⲛ̅ ⲑⲁⲗⲗⲁⲥⲁ· ⲁ ⲡϫⲟⲓ ⲕⲩⲛⲇⲩⲛⲉⲩⲉ ⟦i⟧[Fol. 43b ⲡ̅ⲋ̅]⟦/i⟧",
+      "ϩⲓⲧⲛ̅ ⲛ̅ ⲛⲟϭ ⲛ̅ⲭⲉⲓ̈ⲙⲱⲛ ϩⲱⲥⲧⲉ ⲉ ⲧⲣⲉ ϥⲃⲱⲕ ⲛ̅",
+      "ⲙ̅ⲧⲱ· ⲁⲛⲟⲕ ⲁⲓⲁⲙⲁϩⲧⲉ ⲙ̅ ⲡⲁ ϣⲏⲣⲉ ⲥⲛⲁⲩ· ϩⲱⲥ",
+      "ϫⲉ ⲉⲓⲛⲁϥⲟϭⲧ̅ ⲉ ⲑⲁⲗⲗⲁⲥⲁ· ⲛ̅ⲧⲁⲙⲟⲩ ⲛⲙ̅ⲙⲁⲩ·",
+      "ⲁⲩⲙⲉⲉⲩⲉ ⲇⲉ ⲉⲓ ⲉ ⲡⲁ ϩⲏⲧ ⲁⲓϫⲓ ⲛ̅ ⲟⲩϭⲟⲣⲧⲉ ϩⲛ̅",
+      "ⲧⲁ ϭⲓϫ· ⲁⲓⲡⲱⲧⲥ̅ ⲛ̅ ⲧⲁ ⲉⲕⲓⲃⲉ· ⲛ̅ ⲟⲩⲛⲁⲙ ⲁⲓⲉⲓⲛⲉ",
+      "ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧⲥ̅ ⲛ̅ ϣⲟⲙⲧⲉ ⲛ̅ⲧⲗ̅ϯⲗⲉ ⲛ̅ ⲥⲛⲟϥ· ⲁⲓ-",
+      "ⲥⲫⲣⲁⲅⲓⲍⲉ ⲛ̅ ⲧⲉⲩⲧⲉϩⲛⲉ ⲙⲛ̅ ⲧⲉⲩⲙⲉⲥⲑⲏⲧ· ⲉⲓϫⲱ",
+      "ⲙ̅ⲙⲟⲥ ϫⲉ ϩⲙ̅ ⲡⲣⲁⲛ ⲙ̅ ⲡⲉⲓⲱⲧ ⲙⲛ̅ ⲡϣⲏⲣⲉ ⲙⲛ̅",
+      "ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ⲁⲩⲱ ⲁⲓⲁⲙⲥⲟⲩ ⲉ ⲑⲁⲗⲗⲁⲥⲁ ϩⲙ̅",
+      "ⲡⲣⲁⲛ ⲛ̅ⲧⲉ ⲧⲣⲓⲁⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲡⲁⲛⲧⲱⲥ ⲇⲉ ϩⲓⲧⲛ̅",
+      "ⲧⲉⲓ ⲁⲓϯⲁ ⲡⲁ ϫⲟⲉⲓⲥ ⲛ̅ ⲉⲓⲱⲧ ⲛ̅ⲧⲁ ⲡϫⲥ̅ ϩⲟⲩⲣⲱⲧ ⲙ̅",
+      "ⲡⲁ ⲟⲩϫⲁⲓ ⲙⲛ̅ ⲛⲁ ϣⲏⲣⲉ· ϯⲥⲟⲟⲩⲛ ⲇⲉ ⲁⲛ ⲉ ⲕⲉ",
+      "ⲗⲁⲁⲩ ⲉ ⲁⲓⲁⲁϥ ⲛ̅ⲥⲁ ⲡⲁⲓ ⲙ̅ⲙⲁⲧⲉ· ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟ-",
+      "ⲡⲟⲥ ⲇⲉ ⲡⲉϫⲁϥ ⲛ̅ ⲧⲉⲥϩⲓⲙⲉ ϫⲉ ⲧⲱⲕ ⲛ̅ ϩⲏⲧ ⲧⲁ",
+      "ϣⲉⲉⲣⲉ ⲡϫⲥ̅ ⲛⲙ̅ⲙⲉ ⲡⲉ ⲛⲧⲁⲣⲁⲁϥ ⲛⲁⲛⲟⲩϥ· ⲁⲩⲱ",
+      "ⲡⲉ ⲛⲧ ⲧⲁⲣⲉⲓ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ⲧⲁⲣⲡⲱⲧⲥ̅ ⲛ̅ⲧⲟⲩ-",
+      "ⲉⲕⲓⲃⲉ ⲛ̅ ⲟⲩⲛⲁⲙ· ⲉⲁⲣϯ ⲙ̅ ⲡⲉⲥⲛⲟϥ ⲉ ⲧⲉϩⲛⲉ ⲛ̅",
+      "ⲛⲟⲩϣⲏⲣⲉ ⁛ ⲡⲉ ⲛⲧⲁⲩⲣⲉϩⲧ̅ ⲡϥ̅ⲥⲡⲓⲣ ⲛ̅ ⲟⲩⲗⲟⲅⲭⲏ",
+      "ϩⲓ ⲡⲉⲥ⳨ⲟⲥ̅ ⲛ̅ⲧⲟϥ ⲡⲉ ⲛⲧⲁϥⲥⲫⲣⲁⲅⲓⲍⲉ | ⲛ̅ ⲛⲟⲩϣⲏⲣⲉ ⟦i⟧[Fol. 44a ⲡ̅ⲍ̅]⟦/i⟧",
+      "ϩⲛ̅ ⲛϥ̅ϭⲓϫ ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟϥ· ⲁⲩⲱ ⲟⲛ ⲙ̅ ⲡⲛⲁⲩ ⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "repentance.” And the woman said, “Hear me patiently, my lord father. You know the sufferings that are in the world now, and above all in Antiochia. My sons grew big, and I found no chance to have them baptized. I said to their father, ‘Rise, let us go to the city of Rakote, to your holiness, and have our sons baptized.’ He would not do this; instead he threatened to bring other dangers upon me.",
+    "“So I rose, took my two sons by the hand, and went out to the sea. I found a ship going to Rakote, and went on board with my sons. When we came to the middle of the sea, the ship was in danger from great storms, so that it was about to sink. I took hold of my two sons, as though I were going to throw myself into the sea and die with them. Then a thought came into my heart. I took a knife in my hand, pierced my right breast, and brought out from it three drops of blood. I signed their foreheads and their breasts, saying, ‘In the name of the Father and the Son and the Holy Spirit,’ and I dipped them in the sea, in the name of the holy Trinity. Surely it is because of this, my lord father, that the Lord has held back the salvation of my sons. I know of nothing else that I have done, but this alone.”",
+    "The archbishop said to the woman, “Take heart, my daughter. The Lord is with you, and what you did is good. He who stood by you at the hour when you pierced your right breast and put the blood on your sons’ foreheads — he whose side was pierced with a lance on the cross — it was he who sealed your sons with his own hands. And again, at the hour"
+   ]
+  },
+  {
+   "n": "18",
+   "label": "Page 18",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲁⲣⲁⲙⲥⲟⲩ ϩⲛ̅ ⲑⲁⲗⲗⲁⲥⲁ· ⲡⲉⲛϫⲥ̅ ⲡⲉ ⲛⲧⲁϥⲟⲙⲥⲟⲩ",
+      "ϩⲛ̅ ⲛϥ̅ϭⲓϫ ⁛—",
+      "Ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁ ⲡⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲕⲁⲁⲩ ⲉ ⲡⲁϩⲟⲩ",
+      "ⲉ ⲧⲙ̅ ⲃⲁⲡϯⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲉⲓ ⲙⲏ ⲧⲉ ⲉ ⲧⲉⲩⲭⲏ ⲙ̅ⲙⲁⲧⲉ",
+      "ⲁϥⲧⲁⲩⲟⲟⲥ ⲉ ϫⲱⲥ ⲙⲛ̅ ⲛⲉⲥϣⲏⲣⲉ ⲁⲩⲱ ⲁϥⲧⲁⲩⲉ ⲡⲉⲓ",
+      "ⲗⲟⲅⲟⲥ ⲙ̅ ⲡⲣⲟⲧⲣⲉⲡⲉⲓⲕⲟⲛ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ",
+      "ⲉϥⲟⲩⲱⲛϩ̅ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲙⲛ̅ⲧⲙⲁⲓⲣⲱⲙⲉ· ⲙ̅ ⲡⲛⲟⲩⲧⲉ",
+      "ⲙⲛ̅ ⲧϥ̅ⲙⲛ̅ⲧ̅ϣⲁⲛϩⲧⲏϥ ⲁⲩⲱ ⲁϥϯ ⲛ̅ ⲛ̅ϣⲏⲣⲉ ⲕⲟⲩⲓ",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲩⲱ ⲁϥⲕⲁⲁⲩ",
+      "ϩⲁ ϩⲧⲏϥ ϣⲁⲛⲧ ⲉⲩⲃⲱⲗ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲡⲁⲥⲭⲁ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁϥϫⲟⲟⲩⲥ ⲉ ⲃⲟⲗ ⲙⲛ̅ ⲛⲉⲥϣⲏⲣⲉ",
+      "ⲉ ⲧⲉⲥⲡⲟⲗⲓⲥ ϩⲛ̅ ⲟⲩⲉⲓⲣⲏⲛⲏ·",
+      "Ⲡⲉⲥϩⲁⲓ ⲇⲉ ⲛ̅ ⲧⲉⲣ ϥ̅ⲛⲁⲩ ⲉ ⲣⲟⲥ ϫⲉ ⲁⲥⲕⲧⲟⲥ ϣⲁ ⲣⲟϥ",
+      "ⲁϥϯ ⲙ̅ ⲡⲉϥⲟⲩⲟⲓ ⲉ ⲡⲣ̅ⲣⲟ ⲛ̅ⲁⲛⲟⲙⲟⲥ· ⲁⲩⲱ ⲙ̅",
+      "ⲡⲟⲛⲏⲣⲟⲥ ⲡⲁⲣⲁ ⲡⲕⲁϩ ⲧⲏⲣϥ̅ ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ· ⲡⲉ-",
+      "ϫⲁϥ ⲛⲁϥ ϫⲉ ⲕⲥⲟⲟⲩⲛ ϫⲉ ⲁ ⲧⲁ ⲥϩⲓⲙⲉ ⲡⲟⲣⲛⲉⲩⲉ",
+      "ⲙ̅ ⲡⲉⲓ ⲙⲁ· ⲙ̅ⲡⲉ ⲓⲁⲛⲉⲭⲉ ⲙ̅ⲙⲟⲥ· ⲛ̅ ⲧⲉⲣⲉ",
+      "ⲥⲛⲁⲩ ⲇⲉ ϫⲉ ⲙ̅ⲡⲉ ⲓⲁⲛⲓⲭⲉ ⲛⲁⲥ ⲁⲥⲧⲱⲟⲩⲛ ⲁⲥⲃⲱⲕ",
+      "ⲉ ⲣⲁⲕⲟⲧⲉ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲉⲧⲣⲟⲥ ⲡⲉⲧ ⲥⲏϣ· ⲁⲩⲱ |",
+      "⟦i⟧[Fol. 44b ⲡ̅ⲏ̅]⟦/i⟧ ⲁⲥⲡⲟⲣⲛⲉⲩⲉ ⲛⲙ̅ⲙⲁⲩ ϩⲙ̅ ⲡⲃⲁⲡϯⲥⲙⲁ ⲁⲩⲱ ⲛⲁ ⲕⲉ",
+      "ϣⲏⲣⲉ ⲁⲥⲧⲥⲁⲃⲟⲟⲩ ⲉ ⲛⲉⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧ ϫⲁϩⲙ̅·",
+      "ⲁⲩⲱ ⲉⲓⲥ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ϩⲟⲟⲩ ϫⲓⲛ ⲛ̅ⲧⲁⲥⲃⲱⲕ ⲁⲩⲱ",
+      "ⲟⲛ ⲁⲥⲕⲧⲟⲥ ⲉ ⲡⲉⲓ ⲙⲁ· ⲟⲩ ⲧⲉ ⲡⲉⲧ ⲕ̅ⲟⲩⲉϣ ⲧⲣⲁⲁϥ",
+      "ⲡⲁ ϫⲥ̅ ⲡⲣ̅ⲣⲟ· ⲡⲣ̅ⲣⲟ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲍⲱⲕⲣⲁⲧⲱⲣ",
+      "ⲛⲓⲙ ⲡⲉⲧ ⲉⲓⲣⲉ ⲛ̅ ⲛⲁⲓ ϩⲛ̅ ⲣⲁⲕⲟⲧⲉ·",
+      "Ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ϫⲉ ⲡⲉⲧⲣⲟⲥ ⲡⲉⲧ ⲟⲩⲙⲟⲩⲧⲉ ⲉ ⲣⲟϥ",
+      "ϫⲉ ⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⁛ ⲛ̅ ⲧⲉⲣ ϥ̅ⲥⲱⲧⲙ̅ ⲇⲉ ⲛ̅ϭⲓ ⲡⲣ̅ⲣⲟ",
+      "ⲁϥⲛⲟⲩϭⲥ̅ ⲉ ⲃⲟⲗ ϫⲉ ⲛϥ̅ϭⲟⲛⲧ̅ ⲉ ⲣⲟϥ ⲛ̅ⲧⲟϥ ⲡϩⲁⲅⲓⲟⲥ",
+      "ⲡⲉⲧⲣⲟⲥ· ϫⲓⲛ ⲡⲉⲟⲩⲟⲉⲓϣ ⲛ̅ⲧⲁϥⲱϣ ⲙ̅ ⲡϥ̅ⲇⲓⲁ-",
+      "ⲗⲟⲅⲟⲥ· ⲉ ⲧⲃⲉ ⲛ̅ⲉⲓⲇⲱⲗⲟⲛ ⲡⲁⲓ ⲛ̅ⲧⲁϥⲧⲁⲩⲟⲟϥ",
+      "ⲕⲁⲧⲁ ⲣⲟⲟⲩ· ⲁϥϫⲟⲟⲩ ⲛ̅ ⲟⲩⲧⲣⲓⲃⲟⲩⲛⲟⲥ· ⲙⲛ̅ ϩⲉⲛ-",
+      "ⲙⲁⲧⲟⲓ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲁⲕⲟⲧⲉ ⲉ ⲧⲣⲉ ⲩϥⲓ ⲛ̅ⲧⲁⲡⲉ ⲙ̅-",
+      "ⲫⲁⲅⲓⲟⲥ ⲡⲉⲧⲣⲟⲥ· ⲧⲉⲥϩⲓⲙⲉ ⲇⲉ ⲛ̅ ⲍⲱⲕⲣⲁⲧⲱⲣ ⲁϥ-",
+      "ⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲙ̅ⲙⲟⲥ ⲙⲛ̅ ⲡⲉⲥϣⲏⲣⲉ ⲥⲛⲁⲩ"
+     ]
+    }
+   ],
+   "ours": [
+    "when you dipped them in the sea, it was our Lord who dipped them with his own hands.”",
+    "And at once the archbishop left off baptizing them, and said only the prayer over her and her sons. And that day he preached this sermon of exhortation, showing forth the love of God for mankind and his mercy. He gave the little children of the holy mysteries, and kept them with him until holy Easter was over. After that he sent her away with her sons to her own city in peace.",
+    "When her husband saw that she had come back to him, he went to the lawless king Dioklētianos, the most wicked man on all the earth, and said to him, “You know that my wife played the harlot from this place, because I would not put up with her. When she saw that I would not put up with her, she rose and went to Rakote, to that despised Petros, and played the harlot with them in baptism; and she has taught my sons their defiled mysteries. Many days have passed since she went, and now she has come back to this place. What do you want me to do, my lord king?” The king said to him, “Zōkratōr, who is it that does these things in Rakote?”",
+    "He said, “Petros, whom they call archbishop.” When the king heard this, he was enraged against the holy Petros, as he had been ever since he read Petros’s disputation against the idols, which he had written against them. He sent a tribune and soldiers into Rakote to cut off the head of the holy Petros. And he ordered Zōkratōr’s wife to be brought, with her two sons."
+   ]
+  },
+  {
+   "n": "19",
+   "label": "Page 19",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲛ̅ ⲧⲉⲣ ⲟⲩⲛ̅ⲧⲥ̅ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲥ ϫⲉ ⲱ̅ ⲧⲉⲥϩⲓⲙⲉ ⲉ ⲧⲃⲉ",
+      "ⲟⲩ ⲁⲣⲕⲁ ⲡⲟⲩϩⲁⲓ ⲛ̅ⲥⲱ ⲁⲣⲃⲱⲕ ⲁⲣⲡⲟⲣⲛⲉⲩⲉ ⲙⲛ̅",
+      "ⲛⲉⲭⲣⲓⲥϯⲁⲛⲟⲥ· ⲁⲥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲧⲙⲁⲣⲧⲩⲣⲟⲥ",
+      "ⲙⲁⲣⲧⲩⲣⲓⲁ ϩⲛ̅ ⲟⲩϣⲁϫⲉ ⲛ̅ ⲟⲩⲱⲧ ϫⲉ ⲙⲉⲣⲉ ⲭⲣⲓⲥ-",
+      "ϯⲁⲛⲟⲥ ⲡⲟⲣⲛⲉⲩⲉ· ⲟⲩⲇⲉ ⲙⲉⲩϣⲙ̅ϣⲉ ⲉⲓⲇⲱⲗⲟⲛ",
+      "ⲧⲉⲛⲟⲩ ⲇⲉ ⲡⲉⲧ ⲕ̅ⲟⲩⲁϣϥ̅ ⲁⲣⲓϥ ⲛⲁⲓ ⁛—",
+      "Ⲁⲛⲟⲕ ⲇⲉ ⲛ̅ ϯⲛⲁⲥⲱⲧⲙ̅ ⲁ ⲛⲉⲩϣⲁϫⲉ | ⲉ ⲃⲟⲗ ϩⲛ̅ ⲣⲱⲕ· ⟦i⟧[Fol. 45a ⲡ̅ⲑ̅]⟦/i⟧",
+      "ⲡⲣ̅ⲣⲟ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲥ ϫⲉ ⲙⲁⲧⲁⲙⲟⲓ ϫⲉ ⲛ̅ⲧⲁ ⲟⲩ-",
+      "ϣⲱⲡⲉ ⲙ̅ⲙⲁⲩ· Ⲛ̅ⲧⲟⲥ ⲇⲉ ⲙ̅ⲡⲉ ⲥⲟⲩⲱϣⲃ̅ ⲛⲁϥ ⲉ",
+      "ⲡⲧⲏⲣϥ̅ ⁛— Ⲡⲣ̅ⲣⲟ ⲇⲉ ⲁϥϭⲱⲛⲧ̅ ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ",
+      "ⲩⲥⲱⲛϩ̅ ⲙ̅ⲙⲟⲥ ⲉ ⲛⲉⲥϭⲓϫ ⲙⲛ̅ ⲛϥ̅ⲟⲩⲣⲏⲏⲧⲉ ϩⲓ ⲡⲁϩⲟⲩ",
+      "ⲙ̅ⲙⲟⲥ· ⲛ̅ⲥⲉⲧⲁⲗⲟ ⲙ̅ ⲡⲉⲥϣⲏⲣⲉ ⲥⲛⲁⲩ ⲉϫⲛ̅ ϩⲏⲧⲥ̅",
+      "ⲛ̅ⲥⲉⲣⲟⲕϩⲟⲩ ⲉⲩⲟⲛϩ̅ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ ϩⲓ ⲟⲩⲥⲟⲡ· ⲛ̅ⲧⲟⲥ",
+      "ⲇⲉ ⲁⲥⲕⲧⲟ ⲙ̅ ⲡⲥ̅ϩⲟ· ⲉ ⲡⲥⲁ ⲛ̅ ⲧⲁⲛⲁⲧⲟⲗⲏ ⲁⲥϯ ⲙ̅",
+      "ⲡⲉⲥϣⲗⲏ·",
+      "Ⲁⲧⲉⲧⲛ̅ⲛⲁⲩ ⲱ̅ ⲛⲁⲙⲉⲣⲁⲁⲧⲉ ϫⲉ ⲟⲩⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ ⲣⲱⲙⲉ",
+      "ⲙ̅ⲙⲁⲩ ⲉϥⲉⲓⲣⲉ ⲙ̅ ⲡϥ̅ⲟⲩⲱϣ ⲛ̅ⲕⲁⲓⲣⲟⲥ ⲛⲓⲙ· ⲡⲉϫⲁϥ",
+      "ϫⲉ ⲁⲥⲕⲧⲟ ⲙ̅ ⲡⲉⲥϩⲟ ⲉ ⲡⲥⲁ ⲛ̅ ⲧⲁⲛⲁⲧⲟⲗⲏ ⲁⲥϯ ⲙ̅",
+      "ⲡⲉⲥⲡⲛⲁ̅ ⲛ̅ⲧⲉⲩⲛⲟⲩ· ⲉⲡⲉⲓ ⲇⲏ ⲉⲣⲉ ⲡⲉⲥϩⲏⲧ ⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ϭⲱϣⲧ̅ ⲉ ⲡⲥⲁ ⲛ̅ ⲧⲁⲛⲁⲧⲟⲗⲏ ⲛ̅ ⲟⲩⲟⲉⲓϣ ⲛⲓⲙ· ⲛ̅ⲧⲁⲩ-",
+      "ⲧⲁⲙⲓⲉ ⲛ̅ϣⲏⲛ ⲅⲁⲣ ⲙ̅ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ϩⲛ̅ ⲙ̅ ⲙⲁ ⲛ̅",
+      "ϣⲁ· ⲁⲩⲱ ⲛ̅ⲧⲁ ⲡⲇⲓⲁⲃⲟⲩⲗⲟⲥ ⲉⲓⲛⲉ ⲛ̅ ⲁⲇⲁⲙ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ ϩⲏⲧϥ̅ ϩⲓⲧⲛ̅ ⲟⲩⲫⲑⲟⲛⲟⲥ· ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ϩⲱⲱϥ",
+      "ⲛ̅ⲧⲁϥⲣ̅ ⲣⲱⲙⲉ ⲁⲩⲫⲑⲟⲛⲉⲓ ⲉ ⲣⲟϥ ϩⲓⲧⲙ̅ ⲡⲇⲓⲁⲃⲟⲩⲗⲟⲥ",
+      "ϥⲛⲁⲕⲧⲟⲛ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟϥ ⲛ̅ ⲕⲉ ⲥⲟⲡ ϩⲓⲧⲙ̅ ⲡϥ̅ⲥⲛⲟϥ",
+      "ⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅ⲧⲁⲩⲡⲁϩⲧϥ̅ ⲉ ⲃⲟⲗ ϩⲁ ⲣⲟⲛ· ⲧⲁⲛⲁⲧⲟⲗⲏ",
+      "ⲙ̅ⲙⲉ ⲛ̅ⲧⲁⲥϣⲁ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲏⲓ ⲛ̅ ⲇⲁ̅ⲇ̅· ⲟⲩⲛ̅ ⲟⲩⲥⲓⲟⲩ",
+      "ⲅⲁⲣ ⲛⲁϣⲁ ϩⲛ̅ ⲓⲁⲕⲱⲃ ⲉⲧⲉ ⲡⲁⲓ ⲡⲉ ⲡⲥⲓⲟⲩ ⲛ̅ⲧⲁⲩⲛⲁⲩ",
+      "ⲉ ⲣⲟϥ ϩⲛ̅ ⲙ̅ ⲙⲁ ⲛ̅ ϣⲁ ⲛ̅ϭⲓ ⲙ̅ ⲙⲁⲅⲟⲥ ⲉ ⲁⲩⲉⲓⲛⲉ ⲛ̅",
+      "ⲛⲉⲩ|ⲇⲱⲣⲟⲛ ⲙ̅ ⲡⲉⲭⲥ̅ ⲉⲁⲩϣⲣⲡ̅ ⲥⲩⲙⲁⲛⲉ ⲙ̅ ⲡⲁⲓ̈ ⟦i⟧[Fol. 45b ϥ̅]⟦/i⟧",
+      "ϩⲓⲧⲙ̅ ⲡⲉ ⲡⲣⲟⲫⲏⲧⲏⲥ· ⲉⲛⲉⲉⲓⲙⲉ ⲇⲉ ϫⲉ ⲧⲁⲛⲁⲧⲟⲗⲏ",
+      "ⲁⲛⲟⲛ ⲛⲉⲧ ϩⲙ̅ ⲡⲕⲁⲕⲉ ⲙⲛ̅ ⲑⲁⲓⲃⲉⲥ ⲙ̅ ⲡⲙⲟⲩ·",
+      "ϯⲙⲉⲉⲩⲉ ⲇⲉ ⲱ̅ ⲡⲥⲩⲛϩⲉⲇⲣⲓⲟⲛ ⲙ̅ⲙⲁⲓ ⲡⲉⲭⲥ̅ ϫⲉ",
+      "ⲁⲛϩⲉ ⲡⲣⲱⲙⲉ· ⲉⲧⲉⲧⲛ̅ⲁⲅⲁⲡⲏ ⲕⲁⲧⲁ ⲡϣⲓ ⲛ̅ⲧⲛ̅ⲙⲛ̅ⲧ̅-"
+     ]
+    }
+   ],
+   "ours": [
+    "When they had brought her, he said to her, “Woman, why did you leave your husband and go and play the harlot with the Christians?” The martyr Martyria answered him in a single sentence: “Christians do not play the harlot, nor do they worship idols. Now, whatever you wish, do it to me; I will not listen to your words.” The king said to her, “Tell me what happened there.” But she did not answer him at all. The king was angry, and ordered her hands and feet to be bound behind her, and her two sons to be laid on her belly, and all of them to be burned alive together. And she turned her face toward the east and offered her prayer.",
+    "You see, my beloved, that God has a man to do his will at every season. He says, “She turned her face toward the east and gave up her spirit at once.” For her holy heart looked toward the east at all times. It was in the east that the trees of Paradise were planted, among the places of the feast; and it was from there that the devil brought Adam out through envy. And God, who became man and whom the devil envied, will bring us back into it again through his holy blood, which was poured out for us. He is the true Dawn, which rose from the house of Daueid. For a star shall rise out of Iakōb (Jacob): that is the star which the Magi saw in the east, when they brought their gifts to Christ, as the prophet had foretold. And we know that the Dawn came to us who were in the darkness and the shadow of death. I think, O Christ-loving assembly, that we have spoken to your love (?) according to the measure of our"
+   ]
+  },
+  {
+   "n": "20",
+   "label": "Page 20",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲥⲃⲟⲩⲓ· ⲉ ⲁⲛⲟⲛ ⲅⲁⲣ ⲁⲛⲟⲛ ϩⲉⲛⲥⲃⲟⲩⲓ ⲛ̅ⲧⲉ ⲡⲛⲟϭ",
+      "ⲛ̅ⲥⲁϩ ⲙ̅ⲙⲉ ⲡⲉⲛϫⲥ̅ ⲡⲉⲛⲥⲏ̅ⲣ̅· ⲡⲁⲓ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧϥ̅",
+      "ⲡⲉⲟⲟⲩ ⲙ̅ ⲡⲉⲓⲱⲧ ⲛⲙ̅ⲙⲁϥ ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅",
+      "ⲣⲉϥⲧⲁⲛϩⲟ ⲁⲩⲱ ⲛ̅ ϩⲟⲙⲟⲟⲩⲥⲓⲟⲛ ⲧⲉⲛⲟⲩ ⲁⲩⲱ ⲛ̅ⲟⲩⲟⲉⲓϣ",
+      "ⲛⲓⲙ ϣⲁ ⲉⲛⲉϩ ⲁⲙⲏⲛ·",
+      "— ··· — ··· — ··· — ··· — ··· —"
+     ]
+    }
+   ],
+   "ours": [
+    "learning; for we are pupils of the great and true Teacher, our Lord, our Saviour, through whom be glory to the Father with him, and to the Holy Spirit, the giver of life and of one substance, now and at all times, for ever. Amen."
+   ]
+  }
+ ],
+ "prev": {
+  "id": "cm04",
+  "label": "The Life of Apa Cyrus"
+ },
+ "next": {
+  "id": "cm06",
+  "label": "The Asketikon of Apa Ephraim"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Coptic text, made for this library and free to read, copy and use. It has been read a second time against the Coptic, word by word, and corrected where the first draft had strayed; the notes point out Coptic words and readings worth noticing. It has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "This is the Sahidic Coptic Encomium of Flavianus on Demetrius, from British Museum MS Oriental 6783, as published by E. A. Wallis Budge in Coptic Martyrdoms (1914). Our English is our own, made from the Coptic. Pages follow the manuscript pages as printed. “Rakote” is the Coptic name for Alexandria.",
+   "Flavianus of Ephesus is a name chosen to give the sermon authority; it is not his. The stories are legends: Demetrius was a real bishop (about 189–232), but the coals, the eagle over the marriage bed and the visit of the angel belong to Coptic tradition, not to history. Peter of Alexandria was a real martyr (died 311).",
+   "The Martyria story (pages 13–19) mixes up its history: it puts the persecutor Diocletian and the bishop Peter in the same years, which fits, but makes Diocletian himself judge a woman of Antioch. The husband’s name appears as Socrator (?), and the friend he is said to have had, Apater, is the hero of another Coptic martyrdom.",
+   "Words marked (?) are uncertain: the name Socrator, a phrase about the years of the marriage on page 10, the age for baptism on page 13, and the closing words on page 19.",
+   "Corrections made on the second reading: the feast day on page 1 is ⲥⲟⲩ ϫⲟⲩⲧⲏ, the twenty-fifth of Thoth (ϫⲟⲩⲧ ‘twenty’ + ⲧⲏ ‘five’, as ⲙⲛⲧⲏ is fifteen on page 9); Demetrius is sixty (ⲥⲉ, also written as the numeral ⲝ) on page 9; and on page 5 the point is that Demetrius barred any sinner, whoever he was, from the mysteries until he had mended his ways.",
+   "Words worth noticing: Demetrius and his wife were kin, and the bride asks, “Does a brother take his sister?” (ⲥⲟⲛ … ⲥⲱⲛⲉ), which is the hinge of the story; the font is ⲧⲕⲟⲗⲩⲙⲃⲏⲑⲣⲁ (Greek kolymbēthra, ‘pool’); the children are baptized “on the Preparation (Friday) of the fourth week of the Pascha”, which the Coptic calls a custom “of the people of Egypt”; and the preacher reads Jeremiah’s ⲁⲛⲁⲧⲟⲗⲏ, ‘dawn’ or ‘east’, in both senses at once on pages 1 and 19.",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Rakote (Alexandria), Phlabianos (Flavianus), Ephesos (Ephesus), Dēmētrios (Demetrius), Thōout (Thoth), Petros (Peter), Antiochia (Antioch), Philopatōr (Philopator), Eutropios (Eutropius), Ieremias (Jeremiah), Daueid (David), Mōusēs (Moses), Ioulianos (Julian), Iōsēph (Joseph), Markos (Mark), Iēsous (Jesus), Pentēkostē (Pentecost), Ierousalēm (Jerusalem), Maria (Mary), Dioklētianos (Diocletian), Zōkratōr (Socrator), Apatēr (Apater), Kēme (Egypt), Iakōb (Jacob). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

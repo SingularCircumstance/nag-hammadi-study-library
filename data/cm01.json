@@ -1,0 +1,2266 @@
+{
+ "id": "cm01",
+ "title": "The Martyrdom of Saint Victor the General",
+ "copt": true,
+ "codex": "British Museum MS Oriental 7022",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Martyrdoms (1914), public domain",
+ "intro": [
+  "The passion of Victor, a young officer and son of a high Roman official, who refuses to sacrifice under the emperor Diocletian and is sent from prison to prison in Egypt until he is put to death. He was one of the best-loved martyrs of the Coptic church.",
+  "Our own English translation is printed below, section by section. Turn on Coptic to see the Coptic beside it."
+ ],
+ "questions": [
+  "What does Victor give up, and what does he say he gains? Compare the Gnostic texts in the library that speak against seeking martyrdom, such as the Testimony of Truth.",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic.",
+  "This work comes from the same Egypt, and the same language, as the Nag Hammadi books, but from the church that rejected them. What would its writer and the writer of the Gospel of Truth agree on, and where would they part?"
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Martyrdoms etc. in the Dialect of Upper Egypt (London: British Museum, 1914), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s volume also has an English translation, which is not yet in this library. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲦⲘⲀⲢⲦⲨⲢⲒⲀ Ⲙ̅ ⲠϨⲀⲄⲒⲞⲤ ⲂⲒⲔⲦⲰⲢ ⟦i⟧[Fol. 1a ⲁ̅]⟦/i⟧",
+      "ⲠⲈⲤⲦⲢⲀⲦⲎⲖⲀⲦⲎⲤ ⲀⲨⲰ ⲠⲘⲀⲢⲦⲨⲢⲞⲤ",
+      "ⲈⲦ ⲦⲀⲒⲎⲨ Ⲙ̅ ⲠⲈⲬⲢⲤ̅· ⲀⲨⲰ ⲠϤⲀⲒ ⲔⲖⲞⲘ",
+      "ⲚⲀⲘⲈ· Ⲛ̅Ⲧ ⲀϤϪⲰⲔ ϪⲈ Ⲉ ⲂⲞⲖ Ⲙ̅ ⲠⲈϤ-",
+      "ⲀⲄⲰⲚ ⲈⲦ ⲦⲀⲒⲎⲨ· Ⲛ̅ ⲤⲞⲨ ϪⲞⲨⲦ ⲤⲀϢϤⲈ",
+      "Ⲙ̅ ⲠⲈⲂⲞⲦ ⲪⲀⲢⲘⲞⲨⲦⲈ· ϨⲚ̅ ⲞⲨⲈⲒⲢⲎⲚⲎ",
+      "Ⲛ̅ⲦⲈ ⲠⲚⲞⲨⲦⲈ· ⲈⲢⲈ ⲚⲈϤⲤⲘⲞⲨ ⲈⲦ ⲞⲨ-",
+      "ⲀⲀⲂ ⲚⲀⲈⲒ Ⲉ ϨⲢⲀⲒ Ⲉ ϨⲢⲀⲒ Ⲉ ϪⲰⲚ",
+      "Ⲛ̅ⲦⲚ̅ⲞⲨϪⲀⲒ ⲦⲎⲢⲚ̅ ϨⲒ ⲞⲨⲤⲞⲠ ϨⲀⲘⲎⲚ :—",
+      "—",
+      "Ⲁⲥϣⲱⲡⲉ ⲇⲉ ϩⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲉⲣⲟ ⲛ̅ ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ ⲡⲣ̅ⲣ̅ⲟ",
+      "ϩⲛ̅ ⲧⲙⲉϩ ϣⲟⲙⲧⲉ ⲛ̅ ⲣⲟⲙⲡⲉ ⲛ̅ ⲧⲉϥⲙⲛ̅ⲧ̅ⲉⲣⲟ· ϩⲙ̅",
+      "ⲡϣⲟⲣⲡ ⲛ̅ ⲉⲃⲟⲧ· ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲁϥⲥⲱⲣⲙ̅ ⲙ̅ ⲡⲉϥϩⲏⲧ",
+      "ⲛ̅ⲥⲁ ⲃⲟⲗ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲉ ⲧⲣ̅ ϥⲉⲓⲣⲉ ⲛ̅ ⲛⲉⲧ ⲉⲙ ⲉϣϣⲉ·",
+      "ⲁϥϣⲙ̅ϣⲉ ⲛ̅ ⲛ̅ⲉⲓⲇⲱⲗⲟⲛ· ⲁϥⲕⲱ ⲛ̅ⲥⲱϥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ",
+      "ⲛ̅ ⲧⲡⲉ· ⲉ ⲧⲃⲉ ϩⲉⲛϣⲉ ⲙⲛ̅ ϩⲉⲛⲱⲛⲉ· ⲙⲛ̅ ϩⲉⲛⲙⲟⲩⲛ̅ⲅ̅",
+      "ⲛ̅ ϭⲓϫ ⲉⲩϣⲟⲩⲉⲓⲧ ⁛ ⲥⲱⲧⲙ̅ ϭⲉ ⲧⲉⲛⲟⲩ ⲉ ⲧⲙⲛ̅ⲧ̅ϫⲱⲱⲣⲉ",
+      "ⲛ̅ ⲟⲩϣⲏⲣⲉ ϣⲏⲙ ϫⲉ ⲃⲓⲕⲧⲱⲣ· ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ ⲇⲉ",
+      "ⲡⲣ̅ⲣ̅ⲟ· ⲁϥⲥⲩⲙⲃⲟⲩⲗⲉⲩⲉ ⲉⲣ̅ ⲛⲉⲧ ⲉⲙ ⲉϣϣⲉ ⲙ̅ ⲡⲙ̅ⲧⲟ",
+      "ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲓⲥ̅ ⲡⲉⲭⲥ̅· ⲁⲩⲱ ⲛⲁⲓ ⲛⲉ ⲛⲧ",
+      "ⲁϥⲁⲁⲩ· ⲁϥⲧⲁⲙⲓⲟ ⲛ̅ ⲥϣϥⲉ ⲛ̅ⲧⲟⲩⲱⲧ ⲛ̅ ⲛⲟⲩⲃ·",
+      "ⲁϥϯ ⲣⲁⲛ ⲉⲣⲟⲟⲩ ϫⲉ ⲛⲟⲩⲧⲉ ⲛ̅ϩⲟⲓⲛⲉ ⲁⲛ ⲛⲉ·",
+      "ⲁϥⲙⲟⲩⲧⲉ ⲉ ⲙⲁⲃ ⲧⲏ ⲛ̅ⲛⲟⲩⲧⲉ ⲛ̅ϩⲟⲟⲩⲧ· ⲁⲩⲱ",
+      "ⲙⲁⲁⲙ ⲧⲏ ⲛ̅ⲛⲟⲩⲧⲉ ⲛ̅ⲥϩⲓⲙⲉ· ⲁⲩⲱ ⲡⲥⲉⲉⲡⲉ ⲛ̅ ⲛⲉϥ-"
+     ]
+    }
+   ],
+   "ours": [
+    "The Martyrdom of the holy Biktōr (Victor) the General, the glorious martyr of Christ, who wore the crown of truth, and who finished his glorious contest on the twenty-seventh of the month Parmoute, in the peace of God. May his holy blessings come upon us, and may we all be saved together. Amen.",
+    "It happened in the reign of Dioklētianos (Diocletian) the emperor, in the third year of his reign, in the first month, that the devil led his heart astray from God, to do what is not fitting. He worshipped the idols, and turned away from the God of heaven to pieces of wood and stones and figures made by hand, which are vain.",
+    "Hear now the courage of a young man named Biktōr. Dioklētianos the emperor took counsel to do what is not fitting before God, Iēsous (Jesus) Christ; and these are the things he did. He made seventy gods of gold, and gave them names — not names of any real gods. He called thirty-five of them male gods, and thirty-five female goddesses; and the rest of his gods, male and female, made a hundred and forty in number."
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲟⲩⲧⲉ ⲛ̅ϩⲟⲟⲩⲧ ϩⲓ ⲥϩⲓⲙⲉ· ⲥⲉⲉⲓⲣⲉ ⲛ̅ϣⲉ ϩⲙⲉ ϩⲛ̅",
+      "ⲧⲉⲩ ⲏⲡⲉ· ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ ⲇⲉ ⲡⲣ̅ⲣ̅ⲟ· ⲁϥⲧⲱϭⲉ ⲛ̅",
+      "ⲟⲩⲥϩⲁⲓ ⲉ ⲃⲟⲗ ϩⲓⲣⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲡⲁⲗⲗⲁϯⲟⲛ· ⲉϥⲥⲏϩ",
+      "ⲛ̅ ⲧⲉⲓ ϩⲉ· ⲁⲛⲟⲕ ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ ⲡⲣ̅ⲣ̅ⲟ· ϯⲕⲉⲗⲉⲩⲉ",
+      "ϫⲓⲛ̅ ⲧⲉϩⲣⲱⲙⲁⲛⲓⲁ ϣⲁ ⲣⲏⲥ ⲉ ⲡⲉⲗⲁⲕ· ϫⲉ ⲉⲓⲧⲉ",
+      "ⲉⲡⲁⲣⲭⲟⲥ· ⲉⲓⲧⲉ ⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ· ⲉⲓⲧⲉ ⲕⲟⲙⲉⲥ· ⲉⲓⲧⲉ",
+      "ⲉⲡⲓⲥⲕⲟⲡⲟⲥ· ⲉⲓⲧⲉ ⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ· ⲉⲓⲧⲉ ⲇⲓⲁⲕⲟⲛⲟⲥ·",
+      "ⲉⲓⲧⲉ ⲁⲛⲁⲅⲛⲱⲥⲧⲏⲥ· ⲉⲓⲧⲉ ϩⲙ̅ϩⲁⲗ· ⲉⲓⲧⲉ ⲣⲙ̅ϩⲉ· ⲉⲓⲧⲉ",
+      "ⲙⲁⲧⲟⲓ· ⲉⲓⲧⲉ ⲡⲁⲅⲁⲛⲱⲥ ⲉⲩⲉϣⲙ̅ϣⲉ ⲧⲏⲣⲟⲩ ⲛ̅ ⲛⲁ",
+      "ⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲡⲉⲧ ⲛⲁϫⲟⲟⲥ ⲛ̅ϩⲏⲧⲟⲩ ϫⲉ ⲁⲛⲅ̅ ⲟⲩ-",
+      "ⲭⲣⲓⲥϯⲁⲛⲟⲥ· ⲉⲩⲉϯ ⲙⲉⲩⲉ̅ ⲙ̅ⲙⲟϥ ⲛϥ̅ⲙⲟⲩ ϩⲛ̅",
+      "ⲧⲥⲏϥⲉ· ⲛ̅ⲧⲱⲧⲛ̅ ϭⲉ ⲧⲏⲣⲧⲛ̅ ⲛ̅ⲥⲩⲛⲕⲗⲓϯⲕⲟⲥ ⲙ̅ ⲡⲡⲁⲗ-",
+      "⟦i⟧[Fol. 1b ⲃ̅]⟦/i⟧ ⲗⲁϯⲟⲛ· ⲉⲧⲉⲧⲛ̅ⲁⲉⲓ̈ⲣⲉ | ⲕⲁⲧⲁ ⲡⲇⲓⲁⲧⲁⲅⲙⲁ· ϫⲉ ⲕⲁⲥ",
+      "ⲉⲣⲉ ⲣⲱⲙⲉ ⲛⲓⲙ ⲛⲁϣⲙ̅ϣⲉ ⲛ̅ ⲛⲁ ⲛⲟⲩⲧⲉ· ϫⲉ ⲛⲁⲓ",
+      "ⲛⲉ ⲛ̅ⲛⲟⲩⲧⲉ ⲉⲧ ϯ ⲛⲁⲛ ⲙ̅ ⲡⲉϫⲣⲟ ϩⲙ̅ ⲡⲡⲟⲗⲉⲙⲟⲥ·",
+      "ⲁⲩⲱ ⲛ̅ⲧⲱⲧⲛ̅ ϩⲱⲧ ⲧⲏⲩⲧⲛ̅ ⲛ̅ⲥⲉϣⲱⲡⲉ ⲛⲏⲧⲛ̅ ⲛ̅ ⲛⲁϣⲧⲉ·",
+      "ⲉⲩϯ ϭⲟⲙ ⲛⲏⲧⲛ̅ ⲙⲛ̅ ⲡⲉⲥⲧⲣⲁⲧⲉⲩⲙⲁ ⲧⲏⲣϥ̅· ϫⲉ ⲕⲁⲥ",
+      "ⲡⲉⲧⲉ ⲛϥ̅ⲛⲁϣⲟⲣⲡϥ̅ ⲁⲛ· ⲛϥ̅ⲉⲓ ⲉ̅ ϩⲧⲟⲟⲩⲉ ⲛ̅ⲧⲛ̅ⲃⲱⲕ ⲉ",
+      "ⲡⲣ̅ⲡⲉ ϩⲓ ⲟⲩⲥⲟⲡ· ⲛ̅ⲧⲛ̅ⲑⲩⲥⲓⲁⲍⲉ ⲛ̅ ⲛ̅ⲛⲟⲩⲧⲉ· ⲁⲩⲱ",
+      "ⲡⲉⲧⲉ ⲛϥ̅ⲛⲏⲩ ⲁⲛ· ⲉⲩⲉ̅ⲕⲁⲧⲁⲡⲟⲛϯⲍⲉ ⲙ̅ⲙⲟϥ ⲉ̅",
+      "ⲑⲁⲗⲗⲁⲥⲁ· ϣⲁⲛⲧ ⲟⲩⲉⲓⲙⲉ ϫⲉ ⲁⲛⲟⲕ ⲡⲉ ⲡⲣ̅ⲣⲟ ⲉⲧⲉ",
+      "ⲙⲛ̅ ⲕⲉ ⲟⲩⲁ ⲛ̅ⲃⲗ̅ⲗⲁϥ· ϩⲧⲟⲟⲩⲉ ⲇⲉ ⲛ̅ ⲥⲟⲩ ⲁ̅ ⲙ̅",
+      "ⲡⲁⲣⲙⲟⲩⲧⲉ· ⲁ ⲇⲓⲟ̅ⲕⲗⲏϯⲁⲛⲟⲥ ⲡⲣ̅ⲣⲟ ⲙⲛ̅ ⲡⲉϥⲥϯⲣⲁ-",
+      "ⲧⲉⲩⲙⲁ ⲧⲏⲣϥ̅· ⲙⲛ̅ ⲛⲉⲡⲁⲣⲭⲟⲥ ⲙⲛ̅ ⲛⲉⲥⲧⲣⲁⲧⲏ-",
+      "ⲗⲁⲧⲏⲥ· ⲁⲩⲃⲱⲕ ⲉ ⲡⲣ̅ⲡⲉ :—",
+      "Ⲡⲣ̅ⲣⲟ ⲇⲉ ⲁϥϩⲙⲟⲟⲥ̅ ⲉϫⲙ̅ ⲡⲉⲑⲣⲟⲛⲟⲥ· ⲁϥⲧⲣⲉ",
+      "ⲡⲓⲕⲩⲣⲓⲝ ⲱϣ ⲉ ⲃⲟⲗ· ϫⲉ ⲁⲙⲏⲓⲧⲛ̅ ⲁⲣⲓ ⲑⲩⲥⲓⲁⲍⲉ",
+      "ⲱ̅ ⲛ̅ⲣⲱⲙⲉ ⲛ̅ϩⲣⲟⲙⲁⲓⲟⲥ· ⲁ ⲡⲣ̅ⲣⲟ ⲧⲁⲙⲓⲉ ⲟⲩⲛⲟϭ",
+      "ⲛ̅ ⲃⲟⲙⲱⲥ ⲛ̅ ϩⲁⲧ ⲙⲛ̅ ⲟⲩϣⲟⲩⲣⲏ ⲛ ⲛⲟⲩⲃ: ⲁⲩⲱ",
+      "ⲁϥⲧⲁⲙⲓⲉ ⲟⲩⲛⲟϭ ⲛ̅ ⲥⲧⲩⲗⲗⲟⲥ ⲛ̅ ⲛⲟⲩⲃ· ⲁϥⲕⲁⲁϥ",
+      "ⲙ̅ ⲡⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲛ̅ ⲧϣⲏⲩⲉ ϫⲉ ⲕⲁⲥ ⲉⲩⲉ̅ⲧⲁⲗⲉ",
+      "ⲡⲁⲡⲟⲗⲗⲱⲛ ⲉ ϫⲱϥ· ⲁϥⲕⲉⲗⲉⲩⲉ ⲛ̅ϭⲓ ⲡⲣ̅ⲣⲟ· ⲉ",
+      "ⲧⲣⲉⲩ ⲛ̅ⲗⲓⲃⲁⲛⲟⲥ ϩⲓ ⲥⲁⲙⲓⲧ· ϩⲓ ⲛⲉϩ ⲙ̅ⲙⲉ· ϩⲓ ⲕⲟⲛ",
+      "ϯⲧⲟⲛ· ⲉⲥⲉⲡⲱϩⲧ̅ ⲉϫⲛ̅ ⲧϣⲏⲩⲉ ⲉⲧ ⲙⲟⲩϩ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ"
+     ]
+    }
+   ],
+   "ours": [
+    "Then Dioklētianos the emperor nailed up a writing at the gate of the palace, written thus: I, Dioklētianos the emperor, command, from the land of the Romans south as far as Philae: whether eparch, or general, or count, or bishop, or presbyter, or deacon, or reader, or slave, or free, or soldier, or pagan — let them all worship my gods. And whoever among them says, I am a Christian, let him be handed over to die by the sword.",
+    "You, then, all the senators of the palace, act according to the decree, so that every man may worship my gods. For these are the gods who give us victory in war; and they will be your strength, you too, giving strength to you and to the whole army. So let everyone rise early and come at dawn (?), and let us go to the temple together and sacrifice to the gods; and whoever does not come, let him be thrown into the sea, until they know that I am the emperor, and there is no other besides me.",
+    "In the morning of the first of Parmoute, Dioklētianos the emperor, with his whole army, and the eparchs and the generals, went to the temple. The emperor sat on the throne, and had the herald cry out: Come, sacrifice, O men of Hrōmē (Rome)!",
+    "The emperor made a great altar of silver and a censer of gold, and he made a great pillar of gold and set it before the altar, so that Apollō (Apollo) might be set up on it. The emperor commanded that frankincense, fine flour, true oil and spiced wine be poured out on the burning altar. After that he lit two hundred golden candles and four hundred silver ones, with two hundred white horses; and they drew his gods with them to the temple."
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁϥϫⲉⲣⲟ ⲛ̅ϣⲏⲧ ⲛ̅ⲕⲉⲣⲱⲛ ⲛ̅ ⲛⲟⲩⲃ· ⲙⲛ̅ ϥⲧⲟⲩ ϣⲉ ⲛ̅",
+      "ⲕⲉⲣⲱⲛ ⲛ̅ ϩⲁⲧ· ⲙⲛ̅ ϣⲏⲧ ⲛ̅ϩⲧⲟ ⲉⲩⲟⲩⲟ̅ⲃϣ̅· ⲁⲩⲥⲱⲕ",
+      "ϩⲏⲧⲟⲩ ⲛ̅ ⲛⲉϥⲛⲟⲩⲧⲉ ϣⲁ ⲡⲣ̅ⲡⲉ· ⲡⲣ̅ⲣⲟ ⲇⲉ ⲇⲓⲟ̅ⲕⲗⲏ-",
+      "ϯⲁⲛⲟⲥ· ⲛ̅ ⲧⲉⲣ ⲟⲩⲉⲓⲛⲉ ⲉ ϩⲟⲩⲛ ⲛ̅ ⲛⲉϥⲛⲟⲩⲧⲉ ⲉ",
+      "ⲡⲣ̅ⲡⲉ· ⲁϥⲟⲛⲕϥ̅ ⲉ ϩⲣⲁⲓ ϩⲓ ⲡⲉϥⲑⲣⲟⲛⲟⲥ· ⲁϥϥⲓ ⲙ̅",
+      "ⲡⲉϥⲕⲗⲟⲙ ϩⲓ ϫⲱϥ· ⲁϥⲧⲁϥ ⲉϫⲛ̅ ⲧⲁⲡⲉ ⲙ̅",
+      "ⲡⲁⲡⲟⲗⲗⲟⲛ· ⲁϥⲟⲩⲱϣⲧ̅ ⲛⲁϥ ⲛ̅ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ⲥⲟⲡ",
+      "ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩⲛⲟⲩⲧⲉ ⲉϥⲟ̅ⲛϩ̅ ⲱ̅ ⲡⲁⲡⲟⲗ-",
+      "ⲗⲟⲛ ⲡⲛⲟϭ ⲛ̅ⲛⲟⲩⲧⲉ· ⲡⲁⲓ ⲉⲧ ϯ ⲛⲁⲛ ⲙ̅ ⲡⲉϫⲣⲟ",
+      "ϩⲙ̅ ⲡⲡⲟⲗⲉⲙⲟⲥ· ⲡⲣ̅ⲣⲟ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ϥⲟⲩⲱϣⲧ̅·",
+      "ⲁ ⲡⲉϥ ⲕⲉ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ϣⲃⲏⲣ ⲉⲓ ⲉ ⲧⲣⲉⲩ ⲟⲩⲱϣⲧ̅· ϩⲣⲱ-",
+      "ⲙⲁⲛⲟⲥ· ⲙⲛ̅ ⲃⲁⲥⲓⲗⲏⲧⲏⲥ· ⲙⲛ̅ ⲉⲩϩⲁⲓⲟⲥ· ⲛⲁⲓ ⲉ ϩⲉⲛ |",
+      "ϩⲓⲥⲱⲛ ϩⲱⲟⲩ ⲛⲉ ⲛ̅ⲣⲣⲟ· Ⲁⲩⲱ ⲉⲣⲉ ⲡⲣ̅ⲣⲟ ⲙⲉ ⟦i⟧[Fol. 2a ⲅ̅]⟦/i⟧",
+      "ⲙ̅ⲙⲟⲟⲩ ⲉⲙⲁⲁⲧⲉ· ⲁϥϯ ⲇⲉ ⲛⲁⲩ ⲛ̅ ⲧⲁⲓⲟⲩ ⲛ̅ⲕⲉⲛ-",
+      "ⲇⲩⲛⲁⲣⲓⲟⲛ ⲛ̅ ⲛⲟⲩⲃ ⲉ ⲡⲟⲩⲁ ⲭⲱⲣⲓⲥ ⲛ̅ⲁⲝⲓⲱⲙⲁ ⲛ̅",
+      "ⲧⲙⲛ̅ⲧ̅ⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲗⲁⲧⲏⲥ ⲙⲛ̅ ⲛ̅ⲧⲁⲓⲟ̅ ⲛ̅ⲧ ⲁϥ-",
+      "ⲧⲁⲁⲩ ⲛⲁⲩ· ⲇⲓⲟ̅ⲕⲗⲏϯⲁⲛⲟⲥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲩ· ϫⲉ",
+      "ⲱ̅ ⲛⲁϣⲃⲏⲣ ⲡⲓⲑⲉ ⲙ̅ⲙⲟⲓ ϩⲱⲧ ⲧⲏⲩⲧⲛ̅ ⲛ̅ⲧⲉⲧⲛ̅ⲟⲩⲱϣⲧ̅",
+      "ⲛ̅ ⲛⲁ ⲛⲟⲩⲧⲉ· ⲧⲉⲧⲛ̅ⲛⲁⲩ ⲛ̅ⲧⲱⲧⲛ̅ ⲉ ⲛⲉⲓ ⲛⲟϭ ⲛ̅ ϣⲁ",
+      "ⲉⲧ ⲡⲟⲣϣ̅ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲟⲟⲩ· ϣⲉ ⲡⲟⲩϫⲁⲓ ⲙ̅ ⲡⲁ",
+      "ⲕⲣⲁⲧⲟⲥ· ⲙⲛ̅ ⲡⲟⲩϫⲁⲓ ⲙ̅ ⲡⲉⲥϣϥⲉ ⲛ̅ ⲛ̇ⲟⲩⲧⲉ ⲙⲛ̅",
+      "ⲡⲛⲟϭ ⲛ̅ⲛⲟⲩⲧⲉ ⲡⲁⲡⲟⲗⲗⲱⲛ· ϯⲛⲁⲧⲣⲉ ⲡⲕⲟⲥⲙⲟⲥ",
+      "ⲟⲩⲱ̅ϣⲧ̅ ⲛ̅ ⲛⲁ ⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲛ̅ⲥⲉⲧⲁϣⲉⲟ̅ⲉⲓϣ ⲙ̅ ⲡϣⲁ",
+      "ⲙ̅ ⲡⲟⲟⲩ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅· ⲁⲩⲱ ⲛ̅ⲧⲱⲧⲛ̅ ϩⲱⲧ",
+      "ⲧⲏⲩⲧⲛ̅ ⲧⲉⲧⲛⲁϯ ⲛ̅ ϩⲉⲛⲭⲁⲣⲓⲥⲙⲁ ⲛ̅ ⲇⲱⲣⲟⲛ ⲉ ⲡⲣ̅ⲡⲉ",
+      "ⲙ̅ ⲡⲁⲡⲟⲗⲗⲱⲛ· ⲭⲱⲣⲓⲥ ⲛⲉⲧ ⲉⲣⲉ ⲛⲉⲡⲁⲣⲭⲟⲥ",
+      "ⲛⲁⲧⲁⲁⲩ ⲙⲛ̅ ⲛⲉⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ· ϩⲣⲱⲙⲁⲛⲟⲥ ⲇⲉ",
+      "ⲁϥϯ ⲙⲁⲁⲃ ⲛ̅ ⲕⲉⲛⲇⲩⲛⲁⲣⲓⲟⲛ ⲛ̅ ⲛⲟⲩⲃ· ⲃⲁⲥⲓⲗⲉⲓⲧⲏⲥ",
+      "ⲇⲉ ⲁϥϯ ϫⲟⲩⲱⲧ· ⲉⲩϩⲁⲓⲟⲥ ⲁϥϯ ⲙⲏⲧ· ⲡⲣ̅ⲣⲟ ⲇⲉ",
+      "ⲁϥϯ ⲥⲉ· ϩⲱⲥⲧⲉ· ϣⲉ ϫⲟⲩⲱⲧ ⲛ̅ ⲕⲉⲛⲇⲩⲛⲁⲣⲓⲟⲛ ⲛ̅",
+      "ⲛⲟⲩⲃ ⲛ̅ⲥⲉⲧⲁⲁⲩ ⲛ̅ⲭⲁⲣⲓⲥⲙⲁ ⲙ̅ ⲡⲁⲡⲟⲗⲗⲱⲛ· ⲁϥϯ",
+      "ϣⲟⲙⲛⲧ̅ ⲛ̅ ⲱ̅ⲛⲉ ⲙ̅ ⲙⲉ ⲉ ⲡⲉⲕⲗⲟⲙ ⲙ̅ ⲡⲁⲡⲟⲗⲗⲱⲛ",
+      "ⲉⲛⲁϣⲉ ⲥⲟⲩⲉⲛⲧⲟⲩ· ⲡⲣ̅ⲣⲟ ⲇⲉ ⲡⲉϫⲁϥ ⲛ̅ ϩⲣⲱⲙⲁⲛⲟⲥ",
+      "ⲡⲉⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ· ϫⲉ ⲑⲩⲥⲓ̈ⲁⲍⲉ ⲛ̅ ⲛⲁ ⲛⲟⲩⲧⲉ· ⲁϥϯ"
+     ]
+    }
+   ],
+   "ours": [
+    "When they had brought his gods into the temple, the emperor Dioklētianos rose from his throne, took his crown from his head and put it on the head of Apollō, and bowed down to him three times, saying: You are a living god, O Apollō, the great god, who gives us victory in war.",
+    "When the emperor had bowed down, his three other friends came forward to bow down: Hrōmanos (Romanus), Basileitēs (Basilides) and Eusebios (Eusebius), who were kinsmen of the emperors by marriage. And the emperor loved them greatly. He gave them fifty hundredweight (kentenaria) of gold each, besides the rank of general and the honours he had already given them.",
+    "Dioklētianos said to them: O my friends, obey me, you too, and worship my gods. You see these great feasts spread out today for the safety of my majesty, and the safety of the seventy gods and the great god Apollō. I will make the world worship my gods, and they will proclaim the feast of this day in the whole world. And you too will give gifts as offerings to the temple of Apollō, besides what the eparchs and the generals will give.",
+    "Hrōmanos gave thirty hundredweight of gold; Basileitēs gave twenty; Eusebios gave ten; and the emperor gave sixty — a hundred and twenty hundredweight of gold in all, given as gifts to Apollō. He also gave three precious stones for the crown of Apollō, whose price could not be reckoned. The emperor said to Hrōmanos the general: Sacrifice to my gods. He turned and sacrificed, with his two other friends."
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉϥⲟⲩⲟⲓ ⲁϥⲑⲩⲥⲓ̈ⲁⲍⲉ ⲙⲛ̅ ⲡⲉϥ ⲕⲉ ϣⲃⲏⲣ ⲥⲛⲁⲩ :—",
+      "ⲁⲩⲱ ⲡⲕⲉ ⲥⲉⲉⲡⲉ ⲛ̅ ⲛ̅ⲛⲟϭ ⲉⲧ ϩⲙ̅ ⲡⲡⲁⲗⲗⲁϯⲟⲛ· ϩⲙ̅",
+      "ⲡⲉϩⲟⲟⲩ ⲉ̅ⲧ ⲙ̅ⲙⲁⲩ· ⲁⲥⲉ ⲛ̅ⲧⲃⲁ ⲙ̅ⲙⲁⲧⲟⲓ ⲟⲩⲱ̅ϣⲧ̅",
+      "ⲙⲛ̅ ϣⲏⲧ ⲛ̅ⲧⲃⲁ ⲙ̅ ⲡⲁⲅⲁⲛⲱⲥ· ⲉⲣⲉ ⲙ̅ ⲙⲏⲏϣⲉ",
+      "ⲧⲏⲣⲟⲩ ⲥⲟⲟⲩϩ ⲉ ⲧⲉⲑⲩⲥⲓⲁ ⲙ̅ ⲡⲣ̅ⲣⲟ· ⲛ̅ ⲧⲉⲣⲉ ⲡⲟⲣ-",
+      "ⲇⲓⲛⲟⲛ ⲇⲉ ⲛ̅ ⲟⲩⲡⲣⲟⲧⲉⲕⲧⲱⲣ ⲧⲁϩⲟϥ· ⲉ ⲡⲉϥⲣⲁⲛ ⲡⲉ",
+      "ⲃⲁⲥⲓⲗⲉⲓⲧⲏⲥ· ⲙ̅ⲡ ⲉϥⲑⲩⲥⲓⲁⲍⲉ ⲛ̅ ⲛ̅ⲛⲟⲩⲧⲉ ⲙ̅ ⲡⲣ̅ⲣⲟ·",
+      "ⲁⲗⲗⲁ ⲁ ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ ⲙⲟⲟⲩⲧ ⲙ̅ⲙⲟϥ ⲙⲛ̅ ⲛⲁ",
+      "ⲡⲉϥⲏⲓ ⲧⲏⲣⲟⲩ· ⲧⲡⲟⲗⲓⲥ ⲇⲉ ⲧⲏⲣⲥ̅ ⲁⲥⲛⲟⲉⲓⲛ ϩⲓⲧⲛ̅",
+      "ⲧⲁⲫⲟⲣⲙⲏ ⲙ̅ ⲡⲙⲏⲏ̅ϣⲉ· ⲁⲩⲱ ⲁⲛⲣⲱⲙⲉ ⲣ̅ ⲁⲫⲛ-",
+      "ⲡⲛⲉⲩⲉ̅ ϩⲓⲧⲙ̅ ⲡⲉⲥⲧⲟⲓ ⲙ̅ ⲡⲗⲓⲃⲁⲛⲟⲥ· ⲙⲛ̅ ⲡϣⲟⲩϩⲏⲛⲉ",
+      "⟦i⟧[Fol. 2b ⲇ̅]⟦/i⟧ ⲉⲧ ⲉⲣⲉ ⲛ̅ⲣ̅ⲱ[ⲙⲉ] ⲧⲁⲗⲟ ⲙ̅ⲙⲟϥ ⲉ ϩⲣⲁⲓ̈ :— | ⲛⲉ ⲛ̅ⲧ",
+      "ⲁⲩⲙⲟⲩ ⲅⲁⲣ ϩⲙ̅ ⲡϩⲟϫϩⲉϫ ⲛ̅ⲙ̅ⲙⲏⲏϣⲉ· ⲉⲩⲛⲁⲣ̅",
+      "ϯⲟⲩ ⲛ̅ϣⲟ· ⲭⲱⲣⲓⲥ ⲛⲉ ⲛ̅ⲧ ⲁⲩⲙⲟⲩ ϩⲙ̅ ⲡⲣ̅ⲡⲉ·",
+      "ⲉⲩⲛⲁⲣ̅ ⲕⲉ ϥⲧⲟⲩ ϣⲉ· ⲡⲣ̅ⲣⲟ ⲇⲉ ⲇⲓⲟ̅ⲕⲗⲏϯⲁⲛⲟⲥ",
+      "ⲁϥϩⲣⲟⲕⲉⲩⲉ ⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲧⲏⲣⲥ̅· ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ",
+      "ⲉⲧⲉⲧⲛ̅ϣⲁⲛⲟⲩⲱ̅ ⲉⲧⲉⲧⲛ̅ⲑⲩⲥⲓⲁⲍⲉ· ⲟⲩⲱⲙ ⲛ̅ⲧⲉⲧⲛ̅ⲥⲱ",
+      "ϩⲓⲣⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲁⲡⲟⲗⲗⲱⲛ ⲙⲛ̅ ⲧⲁⲣⲧⲉⲙⲓ̈ⲥ· ⲛ̅ⲧⲉⲧⲛ̅ϯ",
+      "ⲉⲟⲟⲩ ⲛⲁⲩ· ϫⲉ ⲛ̅ⲧⲟⲟⲩ ⲛⲉ ⲛ̅ⲧ ⲁⲩⲧⲁⲙⲓⲉ ⲧⲡⲉ ⲙⲛ̅",
+      "ⲡⲕⲁϩ· ⲙⲛ̅ ⲑⲁⲗⲁⲥⲥⲁ ⲙⲛ̅ ⲛ̅ⲣⲱⲙⲉ· ⲡⲣ̅ⲣⲟ ⲇⲉ ⲁϥ-",
+      "ⲁⲛⲁⲭⲱⲣⲉⲓ ⲉ ⲡⲡⲁⲗⲗⲁϯⲟⲛ ⲙ̅ ⲡⲛⲁⲩ ⲙ̅ ⲡⲁⲣⲓⲥⲧⲟⲛ·",
+      "ⲁϥⲙⲟⲩⲧⲉ ⲉ ϩⲣⲟⲙⲁⲛⲟⲥ ⲡⲉⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ ⲡⲉϫⲁϥ",
+      "ⲛⲁϥ· ϫⲉ ϫⲓ ⲙ̅ ⲡⲉⲓ̈ ⲇⲓⲁⲧⲁⲅⲙⲁ· ⲙⲁⲣⲉ ⲛⲕⲉⲉⲥⲉ ⲡⲉ",
+      "ⲙ̅ ⲙⲏⲏϣⲉ ⲑⲩⲥⲓⲁⲍⲉ ⲙ̅ⲡⲁⲧ ⲉⲕⲁⲛⲁⲭⲱⲣⲉⲓ· ϩⲣⲱ-",
+      "ⲙⲁⲛⲟⲥ ⲇⲉ ⲡⲉⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ ⲁϥϫⲓ̈ ⲙ̅ ⲡⲇⲓⲁⲧⲁⲅⲙⲁ",
+      "ⲛ̅ ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲣ̅ⲣⲟ· ⲁϥⲕⲉⲗⲉⲩⲉ ⲛ̅ⲙ̅ⲙⲏⲏϣⲉ ϫⲉ",
+      "ⲑⲩⲥⲓⲁⲍⲉ ⲱ̅ ⲛ̅ⲣⲱⲙⲉ ⲛ̅ϩⲣⲱⲙⲁⲓⲟⲥ· ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲛ̅",
+      "ⲧⲉⲣ ⲟⲩⲑⲩⲥⲓⲁⲍⲉ ⲧⲏⲣⲟⲩ· ⲁ ⲡⲟⲣⲇⲓⲛⲟⲛ ⲙ̅ ⲡⲉϥϣⲏⲣⲉ",
+      "ⲧⲁϩⲟϥ ⲉ ⲧⲣ ϥ̅ⲑⲩⲥⲓⲁⲍⲉ· ⲟⲩϣⲏⲣⲉ ⲡⲉ ⲉϥϩⲛ̅ ⲙⲛ̅ⲧⲯⲓⲧⲉ",
+      "ⲛ̅ ⲣⲟⲙⲡⲉ· ⲉϥϣⲙ̅ϣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲉϥⲣ̅ ϩⲟⲧⲉ",
+      "ϩⲏⲧⲟⲩ ⲛ̅ ⲛⲉϥⲛ̅ⲧⲟⲗⲏ· ⲉϥⲟ ⲙ̅ ⲡⲁⲣⲑⲉⲛⲟⲥ ϩⲙ̅ ⲡⲉϥ-",
+      "ⲥⲱⲙⲁ· ⲉϥⲟⲩⲱⲙ ⲛ̅ ⲟⲩⲥⲟⲡ ⲕⲁⲧⲁ ⲥⲁⲃⲃⲁⲧⲟⲛ·",
+      "ⲉϥϣⲗⲏⲗ ϩⲛ̅ ⲛⲉⲩϣⲟⲟⲩⲉ· ϫⲓⲛ ⲡⲉϩⲟⲟⲩ ⲛ̅ⲧ ⲁϥⲥⲱⲧⲙ̅",
+      "ⲉ ⲛⲉⲭⲣⲓⲥϯⲁⲛⲟⲥ ⲉⲩⲱϣ ⲉ ⲣⲟϥ ϩⲛ̅ ⲧⲉⲕⲕⲗⲏⲥⲓⲁ· ⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "The rest of the great men in the palace that day — six hundred thousand soldiers bowed down, and two million pagans, all the crowds gathered for the emperor’s sacrifice. When the order reached a protector whose name was Basileitēs (Basileites), he did not sacrifice to the emperor’s gods; and Dioklētianos killed him with his whole household.",
+    "The whole city was shaken by the press of the crowd, and people fainted from the smoke of the frankincense and of the burnt offering that people were sending up. Those who died in the crush of the crowd were about five thousand, besides those who died in the temple, about four hundred more.",
+    "Dioklētianos the emperor proclaimed to the whole city: When you have finished sacrificing, eat and drink at the gate of Apollō and Artemis, and give them glory; for they are the ones who made heaven and earth, the sea and human beings.",
+    "The emperor withdrew to the palace at the hour of the midday meal. He called Hrōmanos the general and said to him: Take this decree; let the rest of the crowd sacrifice before you withdraw. Hrōmanos the general took the decree from the emperor, and commanded the crowds: Sacrifice, O men of Hrōmē!",
+    "When they had all sacrificed, the order reached his son to sacrifice. He was a young man of nineteen years, who worshipped God and feared his commandments. He was a virgin in his body, eating once a week, praying through the nights. From the day he heard the Christians reading in the church, his heart went up to heaven, and he hated the world."
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉϥϩⲏⲧ ⲃⲱⲕ ⲉ ϩⲣⲁⲓ ⲉ ⲙ̅ ⲡⲏⲩⲉ· ⲁϥⲙⲉⲥⲧⲉ ⲡⲕⲟⲥ-",
+      "ⲙⲟⲥ· ⲛⲉ ⲙⲉϥⲥⲉ ⲏ̅ⲣⲡ̅ ⲇⲉ· ⲟⲩⲇⲉ ⲙⲉϥⲟⲩⲉⲙ ϭⲓⲛ",
+      "ⲟⲩⲱⲙ ⲉϥϩⲏⲙ· ⲟⲩⲇⲉ ⲧⲃ̅ⲧⲃ̅ ⲟⲩⲇⲉ ⲙⲉϥϣⲟⲩϣⲟⲩ",
+      "ⲙ̅ⲙⲟϥ ϩⲛ̅ ⲟⲩϩⲃ̅ⲥⲱ ⲛ̅ ϩⲟⲓⲧⲉ ⲉⲛⲉϩ· ⲟⲩⲇⲉ ⲙⲉϥⲁⲗⲉ",
+      "ⲉ ϩⲧⲟⲟⲩ ⲇⲉ ϩⲁⲣⲙⲁ· ⲟⲩⲇⲉ ⲙⲉϥⲟⲩⲱⲙ ⲙⲛ̅",
+      "ⲡⲉϥⲉⲓⲱⲧ· ⲟⲩⲇⲉ ⲙⲉϥϣⲁϫⲉ ⲛⲙ̅ⲙⲁϥ· ϩⲓⲑⲏ ⲛ̅ⲛⲟϭ",
+      "ⲉ ⲣⲟϥ· ⲏ̅ ⲛϥ̅ϫⲱ ⲛ̅ ⲟⲩϣⲁϫⲉ ⲛ̅ϣⲗⲟϥ· ⲟⲩⲇⲉ",
+      "ⲙⲉϥⲱ̅ⲣⲕ̅ ⲗⲁⲁⲩ ⲛ̅ⲁⲛⲁϣ ⲉ ⲡⲧⲏⲣϥ̅· ⲁⲩⲱ ⲉϥϣⲁⲛ-",
+      "ⲥⲱⲧⲙ̅ | ⲉ ⲧⲃⲉ ⲟⲩⲁ ⲉϥⲟⲧⲡ̅ ⲉ ϩⲟⲩⲛ· ⲉϣⲱⲡⲉ ⲟⲩ- ⟦i⟧[Fol. 3a ⲉ̅]⟦/i⟧",
+      "ⲭⲣⲓⲥϯⲁⲛⲟⲥ ⲡⲉ ϣⲁϥⲇⲓⲁⲕⲟⲛⲉⲓ ⲉ ⲣⲟϥ· ⲁⲩⲱ ϣⲁϥϯ",
+      "ⲧⲉϥⲭⲣⲓⲁ ⲛⲁϥ· ⲭⲱⲣⲓⲥ ⲧⲁⲙⲉ ⲡⲉϥⲉⲓⲱⲧ ⲙⲛ̅ ⲧⲉϥ-",
+      "ⲙⲁⲁⲩ :— ⲁⲩⲱ ⲟⲛ ⲭⲱⲣⲓⲥ ⲛⲉⲧ ϥ̅ϯ ⲙ̅ⲙⲟⲟⲩ ⲛ̅",
+      "ⲛⲉϥϩⲙ̅ϩⲁⲗ ⲙ̅ ⲙⲏⲏ̅ⲛⲉ· ϣⲁϥϣⲟⲣⲡϥ̅ ⲉϩⲧⲟⲟⲩⲉ",
+      "ⲙ̅ ⲙⲏⲏ̅ⲛⲉ· ⲛϥ̅ⲉⲓ ⲉ ⲃⲟⲗ ⲉϫⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲉϥⲏⲓ·",
+      "ⲉϥϣⲁⲛⲛⲁⲩ ⲉ ⲟⲩⲁ ⲉϥⲕⲏ ⲕⲁ ϩⲏⲩ· ϣⲁϥⲕⲁⲁϥ ⲕⲁ",
+      "ϩⲏⲩ ⲛ̅ⲧⲉϥϣⲧⲏⲛ ⲛϥ̅ⲧⲁⲁⲥ ⲛⲁϥ· ⲁⲩⲱ ⲛⲉϥⲉⲓⲣⲉ ⲛ̅",
+      "ⲛⲉⲛⲧⲟⲗⲏ ⲧⲏⲣⲟⲩ ⲉⲧ ⲥⲏϩ· ⲁⲩⲱ ⲛⲉϥϫⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅",
+      "ⲡϣⲁϫⲉ ⲛ̅ⲛⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲙ̅ ⲡⲉⲛϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅·",
+      "ⲡⲉϥⲉⲓⲱⲧ ⲇⲉ ⲁϥϩⲓⲥⲉ ⲛⲙ̅ⲙⲁϥ· ϫⲉ ⲉⲓⲛⲁϫⲓ ⲛⲁⲕ ⲛ̅",
+      "ⲧϣⲉⲉⲣⲉ ⲛ̅ ⲃⲁⲥⲓⲗⲉⲓⲧⲏⲥ ⲡⲉⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ· ⲛⲉ ⲁⲩ-",
+      "ⲥⲙⲛ̅ⲧⲥ̅ ⲅⲁⲣ ⲙⲛ̅ ⲛⲉⲩⲉ̅ⲣⲏⲩ· ⲉ ϣⲏⲧ ⲛ̅ ⲕⲉⲛ̇ⲇⲉⲛⲁⲣⲓⲟⲛ",
+      "ⲛ̅ ⲛⲟⲩⲃ· ⲭⲱⲣⲓⲥ ⲛ̅ ⲧⲁⲓⲟ· ⲁⲩⲱ ϥⲧⲟⲩ ϣⲉ ⲛ̅ⲕⲉⲛⲇⲩ-",
+      "ⲛⲁⲣⲓⲟⲛ ⲛ̅ϩⲁⲧ· ⲙⲛ̅ ⲙⲏⲧ ⲛ̅ϩⲙ̅ϩⲁⲗ ⲛ̅ϩⲟⲟⲩⲧ· ⲙⲛ̅",
+      "ⲙⲏⲧ ⲛ̅ϣⲉ ⲛ̅ϩⲙ̅ϩⲁⲗ ⲛ̅ⲥϩⲓⲙⲉ· ⲉⲩϫⲓ ⲙⲁⲛⲓⲁⲕⲏⲥ ⲛ̅",
+      "ⲛⲟⲩⲃ· ⲙⲛ̅ ϥⲧⲟⲟⲩ ⲛ̅ϣⲉ ⲛ̅ϩⲧⲟ· ⲁⲩⲱ ⲙⲏⲧ ⲛ̅ϣⲉ",
+      "ⲙ̅ ⲙⲁⲥⲡⲟⲣⲕ̅· ⲙⲛ̅ ⲙⲏⲧ ⲛ̅ϣⲉ ⲛ̅ϭⲁⲙⲟⲩⲗ · ⲙⲛ̅ ⲙⲏⲧ",
+      "ⲛ̅ϣⲉ ⲛ̅ ⲥϯⲱ̅ϩⲉ ⲛ̅ϭⲱⲙ· ⲙⲛ̅ ⲙⲏⲧ ⲛ̅ϣⲉ ⲛ̅ ϭⲓⲛⲟⲩ-",
+      "ⲃⲁⲗ ⲉⲩⲡⲗⲉⲁ ϩⲛ̅ ⲑⲁⲗⲁⲥⲥⲁ· ⲙⲛ̅ ⲙⲏⲧ ⲛ̅ⲏⲓ ⲉⲣⲉ",
+      "ⲙⲏⲧⲉ ⲛ̅ ⲥϯⲱ̅ϩⲉ ⲉⲛ ⲟⲩⲁ ⲛ̅ϩⲏⲧⲟⲩ· ⲭⲱⲣⲓⲥ ⲛⲉⲧ ⲉⲣⲉ",
+      "ⲡⲉϥⲉⲓⲱⲧ ⲛⲁⲧⲁⲁⲩ ⲛⲁϥ· ϩⲉⲛⲛⲟϭ ⲛ̅ϩⲩⲡⲉⲣⲉⲥⲓⲁ ⲛⲉⲩ-",
+      "ϣⲟⲟⲡ ⲛⲁϥ ϩⲓϫⲙ̅ ⲡⲕⲁϩ·",
+      "Ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲇⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲙ̅ⲡ ⲉϥⲡⲓⲑⲉ ⲛⲁⲩ·",
+      "ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲛⲁⲓ ⲧⲏⲣⲟⲩ ⲥⲉⲛⲁⲧⲁⲕⲟ :— ⲉϥϩⲁⲣⲉϩ",
+      "ⲛⲁϥ ⲉ ⲧⲙⲛ̅ⲧⲉⲣⲟ ⲛ̅ ⲙ̅ⲡⲏⲩⲉ· ⲛⲉ ϣⲁⲣⲉ ⲡϫⲥ̅ ⲓⲥ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "He did not drink wine, nor eat any hot food, nor fish, nor ever clothe himself in a linen garment, nor ride in a chariot, nor eat with his father, nor speak with him before the great men, nor say an idle word, nor swear any oath at all.",
+    "And when he heard of anyone shut in prison, if he was a Christian, he served him and gave him what he needed, without his father and mother knowing. And besides what he gave his servants daily, he would rise early every day and go out to the door of his house; when he saw someone naked, he would strip off his tunic and give it to him. He kept all the commandments that are written, and fulfilled the word of the Gospel of our Lord Iēsous Christ.",
+    "His father pressed him: I will take for you the daughter of Basileitēs the general. For they had agreed with each other on two hundred hundredweight of gold, besides honours, and four hundred hundredweight of silver, ten male slaves and a thousand female slaves wearing golden collars, four hundred horses, a thousand oxen, a thousand camels, a thousand vineyards (?), a thousand ships sailing on the sea, and ten houses, each with ten vineyards (?) in it — besides what his father would give him. Great possessions were his on earth.",
+    "But the blessed Apa Biktōr would not listen to them, saying: All these things will perish; for he was keeping himself for the kingdom of heaven. For the Lord Iēsous used to appear to him face to face, loving him for his purity."
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲟⲩⲱ̅ⲛϩ̅ ⲉ ⲣⲟϥ ⲛ̅ϩⲟ ϩⲓ ϩⲟ· ⲉϥⲙⲉ ⲙ̅ⲙⲟϥ ⲉ ⲧⲃⲉ ⲡⲉϥ-",
+      "ⲧⲃ̅ⲃⲟ· ⲡⲅⲉⲛⲛⲁⲓⲟⲥ ⲇⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲁϥⲕⲱ ⲛⲁϥ",
+      "⟦i⟧[Fol. 3b ⲋ̅]⟦/i⟧ ⲛ̅ⲟⲩⲉⲝⲉⲇⲣⲁ ⲛ̅ϩⲟⲩⲛ ⲙ̅ ⲡⲉϥⲏⲓ :— | ⲉϥⲁⲛⲁⲭⲱⲣⲉⲓ",
+      "ⲛ̅ ϩⲏⲧⲥ̅ ⲁϫⲛ̅ ⲛⲉϥⲉⲓⲟⲧⲉ· ⲙ̅ⲡ ϥ̅ⲛ̅ⲕⲟⲧⲕ̅ ⲅⲁⲣ",
+      "ⲉ ϭⲗⲟϭ ϫⲓⲛ ⲉϥϩⲛ̅ ⲙⲛ̅ⲧⲉ ⲛ̅ⲣⲟⲙⲡⲉ· ⲁⲗⲗⲁ ⲛⲉϥ-",
+      "ϣⲗⲏⲗ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲙⲛ̅ ⲧⲉⲩϣⲏ· ⲁⲩⲱ ⲛⲉϥⲛⲏⲥⲧⲉⲩⲉ",
+      "ϫⲓⲛ ⲡⲥⲁⲃⲃⲁⲧⲟⲛ ϣⲁ ⲡⲥⲁⲃⲃⲁⲧⲟⲛ· ⲉϥⲉⲓⲣⲉ ⲛ̅ ⲛⲉϥ-",
+      "ⲥⲩⲛⲁⲝⲓⲥ· ϣⲁϥⲣ̅ ϣⲉ ⲙⲛ̅ⲧ ϣⲉ ⲥⲉ ⲧⲏ ⲛ̅ⲥⲟⲡ ⲛ̅ϣⲗⲏⲗ",
+      "ⲙ̅ ⲡⲉϩⲟⲟⲩ· ⲁⲩⲱ ⲥⲁϣϥ̅ ⲛ̅ϣⲉ ⲙ̅ⲁⲁⲃ ⲛ̅ ⲧⲉⲩϣⲏ·",
+      "ⲧⲉϥⲧⲣⲟⲫⲏ ⲡⲉ ⲟⲩⲟⲉⲓⲕ ⲙⲛ̅ ⲟⲩϩⲙⲟⲩ ⲙ̅ⲙⲁⲁ̅ⲧⲉ·",
+      "ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲇⲉ ⲁϥϩⲓⲥⲉ ⲛⲙ̅ⲙⲁϥ· ⲉϥⲟⲩⲱϣ ⲉ ⲧⲣ",
+      "ϥϩⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩⲡⲟⲣⲛⲓⲁ· ⲡⲉⲓ ⲅⲉⲛⲛⲁⲓⲟⲥ ⲇⲉ ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ ⲛⲉϥϫⲣⲁⲉⲓⲧ ⲡⲉ ϩⲙ̅ ⲡⲉϣⲗⲏⲗ ⲙⲛ̅ ⲧⲛⲏⲥⲧⲉⲓⲁ",
+      "ⲙⲛ̅ ⲧⲡⲟⲗⲩϯⲁ̅· ⲁⲩⲱ ϣⲁⲣⲉ ⲛⲉϥϣⲃⲏⲣ ⲕⲟⲙⲉⲥ ϭⲱ",
+      "ⲉⲩⲛⲟϭⲛⲉϭ ⲙ̅ⲙⲟϥ· ϫⲉ ⲉ ⲧⲃⲉ ⲟⲩ ⲛⲅ̅ ⲟⲩⲱⲙ ⲁⲛ·",
+      "ⲟⲩⲇⲉ ⲛⲅ̅ ⲥⲱ ⲁⲛ· ⲟⲩⲇⲉ ⲛⲅ̅ ⲫⲟⲣⲉⲓ ⲁⲛ ⲕⲁⲗⲟⲥ ⲛ̅",
+      "ⲟⲩϩⲃ̅ⲥⲱ ⲛ̅ϩⲟⲓⲧⲉ· ⲕⲛⲁⲙⲟⲩ ⲛ̅ⲧⲉ ϩⲉⲛⲕⲟⲟⲩⲉ ⲟⲩⲱⲙ",
+      "ⲛ̅ ⲛⲉⲕⲛ̅ⲕⲁ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲛⲉ ϣⲁϥⲟⲩⲱ̅ϣⲃ̅ ⲉϥϫⲱ ⲙ̅-",
+      "ⲙⲟⲥ· ϫⲉ ⲛ̅ϩⲟⲓⲧⲉ ⲛⲁⲣ̅ ϩⲟⲟⲗⲉ· ⲡⲛⲟⲩⲃ ⲙⲛ̅ ⲡϩⲁⲧ",
+      "ⲛⲁⲣ̅ ϣⲓⲃⲉ· ⲡⲥⲁ ⲛ̅ ⲛ̅ⲥⲱⲙⲁ ⲛⲁⲣ̅ ϭⲁⲓⲉ ϩⲛ̅ ⲛ̅ⲧⲁⲫⲟⲥ·",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲛⲉϣⲁϥⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲉϥⲧⲁⲙⲓⲟⲛ",
+      "ⲛϥ̅ϣⲗⲏⲗ ⲉ ϩⲣⲁⲓ̈ ⲉ ⲡⲛⲟⲩⲧⲉ ⲛ̅ ⲧⲉⲓ ϩⲉ· ϫⲉ ⲡϫⲥ̅",
+      "ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲓ ⲡϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲣⲥ̅· ⲛ̅ⲧⲟⲕ ⲉⲧ ⲥⲟⲟⲩⲛ",
+      "ⲛ̅ⲧⲁⲡⲣⲟϩⲁⲓⲣⲉⲥⲓⲥ· ϫⲉ ϯⲙⲉ ⲙ̅ⲙⲟⲕ ϫⲓⲛ ⲙ̅ⲙⲟⲛ·",
+      "ⲡⲁ ϫⲟⲉⲓⲥ ⲓⲥ̅ ⲡⲉⲭⲣⲥ̅· ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲟⲩⲙⲉ ⲛ̅ⲥϩⲓⲙⲉ ⲁⲗⲉ",
+      "ⲉ ϩⲣⲁⲓ̈ ⲉϫⲙ̅ ⲡⲁ ϩⲏⲧ· ⲙⲏⲡⲟⲧⲉ ⲛ̅ⲧⲉ ⲡⲥⲁⲧⲁⲛⲁⲥ",
+      "ϭⲙ̅ ⲙⲁ ⲛ̅ ⲟⲩⲱϩ ϩⲣⲁⲓ ⲛ̅ϩⲏⲧ· ⲛ̅ⲧⲉ ⲛⲁϫⲁϫⲉ ⲣⲁϣⲉ",
+      "ⲙ̅ⲙⲟⲓ· ⲁⲩⲱ ⲛ̅ⲧⲟⲕ ϩⲱⲱⲕ ⲛⲅ̅ ϭⲱⲛⲧ̅ ⲉ ⲣⲟⲓ· ⲛⲅ̅",
+      "ϫⲟⲟⲥ ⲛⲁⲓ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡϩⲁⲡ ⲙ̅ ⲙⲉ· ⲉⲓⲛⲏⲩ ⲉ",
+      "ⲛⲉⲕϭⲓϫ· ϫⲉ ⲥⲁϩⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅ⲙⲟⲓ· ⲁⲗⲗⲁ ⲙⲁⲣⲉ",
+      "ⲧⲉⲕⲙⲛ̅ⲧ̅ⲛⲁⲏⲧ ϩⲣⲟϣ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱⲓ ⲛⲅ̅ ⲧⲙ̅ ⲟⲩⲉ ⲛ̅",
+      "⟦i⟧[Fol. 4a ⲍ̅]⟦/i⟧ ⲥⲁⲃⲟⲗ ⲙ̅ⲙⲟⲓ· ⲡⲉⲟⲟⲩ ⲛⲁⲕ ⲡⲉⲓⲱⲧ ⲉⲧ ϩⲙ̅ | ⲡϣⲏⲣⲉ·",
+      "ⲁⲩⲱ ⲡϣⲏⲣⲉ ⲉⲧ ϩⲙ̅ ⲡⲉⲓⲱⲧ· ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ϣⲁ ⲉⲛⲉϩ ⲛ̅ⲉⲛⲉϩ ϩⲁⲙⲏⲛ·"
+     ]
+    }
+   ],
+   "ours": [
+    "The noble Apa Biktōr made himself a chamber inside his house, and withdrew into it apart from his parents. For he had not slept on a bed since he was ten years old; but he prayed day and night, and fasted from sabbath to sabbath, keeping his hours of prayer. He prayed three hundred and sixty-five times in the day, and seven hundred and thirty in the night. His food was bread and salt only.",
+    "The devil fought with him, wanting to make him fall into fornication. But this noble Apa Biktōr was strong in prayer, fasting and his way of life. His friends the counts kept mocking him: Why do you not eat, nor drink, nor put on fine linen garments? You will die, and others will eat your goods. He would answer: Linen garments will wear out; gold and silver will change; the beauty of bodies will become ugly in the tombs.",
+    "Apa Biktōr would go into his chamber and pray to God thus: Lord, hear me, Lord Iēsous Christ, you who know my purpose, that I have loved you from the beginning, my Lord Iēsous Christ. Do not let the love of a woman rise up upon my heart, lest Satanas (Satan) find a place to dwell in me, and my enemies rejoice over me, and you yourself be angry with me and say to me in the day of the true judgment, when I come into your hands: Depart from me. But let your mercy be heavy upon me, and do not be far from me. Glory to you, the Father in the Son, and the Son in the Father, with the Holy Spirit, for ever and ever. Amen."
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲧⲟⲧⲉ ϩⲣⲱⲙⲁⲛⲟⲥ ⲡⲉⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ ⲡⲉϫⲁϥ ⲛ̅ ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ ⲡⲉϥϣⲏⲣⲉ· ϫⲉ ⲡⲁ ϣⲏⲣⲉ ⲃⲓⲕⲧⲱⲣ ⲡⲉⲕⲟⲣ-",
+      "ⲇⲓⲛⲟⲛ ⲡⲉ ⲉ ⲧⲣⲉ ⲕⲟⲩⲱ̅ϣⲧ̅ ⲛ̅ⲛⲟⲩⲧⲉ ⲙ̅ ⲡⲣ̅ⲣⲟ· ⲛⲁⲓ",
+      "ⲉⲧ ⲉⲣⲉ ⲧⲡⲟⲗⲓⲥ ⲧⲏⲣⲥ̅ ⲣ̅ϣⲁ ⲉ ⲧⲃⲏⲧⲟⲩ· ⲙⲁⲗⲓⲥⲧⲁ",
+      "ⲡⲁⲡⲟⲗⲗⲟⲛ ⲡⲛⲟϭ ⲛ̅ⲛⲟⲩⲧⲉ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ",
+      "ⲁϥⲉⲓⲱⲣⲙ̅ ⲉ ϩⲟⲩⲛ ϩⲙ̅ ⲡϩⲟ ⲙ̅ ⲡⲉϥⲉⲓⲱⲧ ⲉϥϫⲱ ⲙ̅-",
+      "ⲙⲟⲥ· ϫⲉ ⲡⲁ ⲉⲓⲱⲧ ⲟⲩ ⲧⲉ ⲧⲉⲓ ⲙⲛ̅ⲧ̅ ⲁⲧ ⲑⲏⲧ ⲛ̅ⲧ",
+      "ⲁⲥⲧⲁϩⲟⲕ ⲙ̅ ⲡⲟⲟⲩ· ⲉ ⲧⲣ ⲕⲕⲱ ⲛ̅ⲥⲱⲕ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅",
+      "ⲧⲡⲉ· ⲉ ⲧⲃⲉ ⲟⲩⲉⲟⲟⲩ ⲉϥϣⲟⲩⲉⲓⲧ· Ⲁⲣⲓ ⲡⲙⲉⲉⲩⲉ ϭⲉ",
+      "ϫⲉ ⲁ ⲡⲉⲛϫⲥ̅ ϫⲟⲟⲥ ϩⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ· ϫⲉ ⲡⲉⲧ",
+      "ⲛⲁⲁⲣⲛⲁ ⲙ̅ⲙⲟⲓ ⲙ̅ ⲡⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ· ϯⲛⲁ-",
+      "ⲁⲣⲛⲁ ϩⲱ ⲙ̅ⲙⲟϥ ⲙ̅ ⲡⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲁ ⲉⲓⲱⲧ ⲉⲧ",
+      "ϩⲛ̅ ⲙ̅ⲡⲏⲩⲉ ⲙⲛ̅ ⲛⲉϥⲁⲅⲅⲉⲗⲟⲥ ⲉ̅ⲧ ⲟⲩⲁⲁⲃ· ⲙ̅ⲡⲣ̅",
+      "ⲁⲣⲛⲁ ϭⲉ ⲙ̅ⲙⲟϥ ⲱ̅ ⲡⲁ ⲉⲓⲱⲧ ⁛ ϫⲉ ⲛ̅ⲛⲉϥⲁⲣⲛⲁ",
+      "ⲙ̅ⲙⲟⲕ ϩⲱⲱϥ· ⲉ ⲃⲟⲗ ϫⲉ ⲁ ⲡϫⲟⲉⲓⲥ ϩⲱⲛ ⲉ ⲧⲟⲟⲧϥ̅",
+      "ⲙ̅ⲙⲱⲩⲥⲏⲥ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲁϫⲓⲥ ⲛ̅ ⲛ̅ϣⲏⲣⲉ ⲙ̅",
+      "ⲡⲓⲏ̅ⲗ̅· ϫⲉ ⲙ̅ⲡⲣ̅ ϣⲱⲡⲉ ⲉⲧⲉⲧⲛ̅ⲉⲓⲛⲉ ⲛ̅ ⲛ̅ϩⲉⲑⲛⲟⲥ·",
+      "ⲛⲁⲓ ⲉⲧϣⲙ̅ϣⲉ ⲙ̅ ⲡⲥⲱⲛⲧ̅ ⲡⲁⲣⲁ ⲡⲉ ⲛⲧ ⲁϥⲥⲱⲛⲧ̅ ⲁⲩⲱ",
+      "ⲙ̅ⲡⲣ̅ ϥⲓ ⲉⲓⲁⲧ ⲧⲏⲩⲧⲛ̅ ⲉ ϩⲣⲁⲓ̈ ⲉ̅ ⲧⲡⲉ· ⲛ̅ⲧⲉⲧⲛ̅ⲛⲁⲩ",
+      "ⲉ ⲡⲣⲏ ⲙⲛ̅ ⲡⲟⲟϩ ⲙⲛ̅ ⲛ̅ ⲛ̅ⲥⲓⲟⲩ· ⲙⲛ̅ ⲛ̅ϩⲁⲗⲁⲁⲧⲉ ⲛ̅",
+      "ⲧⲡⲉ· ⲁⲩⲱ ⲛ̅ⲧⲃ̅ⲛⲟⲟⲩⲉ ⲙ̅ ⲡⲕⲁϩ· ⲛ̅ⲧⲉⲧⲛ̅ϣⲙ̅ϣⲉ",
+      "ⲛⲁⲩ· ϫⲉ ϩⲙ̅ ⲡⲉϩⲟⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ ϯⲛⲁⲡⲁⲧⲁⲥⲥⲉ",
+      "ⲙ̅ⲙⲱⲧⲛ̅ ⲡⲉϫⲉ ⲡϫⲥ̅· ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ⲉⲓⲱⲧ ⲙ̅ⲡⲣ̅",
+      "ⲉⲓⲛⲉ ⲙ̅ⲙⲟⲟⲩ· ⲛ̅ⲧⲉ ⲡϫⲥ̅ ⲡⲁⲧⲁⲥⲥⲉ ⲙ̅ⲙⲟⲕ· ϩⲛ̅",
+      "ⲟⲩⲙⲉ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ ⲱ̅ ⲡⲁ ⲉⲓⲱⲧ ϯϣⲛ̅ ϩⲧⲏⲓ ϣⲁ",
+      "ⲣⲟⲕ· ϫⲉ ⲛⲁⲛⲟⲩⲥ ⲛⲁⲕ ⲉⲛⲉ ⲙ̅ⲡ ⲟⲩϫⲡⲟⲕ· ⲛ̅ϩⲟⲩⲟ̅",
+      "ⲉ ⲣⲟⲥ ⲉ ⲁⲩϫⲡⲟⲕ ⲛⲅ̅ ⲱⲛϩ̅ ⲛⲅ̅ ⲣ̅ ⲁⲧ ⲛⲟⲩⲧⲉ· ⲛⲁⲓ",
+      "ⲇⲉ ⲉϥϫⲱ ⲙ̅ⲙⲟⲟⲩ ⲛ̅ϭⲓ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲉⲣⲉ ⲡⲉⲥⲧⲣⲁ-",
+      "ⲧⲉⲩⲙⲁ ⲉⲓⲟⲣⲙ̅ ⲛ̅ⲥⲱϥ ⲙⲛ̅ ⲡⲉϥⲉⲓⲱⲧ· ⲧⲟⲧⲉ ⲟⲛ",
+      "ⲡⲉϫⲁϥ ⲛ̅ϭⲓ ϩⲣⲱⲙⲁⲛⲟⲥ :— | ϫⲉ ⲱ̅ ⲡⲁ ϣⲏⲣⲉ ⟦i⟧[Fol. 4b ⲏ̅]⟦/i⟧",
+      "ⲃⲓⲕⲧⲱⲣ· ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱⲓ ⲛⲅ̅ ⲣ̅ ⲑⲩⲥⲓⲁ ⲛ̅ⲧⲛ̅ⲗⲟ ⲉⲛ-",
+      "ⲥⲕⲩⲗⲗⲉⲓ ⲙ̅ ⲡⲉⲓ ⲙⲁ· ⲧⲉⲛⲟⲩ ⲙ̅ⲡⲉ ⲓⲗⲩⲡⲉⲓ ⲙ̅ⲙⲟⲕ",
+      "ⲉⲛⲉϩ ϫⲓⲛ ⲧⲉⲕⲙⲛ̅ⲧ̅ⲕⲟⲩⲓ̈· ⲁⲣⲓ ⲡⲙⲉⲩⲉ̅ ⲱ̅ ⲡⲁ ϣⲏⲣⲉ",
+      "ⲃⲓⲕⲧⲱⲣ ϫⲉ ⲁⲓϣⲓⲛⲉ ⲛⲁⲕ ⲛ̅ⲥⲁ ⲧⲉⲕϣⲉⲗⲉⲉⲧ· ϯⲛⲁ-"
+     ]
+    }
+   ],
+   "ours": [
+    "Then Hrōmanos the general said to Apa Biktōr his son: My son Biktōr, it is your turn to worship the emperor’s gods, for whose sake the whole city is keeping festival — above all Apollon, the great god.",
+    "Apa Biktōr looked his father in the face, saying: My father, what is this folly that has overtaken you today, that you should forsake the God of heaven for a vain glory? Remember, then, that our Lord said in the Gospel: Whoever denies me before men, I too will deny him before my Father who is in heaven and his holy angels. Do not deny him, O my father, lest he deny you too.",
+    "For the Lord commanded Mōusēs (Moses), saying: Tell the children of Israēl (Israel): Do not be like the nations, who worship the creature rather than the one who created; and do not lift up your eyes to heaven and see the sun and the moon and the stars and the birds of heaven, and the beasts of the earth, and worship them; for in that day I will strike you, says the Lord. Now therefore, my father, do not be like them, lest the Lord strike you. In the truth of God, O my father, I grieve for you: it would have been better for you had you not been born, than to have been born and to live and become godless.",
+    "While Apa Biktōr was saying these things, the army was looking at him and at his father. Then Hrōmanos said again: O my son Biktōr, listen to me and sacrifice, and let us stop troubling ourselves in this place. Until now I have never grieved you since your childhood. Remember, O my son Biktōr, that I have sought out a bride for you; for I will take her for you in the coming month."
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϫⲓⲧⲥ̅ ⲅⲁⲣ ⲛⲁⲕ ϩⲙ̅ ⲡⲕⲉ ⲉⲃⲟⲧ ⲉⲧ ⲛⲏⲩ· ⲡⲉϫⲉ ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ ⲙ̅ ⲡⲉϥⲉⲓⲱⲧ· ϫⲉ ⲙ̅ⲡ ⲉⲓϫⲛⲟⲩⲕ ⲉ ϣⲉⲗⲉⲉⲧ",
+      "ⲟⲩⲇⲉ ⲇⲱⲣⲟⲛ· ⲁⲗⲗⲁ ⲉⲓⲗⲩⲡⲉⲓ ⲙ̅ⲙⲟⲕ ⲙ̅ⲙⲁⲁ̅ⲧⲉ ϫⲉ",
+      "ⲁⲕⲁⲣⲛⲁ ⲙ̅ ⲡⲥⲏ̅ⲣ̅· ⲁⲗⲏⲑⲱⲥ ⲡⲁ ⲉⲓⲱⲧ ⲛ̅ⲉⲃⲓⲏⲛ·",
+      "ⲛⲉϩⲃⲏⲩⲉ ⲉ̅ⲧ ⲕⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ ⲡⲛⲟⲩⲧⲉ ⲙⲟⲥⲧⲉ ⲙ̅-",
+      "ⲙⲟⲟⲩ· ⲡⲟⲩⲟⲓ ⲅⲁⲣ ⲙⲛ̅ ⲡⲉϣⲧⲟⲣⲧⲣ̅ ⲛⲏⲩ ⲉ ϩⲣⲁⲓ̈",
+      "ⲉ ϫⲱⲕ· ⲉ ⲃⲟⲗ ϫⲉ ⲁϥϫⲟⲟⲥ ⲛ̅ϭⲓ ⲇⲁⲇ̅· ϫⲉ ⲡⲉⲧ ϩⲙ̅",
+      "ⲡⲡⲟⲗⲉⲙⲟⲥ ⲙⲛ̅ ⲡⲉⲧ ϥⲓ ϩⲁ ⲛⲉⲥⲕⲉⲩⲏ̅ ⲡⲉⲓ ϣⲱϣ ⲛ̅",
+      "ⲟⲩⲱⲧ ⲡⲉⲧ ⲙ̅ⲙⲟⲟⲩ ⲙ̅ ⲡⲉⲥⲛⲁⲩ· ⲗⲟⲓⲡⲟⲛ ⲡⲁ ⲉⲓⲱⲧ·",
+      "ⲡⲉⲧ ⲉⲓⲣⲉ ⲙ̅ ⲡⲛⲟⲃⲉ· ⲙⲛ̅ ⲡⲉⲧ ⲥⲩⲛⲉⲩⲇⲟⲕⲉⲓ ⲙⲛ̅",
+      "ⲡⲉⲧ ⲉⲓⲣⲉ ⲙ̅ⲙⲟϥ· ⲡⲉⲓ ϣⲱϣ ⲛ̅ ⲟⲩⲱⲧ ⲡⲉⲧ ϣⲟⲟⲡ",
+      "ⲙ̅ⲙⲟⲟⲩ ⲙ̅ ⲡⲉⲥⲛⲁⲩ ⲙ̅ⲡⲱⲣ ϭⲉ ⲱ̅ ⲡⲁ ⲉⲓⲱⲧ· ⲥⲁϩⲱⲕ",
+      "ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲓ ⲛⲟⲃⲉ ⲉⲧ ϫⲓ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲙⲟⲩ· ϭⲱϣⲧ̅ ⲉ",
+      "ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲙ̅ ⲡϫⲥ̅· ⲛ̅ ⲧⲉⲣⲉ ⲛⲓⲟⲩⲇⲁⲓ ⲱϣ ⲉ ⲃⲟⲗ",
+      "ϫⲉ ⲥ⳨ⲟⲩ̅ ⲛ̅ⲓⲥ̅· ⲡⲓⲗⲁⲧⲟⲥ ⲇⲉ ⲡϩⲏⲅⲉⲙⲱⲛ· ⲁϥϫⲓ ⲛ̅",
+      "ⲟⲩⲙⲟⲟⲩ ⲁϥⲉⲓⲱ ⲛ̅ ⲛⲉϥϭⲓϫ· ⲁϥⲁⲁϥ ⲛ̅ ⲁⲧ ⲗⲟⲓϭⲉ",
+      "ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ̅ ⲛⲁⲣⲭⲓⲉⲣⲉⲩⲥ ⲙⲛ̅ ⲛ̅ⲓⲟⲩⲇⲁⲓ· ⲁϥ-",
+      "ⲧⲟⲩϫⲟ ⲛ̅ ⲧⲉⲯⲩⲭⲏ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲙⲟⲩ :—",
+      "Ⲡⲉϥⲉⲓⲱⲧ ⲇⲉ ⲁϥⲛ̅ⲟⲩϭⲥ̅ ⲁϥⲱ̅ⲣⲕ̅ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ",
+      "ϣⲉ ⲡⲁⲡⲟⲗⲗⲱⲛ ⲡⲛⲟϭ ⲛ̅ⲛⲟⲩⲧⲉ· ϯⲛⲁⲧⲁⲁⲕ ⲙ̅ ⲡⲣ̅ⲣⲟ",
+      "ⲛϥ̅ⲧⲁⲕⲟⲕ· ϩⲱⲥⲧⲉ ⲛⲅ̅ ⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲁⲓⲟⲩⲱ ⲉⲓⲉⲓⲙⲉ",
+      "ⲉ ⲛⲉⲧ ⲕ̅ⲛ̅ϩⲏⲧⲟⲩ· ⲉⲕϫⲓ ⲥⲃⲱ ⲉ ⲣ̅ ⲙⲁⲅⲓⲁ ϩⲙ̅ ⲡⲉⲓ ⲣⲁⲛ",
+      "ϫⲉ ⲓⲥ̅ :— ⲙ̅ⲡⲣ̅ ⲙⲉⲉⲩⲉ ϭⲉ ⲱ̅ ⲃⲓⲕⲧⲱⲣ ϫⲉ ϥⲛⲁϣ-",
+      "⟦i⟧[Fol. 5a ⲑ̅]⟦/i⟧ ⲃⲟⲏⲑⲉⲓ | ⲉ ⲣⲟⲕ· ⲟⲩⲙⲏⲏ̅ϣⲉ ⲅⲁⲣ ⲛ̅ⲧⲉⲕϩⲉ ⲁⲩⲙⲟⲩ",
+      "ⲉ ⲧⲃⲏⲏⲧϥ̅· ⲁⲩϯ ⲟ̅ⲥⲉ ⲛ̅ ⲧⲉⲩⲡⲁⲛϩⲟⲡⲗⲓⲁ ⲙⲛ̅",
+      "ⲛⲉⲩⲭⲣⲏⲙⲁ· ⲁⲣⲏⲩ ⲉⲕⲗⲩⲡⲉⲓ· ϫⲉ ⲙ̅ⲡ ⲉⲓϫⲓ ⲛⲁⲕ",
+      "ⲛ̅ ⲧⲉⲕϣⲉⲗⲉⲉⲧ·",
+      "Ⲁϥⲟⲩⲱ̅ϣⲃ̅ ⲛ̅ϭⲓ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲡⲁ",
+      "ⲉⲓⲱⲧ ⲁ ⲡⲕⲁⲣⲡⲟⲥ ⲙ̅ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲟⲩⲱ ⲁϥⲧⲱϭⲉ",
+      "ⲛ̅ϩⲏⲧⲕ̅· ϩⲣⲱⲙⲁⲛⲟⲥ ⲇⲉ ⲡⲉϫⲁϥ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕ[ⲧⲱⲣ]",
+      "ϫⲉ ⲛⲅ̅ ⲥⲟⲟⲩⲛ ⲁⲛ ⲱ̅ ⲡⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ· ϫⲉ ⲉⲣϣⲁⲛ",
+      "ⲟⲩⲣⲱⲙⲉ ⲣ̅ ⲁⲧ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ⲡⲉϥⲉⲓⲱⲧ ϣⲁⲩⲙⲟⲟⲩⲧϥ̅·",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲉϥⲉⲓⲱⲧ· ϫⲉ ⲛ̅ⲥⲁϥ",
+      "ⲉⲕϣⲙ̅ϣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲁⲛⲅ̅ ⲡⲉⲕϣⲏⲣⲉ· ⲙ̅ ⲡⲟⲟⲩ"
+     ]
+    }
+   ],
+   "ours": [
+    "Apa Biktōr said to his father: I did not ask you for a bride, nor for a gift; but I grieve for you greatly, because you have denied the Christ. Truly, my wretched father, God hates the deeds you are doing. For woe and trouble are coming upon you, because Daueid (David) said: The one in the battle and the one who stays with the baggage — the share of both is one. So, my father, the one who does the sin and the one who consents with him who does it — the share of both is one.",
+    "Far from you, then, O my father! Keep yourself from this sin that leads to death. Look at the Gospel of the Lord: when the Jews cried out, Crucify Iēsous, Pilatos (Pilate) the governor took water and washed his hands, and made himself free of blame in the midst of the chief priests and the Jews; he saved his soul from death.",
+    "His father was angry and swore, saying: By Apollō the great god, I will hand you over to the emperor, and he will destroy you. Do you not know that I have long known what you are about — learning to practise magic in this name, Iēsous? Do not think, then, O Biktōr, that he will be able to help you. For a multitude like you have died for his sake, and lost their whole armour and their goods. Perhaps you are grieved because I have not yet taken your bride for you.",
+    "Apa Biktōr answered, saying: My father, the fruit of the devil has grown up and been planted in you. Hrōmanos said to Apa Biktōr: Do you not know, wretch, that if a man disobeys his father they put him to death? Apa Biktōr said to his father: Yesterday, when you worshipped God, I was your son; today I am not your son, because you have disobeyed God and worshipped the idols."
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϫⲉ ⲁⲛⲅ̅ ⲡⲉⲕϣⲏⲣⲉ ⲁⲛ· ϫⲉ ⲁⲕⲣ̅ ⲁⲧ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ",
+      "ⲡⲛⲟⲩⲧⲉ· ⲁⲕϣⲙ̅ϣⲉ ⲛ̅ ⲛ̅ⲉⲓⲇⲱⲗⲟⲛ· ⲁϥⲟⲩⲱ̅ ⲉϥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ ⲛ̅ϭⲓ ⲡⲥⲁϩ ⲡⲁⲩⲗⲟⲥ· ϫⲉ ⲟⲩⲣⲱⲙⲉ ⲛ̅ ϩⲁⲓⲣⲉ-",
+      "ϯⲕⲟⲥ· ⲙⲛ̅ⲛ̅ⲥⲁ ⲧⲣⲉ ⲕϯ ⲥⲃⲱ ⲛⲁϥ ⲛ̅ ⲟⲩⲥⲟⲡ ⲏ̅ ⲥⲛⲁⲩ·",
+      "ⲛϥ̅ ⲧⲙ̅ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱⲕ ⲡⲁⲣⲁⲓⲧⲉⲓ ⲙ̅ⲙⲟϥ· ⲉⲕⲥⲟⲟⲩⲛ",
+      "ϫⲉ ⲙⲛ̅ ⲧϥ̅ⲙⲉⲣⲓⲥ ⲙⲛ̅ ⲡⲛⲟⲩⲧⲉ· ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲛ̅ⲧⲕ̅-",
+      "ⲡⲁ ⲉⲓⲱⲧ ⲁⲛ· ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱⲓ ⲡⲁ ϣⲏⲣⲉ",
+      "ⲃⲓⲕⲧⲱⲣ :— ⲙ̅ⲡⲣ̅ ϯⲟ̅ⲥⲉ ⲛ̅ ⲧⲉⲕⲙⲛ̅ⲧ̅ϣⲏⲣⲉ ϣⲏⲙ· ⲛⲅ̅",
+      "ϫⲓ ϣⲓ̈ⲡⲉ ⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲙ̅ ⲡⲡⲁⲗⲗⲁϯⲟⲛ ⲙ̅ ⲡⲣ̅ⲣⲟ· ⲙⲛ̅",
+      "ⲡϥ̅ⲥⲧⲣⲁⲧⲉⲩⲙⲁ ⲧⲏⲣϥ̅· ⲁⲛⲟⲕ ϩⲱ ⲛ̅ⲧⲁⲁⲥⲭⲏⲙⲟⲛⲉⲓ",
+      "ⲉ ⲧⲃⲏⲏⲧⲕ̅· ⲁⲩⲱ ⲛ̅ⲧⲁϫⲓ ϣⲓⲡⲉ ⲛ̅ ⲧⲙⲏ̅ⲏ̅ⲧⲉ ⲙ̅ ⲡⲣ̅ⲣⲟ",
+      "ⲙⲛ̅ ⲛⲉϥϩⲙ̅ϩⲁⲗ· ⲉ ⲃⲟⲗ ϫⲉ ⲁⲕⲕⲁⲧⲁⲗⲩ ⲙ̅ ⲡⲛⲟⲙⲟⲥ",
+      "ⲛ̅ ⲛ̅ⲣ̅ⲣⲱⲟⲩ· ⲁⲩⲱ ⲁⲕⲣ̅ ⲁⲡⲁⲓⲇⲉⲩⲧⲟⲥ ⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ̅",
+      "ⲛⲉⲕϣⲃⲏⲣ· ⲛ̅ⲥⲉϥⲓ ⲛ̅ ϯⲥⲉ ⲛ̅ⲁⲛⲛⲱⲛⲁ ⲛ̅ ⲧⲟⲟⲧⲕ̅·",
+      "ⲁⲩⲱ ⲛ̅ⲧⲉ ⲡⲣ̅ⲣⲟ ⲗⲩⲡⲉⲓ ⲉ ⲧⲃⲏⲏⲧⲕ̅· ⲁⲗⲗⲁ ⲉⲕϣⲁⲛ-",
+      "ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱⲓ· ϯⲛⲁⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ ⲡⲣ̅ⲣⲟ̅ ⲉ ⲧⲃⲏⲏⲧⲕ̅·",
+      "ⲛϥ̅ⲁⲁⲕ ⲛ̅ⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ· ⲛⲅ̅ ϣⲱⲡⲉ ⲉⲕⲧⲁⲓⲏⲩ ϩⲙ̅",
+      "ⲡⲡⲁⲗⲗⲁϯⲟⲛ ⲙ̅ ⲡⲣ̅ⲣⲟ· ⲙ̅ⲡⲣ̅ ⲣ̅ ⲁⲧ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱⲓ",
+      "ⲱ̅ ⲡⲁ ϣⲏⲣⲉ : | ⲏ̅ ⲛⲅ̅ ⲥⲟⲟⲩⲛ ⲁⲛ· ϫⲉ ⲁⲛⲟⲕ ⲙⲛ̅ ⟦i⟧[Fol. 5b ⲓ̅]⟦/i⟧",
+      "ⲧⲉⲕⲙⲁⲁⲩ ⲙⲛⲧ̅ⲁⲛ ϣⲏⲣⲉ ⲛ̅ⲥⲁⲃⲗ̅ⲗⲁⲕ· ϣⲉ ⲡⲟⲩϫⲁⲓ",
+      "ⲙ̅ ⲡⲁⲡⲟⲗⲗⲱⲛ̅ ⲉⲣϣⲁⲛ ⲧⲉⲕⲙⲁⲁⲩ· ⲥⲱⲧⲙ̅ ϫⲉ ⲁ",
+      "ⲡⲉⲕⲥⲱⲙⲁ ⲧⲁⲣⲁⲥⲥⲉ ⲉ ⲣⲟⲕ ⲛ̅ ⲟⲩⲕⲟⲩⲓ ⲛ̅ⲟⲩϩⲟⲟⲩ·",
+      "ⲙⲉⲥⲟⲩⲱⲙ ⲟⲩⲇⲉ ⲙⲉⲥⲥⲱ· ⲉⲥⲗⲩⲡⲉⲓ ⲉ ⲧⲃⲏⲏⲧⲕ̅·",
+      "ϣⲉ ⲡⲉⲕⲟⲩϫⲁⲓ ⲱ̅ ⲡⲁ ϣⲏⲣⲉ ⲃⲓⲕⲧⲱⲣ· ⲙ̅ ⲡⲉϩⲟⲟⲩ",
+      "ⲛ̅ⲧ ⲁⲩϫⲡⲟⲕ ⲛⲁⲓ· ⲁⲓⲡⲣⲟⲥⲭⲁⲣⲓⲍⲉ ⲛ̅ ϫⲟⲩⲱⲧ ⲛ̅ⲕⲉ-",
+      "ⲇⲉⲛⲁⲣⲓⲟⲛ ⲛ̅ ⲛⲟⲩⲃ ⲉ ⲡⲣ̅ⲡⲉ ⲙ̅ ⲡⲁⲡⲟⲗⲗⲱⲛ· ⲉⲓⲙⲏⲣ",
+      "ⲉⲓⲥⲱϩⲣ̅ ⲉⲓⲛⲟⲩϫⲕ̅· ⲡⲉⲕ ϣⲟⲙⲛ̅ⲧ̅ ⲅⲁⲣ ⲛ̅ⲧⲁⲩϫⲡⲟⲕ",
+      "ⲛⲁⲓ· ⲁⲓϣⲡ̅ ⲧⲟⲟⲧⲥ̅ ⲛ̅ ⲧϣⲉⲉ̅ⲣⲉ ⲛ̅ ⲃⲁⲥⲓⲗⲉⲓⲧⲏⲥ ⲛⲁⲕ",
+      "ⲛ̅ⲥϩⲓⲙⲉ· ⲧⲉⲛⲟⲩ ϭⲉ ϣⲉ ⲡⲉⲕⲟⲩϫⲁⲓ ⲱ̅ ⲡⲁ ϣⲏⲣⲉ",
+      "ⲃⲓⲕⲧⲱⲣ ⲉⲕϣⲁⲛⲟⲩⲱ̅ϣⲧ̅ ⲛ̅ ⲛ̅ⲛⲟⲩⲧⲉ ⲉⲧ ⲧⲁⲓⲏⲩ ⲙ̅",
+      "ⲡⲣ̅ⲣⲟ· ϯⲛⲁⲭⲁⲣⲓⲍⲉ ⲛⲁⲕ ⲛ̅ ⲕⲉ ⲙⲁⲁⲃ ⲛ̅ⲕⲉⲛⲇⲩ-",
+      "ⲛⲁⲣⲓⲟⲛ ⲛ̅ ⲛⲟⲩⲃ· ⲭⲱⲣⲓⲥ ⲛⲉ ⲛⲧ ⲁⲓⲧⲟϣⲟⲩ ⲉ ⲧⲁⲁⲩ",
+      "ⲛⲁⲕ· ⲃⲁⲥⲓⲗⲉⲓⲧⲏⲥ ⲇⲉ ⲙⲛ̅ ⲉⲩϩⲁⲓⲟⲥ ⲁⲩϯ ⲡⲉⲩⲟⲩⲟⲓ ⲉ̅",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲡⲉϫⲁⲩ ⲛⲁϥ· ϫⲉ ⲁⲗⲏⲑⲱⲥ ⲧⲛ̅ⲡⲁⲣⲁ-"
+     ]
+    }
+   ],
+   "ours": [
+    "The blessed Paulos (Paul) spoke, saying: A man who is a heretic, after you have instructed him once or twice and he does not listen to you, avoid him, knowing that he has no share with God. Therefore you are not my father.",
+    "He said to him: Listen to me, my son Biktōr. Do not throw away your youth, and bring shame on yourself in the midst of the emperor’s palace and his whole army. I too will be disgraced because of you, and put to shame in the midst of the emperor and his servants, because you have broken the law of the emperors, and have behaved without discipline in the midst of your friends, and they will take your sixty rations (annona) from you, and the emperor will be grieved because of you. But if you listen to me, I will entreat the emperor for you, and he will make you a general, and you will be honoured in the emperor’s palace. Do not disobey me, O my son!",
+    "Or do you not know that your mother and I have no son but you? By the safety of Apollō, if your mother hears that your body is even a little troubled for a single day, she does not eat nor drink, grieving for you. By your safety, O my son Biktōr, on the day you were born to me I made a gift of twenty hundredweight of gold to the temple of Apollō; I bound myself, I swept, I strewed (?). When you were three (?), I betrothed to you the daughter of Basileitēs as your wife. Now then, by your safety, O my son Biktōr, if you will worship the honoured gods of the emperor, I will make you a gift of another thirty hundredweight of gold, besides what I have appointed to give you.",
+    "Basileitēs and Eusebios turned to Apa Biktōr and said to him: Truly, we have watched you daily, as a free man."
+   ]
+  },
+  {
+   "n": "10",
+   "label": "Page 10",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲏⲣⲉⲓ ⲉ ⲣⲟⲕ ⲙ̅ ⲙⲏⲏⲛⲉ ϩⲱⲥ ⲣⲱⲙⲉ ⲉⲗⲉⲩⲑⲉⲣⲟⲥ·",
+      "ⲧⲉⲛⲟⲩ ϭⲉ ⲁⲕⲣ̅ ⲑⲉ ⲛ̅ ⲛⲓ̈ϩⲙ̅ϩⲁⲗ ⲛ̅ ⲛⲁϩⲣⲁⲛ· ⲉ ⲧⲃⲉ ⲟⲩ",
+      "ϭⲉ ⲡⲉⲕϩⲏⲧ ⲉⲓⲟ̅ⲣⲙ̅ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲉⲓ̈ ϩⲉ ⲙ̅ⲡⲉ ⲕⲥⲱⲧⲙ̅",
+      "ⲛ̅ⲥⲁ ⲡⲕ̅ⲉⲓⲱⲧ ⲉϥⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲕ· ⲟⲩⲇⲉ ⲙ̅ⲡⲉⲕ-",
+      "ϣⲓⲡⲉ ϩⲏⲧⲛ̅ ⲉⲛⲡⲣⲟⲥⲕⲩⲛⲉⲓ ⲛⲁⲕ·",
+      "Ⲁϥⲛⲟⲩϭⲥ̅ ⲇⲉ ⲛ̅ϭⲓ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲁϥⲱϣ ⲉ ⲃⲟⲗ ⲉϥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡⲛⲟⲩⲧⲉ ⲛⲉⲕⲃⲁⲗ ⲛⲁⲩ ⲛⲉⲕⲙⲁⲁϫⲉ",
+      "ⲥⲱⲧⲙ̅· ϫⲉ ⲛ̅ⲑⲉ ⲉⲧ ⲉⲓⲟⲩⲱϣ ⲉ̅ ⲱⲛϩ̅· ϯⲟⲩⲱϣ ⲉ",
+      "ⲧⲣⲉ ⲟⲩⲟⲛ ⲛⲓⲙ ⲱ̅ⲛϩ̅ ⲛⲙ̅ⲙⲁⲓ· ⲛ̅ ϯϥⲑⲱⲛⲉⲓ ⲁⲛ·",
+      "ⲕⲑⲉⲱ̅ⲣⲉⲓ ϭⲉ ⲡⲛⲟⲩⲧⲉ ⲛ̅ ⲛⲉⲧ ⲟⲩⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ ⲛⲁⲓ·",
+      "⟦i⟧[Fol. 6a ⲓ̅ⲁ̅]⟦/i⟧ Ϩⲱⲥⲧⲉ ⲛ̅ⲥⲉϫⲟⲟⲥ | ⲛⲁⲓ ϫⲉ ϫⲓ ⲙⲁⲁⲃ ⲛ̅ⲕⲉⲛⲇⲩ-",
+      "ⲛⲁⲣⲓⲟⲛ ⲛ̅ ⲛⲟⲩⲃ ⲛⲅ̅ ⲁⲣⲛⲁ ⲛ̅ ⲓⲥ̅ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲙ̅ ⲡⲉⲓ",
+      "ⲙⲏⲏϣⲉ· ⲙⲏ ⲉⲧⲉⲧⲛ̅ⲙⲉⲉⲩⲉ ϫⲉ ⲁⲛⲅ̅ ⲓⲟⲩⲇⲁⲥ ϩⲱ ⲡⲉ",
+      "ⲛⲧ ⲁϥϯ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉϥϫⲥ̅ ϩⲁ ⲙⲁⲁⲃ ⲛ̅ϩⲁⲧ· ⲉ ⲧⲃⲉ",
+      "ⲡⲁⲓ ⲁϥⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲙ̅ ⲡⲕⲁⲕⲉ ⲉⲧ ⲉⲧ ϩⲓ ⲃⲟⲗ ϣⲁ",
+      "ⲉ̅ⲛⲉϩ· ϣⲉ ⲛⲉϣⲗⲏⲗ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ· ϫⲉ ⲛ̅ϯⲙ̅ⲡϣⲁ",
+      "ⲁⲛ ⲛ̅ⲱⲣⲕ̅ ⲙ̅ ⲡⲣⲁⲛ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ϫⲉ ⲉⲕϣⲁⲛⲭⲁⲣⲓⲍⲉ",
+      "ⲛⲁⲓ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅· ⲙⲛ̅ ⲧⲙⲛ̅ⲧⲉⲣⲟ ⲛ̅ ⲇⲓⲟⲕⲗⲏ-",
+      "ϯⲁⲛⲟⲥ· ⲙⲛ̅ ⲛⲉϥⲭⲣⲏⲙⲁ· ⲙⲛ̅ ⲛⲉϥⲛⲟⲩⲧⲉ ⲛ̅ ϩⲁⲧ",
+      "ϩⲓ ⲛⲟⲩⲃ ⲛ̅ⲧ ⲁϥⲧⲁⲙⲓ̈ⲟⲟⲩ· ⲛ̅ ϯⲛⲁⲑⲩⲥⲓⲁⲍⲉ ⲁⲛ·",
+      "ϥⲥⲏϩ ⲅⲁⲣ ϫⲉ ⲉⲕϣⲁⲛϯ ϩⲏⲩ ⲙ̅ ⲡⲕⲟⲥ[ⲙⲟⲥ] ⲧⲏⲣϥ̅·",
+      "ⲛⲅ̅ ϯⲟ̅ⲥⲉ ⲛ̅ ⲧⲉⲕⲯⲩⲭⲏ· ⲟⲩ ⲡⲉ ⲡϩⲏⲩ· ⲉⲓⲉ ⲛⲅ̅",
+      "ⲥⲟⲟⲩⲛ ⲁⲛ· ϫⲉ ⲉⲓⲥ ⲙⲛⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ ⲣⲟⲙⲡⲉ ⲉ ⲡⲟⲟⲩ·",
+      "ⲉⲓⲛⲏⲥⲧⲉⲩⲉ ϫⲓⲛ ⲡⲥⲁⲃⲃⲁⲧⲟⲛ ϣⲁ ⲡⲥⲁⲃⲃⲁⲧⲟⲛ· ⲙ̅ⲡ",
+      "ⲉⲓϫⲱⲕⲙ̅ ϩⲛ̅ ⲟⲩⲥⲓⲟⲟⲩⲛ·",
+      "Ⲛⲁⲓ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ϥⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲟⲩ ⲛ̅ϭⲓ ϩⲣⲱⲙⲁⲛⲟⲥ ⲛ̅",
+      "ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲉϥϣⲏⲣⲉ ⲃⲓⲕⲧⲱⲣ· ⲡⲉϫⲁϥ ϫⲉ ϣⲉ",
+      "ⲡⲟⲩϫⲁⲓ ⲙ̅ ⲡⲁⲡⲟⲗⲗⲱⲛ· ϯⲛⲁⲡⲁⲣⲁⲇⲓⲇⲟⲩ ⲙ̅ⲙⲟⲕ",
+      "ⲉ ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲣ̅ⲣⲟ ⲛϥ̅ⲧⲁⲕⲟⲕ· ϩⲱⲥⲧⲉ ⲛⲅ̅ ⲥⲟⲟⲩⲛ ⲁⲛ·",
+      "ϫⲉ ⲁⲓⲟⲩⲱ̅ ⲉⲓⲉⲓⲙⲉ· ϫⲉ ⲁⲕⲕⲁ[ⲧⲁ]ⲫⲣⲟⲛⲉⲓ ⲛ̅ ⲛ̅ⲛⲟ-",
+      "ⲙⲟⲥ· ϥⲥⲏϩ ⲅⲁⲣ ϫⲉ ⲉⲣϣⲁⲛ ⲟⲩϣⲏⲣⲉ ⲣ̅ ⲁⲧ ⲥⲱⲧⲙ̅",
+      "ⲛ̅ⲥⲁ ⲡⲉϥⲉⲓⲱⲧ· ⲉⲩⲉϩⲱⲧⲃ̅ ⲙ̅ⲙⲟϥ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲉϥⲉⲓⲱⲧ· ϫⲉ ⲉⲓⲥ ϩⲏⲏⲧⲉ",
+      "ⲙ̅ⲡⲟⲟⲩ ⲁϥϫⲱⲕ ⲉ ⲃⲟⲗ ⲛ̅ϭⲓ ⲡⲉⲧ ⲥⲏϩ· ϫⲉ ⲟⲩⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "Now you have become like our slaves. Why, then, does your heart look outward like this, so that you would not listen to your father entreating you, nor be ashamed before us as we bow to you?",
+    "Apa Biktōr was angry and cried out, saying: God, your eyes see, your ears hear, that, as I wish to live, I wish everyone to live with me; I do not envy. You see, then, O God, the things they are doing to me — so that they say to me: Take thirty hundredweight of gold and deny Iēsous in the midst of this crowd! Do you think that I too am a Ioudas (Judas), who sold his Lord for thirty pieces of silver, and so inherited the outer darkness for ever?",
+    "By the prayers of the holy ones, I am not worthy to swear by the name of God; but if you were to give me the whole world, and the kingdom of Dioklētianos, and his goods, and his gods of silver and gold that he has made, I will not sacrifice. For it is written: If you gain the whole world and lose your soul, what is the gain? Or do you not know that it is twelve years today that I have fasted from sabbath to sabbath, and have not bathed in a bath?",
+    "When Hrōmanos heard these things from his son Biktōr, he said: By the safety of Apollō, I will hand you over to the emperor and he will destroy you. Do you not know that I have long known that you despise the laws? For it is written that if a son disobeys his father, they shall kill him. Apa Biktōr said to his father: See, today what is written is fulfilled, that a father will hand over his children to death."
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Page 11",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲟⲩⲉⲓⲱⲧ ⲛⲁⲡⲁⲣⲁⲇⲓⲇⲟⲩ ⲙ̅ ⲛⲉϥϣⲏⲣⲉ ⲉ̅ ⲡⲙⲟⲩ·",
+      "ⲉⲕϣⲁⲛⲡⲁⲣⲁⲇⲓⲇⲟⲩ ⲙ̅ⲙⲟⲓ ⲟⲛ ⲱ̅ ⲡⲁ ⲉⲓⲱⲧ· ⲟⲩⲛ̅ⲧⲁⲓ",
+      "ⲡⲉⲧ ⲛⲁⲃⲟⲏⲑⲉⲓ ⲉ ⲣⲟⲓ :— ⲙⲏ ⲛⲁⲛⲟⲩⲓ ⲣⲱ ⲛ̅ⲑⲉ ⲙ̅",
+      "ⲡⲧⲱⲃⲉ ⲙ̅ ⲡⲁ ϫⲥ̅· ⲉⲣⲉ ⲛⲓⲟⲩⲇⲁⲓ ⲁⲁϩ ⲉ̅ⲣⲁⲧⲟⲩ ⲉ",
+      "ⲣⲟϥ· ⲟⲩⲱϣ ⲉ ⲃⲟⲗ ϫⲉ ⲥ⳨ⲟⲩ ⲙ̅ⲙⲟϥ· ⲁⲩⲱ ⲟⲛ",
+      "ⲛⲉⲩϯⲁⲁⲥ ⲛⲁϥ ⲡⲉ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲙ̅ⲡⲉ ϥⲧⲱⲱⲃⲉ ⲛ̅",
+      "ⲟⲩⲡⲉⲑⲟⲟⲩ ⲉ ⲡⲙⲁ ⲛ̅ ⲟⲩⲡⲉⲑⲟⲟⲩ· ⲁⲗⲗⲁ ⲁϥϣⲛ̅-",
+      "ϩⲧⲏϥ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱⲟⲩ· ⲁⲩⲱ ⲟⲛ ϥϩⲟⲣϣ̅ ⲛ̅ ϩⲏⲧ ⲉ",
+      "ϩⲣⲁⲓ̈ ⲉϫⲙ̅ ⲡⲉⲓ ⲙⲏⲏϣⲉ ⲧⲏⲣϥ̅ ⲙ̅ⲡⲟⲟⲩ· ⲙⲛ̅ ⲡⲉⲓ",
+      "ⲣ̅ⲣⲟ ⲛ̅ⲁⲛⲟⲙⲟⲥ | ⲉⲧ ⲉⲓⲣⲉ ⲛ̅ ⲧⲉⲓ ⲡⲗⲁⲛⲏ ⲛ̅ ⲧⲙⲏⲏ̅ⲧⲉ ⟦i⟧[Fol. 6b ⲓ̅ⲃ̅]⟦/i⟧",
+      "ⲛ̅ ⲧⲉⲓ ⲡⲟⲗⲓⲥ·",
+      "Ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲇⲉ ⲁϥⲙⲉϩ ⲡϩⲏⲧ ⲙ̅ ⲡⲉⲓⲱⲧ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕ-",
+      "ⲧⲱⲣ· ⲁϥⲧⲣⲉ ⲩⲧⲁⲁϥ ⲛ̅ ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ ⲡⲣ̅ⲣⲟ :— ⲡⲣ̅ⲣⲟ",
+      "ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ϥϭⲱϣⲧ̅ ⲉ ϩⲟⲩⲛ ϩⲙ̅ ⲡϩⲟ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ",
+      "ⲡⲉϫⲁϥ ⲛⲁϥ· ϫⲉ ⲛ̅ⲧⲟⲕ ⲡⲉ ⲃⲓⲕⲧⲱⲣ ⲉ ⲧⲃⲉ ⲟⲩ ⲙ̅ⲡ",
+      "ⲉⲕⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ⲡⲉⲕⲉⲓⲱⲧ· ⲛⲅ̅ ⲟⲩⲟⲩⲱ̅ϣⲧ̅ ⲛ̅ ⲛⲁ",
+      "ⲛⲟⲩⲧⲉ· ⲉⲓⲉ ⲛⲅ̅ ⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲟⲩⲛ̅ⲧⲁⲓ ⲧⲉⲝⲟⲩⲥⲓⲁ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲕ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲁϥⲃⲟⲗϥ̅ ⲙ̅",
+      "ⲡϥ̅ⲙⲟⲩⲥ ⲛ̅ⲛⲟⲩⲃ· ⲁⲩⲱ ⲁϥⲃⲟϣϥ̅ ⲙ̅ ⲡⲉϥϩⲱⲕ· ⲉⲧ",
+      "ⲧⲟ ϩⲓⲱⲱϥ· ⲁϥⲛⲟϫⲟⲩ ⲉ̅ ϩⲟⲩⲛ ϩⲙ̅ ⲡϩⲟ ⲛ̅ ⲛ̅ⲇⲓⲟ̅-",
+      "ⲕⲗⲏϯⲁⲛⲟⲥ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ϩⲟⲗⲱⲥ ⲣⲱ ⲁⲛⲅ̅",
+      "ⲟⲩⲙⲁⲧⲟⲓ ⲁⲛ· ⲟⲩⲇⲉ ⲛ̅ ϯϩⲏⲕ ⲁⲛ ϩⲁ ⲣⲁⲧϥ̅ ⲛ̅",
+      "ⲟⲩⲣ̅ⲣⲟ ⲉϣⲁϥⲙⲟⲩ· ⲁⲗⲗⲁ ⲉⲓϩⲏⲕ ϩⲁ ⲣⲁⲧϥ̅ ⲙ̅",
+      "ⲡⲣ̅ⲣⲟ ⲉⲧ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ· ϥⲥⲏϩ ⲅⲁⲣ ϩⲙ̅ ⲡϫⲱⲱ̅ⲙⲉ",
+      "ⲛ̅ ⲛⲉⲭⲣⲓⲥϯⲁⲛⲟⲥ· ϫⲉ ⲙⲛ̅ ϣϭⲟⲙ ⲙ̅ⲙⲱⲧⲛ̅ ⲉ ⲣ̅",
+      "ϩⲙ̅ϩⲁⲗ ⲛ̅ ϫⲥ̅ ⲥⲛⲁⲩ· ⲏ̅ ⲡⲛⲟⲩⲧⲉ ⲡⲛⲟⲩⲧⲉ· ⲏ̅ ⲡ[ⲙ]ⲁ",
+      "ⲙⲟⲛⲁⲥ· ⲁⲩⲱ ⲟⲛ ϫⲉ ⲙⲛ̅ϣϭⲟⲙ̅ ⲙ̅ⲙⲱⲧⲛ̅ ⲉ ⲟⲩⲱⲙ",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲉⲧⲣⲁⲡⲉⲍⲁ ⲙ̅ ⲡϫⲥ̅· ⲁⲩⲱ ⲉ ⲃⲟⲗ ϩⲛ̅",
+      "ⲧⲉⲧⲣⲁⲡⲉⲍⲁ ⲛ̅ ⲛ̅ⲇⲁⲓⲙⲟⲛⲓⲟⲛ· ⲧⲉⲛⲟⲩ ϭⲉ ϯⲛⲁϣⲙ̅ϣⲉ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅ ⲧⲡⲉ· ⲛ̅ⲧⲁ ⲧⲙ̅ ϣⲙ̅ϣⲉ ϩⲱⲱϥ ⲙ̅",
+      "ⲡ[ⲙ]ⲁⲙⲟⲛⲁⲥ· ⲉⲧⲉ ⲛ̅ⲧⲟⲕ ⲡⲉ ⲱ̅ ⲡⲣ̅ⲣⲟ· ⲡⲣ̅ⲣⲟ ⲇⲉ",
+      "ⲡⲉϫⲁϥ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ϫⲉ ⲉ ⲧⲃⲉ ⲟⲩ ⲁⲕⲧⲟⲗⲙⲁ",
+      "ⲁⲕϩⲩⲃⲣⲓⲍⲉ ⲙ̅ⲙⲙⲟⲓ ⲛ̅ ⲧⲉⲓ ϩⲉ ⲧⲏⲣⲥ̅· ⲉⲕⲙⲉⲉⲩⲉ",
+      "ϫⲉ ⲙⲛ̅ ⲕⲟⲗⲁⲥⲓⲥ ϩⲓ ⲃⲁⲥⲁⲛⲟⲥ ϩⲙ̅ ⲡⲇⲓⲕⲁⲥⲧⲏⲣⲓⲟⲛ·"
+     ]
+    }
+   ],
+   "ours": [
+    "If you hand me over, O my father, I have one who will help me. Am I better than the Lord’s clothing? When the Jews stood around him and cried out, Crucify him — and yet he had healed them — he did not repay evil for evil, but had pity on them. And he is long-suffering also with this whole crowd today, and with this lawless emperor who works this error in the midst of this city.",
+    "The devil filled the heart of Apa Biktōr’s father, and he had him handed over to Dioklētianos the emperor. When the emperor looked Apa Biktōr in the face, he said to him: Are you Biktōr? Why have you not listened to your father, and worshipped my gods? Do you not know that I have authority over you?",
+    "Apa Biktōr loosed his golden belt, and stripped off the cloak he wore, and threw them in the face of Dioklētianos, saying: I am not a soldier at all; I do not stand before a king who dies, but I stand before the King who is in heaven. For it is written in the book of the Christians: You cannot be the servant of two lords, either God or Mammon. And again: You cannot eat from the table of the Lord and from the table of demons. Now therefore I will serve the God of heaven, and I will not serve Mammon too — that is, you, O emperor.",
+    "The emperor said to Apa Biktōr: Why have you dared to insult me like this, thinking that there is no punishment or torture in the court for me to punish you as is fitting?"
+   ]
+  },
+  {
+   "n": "12",
+   "label": "Page 12",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉ ⲧⲣⲁ ⲕⲟⲗⲁⲍⲉ ⲙ̅ⲙⲟⲕ ⲛ̅ⲑⲉ ⲉⲧ ⲉϩⲛⲁⲓ· ⲙ̅ⲡⲉ ⲓⲟⲩⲱ̅",
+      "ⲉⲓⲡⲁⲣⲁⲛⲕⲉⲓⲗⲉ ⲛⲏⲧⲛ̅· ϫⲉ ⲙ̅ⲡⲣ̅ ⲧⲣⲁ ⲥⲱⲧⲙ̅ ⲉ ⲡⲉⲓ",
+      "ⲣⲁⲛ ϫⲉ ⲓⲥ̅ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲣⲱⲧⲛ̅· ⲛ̅ⲥⲁⲃⲉⲗ ⲅⲁⲣ ⲉ ⲧⲃⲉ",
+      "ⲡϣⲓⲡⲉ ⲙ̅ ⲡⲉⲕⲉⲓⲱⲧ· ⲙ̅ⲙⲟⲛ ⲛⲉⲓⲛⲁⲁⲛⲉⲭⲉ ⲛⲁⲕ",
+      "ⲁⲛ ⲡⲉ ⲉ ⲧⲣⲉ ⲕϣⲁϫⲉ ⲙ̅ⲡⲁ ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ· ⲉⲓⲉ ⲙ̅ⲡⲉ",
+      "ⲕⲥⲱⲧⲙ̅ ⲣⲱ· ϫⲉ ⲁⲩⲣ̅ⲣⲟ ⲛ̅ⲧⲁϩⲉ ϫⲟⲟⲩ ⲛ̅ ⲟⲩϩⲏⲅⲉ-",
+      "ⲙⲱⲛ· ⲁϥⲙⲟⲟⲩⲧ ⲛ̅ ⲓ̅ⲥ̅ ⲡⲉⲕⲛⲟⲩⲧⲉ· ⲡⲁⲓ ⲛ̅ⲧⲟⲕ ⲉⲧ",
+      "⟦i⟧[Fol. 7a ⲓ̅ⲅ̅]⟦/i⟧ ⲕ̅ⲑⲁⲣⲉⲓ | ⲉ ⲣⲟϥ· ⲉⲧⲉ ϩⲏⲣⲱⲇⲏⲥ ⲡⲉ· ⲉ ⲁϥϫⲟⲟⲩ",
+      "ⲙ̅ ⲡⲓⲗⲁⲧⲟⲥ· ⲁϥⲙⲟⲟⲩⲧ ⲙ̅ⲙⲟϥ· ⲉϣϫⲉ ⲟⲩϩⲏⲅⲉ-",
+      "ⲙⲱⲛ ⲡⲉ ⲛⲧ ⲁϥϩⲱⲧⲃ̅ ⲛ̅ ⲓ̅ⲥ̅ ⲡⲉⲕⲛⲟⲩⲧⲉ· ⲉⲓⲉ ⲡⲟⲥⲱ",
+      "ⲙⲁⲗⲗⲟⲛ ⲁⲛⲅ̅ ⲟⲩⲣ̅ⲣⲟ· ϯⲛⲁⲁⲛϩⲁⲗⲓⲥⲕⲉ ⲙ̅ ⲡⲉⲓ",
+      "ⲣⲁⲛ ϩⲁ ⲣⲟⲥ ⲛ̅ ⲧⲡⲉ ϫⲉ ⲓ̅ⲥ̅· ⲙⲛ̅ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧ",
+      "ⲟⲩⲱϣⲧ̅ ⲛⲁϥ· ⲱ̅ ⲃⲓⲕⲧⲱⲣ ⲃⲱⲕ ϭⲉ ⲧⲉⲛⲟⲩ ⲛⲅ̅ ⲥⲱⲧⲙ̅",
+      "ⲛ̅ⲥⲁ ⲡⲉⲕⲉⲓⲱⲧ· ⲛⲅ̅ ⲑⲩⲥⲓⲁⲍⲉ ⲛ̅ ⲛ̅ⲛⲟⲩⲧⲉ· ⲉϣⲱⲡⲉ",
+      "ⲙ̅ⲙⲟⲛ· ϯⲛⲁⲉⲝⲱⲣⲓⲍⲉ ⲙ̅ⲙⲟⲕ ⲛ̅ⲥⲉⲙⲟⲟⲩⲧⲕ̅· ϩⲣⲱ-",
+      "ⲙⲁⲛⲟⲥ ⲇⲉ ⲁϥⲕⲟⲧϥ̅ ⲉ ⲡⲉϥϣⲏⲣⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ",
+      "ⲡⲉϫⲁϥ ⲛⲁϥ· ϫⲉ ⲙⲏ ⲙ̅ⲡ ⲉⲕⲡⲓⲑⲉ ⲟⲛ ⲉ ⲧⲣ",
+      "ⲕⲟⲩⲱϣⲧ̅ ⲛ̅ ⲛ̅ⲛⲟⲩⲧⲉ ⲙ̅ ⲡⲣ̅ⲣⲟ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ",
+      "ⲡⲉϫⲁϥ ⲙ̅ ⲡⲉϥⲉⲓⲱⲧ· ϫⲉ ⲉϣⲱⲡⲉ ⲡⲉⲕϫⲟⲉⲓⲥ ⲡⲉ",
+      "ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ· ⲙ̅ ⲡⲁ ϫⲟⲉⲓⲥ ⲁⲛ ⲁⲛⲟⲕ ⲡⲉ· ⲁⲗⲗⲁ",
+      "ⲡⲁ ϫⲟⲉⲓⲥ ⲡⲉ ⲓ̅ⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅· ⲡⲉϥⲉⲓⲱⲧ ⲇⲉ ⲁϥⲛⲟⲩϭⲥ̅",
+      "ⲉⲙⲁⲁⲧⲉ· ⲁϥⲕⲉⲗⲉⲩⲉ̅ ⲉ ⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲛ̅ ⲛⲉϥϭⲓϫ ϩⲓ",
+      "ⲡⲁϩⲟⲩ ⲙ̅ⲙⲟϥ· ⲛ̅ⲥⲉϫⲓⲧϥ̅ ⲙ̅ ⲡⲃⲟⲗ ⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲛ̅ⲥⲉ-",
+      "ⲗⲟⲅⲭⲓⲍⲉ ⲙ̅ⲙⲟϥ ⲛϥ̅ⲙⲟⲩ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉⲓ ⲅⲉⲛⲛⲁⲓⲟⲥ ⲁⲩⲙⲟⲩⲣ ⲛ̅ ⲛⲉϥϭⲓϫ",
+      "ϩⲓ ⲡⲁϩⲟⲩ ⲙ̅ⲙⲟϥ· ⲁⲩⲱ ⲁⲩϯ ⲙ̅ ⲡⲉⲭⲁⲙⲱⲥ ⲉ ⲣⲱϥ·",
+      "ⲉ ⲧⲣⲉ ⲩϫⲓⲧϥ̅ ⲉ ⲃⲟⲗ ⲛ̅ⲥⲉⲧⲁⲕⲟϥ· ⲉϥⲛⲏⲩ ⲇⲉ ⲉ ⲃⲟⲗ",
+      "ⲉϥⲟⲩⲏ̅ⲏϩ ⲛ̅ⲥⲁ ⲙ̅ⲙⲁⲧⲟⲓ· ⲁ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲣ̅ ⲡⲉⲥⲙⲟⲧ",
+      "ⲛ̅ ⲟⲩⲙⲁⲧⲟⲓ· ⲁϥⲟⲩⲟⲛϩϥ̅ ⲛⲁϥ ⲉ ⲃⲟⲗ ⲡⲉϫⲁϥ ⲛⲁϥ·",
+      "ϫⲉ ⲱ̅ ⲃⲓⲕⲧⲱⲣ ⲉⲕⲛⲁϣⲙⲉϩ ⲡⲉⲓ ⲡⲉⲑⲟⲟⲩ ⲧⲱⲛ· ⲉⲕⲕⲱ",
+      "ⲙ̅ ⲡⲉⲕⲉⲓⲱⲧ ⲉϥⲗⲩⲡⲉⲓ ⲙ̅ⲙⲟⲕ ⲛ̅ ⲧⲉⲓ ϩⲉ· ⲉⲕⲙⲉⲉⲩⲉ",
+      "ϫⲉ ⲉⲣⲉ ⲡⲉⲕⲉⲓⲱⲧ ⲙⲟⲥⲧⲉ ⲙ̅ⲙⲟⲕ· ⲙ̅ⲙⲟⲛ· ⲁⲗⲗⲁ",
+      "ⲉⲣⲉ ⲡⲉⲕⲉⲓⲱⲧ ⲙⲉ ⲙ̅ⲙⲟⲕ ⲛ̅ ϩⲟⲩⲟ̅· ⲧⲉⲛⲟⲩ ϭⲉ ⲥⲱⲧⲙ̅",
+      "ⲛ̅ⲥⲱⲓ· ⲁⲩⲱ ⲁⲛⲟⲕ ϯⲛⲁϫⲟⲟⲥ ⲙ̅ ⲡⲉⲕⲉⲓⲱⲧ ϫⲉ ⲁⲕ-"
+     ]
+    }
+   ],
+   "ours": [
+    "I have not ceased commanding you not to let me hear this name Iēsous from your mouths. If it were not for the sake of shame before your father, I would not have borne with you speaking before me. Or have you not heard that the kings before me sent word to a governor, and he killed Iēsous your God, this one you trust in — Hērōdēs (Herod) it was, who sent to Pilatos, and he killed him? If it was a governor who murdered Iēsous your God, how much more am I an emperor! I will abolish this name Iēsous from under heaven, with everyone who worships him. O Biktōr, go now and listen to your father, and sacrifice to the gods. If not, I will banish you, and they will kill you.",
+    "Hrōmanos turned to his son Apa Biktōr and said to him: Will you not even now be persuaded to worship the emperor’s gods? Apa Biktōr said to his father: If your lord is Dioklētianos, he is not my lord; my Lord is Iēsous Christ.",
+    "His father was very angry, and ordered that his hands be tied behind him, and that he be taken outside the city and speared to death. They tied the hands of this noble Apa Biktōr behind him, and put the bit in his mouth, to take him out and destroy him.",
+    "As he was going out, surrounded by soldiers, the devil took the form of a soldier and showed himself to him, and said to him: O Biktōr, how can you bear this evil, letting your father grieve you so? You think your father hates you. No — your father loves you all the more. Now, then, listen to me, and I will tell your father that you have repented, and he will stop being angry with you."
+   ]
+  },
+  {
+   "n": "13",
+   "label": "Page 13",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙⲉⲧⲁⲛⲟⲓ· ⲁⲩⲱ ϥⲛⲁⲗⲟ ⲉϥϭⲟⲛⲧ̅ ⲉ ⲣⲟⲕ· ⲙ̅ⲡⲱⲣ",
+      "ϭⲉ ⲙ̅ⲡⲣ̅ ⲣ̅ ⲁⲧ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱϥ· ϭⲱϣⲧ ⲉⲓ̈ⲥⲁⲁⲕ",
+      "ⲡϣⲏⲣⲉ ⲛ̅ ⲁⲃⲣⲁϩⲁⲙ | ϫⲉ ⲙ̅ⲡ ⲉϥⲣ̅ ⲁⲧ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ⟦i⟧[Fol. 7b ⲓ̅ⲇ̅]⟦/i⟧",
+      "ⲡⲉϥⲉⲓⲱⲧ· ⲉϥⲛⲁⲩ ⲉ ⲧϭⲟⲣⲧⲉ ⲛⲧⲡⲉ ⲙ̅ⲙⲟϥ ⲉⲥⲛⲏⲩ",
+      "ⲉ ⲡⲉⲥⲏⲧ ⲉ ϫⲱϥ· ⲧⲉⲛⲟⲩ ϭⲉ ⲙ̅ⲡⲣ̅ ⲗⲩⲡⲉⲓ ⲙ̅",
+      "ⲡⲉⲕⲉⲓⲱⲧ· ⲛⲅ̅ ϣⲱⲡⲉ ϩⲁ ⲡⲥⲁϩⲟⲩ ⲛ̅ ⲭⲁⲙ· ⲛ̅ⲧⲁϥ-",
+      "ϣⲱⲡⲉ ϩⲁ ⲡⲥⲁϩⲟⲩ ⲙ̅ ⲡⲉϥⲉⲓ̈ⲱⲧ· ϫⲉ ⲁϥϭⲱϣⲧ̅ ⲉϫⲙ̅",
+      "ⲡⲉϥⲕⲱ ⲕⲁ ϩⲏⲩ· ⲧⲉⲛⲟⲩ ϭⲉ ⲙ̅ⲡⲣ̅ ⲣ̅ ⲁⲧ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ",
+      "ⲡⲉⲕⲉⲓⲱⲧ· ⲁⲛⲟⲕ ϩⲱ ϯⲛⲁⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ ⲡⲣ̅ⲣⲟ·",
+      "ⲛϥ̅ⲁⲁⲕ ⲛ̅ ⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ",
+      "ⲙ̅ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ· ϫⲉ ⲧⲙⲛ̅ⲧ̅ⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ ⲣⲱ ⲙ̅ ⲡⲉⲓ",
+      "ⲕⲟⲥⲙⲟⲥ· ⲙ̅ⲡⲉ ⲓⲕⲁⲁⲥ ϩⲙ̅ ⲡⲁ ϩⲏⲧ· ⲉⲓ ⲙⲏ ⲧⲉⲓ ⲉ",
+      "ⲧⲙⲛ̅ⲧⲉⲣⲟ ⲙ̅ ⲡⲁ ϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅· ⲉⲩϫⲱ ⲇⲉ ⲛ̅ ⲛⲁⲓ̈·",
+      "ⲁⲩⲃⲱⲕ ⲁⲩⲧⲁⲙⲉ ⲡⲣ̅ⲣⲟ· ϫⲉ ⲁ ϩⲣⲱⲙⲁⲛⲟⲥ ϯⲁⲡⲟ-",
+      "ⲫⲁⲥⲓⲥ ⲉ ⲡⲉϥϣⲏⲣⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲉ ⲧⲣⲉ ⲩϥⲓ",
+      "ⲛ̅ⲧⲉϥⲁⲡⲉ· ⲁⲩⲱ ⲁϥⲁⲣⲓⲕⲉ ⲙ̅ ⲡⲣ̅ⲣⲟ ⲙⲛ̅ ⲛⲉϥ-",
+      "ⲛⲟⲩⲧⲉ·",
+      "Ⲇⲓⲟ̅ⲕⲗⲏϯⲁⲛⲟⲥ ⲇⲉ ⲁϥϫⲟⲟⲩ ⲙ̅ ⲡⲣⲟⲧⲉⲕⲧⲱⲣ ⲥⲛⲁⲩ ϫⲉ",
+      "ⲕⲁⲥ ⲉⲩⲉϩⲁⲣⲡⲁⲍⲉ ⲙ̅ⲙⲟϥ ⲛ̅ⲥⲉⲉⲛⲧϥ̅ ⲛⲁϥ· ⲡⲉϫⲉ",
+      "ⲡⲣ̅ⲣⲟ ⲙ̅ ⲡⲉϥⲉⲓⲱⲧ· ϫⲉ ⲁⲓⲉⲓⲙⲉ ⲙ̅ ⲡⲟⲟⲩ ϫⲉ ⲛⲅ̅",
+      "ⲟⲩⲉϣ ⲥϩⲓⲙⲉ ⲁⲛ· ⲟⲩⲇⲉ ϣⲏⲣⲉ· ⲛ̅ⲑⲉ ⲛ̅ ⲁⲛⲟⲕ ⲙⲛ̅",
+      "ⲛⲁ ⲛⲟⲩⲧⲉ· ⲙⲉⲭⲣⲓ ⲡⲉⲕϣⲏⲣⲉ ⲛ̅ ⲟⲩⲱⲧ ⲁⲕⲡⲁⲣⲁ-",
+      "ⲇⲓⲇⲟⲩ ⲙ̅ⲙⲟϥ ⲉ ⲡⲙⲟⲩ· ⲉ ⲧⲃⲏⲏⲧ· ⲁⲗⲗⲁ ⲥⲱⲧⲙ̅",
+      "ⲛ̅ⲥⲱⲓ ϩⲛ̅ ⲛⲉ ϯⲛⲁϫⲟⲟⲩ ⲛⲁⲕ ⲱ̅ ϩⲣⲱⲙⲁⲛⲟⲥ ⲥⲱⲧⲙ̅",
+      "ⲛ̅ⲥⲱⲓ ⲁⲣⲏⲩ ⲛ̅ⲧⲁ ⲡⲉⲓ ⲡⲗⲁⲛⲟⲥ ⲥⲱⲣⲙ̅ ⲙ̅ ⲡⲉϥϩⲏⲧ·",
+      "ⲉⲝⲱⲣⲓⲍⲉ ⲙ̅ⲙⲟϥ ⲉ ⲣⲁⲕⲟⲧⲉ· ⲛϥ̅ϩⲩⲡⲟⲕⲉⲓⲥⲑⲉ ⲙ̅",
+      "ⲡⲇⲓⲕⲁⲥⲧⲏⲣⲓⲟⲛ ϣⲁⲛⲧ ⲉϥⲙⲟⲩ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ",
+      "ⲁϥⲛⲟⲩϭⲥ̅· ⲁⲩⲱ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲣ̅ⲣⲟ· ϫⲉ ⲡⲣ̅ⲣⲟ ⲛ̅ ⲁⲧ",
+      "ϩⲏⲧ ⲁⲩⲱ ⲛ̅ⲥⲟϭ· ⲟⲩϩⲱⲃ ⲉⲛⲁⲛⲟⲩϥ ⲡⲉ ⲡⲁⲓ ⲉⲧ",
+      "ⲕ̅ϣⲓⲛⲉ ⲛ̅ⲥⲱϥ· ⲕⲛⲁⲣ̅ ϣⲙ̅ⲙⲟ ⲉ ⲣⲟⲛ· ⲁⲩⲱ ⲁⲛⲟⲛ",
+      "ⲛ̅ⲧⲛ̅ⲉⲓⲣⲉ ⲉ ⲣⲟⲕ :— | ⲁⲩⲱ ⲡⲉϩⲟⲩⲟ̅ ⲙ̅ ⲡⲉⲥ⳨ⲁⲧⲉⲩⲙⲁ ⟦i⟧[Fol. 8a ⲓ̅ⲉ̅]⟦/i⟧",
+      "ⲛⲁⲙⲉⲥⲧⲱⲕ· ⲁⲩⲱ̅ ⲡⲛⲟⲩⲧⲉ ⲛⲁϭⲱⲛⲧ̅ ⲉ ⲣⲟⲕ· ⲛϥ̅ⲧⲛ̅-",
+      "ⲛⲟⲟⲩ ⲛ̅ ⲧⲉϥⲟⲣⲅⲏ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱⲕ· ⲛϥ̅ⲧⲁⲕⲟ ⲛ̅ ⲧⲉⲕ-",
+      "ⲙⲛ̅ⲧⲉⲣⲟ·"
+     ]
+    }
+   ],
+   "ours": [
+    "Far from it, then — do not disobey him. Look at Isaak (Isaac) the son of Abraham, who did not disobey his father, though he saw the sword coming down upon him. Now, then, do not grieve your father, and fall under the curse of Cham (Ham), who fell under the curse of his father because he looked on his nakedness. Now, then, do not disobey your father; and I myself will entreat the emperor, and he will make you a general.",
+    "Apa Biktōr said to the devil: The generalship of this world I have never set in my heart — only the kingdom of my Lord Iēsous Christ.",
+    "As they were saying these things, people went and told the emperor that Hrōmanos had given sentence against his son Apa Biktōr, that they should take off his head; and they blamed the emperor and his gods. Dioklētianos sent two protectors to seize him and bring him to him.",
+    "The emperor said to his father: I have learned today that you do not want a wife or a son as much as me and my gods — to the point that you handed over your only son to death for my sake. But listen to me in what I will tell you. O Hrōmanos, listen to me: perhaps this deceiver has hardened his heart. Banish him to Rakote (Alexandria), and let him undergo the court until he dies.",
+    "Apa Biktōr was angry, and said to the emperor: Senseless and foolish emperor! This thing you are seeking is a good thing. You will make us strangers, and we will do it to you; and the greater part of the army will hate you; and God will be angry with you, and send his wrath upon you, and destroy your kingdom."
+   ]
+  },
+  {
+   "n": "14",
+   "label": "Page 14",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁϥϭⲱⲛⲧ̅ ⲇⲉ ⲛ̅ϭⲓ ⲡⲣ̅ⲣⲟ· ⲁϥⲕⲉⲗⲉⲩⲉ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲉ ⲧⲣⲉ",
+      "ⲩⲕⲟⲩⲛⲫⲓⲍⲉ ⲙ̅ⲙⲟϥ ϩⲛ̅ ⲛⲉϥⲁⲛⲛⲱⲛⲛⲁ· ⲉⲛⲉϥϫⲓ ⲅⲁⲣ",
+      "ⲛ̅ⲥⲉ ⲛ̅ⲁⲛⲛⲱⲛⲛⲁ· ⲁϥⲧⲣⲉ ⲩϯⲟⲩⲉⲓ ⲛⲁϥ ⲙ̅ⲙⲁⲧⲉ·",
+      "ϫⲉ ⲕⲁⲥ ⲛ̅ⲛⲉϥⲙⲟⲩ ϩⲁ ⲡⲉϩⲕⲟ· ⲁⲩϣⲁϥⲃⲟϣϥ̅ ⲛ̅",
+      "ⲧⲉϥⲙⲛ̅ⲧ̅ⲕⲟⲙⲉⲥ· ⲁϥⲧⲣⲉ ⲩⲙⲟⲩⲣ ⲛ̅ ⲛⲉϥϭⲓϫ ϩⲓ",
+      "ⲡⲁϩⲟⲩ ⲙ̅ⲙⲟϥ· ⲁϥⲙⲟⲣϥ̅ ⲉ ⲡ ⲥⲁⲧ ⲛ̅ ⲟⲩϩⲧⲱ· ⲁϥϩⲉⲕ",
+      "ⲧⲙⲏⲏⲧⲉ ⲛ̅ ⲧⲉϥⲁⲡⲉ· ⲁⲩⲱ ⲁϥⲉϣⲧ̅ ⲟⲩϣϭⲓⲗϭⲓ̈ⲗ ⲉ",
+      "ⲡⲉϥⲙⲁⲕϩ̅· ⲁⲩⲱ ⲁ ϥⲧⲟⲟⲩ ⲙ̅ⲙⲁⲧⲟⲓ ⲙⲉϩ ⲛⲉⲩϭⲓϫ",
+      "ⲛ̅ ⲃⲁ· ⲁⲩⲱ ⲛⲉⲩϩⲓⲟⲩⲉ̅ ⲉ ⲣⲟϥ· ⲉⲩⲡⲉⲣⲓⲁⲕⲉ ⲙ̅ⲙⲟϥ",
+      "ϩⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲧⲏⲣⲥ̅· ⲉϥⲕⲏ ⲕⲁ ϩⲏⲩ· ⲉⲣⲉ ⲡⲕⲩⲣⲓⲝ",
+      "ⲱϣ ⲉ ⲃⲟⲗ ϩⲁ ⲧⲉϥϩⲏ· ϫⲉ ⲛ̅ⲧⲁⲩⲣ̅ ⲛⲁⲓ ⲙ̅ ⲡⲁⲓ̈ ϫⲉ",
+      "ⲙ̅ⲡⲉ ϥⲑⲩⲥⲓⲁⲍⲉ ⲛ̅ ⲛ̅ⲛⲟⲩⲧⲉ ⲙ̅ ⲡⲣ̅ⲣⲟ· ⲁⲩⲱ ⲁⲩⲙⲉϣⲧ̅",
+      "ⲧⲡⲟⲗⲓⲥ ⲧⲏⲣⲥ̅ ⲛⲙ̅ⲙⲁϥ·",
+      "Ϩⲣⲁⲓ ⲇⲉ ϩⲛ̅ ⲥⲟⲩⲁ ⲙ̅ ⲡⲁⲣⲙⲟⲩⲧⲉ· ϩⲙ̅ ⲡϣⲟⲣⲡ̅ ⲛ̅",
+      "ⲉⲃⲟⲧ ⲛ̅ ⲧⲁⲣⲭⲏ ⲛ̅ⲧⲉⲣⲟⲙⲡⲉ ⲕⲁⲧⲁ ⲧϭⲓⲛⲱⲡ ⲛ̅ⲛⲉ-",
+      "ϩⲣⲱⲙⲁⲓⲟⲥ· ⲁ ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ ϫⲓ ⲛ̅ ⲟⲩⲭⲁⲣⲧⲏⲥ",
+      "ⲁϥⲥϩⲁⲓ ⲉ ⲣⲟϥ ⲛ̅ ⲧⲉⲓ ϩⲉ· ϫⲉ ⲁⲛⲟⲕ ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ",
+      "ⲡⲉⲧ ⲟ ⲛ̅ ϫⲟⲉⲓⲥ ⲉ ⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅ ⲉϥⲥϩⲁⲓ ⲛ̅ ϩⲁⲣ-",
+      "ⲙⲉⲛⲓⲟⲥ ⲡⲕⲱⲙⲉⲥ ⲛ̅ ⲣⲁⲕⲟⲧⲉ· ϫⲉ ϩⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲉⲧⲟⲩ-",
+      "ⲛⲁⲉⲓⲛⲉ ⲛⲁⲕ ⲙ̅ ⲡⲉⲓ ⲉⲝⲱⲙⲉⲛⲟⲥ ϫⲉ ⲃⲓⲕⲧⲱⲣ·",
+      "ⲉⲝⲉⲧⲁⲍⲉ ⲙ̅ⲙⲟϥ ⲛ̅ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ⲥⲟⲡ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲛⲅ̅",
+      "ⲛⲟϫϥ̅ ⲉ ⲡⲙ̅ⲧⲱⲕ̅ ⲛ̅ⲧⲥⲓⲟⲟⲩⲛ̅· ⲛⲅ̅ ⲣⲟⲕϩϥ̅ :— |",
+      "⟦i⟧[Fol. 8b ⲓ̅ⲋ̅]⟦/i⟧ Ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁⲩⲡⲁⲣⲁⲇⲓⲇⲟⲩ ⲙ̅ⲙⲟϥ ⲉ ⲧⲟⲟⲧⲟⲩ ⲛϥ̅-",
+      "ⲧⲟⲟⲩ ⲙ̅ⲙⲁⲧⲟⲓ· ⲉ ⲧⲣⲉ ⲩϫⲓⲧϥ̅ ⲉ ⲣⲁⲕⲟⲧⲉ· ⲉⲣⲉ",
+      "ⲟⲩⲕⲟⲗⲗⲁⲣⲓⲟⲛ ϩⲙ̅ ⲡⲉϥⲙⲁⲕϩ̅· ⲉⲣⲉ ⲟⲩⲭⲁⲙⲱⲥ",
+      "ϩⲛ̅ ⲣⲱϥ· ⲁⲩⲱ ⲉⲣⲉ ⲟⲩⲡⲁⲓⲇⲁⲓⲥ ϩⲛ̅ ⲛⲉϥⲟⲩⲉⲣⲏⲏⲧⲉ·",
+      "ⲉϥⲕⲏ ⲕⲁ ϩⲏⲩ ⲉⲣⲉ ⲟⲩⲫⲓⲙⲓⲛⲁⲣⲓⲟⲛ ϩⲛ̅ ⲣⲁⲧϥ̅· ⲁⲩⲱ",
+      "ⲉⲣⲉ ⲙ̅ ⲙⲁⲧⲟⲓ ϩⲃⲟⲣⲃⲣ̅ ⲙ̅ⲙⲟϥ·",
+      "Ⲡϩⲁⲅⲓ̈ⲟⲥ ⲇⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲡⲉϫⲁϥ ⲛ̅ⲙ̅ⲙⲁⲧⲟⲓ ⲉⲧⲧⲟ ⲉ",
+      "ⲣⲟϥ ϫⲉ ⲛⲁ ⲥⲛⲏⲩ· ⲁⲗⲱⲧⲛ̅ ⲉⲧⲉⲧⲛ̅ⲟ ⲛ̅ⲟⲩⲁϩⲓⲏⲧ",
+      "ⲉ ⲣⲟⲓ ⲛ̅ ⲧⲉⲓ ϩⲉ ⲧⲏⲣⲥ̅· ⲁⲩⲱ ⲉⲧⲉⲧⲛ̅ϣⲧⲟⲣⲧⲣ̅ ⲙ̅ⲙⲟⲓ·",
+      "ⲟⲩ ⲡⲉ ⲡⲓⲉⲑⲟⲟⲩ ⲛ̅ⲧ ⲁⲓⲁⲁϥ ⲛⲏⲧⲛ̅· ⲉⲧⲉⲧⲛ̅ⲣⲁϣⲉ ⲉ",
+      "ϩⲣⲁⲓ ⲉ ϫⲱⲓ ⲛ̅ ⲧⲉⲓ ϩⲉ ⲧⲏⲣⲥ̅· ⲛ̅ ⲙ̅ⲙⲟⲛ ⲁⲓⲃⲗⲁⲡⲧⲉⲓ",
+      "ⲙ̅ⲙⲱⲧⲛ̅ ⲉⲛⲉϩ· ⲏ̅ ⲁⲓϫⲓ ⲟⲩⲁ̅ ⲛ̅ϭⲟⲛ̅ⲥ̅ ⲉⲛⲉϩ· ⲉϣⲱⲡⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "The emperor was angry, and at once ordered that he be deprived of his rations. For he received sixty rations; he had them give him only one, so that he would not die of hunger. They stripped him of his rank of count. He had his hands tied behind him, tied him to the tail of a horse, shaved the middle of his head, hung a bell on his neck; and four soldiers filled their hands with rods and beat him, leading him naked round the whole city, with the herald crying out before him: This is what is done to the man who did not sacrifice to the emperor’s gods. And the whole city hated him with them.",
+    "On the first of Parmoute, the first month of the beginning of the year by the reckoning of the Romans, Dioklētianos took a paper and wrote on it thus: I, Dioklētianos, lord of the whole world, write to Armenios (Armenius) the count of Rakote: in the hour they bring you this wicked man named Biktōr, examine him three times; after that throw him into the furnace of the bath, and burn him.",
+    "And at once they handed him over to four soldiers to take him to Rakote, with an iron collar on his neck, and a bit in his mouth, and fetters on his feet, naked, with a muzzle at his feet (?), and the soldiers driving him on.",
+    "The holy Apa Biktōr said to the soldiers who had charge of him: My brothers, how long will you be so cruel to me, and trouble me? What evil have I done to you, that you rejoice over me like this? Have I ever harmed you, or wronged one of you ever? If only my Lord would make my road straight — not only for you, but for everyone!"
+   ]
+  },
+  {
+   "n": "15",
+   "label": "Page 15",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁϩⲉⲛ̅ⲛⲉ ⲡⲁ ϫⲥ̅ ⲥⲟⲟⲩⲧⲛ̅ ⲛ̅ ⲧⲁ ϩⲓⲏ̅· ⲟⲩ ⲙⲟⲛⲟⲛ ϫⲉ",
+      "ⲛ̅ⲧⲱⲧⲛ̅ ⲁⲗⲗⲁ ⲟⲩⲟⲛ ⲛⲓ̈ⲙ· ⲙ̅ⲡⲱⲣ ϭⲉ ⲛⲁ ⲥⲛⲏⲩ",
+      "ⲙ̅ⲡⲣ̅ ⲣⲁϣⲉ ⲙ̅ⲙⲟⲓ· ϫⲉ ⲁ ϩⲉⲛⲡⲉⲑⲟⲟⲩ ⲧⲱⲟⲩⲛ ⲉ",
+      "ϫⲱⲓ· ϥⲥⲏϩ ⲅⲁⲣ ϫⲉ ⲙ̅ⲡⲣ̅ ⲣⲁϣⲉ ⲛ̅ ⲟⲩⲁ̅ ⲉⲁϥⲙⲟⲩ·",
+      "ⲁⲗⲗⲁ ⲁⲣⲓ ⲡⲙⲉⲉⲩⲉ ϫⲉ ⲧⲛ̅ⲛⲁⲙⲟⲩ ⲧⲏⲣⲛ̅· ⲁⲗⲗⲁ",
+      "ϫⲉ ⲁⲓⲣ̅ ⲙⲁⲧⲟⲓ ⲛⲙ̅ⲙ̅ⲏⲧⲛ̅ ⲛ̅ ⲟⲩϩⲟⲟⲩ ⲛ̅ⲟⲩⲱⲧ ⲙ̅ⲡⲣ̅",
+      "ⲁⲁⲥ ⲉ ⲧⲃⲏⲏⲧ· ⲁⲗⲗⲁ ⲁⲣⲓⲥ ⲉ ⲧⲃⲉ ⲡⲛⲟⲩⲧⲉ ⲛ̅ⲧⲉⲧⲛ̅",
+      "ⲃⲱϣ ⲛⲁⲓ ⲙ̅ ⲡⲉⲭⲁⲙⲱⲥ· ⲛ̅ⲧⲁϫⲉ ⲡⲉⲓ ϣⲁϫⲉ ⲉ",
+      "ⲧⲁ ⲙⲁⲁⲩ· ⲙ̅ⲙⲁⲧⲟⲓ ⲇⲉ ⲁⲩⲙ̅ⲕⲁϩ ⲛ̅ ϩⲏⲧ· ⲁⲩⲃⲱϣ",
+      "ⲙ̅ ⲡⲉⲭⲁⲙⲱⲥ ϩⲛ̅ ⲣⲱϥ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲁϥϯ ⲡⲉϥⲟⲩⲟⲓ",
+      "ⲉ̅ ϩⲟⲩⲛ ⲉ ⲡⲉϥⲏⲓ :—",
+      "Ⲧⲉϥⲙⲁⲁⲩ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ⲥⲛⲁⲩ ⲉ̅ ⲣⲟϥ ⲁⲥϣⲧⲟⲣⲧⲣ̅ ϩⲣⲁⲓ",
+      "ⲛ̅ ϩⲏⲧⲥ̅· ⲁⲥⲧⲱⲟⲩⲛ ϩⲓϫⲙ̅ ⲡⲉⲥⲑⲣⲟⲛⲟⲥ· ⲡⲉϫⲁⲥ ϫⲉ",
+      "ⲛ̅ⲧⲟⲕ ⲡⲉ ⲡⲁ ϣⲏⲣⲉ ⲃⲓⲕⲧⲱⲣ | ⲡⲟⲩⲟ̅ⲉⲓⲛ ⲛ̅ ⲛⲁ ⲃⲁⲗ· ⟦i⟧[Fol. 9a ⲓ̅ⲍ̅]⟦/i⟧",
+      "ⲛⲉⲥⲛⲁⲩ ⲉ ⲣⲟϥ ⲉϥⲕⲏ ⲕⲁ ϩⲏⲩ· ⲉϥϫⲓ ⲡⲉⲛⲓⲡⲉ ⲉ",
+      "ⲛⲉϥϭⲓϫ ⲙⲛ̅ ⲛⲉϥⲟⲩⲣⲏⲏⲧⲉ· ⲡⲉϫⲁⲥ ⲛⲁϥ· ϫⲉ ⲉ ⲧⲃⲉ",
+      "ⲟⲩ ⲕϣⲟⲟⲡ ⲛ̅ ⲧⲉⲓ ϩⲉ· ⲱ̅ ⲡⲁ ϣⲏⲣⲉ ⲃⲓⲕⲧⲱⲣ· ⲡⲗⲏⲛ",
+      "ⲁ ⲧⲁ ⲯⲩⲭⲏ ϣⲧⲟⲣⲧⲣ̅ ⲉⲓⲛⲁⲩ ⲉ ⲣⲟⲕ ⲛ̅ ⲧⲉⲓ ϩⲉ· ⲙⲏ",
+      "ⲛ̅ⲧⲁⲕⲗⲓⲃⲉ· ⲏ̅ ⲛ̅ⲧⲁ ⲡⲣ̅ⲣⲟ ⲕⲁⲧⲁⲕⲣⲓⲛⲉ ⲙ̅ⲙⲟⲕ ⲉⲩ-",
+      "ⲛⲟⲩⲃ· ϫⲉ ⲉϥⲛⲁⲣ̅ ⲛⲁⲓ ⲛⲁⲕ· ⲡϩⲁⲅⲓⲟⲥ ⲇⲉ ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ ⲡⲉϫⲁϥ ⲛ̅ ⲧⲉϥⲙⲁⲁⲩ· ϫⲓ ⲣⲓⲙⲉ ⲛⲉ ⲱ̅ ⲧⲁ",
+      "ⲙⲁⲁⲩ· ϫⲉ ⲉⲩⲛⲁϥⲓ ⲙ̅ ⲡⲣⲁⲛ ⲛ̅ ⲃⲓⲕⲧⲱⲣ ⲉ ⲃⲟⲗ ϩⲙ̅",
+      "ⲡⲟⲩⲏⲓ ⲙ̅ ⲡⲟⲟⲩ :—",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲓ ⲧⲁ ⲙⲁⲁⲩ· ⲛ̅ⲧⲁϫⲱ ⲛ̅ ⲛⲁϣⲁϫⲉ",
+      "ⲉⲧ ϩⲟⲗϭ̅ ⲉ ϩⲟⲩⲛ ⲉⲛⲟⲩⲙⲁⲁϫⲉ· ϩⲁ ⲑⲉ ⲙⲉⲛ ⲛ̅ ϩⲱⲃ",
+      "ⲛⲓⲙ ⲁⲣⲓ ϩⲟⲧⲉ ϩⲏⲧϥ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲛ̅ⲧⲉ ϯⲉⲟⲟⲩ ⲛ̅",
+      "ⲛⲉϥⲡⲉⲧ ⲟⲩⲁⲁⲃ· ⲛⲉϥⲥⲁⲃⲃⲁⲧⲟⲛ ⲧⲃ̅ⲃⲟⲟⲩ· ⲛ̅ⲛⲏⲥⲧⲓⲁ",
+      "ϩⲁⲣⲉϩ ⲉ ⲣⲟⲟⲩ· ⲙ̅ⲡⲣ̅ ⲟⲃϣⲉ ⲉ̅ ⲛⲉⲭⲏⲣⲁ ⲙⲛ̅ ⲛⲟⲣ-",
+      "ⲫⲁⲛⲟⲥ· ϫⲉ ϫⲓⲛ ⲙ̅ ⲡⲟⲟⲩ ⲉ̅ⲑⲏ· ⲉⲓⲛⲁϣⲱⲡⲉ ⲛ̅",
+      "ⲟⲣⲫⲁⲛⲟⲥ· ⲛ̅ ⲁⲧ ⲉⲓⲱⲧ ⲛ ⲁⲧ ⲙⲁⲁⲩ· ϫⲉ ⲕⲁⲥ",
+      "ⲧⲙⲛ̅ⲧⲛⲁ ⲉⲧ ⲣ̅ ⲛⲁⲁⲥ ⲙ̅ ⲡⲉⲓ ⲙⲁ· ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲛⲁⲧⲁⲁⲥ ⲉ ⲡϩⲏⲧ ⲛ̅ ⲟⲩⲁ· ⲛϥ̅ⲁⲁⲥ ⲛⲙ̅ⲙⲁⲓ ϩⲱ ϩⲙ̅",
+      "ⲡⲙⲁ ⲉ ϯⲛⲁⲃⲱⲕ ⲉ ⲣⲟϥ· ⲉ ⲃⲟⲗ ϫⲉ ⲙⲛ̅ ⲡⲉⲧⲟ ⲛ̅",
+      "ⲛⲟϭ ⲉ ⲧⲁⲅⲁⲡⲏ· ⲛⲉⲧ ϣⲱⲛⲉ ϭⲙ̅ ⲡⲉⲩϣⲓⲛⲉ·"
+     ]
+    }
+   ],
+   "ours": [
+    "Do not, my brothers, rejoice over me because evils have risen against me. For it is written: Do not rejoice over one who has died; but remember that we will all die. But since I was a soldier with you for one day, do not do it for my sake, but do it for God’s sake, and loose the bit for me, so that I may say this word to my mother. The soldiers were grieved, and loosed the bit from his mouth; and he turned into his house.",
+    "When his mother saw him, she was troubled within herself. She rose from her throne and said: Is it you, my son Biktōr, the light of my eyes? She saw him naked, with the irons on his hands and his feet, and said to him: Why are you like this, O my son Biktōr? My soul is troubled seeing you like this. Have you gone mad? Or has the emperor condemned you to a fine in gold, that he should do these things to you?",
+    "The holy Apa Biktōr said to his mother: Weep, O my mother; for they will take the name of Biktōr out of your house today. Now then, listen to me, my mother, and let me say my sweet words in your ears. Before everything, fear God, and give glory to his holy ones. Keep his sabbaths pure; keep the fasts. Do not forget the widows and the orphans; for from this day on I will become an orphan, without father or mother — so that the mercy you show in this place, God may put in someone’s heart to do for me in the place I am going to. For there is nothing greater than love. Visit the sick."
+   ]
+  },
+  {
+   "n": "16",
+   "label": "Page 16",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϯϩⲓⲱⲱϥ ⲛ̅ ⲟⲩⲁ̅ ⲉϥⲕⲏ ⲕⲁ ϩⲏⲩ· ⲧⲥⲉ ⲟⲩⲁ ⲉϥⲟⲃⲉ·",
+      "ϣⲡ̅ ⲟⲩϣⲙ̅ⲙⲟ ⲉⲣⲟ· ⲉ ⲃⲟⲗ ϫⲉ ⲉⲓⲛⲁϣⲱⲡⲉ ϩⲱⲛ",
+      "ϣⲙ̅ⲙⲟ· ϫⲓⲛ ⲡⲟⲟⲩ ⲉ ⲃⲟⲗ· ϫⲉ ⲕⲁⲥ ⲉⲣⲉ ⲡⲉⲥⲙⲟⲩ",
+      "ⲛ ⲥⲁⲣⲣⲁ ϣⲱⲡⲉ ϩⲓϫⲱ· ⲛⲉ ⲛⲧ ⲁⲓϫⲟⲟⲩ ⲉⲣⲟ ⲱ̅",
+      "ⲧⲁ ⲙⲁⲁⲩ ⲡⲛⲟⲩⲧⲉ ⲣⲱϣⲉ ⲉ ⲧⲟⲩⲯⲩⲭⲏ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲱ̅ ⲧⲁ ⲙⲁⲁⲩ· ⲁⲓⲟⲩⲱ ⲉⲓⲉⲓⲙⲉ· ϫⲉ ϯⲛⲁⲕ-",
+      "ⲧⲟⲓ ⲁⲛ ⲉ ⲛⲁⲩ ⲉⲣⲟ ϫⲓⲛ ⲡⲉⲓ ⲛⲁⲩ· ⲁⲩⲱ ⲉϣⲱⲡⲉ",
+      "ϯⲟⲛϩ̅· ⲛ̅ϯⲥⲱⲧⲙ̅ ϫⲉ ⲁⲓⲙⲟⲩ· ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡⲁ",
+      "ⲡⲁ ⲥⲱⲙⲁ· ⲛ̅ϯⲉⲛⲧϥ̅ ⲉ ⲡⲉⲓ ⲙⲁ· ⲙ̅ⲡⲣ̅ ⲉⲓⲛⲉ |",
+      "⟦i⟧[Fol. 9b ⲓ̅ⲏ̅]⟦/i⟧ ⲛ̅ⲑⲉ ⲙ̅ ⲡⲁ ⲉⲓⲱⲧ ⲙ̅ ⲙⲁⲥ̅ⲧ̅ ϣⲏⲣⲉ· ⲁⲗⲗⲁ ϣⲱⲡⲉ",
+      "ⲛ̅ⲧⲟ ⲛ̅ ⲛⲁⲏⲧ· ⲛ̅ⲧⲉ ϯⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙ̅ ⲡⲉϩⲟⲟⲩ",
+      "ⲙⲛ̅ ⲧⲉⲩϣⲏ· ϫⲉ ⲕⲁⲥ ⲉϥⲛⲁⲣ̅ ⲟⲩⲛⲁ ⲛⲙ̅ⲙⲉ ⲙ̅",
+      "ⲡⲉϩⲟⲟⲩ· ⲛ̅ⲧ ⲟⲩⲁⲛⲁⲅⲕⲏ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲥⲙⲟⲩ ⲉⲣⲟ· ⲛ̅ⲑⲉ ⲛ̅ⲧⲁⲣ ϯ",
+      "ⲙ̅ⲧⲟⲛ ⲛⲁⲓ ⲙ̅ ⲡⲁⲕⲟⲩⲓ ⲛ̅ ⲟⲩⲟ̅ⲉⲓϣ· ⲛ̅ⲧ ⲁⲓⲁⲁϥ",
+      "ϩⲁϩⲧⲏ· ⲉⲣⲉ ⲧⲁ ⲯⲩⲭⲏ ⲙⲟⲧⲛ̅ ⲉ ⲣⲟⲛ ϩⲙ̅ ⲡⲓⲁⲓⲱⲛ·",
+      "ⲧⲉⲛⲟⲩ ϭⲉ ⲉⲓⲛⲁⲃⲱⲕ ⲉⲩⲕⲁϩ ⲛ̅ ϣⲙ̅ⲙⲟ· ⲁⲩⲱ",
+      "ⲟⲩⲡⲟⲗⲓⲥ ⲛ̅ ⲧⲱⲓ̈ ⲁⲛ ⲧⲉ ⲛ̅ⲧⲁϣⲱⲡⲉ ⲉⲓⲧⲱⲃϩ̅ ⲙ̅",
+      "ⲡⲟⲩⲁ̅ ⲡⲟⲩⲁ̅ ⲉⲓⲟ̅ ⲛ̅ ϣⲙ̅ⲙⲟ ⲛ̅ ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ ⲛ̅ ⲁⲧ",
+      "ⲣⲱⲙⲉ· ⲁⲗⲏⲑⲱⲥ ⲱ̅ ⲧⲁ ⲙⲁⲁⲩ· ⲁⲓⲣ̅ ⲑⲉ ⲛ̅ ⲟⲩⲟⲣ̅-",
+      "ⲫⲁⲛⲟⲥ ⲛ̅ ⲁⲧ ⲉⲓⲱⲧ ⲛ̅ ⲁⲧ ⲙⲁⲁⲩ· ⲟⲩⲣⲱⲙⲉ ⲙ̅ ⲡⲟⲟⲩ",
+      "ⲉϥϣⲁⲛⲃⲱⲕ ⲉ ⲡϣⲙ̅ⲙⲟ· ⲉⲓⲧⲉ ϩⲛ̅ ⲟⲩⲡⲣⲁⲅⲙⲁϯⲁ̅",
+      "ⲏ̅ ⲕⲉ ϩⲱⲃ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲉϥϣⲁⲛⲕⲧⲟϥ ⲉ ⲡⲉϥⲏⲓ ⲛϥ̅ϩⲉ",
+      "ⲉ ⲛⲉϥⲣⲱⲙⲉ ⲙⲛ̅ ⲛⲉϥⲉⲓⲟ̅ⲧⲉ ⲙⲛ̅ ⲛⲉϥⲥⲩⲛⲅⲉⲛⲏⲥ",
+      "ⲉⲩⲟ̅ⲛϩ̅· ⲕⲁⲛ ⲉ ⲁϥϣⲡ̅ ϩⲉⲛⲙⲟⲕϩⲥ̅ ϩⲓ ⲡϣⲙ̅ⲙⲟ·",
+      "ⲙⲉϥⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲛ̅ ⲛ̅ϩⲓⲥⲉ· ϫⲉ ⲁϥϩⲉ ⲉ ⲛⲉϥⲣⲱⲙⲉ",
+      "ⲧⲏⲣⲟⲩ ⲉⲩⲛⲁϩⲙ̅ ⲉ ⲃⲟⲗ· ⲟⲩⲁ ⲇⲉ ⲉϥϣⲁⲛⲃⲱⲕ ⲉ ⲡϣⲙ̅-",
+      "ⲙⲟ· ⲛϥ̅ϣⲱⲡⲉ ϩⲙ̅ ⲡϣⲙ̅ⲙⲟ ϣⲁⲛⲧϥ̅ ⲙⲟⲩ· ⲡⲁⲓ",
+      "ⲡⲉ ⲡⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ ⲛ ⲁⲧ ⲣⲱⲙⲉ :— ⲛⲁⲙⲉ ⲁⲛⲟⲕ ⲡⲉ",
+      "ⲡⲁⲓ ⲙ̅ ⲡⲟⲟⲩ· ⲉⲓⲛⲁⲣ̅ ϣⲙ̅ⲙⲟ ⲉ̅ⲣⲟ :— ⲁⲩⲱ ⲉ ⲛⲁ",
+      "ⲡⲁⲏⲓ ⲧⲏⲣⲟⲩ· ⲡⲟⲩⲟⲩϫⲁⲓ ⲱ̅ ⲧⲁ ⲙⲁⲁⲩ ⲙ̅ⲡⲣ̅",
+      "ⲁⲙⲉⲗⲉⲓ ⲉ ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡⲁ ⲥⲱⲙⲁ· ⲉⲓϣⲁⲛⲙⲟⲩ",
+      "ⲙ̅ⲡⲣ̅ ⲟⲃϣⲉ ⲉ ⲧⲁⲙⲛ̅ⲧϣⲏⲣⲉ· ⲁⲣⲓ ⲡⲙⲉⲉⲩⲉ ⲱ̅ ⲧⲁ",
+      "ⲙⲁⲁⲩ· ϫⲉ ⲁⲓⲣ̅ ⲯⲓⲥ ⲛ̅ⲉⲃⲟⲧ ϩⲛ̅ ⲧⲟⲩⲕⲁⲗⲁϩⲏ ϣⲁⲛⲧ"
+     ]
+    }
+   ],
+   "ours": [
+    "Clothe the one who is naked. Feed the one who is hungry. Welcome a stranger to you, for from this day on I too will become a stranger — so that the blessing of Sarra (Sarah) may come upon me. If you do these things I have told you, O my mother, God will be enough for your soul.",
+    "Now, then, O my mother, I have come to know that I will not return to see you from this time. And whether I live or you hear that I have died (?), seek out my body and bring it to this place. Do not be like my father, who hates his son; but be merciful, and give glory to God day and night, so that he may have mercy on you in the day of need. Now may God bless you, as you have given me rest for the little time I spent with you; may my soul meet with you in the age to come.",
+    "Now, then, I am going to a strange land, and a city that is not mine, to stay there begging from one person after another, a stranger, a wretched man with no one. Truly, O my mother, I have become like an orphan without father or mother. A man today, if he goes abroad, whether on business or some other matter, afterwards returns to his house and finds his people and his parents and his kinsfolk alive; even if he suffered hardships abroad, he no longer remembers the toils, because he has found all his people safe. But one who goes abroad and stays abroad until he dies — that is the wretched man with no one. Truly that is I, today. I will become a stranger to you and to all my household.",
+    "By your safety, O my mother, do not neglect to seek out my body. If I die, do not forget my sonship. Remember, O my mother, that I spent nine months in your womb until you bore me, and three years drinking of your breasts."
+   ]
+  },
+  {
+   "n": "17",
+   "label": "Page 17",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲣ̅ ϫⲡⲟⲓ· ⲁⲩⲱ ϣⲟⲙⲧⲉ ⲛ̅ⲣⲟⲙ[ⲡⲉ] ⲉⲓⲥⲱ ⲛⲅ̅ ⲛ̅",
+      "ⲛ̅ⲛⲟⲩⲉⲕⲓⲃⲉ· ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁ ⲧⲉϥⲙⲁⲁⲩ ⲙⲛ̅ ⲛⲉϥ-",
+      "ϩⲙ̅ϩⲁⲗ ⲣⲓ̈ⲙⲉ· ϫⲉ ⲟⲩⲣⲙ̅ⲣⲁϣ ⲡⲉ ⲉϥⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ",
+      "ⲡⲕⲟⲩⲓ ⲙⲛ̅ ⲡⲛⲟϭ· ⲧⲉϥⲙⲁⲁⲩ ⲇⲉ ⲡⲉϫⲁⲥ· ϫⲉ ϭⲱϣⲧ̅",
+      "ⲉ ⲣⲟⲓ ⲱ̅ ⲡⲁ ϣⲏⲣⲉ ⲃⲓⲕⲧⲱⲣ· ⲟⲩ ⲡⲉ ⲛⲧⲁϥϣⲱⲡⲉ",
+      "ⲙ̅ⲙⲟⲕ ⲙⲏ ⲛ̅ⲧⲁ ⲡⲣ̅ⲣⲟ ⲕⲁⲧⲁⲇⲓⲕⲓⲥⲉ ⲙ̅ⲙⲟⲕ ϩⲁ ⲟⲩ |",
+      "ⲛⲟⲩⲃ· ⲏ̅ ⲟⲩϩⲁⲧ· ϫⲉ ⲉϥⲉⲉⲓⲣⲉ ⲛⲁⲕ ϩⲓ̈ ⲛⲁⲓ· ⲏ̅ ⲛ̅ⲧ ⟦i⟧[Fol. 10a ⲓ̅ⲑ̅]⟦/i⟧",
+      "ⲁϥϫⲟⲟⲩⲕ ⲉⲩⲡⲟⲗⲓⲥ ⲉⲥⲟⲩⲏⲏⲩ· ⲙⲁⲧⲁⲙⲟⲓ ϫⲉ ⲉ ⲧⲃⲉ",
+      "ⲟⲩ ⲉⲕϣⲟⲟⲡ ϩⲙ̅ ⲡⲉⲓ ⲧϭⲁ[ⲉ]ⲓⲟ· ⲙⲁⲧⲁⲙⲟⲓ ϫⲉ ⲕⲁⲥ",
+      "ⲉⲓϣⲁⲛϯ ⲛ̅ ⲧⲁ ⲯⲩⲭⲏ ϯⲛⲁⲛⲟⲩϩⲙ̅ ⲙ̅ⲙⲟⲕ· ⲙⲏ ⲙ̅",
+      "ⲡⲉⲕⲉⲓⲱⲧ ϣⲟⲟⲡ ⲁⲛ ϩⲙ̅ ⲡⲡⲁⲗⲗⲁϯⲟⲛ· ϫⲉ ⲉⲣⲉ ⲡⲣ̅ⲣⲟ",
+      "ⲛⲁⲣ̅ ⲛⲁⲓ̈ ⲛⲁⲕ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ⲛ̅ⲧⲉϥⲙⲁⲩ· ϫⲉ ⲛ̅ⲧⲁⲛⲁⲓ ⲧⲏⲣⲟⲩ",
+      "ϣⲱⲡⲉ ⲙ̅ⲙⲟⲓ ⲉ ⲧⲃⲉ ⲡⲁ ⲉⲓⲱⲧ· ⲁⲗⲗⲁ ⲉⲣⲉ ⲡϫⲥ̅ ⲕⲱ",
+      "ⲛⲁϥ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩⲙⲉ ⲱ̅ ⲧⲁ ⲙⲁⲁⲩ· ⲛ̅ⲥⲁ ⲃⲏⲗ ϫⲉ",
+      "ⲡⲣ̅ⲣⲟ ⲡⲉ· ⲁ ⲡⲁ ⲉⲓⲱⲧ ϥⲓ ⲛ̅ ⲧⲁ ⲁⲡⲉ· ⲁⲛϣⲙ̅ⲙⲟ",
+      "ϣⲛ̅ϩⲧⲏⲩ ϩⲁ ⲣⲟⲓ· ⲙ̅ⲡⲉ ⲡⲁ ⲉⲓⲱⲧ ϣⲛ̅ϩⲧⲏϥ ϩⲁ ⲣⲟⲓ·",
+      "ϩⲣⲁⲓ ϩⲛ̅ ⲧⲉⲓ ⲣⲟⲙⲡⲉ ⲱ̅ ⲧⲁ ⲙⲁⲁⲩ· ⲡⲁ ⲉⲓⲱⲧ",
+      "ⲛⲁⲣϣⲟⲩ ⲙⲏ ⲛϥ̅ⲙⲟⲩ· ⲇⲓⲟ̅ⲕⲗⲏⲇⲓⲁⲛⲟⲥ ⲛⲁⲣ̅ ⲃⲗ̅ⲗⲉ",
+      "ⲙ̅ⲡⲁⲧⲉ ϥⲙⲟⲩ· ⲛϥ̅ϣⲱⲡⲉ ⲉϥϣⲡ̅ ⲛⲁ ϩⲓⲣⲛ̅ ⲧⲡⲩⲗⲏ",
+      "ⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲁⲛϯⲟⲭⲉⲓⲁ· ⲛ̅ⲧⲉ ⲡⲉϥⲥⲡⲉⲣⲙⲁ ϥⲱⲧⲉ",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩϭⲉⲡⲏ· ϫⲉ ⲁϥⲇⲓⲱⲕⲉⲓ ⲛ̅ⲥⲁ ⲡⲣⲁⲛ ⲙ̅",
+      "ⲡϫⲥ̅ ⲓⲥ̅· ⲟⲩⲟⲓ ⲛ̅ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧ ⲛⲁⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱϥ· ϫⲉ",
+      "ⲡⲉⲩⲙⲁ ⲛ̅ ϣⲱⲡⲉ ⲡⲉ ⲧϣⲱⲧⲉ ⲙ̅ ⲡⲛⲟⲩⲛ ϣⲁ ⲉⲛⲉϩ·",
+      "ⲙⲛ̅ ⲡⲉⲩⲉⲓⲱⲧ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ· ⲧⲉϥⲙⲁⲁⲩ ⲇⲉ ⲡⲉϫⲁⲥ",
+      "ⲛⲁϥ· ϫⲉ ⲙⲏ ⲛⲅ̅ ⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ϩⲙ̅ ⲡⲕⲉ ⲉ̅ⲃⲟⲧ",
+      "ⲉⲧ ⲛⲏⲩ ⲉⲓⲛⲁϫⲓ ϩⲱⲛ ⲛⲁⲕ ⲛ̅ⲧⲉⲕϣⲉⲗⲉⲉⲧ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ⲛ̅ ⲧⲉϥⲙⲁⲁⲩ· ϫⲉ ⲧⲁ ⲙⲁⲁⲩ",
+      "ⲁ ϣⲉⲗⲉⲉⲧ ⲟⲩⲉⲓⲛⲉ ⲉ ⲣⲟⲓ· ⲁⲩⲱ ⲁ ⲙⲛ̅ⲧ̅ⲣⲙ̅ⲙⲁⲟ",
+      "ⲛⲓⲙ ⲟⲩⲉⲓⲛⲉ ⲛ̅ ⲧⲟⲟⲧ· ϥⲥⲏϩ ⲅⲁⲣ ϫⲉ ⲡⲕⲟⲥⲙⲟⲥ",
+      "ⲛⲁⲡⲁⲣⲁⲅⲉ ⲙⲛ̅ ⲛⲉϥ ⲉⲡⲓⲑⲩⲙⲓⲁ· ⲡⲉⲧ ⲉⲓⲣⲉ ⲇⲉ",
+      "ⲛ̅ⲧⲟϥ ⲙ̅ ⲡⲟⲩⲱϣ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϥⲛⲁϣⲱⲡⲉ ϣⲁ",
+      "ⲉⲛⲉϩ· Ⲧⲉⲛⲟⲩ ϭⲉ ⲧⲁ ⲙⲁⲁⲩ· ⲁⲣⲓⲣⲉ ⲙ̅ ⲡⲟⲩⲱϣ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ· ϫⲉ ⲉⲣⲁⲱ̅ⲛϩ̅ ϣⲁ ⲉⲛⲉϩ· ⲡⲛⲟⲩⲃ ⲅⲁⲣ ⲙⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "At once his mother and his servants wept, because he was a gentle man who listened to small and great alike. His mother said: Look at me, O my son Biktōr. What has happened to you? Has the emperor condemned you for gold or silver, that he should do these things to you? Or has he sent you to a desolate city? Tell me why you are in this disgrace; tell me, so that if I must give my life, I will save you. Is your father not in the palace, that the emperor should do these things to you?",
+    "Apa Biktōr said to his mother: All these things have happened to me because of my father. But may the Lord truly forgive him, O my mother. It was not the emperor: it was my father who took my head (?). Strangers have had pity on me; my father has had no pity on me.",
+    "In this year, O my mother, my father will be in need, and he will die. Dioklēdianos will go blind before he dies, and will be begging at the gate of the city of Antiochia (Antioch), and his seed will be wiped out swiftly, because he persecuted the name of the Lord Iēsous. Woe to everyone who will obey him; for their dwelling place is the pit of the abyss for ever, with their father the devil.",
+    "His mother said to him: Do you not know that in the coming month I am to take your bride for you? Apa Biktōr said to his mother: My mother, the bride has gone far from me, and all riches have gone far from me. For it is written: The world will pass away with its desires; but whoever does the will of God will remain for ever. Now, then, my mother, do the will of God, so that you may live for ever. For gold and silver will change."
+   ]
+  },
+  {
+   "n": "18",
+   "label": "Page 18",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡϩⲁⲧ ⲛⲁⲣ̅ ϣⲓⲃⲉ· ⲛ̅ϩⲟⲓⲧⲉ ⲛⲁⲣ̅ ϩⲟⲟⲗⲉ· ⲡⲣⲱⲙⲉ",
+      "ⲛⲁⲙⲟⲩ ⲛϥ̅ⲣ̅ ϭⲁⲓⲉ ϩⲛ̅ ⲛ̅ⲧⲁⲫⲟⲥ· ⲛ̅ⲧⲉ ⲡⲉϥⲣ̅ ⲡⲙⲉⲉⲩⲉ",
+      "ⲧⲁⲕⲟϥ ϩⲓϫⲙ̅ ⲡⲕⲁϩ· ⲡⲇⲓⲕⲁⲓⲟⲥ ⲇⲉ ⲛ̅ⲧⲟϥ ⲛⲁⲕⲓⲙ",
+      "⟦i⟧[Fol. 10b ⲕ̅]⟦/i⟧ ⲁⲛ ϣⲁ ⲉⲛⲉϩ :— | ⲱ̅ ⲧⲁ ⲙⲁⲁⲩ· ⲙ̅ⲡⲣ̅ ϫⲟⲟⲥ ϩⲙ̅",
+      "ⲡⲟⲩϩⲏⲧ ϫⲉ ⲟⲩⲛ̅ⲧ ⲟⲩⲭⲣⲏⲙⲁ ⲙ̅ⲙⲁⲩ· ϫⲉ ⲟⲩⲗⲁⲁⲩ",
+      "ⲡⲉ ⲛ̅ ⲛⲁϩⲣⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲡⲉ ⲣ̅ ⲟⲩϩⲏⲕⲉ ⲛ̅ⲣⲙ̅ⲙⲁⲟ̅·",
+      "ⲁⲩⲱ ⲟⲩⲣⲙ̅ⲙⲁⲟ̅ ⲛ̅ ϩⲏⲕⲉ· ⲙ̅ⲡⲁⲧⲉ ⲡⲣⲏ ϩⲱⲧⲡ̅ ⲙ̅",
+      "ⲡⲟⲟⲩ· ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲁϥϯ ⲡⲉϥⲟⲩⲟⲓ ϫⲉ ⲉϥⲛⲁⲃⲱⲕ·",
+      "ⲁϥⲛⲟⲩϩⲉ ⲙ̅ ⲡⲉϥⲝⲟⲩⲣ ⲉⲧ ϩⲙ̅ ⲡⲉϥⲧⲏⲏⲃⲉ· ⲁϥⲧⲁⲁϥ",
+      "ⲛ̅ ⲧⲉϥⲙⲁⲁⲩ ⲁⲩⲱ ⲁϥϣⲗⲏⲗ ⲉ ϩⲣⲁⲓ ⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ⲛ̅ ⲧⲉⲓ ϩⲉ ϫⲉ: 'ⲓⲥ̅ ⲡⲁ ϫⲥ̅· ⲡⲉⲧ",
+      "'ϩⲙⲟⲟⲥ ⲉ ϩⲣⲁⲓ ⲉϫⲙ̅ ⲡϩⲁⲣⲙⲁ ⲛ̅ ⲛⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ",
+      "'ⲙⲛ̅ ⲛ̅ⲥⲉⲣⲁⲫⲉⲓⲛ· ⲉⲩⲁⲁϩⲉ ⲣⲁⲧⲟⲩ ⲉ ⲣⲟϥ· ⲉⲩ-",
+      "'ⲙⲟⲩⲧⲉ ⲉ ⲣⲟϥ ϫⲉ ⲥⲁⲃⲁⲱⲑ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ· ϩⲙ̅ ⲡⲕⲟⲥ-",
+      "'ⲙⲟⲥ ⲇⲉ ϩⲱⲱϥ ϫⲉ ⲓⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅· ϩⲛ̅ ⲛϩⲉⲑⲛⲟⲥ ⲇⲉ ⲟⲛ",
+      "'ϫⲉ ⲡⲉⲓⲱⲧ ⲙⲛ̅ ⲡϣⲏⲣⲉ ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "'ⲉⲕⲉϩⲁⲣⲉϩ ⲉ ⲣⲟⲓ ⲁϫⲛ̅ ⲕⲓⲙ· ⲁⲩⲱ ⲁϫⲛ̅ ϣⲧⲟⲣⲧⲣ̅·",
+      "'ⲙ̅ⲡⲣ̅ ϫⲓⲧ ⲉ̅ ϩⲟⲩⲛ ⲉ̅ ⲡⲓⲣⲁⲥⲙⲟⲥ· ϫⲉ ⲛ̅ ϯⲛⲁϣⲧⲱⲟⲩⲛ",
+      "'ⲁⲛ ϩⲁ ⲣⲟϥ· ⲁⲗⲗⲁ ⲉⲕⲉⲛⲁϩⲙⲉⲧ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲡⲟⲛⲏ-",
+      "'ⲣⲟⲥ· ϫⲉ ⲧⲱⲕ ⲧⲉ ⲧϭⲟⲙ ⲙⲛ̅ ⲡⲉⲟⲟⲩ ϣⲁ ⲉⲛⲉϩ",
+      "'ϩⲁⲙⲏⲛ·'",
+      "Ⲱ̅ ⲡⲁ ϫⲥ̅ ϣⲱⲡⲉ ⲛⲙ̅ⲙⲁⲓ ϩⲙ̅ ⲙⲁ ⲛⲓⲙ ⲉ̅ⲧ ⲟⲩⲛⲁϫⲓⲧ ⲉ",
+      "ⲣⲟϥ· ϫⲉ ⲛ̅ ϯⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲉⲩ[ⲛ]ⲁϫⲓⲧ ⲉ ⲧⲱⲛ· ⲙⲛ̅-",
+      "ⲛ̅ⲥⲁ ⲛⲁⲓ ⲁϥⲥⲙⲟⲩ ⲉ ⲛⲉϥⲣⲱⲙⲉ ⲧⲏⲣⲟⲩ· ⲁϥⲁⲥⲡⲁⲍⲉ",
+      "ⲙ̅ⲙⲟⲟⲩ· ⲁϥⲥⲫⲣⲁⲅⲓⲍⲉ ⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲉϥⲕⲟⲓⲧⲱⲛ·",
+      "ϩⲙ̅ ⲡⲣⲁⲛ ⲙ̅ ⲡⲉⲭⲣ̅ⲥ̅ ⲓⲥ̅ ⲁϥⲉⲓ ⲉ ⲃⲟⲗ· ⲁⲩⲱ ⲡⲉϫⲁϥ",
+      "ϫⲉ ϯϣⲓⲛⲉ ⲉ ⲣⲟⲕ ⲕⲁⲗⲱⲥ ⲡⲁ ⲏⲓ ⲙⲛ̅ ⲛⲁ ϩⲙ̅ϩⲁⲗ·",
+      "ϯϣⲓⲛⲉ ⲉⲣⲟ ⲧⲁ ⲙⲁⲁⲩ· ⲁⲩⲱ ⲛ̅ⲧⲱⲧⲛ̅ ⲧⲏⲣⲧⲛ̅ ϫⲉ ⲛ̅",
+      "ϯⲛⲁⲕⲧⲟⲓ ⲁⲛ ⲉ ⲛⲁⲩ ⲉ ⲣⲱⲧⲛ̅ ϫⲓⲛ ⲙ̅ ⲡⲉⲓ ⲛⲁⲩ· ⲁⲣⲓ",
+      "⟦i⟧[Fol. 11a ⲕ̅ⲁ̅]⟦/i⟧ ⲡⲙⲉⲉⲩⲉ ⲱ̅ ⲛⲁ ϩⲙ̅ϩⲁⲗ ϫⲉ ⲙ̅ | ⲙ̅ⲡⲉⲓ ⲛ̅ⲧⲟⲟⲧ ⲉϫⲛ̅",
+      "ⲗⲁⲁⲩ ⲙ̅ⲙⲱⲧⲛ̅ ⲉⲛⲉϩ ⲟⲩⲇⲉ ϣⲙ̅ⲙⲟ· ⲛ̅ ϯⲟ ⲁⲛ ⲛ̅ⲑⲉ",
+      "ⲙ̅ ⲡⲕⲉ ⲥⲉⲉⲡⲉ· ⲛ̅ ⲛ̅ϣⲏⲣⲉ ϣⲏⲙ ⲛ̅ ⲁⲡⲉⲇⲉⲩⲧⲟⲥ· ⲟⲩⲇⲉ",
+      "ⲙ̅ⲡ ⲉⲓϫⲉ ⲟⲩϣⲁϫⲉ ⲙ̅ ⲡⲉϥⲙⲁ ⲁⲛ ⲡⲉ· ⲁⲗⲗⲁ ⲉⲓ-",
+      "ϯ ⲉⲟⲟⲩ ⲙ̅ ⲡⲕⲟⲩ[ⲓ] ⲕⲁⲧⲁ ⲧⲉϥⲙⲛ̅ⲧⲕⲟⲩⲓ· ⲁⲩⲱ ⲡⲛⲟϭ"
+     ]
+    }
+   ],
+   "ours": [
+    "Clothes will wear out. A man will die and become ugly in the tombs, and his memory will perish from the earth; but the righteous will not be moved for ever. O my mother, do not say in your heart: I have riches. For it is nothing before God to make a poor man rich, and a rich man poor, before the sun sets today.",
+    "After this he turned to go. He drew out the ring on his finger and gave it to his mother, and prayed to God, saying thus: Iēsous my Lord, who sits upon the chariot of the cherubim and the seraphim, who stand before him calling him Sabaoth in the heavens — in the world, Iēsous Christ; and among the nations, the Father and the Son and the Holy Spirit — keep me from being moved and from being troubled. Do not lead me into temptation, for I will not be able to stand against it; but save me from the evil one, for yours is the power and the glory for ever. Amen. O my Lord, be with me in every place where they will take me; for I do not know where they will take me.",
+    "After this he blessed all his household and embraced them. He sealed the door of his bedchamber in the name of Christ Iēsous and went out, saying: Farewell, my house, and my servants. Farewell, my mother, and all of you; for I will not return to see you from this time. Remember, O my servants, that I never laid my hand on any of you, nor was I a stranger to you. I was not like the other ill-taught young men; nor did I speak a word that was out of place; but I gave honour to the small according to his smallness, and to the great according to his strength."
+   ]
+  },
+  {
+   "n": "19",
+   "label": "Page 19",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲕⲁⲧⲁ ⲧⲉϥϭⲟⲧ· ⲁⲗⲏⲑⲱⲥ ⲱ̅ ⲧⲁ ⲙⲁⲁⲩ· ϫⲉ ⲛ̅ⲑⲉ",
+      "ⲉⲧⲉ ϣⲁⲓⲧⲱⲟⲩⲛ ϩⲁ ϫⲱϥ ⲛ̅ ⲟⲩⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ ⲙⲛ̅",
+      "ⲟⲩⲉ̅ⲡⲁⲣⲭⲟⲥ· ⲧⲁⲓ ⲧⲉ ⲑⲉ ⲉⲧⲉ ϣⲁⲓⲧⲱⲟⲩⲛ ϩⲁ ϫⲱϥ",
+      "ⲛ̅ ⲟⲩϩⲏⲕⲉ ⲙⲛ̅ ⲟⲩⲉⲃⲓⲏⲛ· ⲉⲓϯ ⲉⲟⲟⲩ ⲛⲁⲩ ⲛ̅ⲑⲉ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ· ⲙ̅ⲡ ⲉⲓⲣ̅ ϫⲁⲥⲓϩⲏⲧ ⲛ̅ ⲟⲩϩⲟⲟⲩ ⲛ̅ⲟⲩⲱⲧ·",
+      "ⲉⲓⲥⲟⲟⲩⲛ ϫⲉ ⲧⲛ̅ⲛⲁⲙⲟⲩ ⲧⲏⲣⲛ̅ ϩⲓ ⲟⲩⲥⲟⲡ :—",
+      "Ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲁϥⲉⲓ ⲉ ⲃⲟⲗ ⲉϥⲟⲩⲏⲏϩ ⲛ̅ⲥⲁ ⲙ̅ⲙⲁⲧⲟⲓ· ⲁⲩϯ",
+      "ⲙ̅ ⲡⲉⲭⲁⲙⲱⲥ ⲉ ⲣⲱϥ· ⲁⲩⲉⲛⲧϥ̅ ⲉ ⲃⲟⲗ ⲉⲩⲥⲱⲕ",
+      "ⲙ̅ⲙⲟϥ· ⲁⲩⲧⲁⲗⲟϥ ⲉⲩⲥⲕⲁⲫⲟⲥ ϣⲁⲛⲧ ⲟⲩⲡⲱϩ ⲉ",
+      "ⲣⲁⲕⲟⲧⲉ· ⲁⲩⲟⲧⲡϥ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲉϣⲧⲉⲕⲟ· ⲁⲩϯ",
+      "ⲛⲉⲥϩⲁⲓ ⲛ̅ ϩⲁⲣⲙⲉⲛⲓⲟⲥ ⲡⲕⲱⲙⲉⲥ ⲛ̅ ⲣⲁⲕⲟⲧⲉ· ⲙ̅",
+      "ⲡⲛⲁⲩ ⲛ̅ ϫⲡ̅ ϣⲟⲙⲧⲉ ⲛ̅ⲥⲟⲩ ϫⲟⲩⲱⲧ ⲙ̅ ⲫⲁⲣⲙⲟⲩⲧⲉ·",
+      "ⲙ̅ⲙⲁⲧⲟⲓ ⲇⲉ ⲁⲩϫⲓ ⲛ̅ⲛⲉⲥϩⲁⲓ ⲁⲩⲧⲣⲉ ⲩⲟϣⲟⲩ ⲉ",
+      "ⲡⲇⲟⲩⲝ· ⲕⲁⲧⲁ ⲑⲉ ⲉⲧ ⲉⲣⲉ ⲇⲓⲟⲕⲗⲏϯⲁⲛⲟⲥ ⲥϩⲁⲓ",
+      "ⲙ̅ⲙⲟⲥ :—"
+     ]
+    }
+   ],
+   "ours": [
+    "Truly, O my mother, as I used to rise for a general or an eparch, so I used to rise for a poor man or a needy one, giving them glory as unto God. I have not been proud for a single day, knowing that we will all die together.",
+    "After this he went out, surrounded by soldiers. They put the bit in his mouth and brought him out, dragging him. They put him on a boat until they reached Rakote; they shut him in the prison, and gave the letters to Armenios the count of Rakote, at the third hour, on the twentieth of Parmoute. The soldiers took the letters and had them read to the duke, as Dioklētianos had written them."
+   ]
+  },
+  {
+   "n": "20",
+   "label": "Page 20",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲦⲘⲈϨ ⲤⲚ̅ⲦⲈ Ⲙ̅ⲘⲀⲢⲦⲨⲢⲒⲀ Ⲙ̅ ⲠϨⲀⲄⲒⲞⲤ",
+      "ⲀⲠⲀ ⲂⲒⲔⲦⲰⲢ ⲠⲈⲤⲦⲢⲀⲦⲎⲖⲀⲦⲎⲤ· ϨⲚ̅",
+      "ⲞⲨⲈⲒⲢⲎⲚⲎ Ⲛ̅ⲦⲈ ⲠⲚⲞⲨⲦⲈ· ⲈⲢⲈ ⲚⲈϤ-",
+      "ⲤⲘⲞⲨ ⲈⲦ ⲞⲨⲀⲀⲂ ⲚⲀⲈⲒ Ⲉ ϨⲢⲀⲒ Ⲉ ϪⲰⲚ·",
+      "Ⲛ̅ⲦⲚ̅ⲞⲨϪⲀⲒ ⲦⲎⲢⲚ̅ ϨⲒ ⲞⲨⲤⲞⲠ ϨⲀⲘⲎⲚ |",
+      "— · · · · — · · · · — · · · · — · · · · —",
+      "⟦i⟧[Fol. 11b ⲕ̅ⲃ̅]⟦/i⟧ Ⲡⲇⲟⲩⲝ ⲇⲉ ⲛⲉϥⲛ̅ϩⲟⲩⲛ ⲙ̅ ⲡⲉⲡⲣⲁⲓⲧⲱⲣⲓⲟⲛ ⲉϥⲕⲣⲓⲛⲉ",
+      "ⲛ̅ ϩⲉⲛⲙⲁⲧⲟⲓ ⲉ ⲧⲃⲉ ⲡⲣⲁⲛ ⲙ̅ ⲡⲉⲭⲣ̅ⲥ̅· ⲁϥⲕⲉⲗⲉⲩⲉ",
+      "ⲉ̅ ⲧⲣⲉ ⲩⲟⲧⲡϥ̅ ⲉ ϩⲟⲩⲛ ϣⲁ ⲡⲉϥⲣⲁⲥⲧⲉ· ⲣⲁⲥⲧⲉ ⲇⲉ",
+      "ⲛ̅ ⲧⲉⲣⲉ ϥϣⲱⲡⲉ· ⲁ ⲡⲕⲟⲙⲉⲥ ϩⲙⲟⲟⲥ ⲡⲣⲟⲃⲏⲙⲁⲧⲟⲥ",
+      "ϩⲛ̅ ⲧⲙⲏ̅ⲧⲉ ⲛ̅ ⲧⲁⲅⲱⲣⲁ ⲛ̅ ⲣⲁⲕⲟⲧⲉ· ⲁϥⲕⲉⲗⲉⲩⲉ ϫⲉ",
+      "ⲁⲛⲓⲛⲉ ⲛⲁⲓ ⲙ̅ ⲡⲉⲓ ⲁⲛϩⲟⲥⲓⲟⲥ ⲛ̅ ⲉⲝⲱⲣⲅⲓⲥⲙⲉⲛⲟⲥ ϫⲉ",
+      "ⲃⲓⲕⲧⲱⲣ· ⲛ̅ⲧⲁ ⲧⲣⲉⲩⲱϣ ⲉ ⲣⲟϥ ⲛ̅ⲛⲉⲥϩⲁⲓ ⲙ̅ ⲡⲣ̅ⲣⲟ·",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲛ̅ ⲧⲉⲣ ⲟⲩⲉⲛⲧϥ̅ ⲡⲉϫⲁϥ ⲛⲁϥ : ϫⲉ",
+      "ⲙⲏ ⲙ̅ⲡⲉ ⲕⲱϣ ⲙ̅ ⲡⲁ ϩⲩⲡⲟⲙⲛⲏⲙⲁ ⲛ̅ ⲕⲉ ⲥⲟⲡ·",
+      "ⲁⲕϩⲉ ⲉ ⲣⲟⲥ ⲛ̅ⲧⲁⲩⲉⲝⲱⲣⲓⲍⲉ ⲙ̅ⲙⲟⲓ ⲉ ⲡⲉⲓ ⲙⲁ· ⲉ ⲧⲃⲉ",
+      "ⲡⲉⲓ ⲣⲁⲛ ϫⲉ ⲑⲩⲥⲓⲁⲍⲉ· ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲛ̅ ϯⲛⲁⲑⲩⲥⲓⲁⲍⲉ ⲁⲛ·",
+      "ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛⲁϥ ϫⲉ ⲕⲁⲕⲏ ⲕⲉⲫⲁⲗⲏ· ⲉⲕⲥⲱⲃⲉ",
+      "ⲙ̅ⲙⲟⲓ· ϣⲉ ⲡⲟⲩϫⲁⲓ ⲙ̅ ⲡⲁⲡⲟⲗⲗⲱⲛ· ⲧⲉⲕϯⲙⲱⲣⲓⲁ",
+      "ⲡⲉ ⲁⲛϩⲁⲗⲓⲥⲕⲉ ⲙ̅ ⲡⲉⲕⲥⲱⲙⲁ ϩⲙ̅ ⲡⲕⲱϩⲧ̅· ⲛⲅ̅",
+      "ⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲛ̅ⲧⲁ ⲡⲣ̅ⲣⲟ· ϫⲟⲟⲩ ⲛⲁⲓ ⲉ ⲧⲣⲁ ⲣ ⲟⲩ",
+      "ⲛⲁⲕ· ⲛ̅ⲧⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲛⲟϫⲕ̅ ⲉ ⲡⲙ̅ⲧⲱⲕ ⲛ̅ ⲧⲥⲓⲟ̅ⲟⲩⲛ·",
+      "ⲁⲓⲣ̅ ⲟⲩⲛⲁ ⲛⲙ̅ⲙⲁⲕ ⲉ ⲧⲃⲉ ⲡⲉⲕⲉⲓⲱⲧ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲇⲟⲩⲝ· ϫⲉ ⲛ̅ⲥⲁϥ ⲁⲕ-",
+      "ϣⲓⲡⲉ ϩⲏⲧϥ̅ ⲙ̅ ⲡⲁ ⲉⲓⲱⲧ· ⲙ̅ ⲡⲟⲟⲩ ⲙ̅ⲡⲣ̅ ϣⲓⲡⲉ ϩⲏⲧϥ̅·",
+      "ⲁⲩⲱ ⲟⲛ ⲁⲕϫⲟⲟⲥ ϫⲉ ⲁⲓⲧⲟⲗⲙⲁ ⲁⲓϣⲁϫⲉ ⲙ̅ ⲡⲉⲕ",
+      "ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ· ⲕⲁⲧⲁ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ· ⲙ̅ⲡⲁⲧ ⲟⲩⲡⲁⲣⲁ-"
+     ]
+    }
+   ],
+   "ours": [
+    "The Second Part of the Martyrdom of the holy Apa Biktōr the General, in the peace of God. May his holy blessings come upon us, and may we all be saved together. Amen.",
+    "The duke was inside the praetorium, judging some soldiers for the name of Christ. He ordered that he be shut in until the next day. When the morning came, the count sat on the tribunal in the middle of the market place of Rakote. He ordered: Bring me this impious exile named Biktōr, so that the emperor’s letters may be read to him.",
+    "When they brought Apa Biktōr, he said to him: Did you not read my memorandum another time? You found that I was banished to this place because of this word, Sacrifice. For that reason I will not sacrifice.",
+    "The duke said to him: Evil head, you mock me! By the safety of Apollō, your punishment is to destroy your body in the fire. Do you not know that the emperor sent me word what to do to you? He commanded me to throw you into the furnace of the bath. I have shown you mercy because of your father.",
+    "Apa Biktōr said to the duke: Yesterday you were ashamed before my father; today do not be ashamed before him. And again, you said that I dared to speak before you. In this world, before they handed me over to you, I received sixty rations."
+   ]
+  },
+  {
+   "n": "21",
+   "label": "Page 21",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲇⲓⲇⲟⲩ ⲙ̅ⲙⲟⲓ ⲛⲁⲕ· ϯϫⲓ ⲛ̅ⲥⲉ ⲛ̅ⲁⲛⲛⲱⲛⲛⲁ· ⲁⲛⲅ̅",
+      "ⲡⲙⲉϩ ϥⲧⲟⲟⲩ ⲙⲉⲛ ⲛ̅ ⲕⲟⲙⲉⲥ ϩⲙ̅ ⲡⲡⲁⲗⲗⲁⲧⲓⲟⲛ ⲙ̅",
+      "ⲡⲣ̅ⲣⲟ· ⲁⲩⲱ ⲙⲛ̅ⲛ̅ⲥⲁ ⲡⲣ̅ⲣⲟ ⲡⲁ ⲉⲓⲱⲧ ⲡⲉⲧ ⲙⲉϩ",
+      "ⲥⲛⲁⲩ· ⲁⲗⲗⲁ ⲉⲓϣⲁⲛϣⲁϫⲉ ϩⲛ̅ ⲛⲁⲓ ⲕⲛⲁϫⲟⲟⲥ ϫⲉ",
+      "ⲁⲛⲅ̅ ⲟⲩϫⲁⲥⲓϩⲏⲧ· ⲱ̅ ⲡⲇⲟⲩⲝ· ⲁⲣⲓ ⲡⲙⲉⲉⲩⲉ ⲙ̅",
+      "ⲡⲉϩⲟⲟⲩ ⲛ̅ⲧⲁⲕⲉⲓ ⲉ ⲡⲕⲱⲙⲓⲧⲁⲧⲱⲛ :— |",
+      "Ⲁⲕⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟϥ ϫⲉ ⲁⲁⲧ ⲛ̅ ⲕⲟⲙⲉⲥ ⲉ ⲣⲁⲕⲟⲧⲉ· ⟦i⟧[Fol. 12a ⲕ̅ⲅ̅]⟦/i⟧",
+      "ⲁⲩⲱ ⲙ̅ⲡⲉ ⲡⲁ ⲉⲓⲱⲧ ⲕⲁⲧⲁⲝⲓⲟⲩ ⲉ ϣⲁϫⲉ ⲛⲙ̅ⲙⲁⲕ·",
+      "ⲁⲕⲉⲓ ⲁⲕⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲓ ϩⲛ̅ ⲟⲩϩⲱⲡ ϫⲉ ϣⲁϫⲉ",
+      "ⲙⲛ̅ ⲡⲉⲕⲉⲓⲱⲧ ⲉ ⲧⲃⲏⲏⲧ· ⲛϥ̅ϫⲓ ⲛ̅ⲧⲟⲟⲧ ⲛ̅ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅",
+      "ⲕⲉⲛⲇⲩⲛⲁⲣⲓⲟⲛ ⲛ̅ ⲛⲟⲩⲃ· ⲛϥ̅ⲁⲁⲧ ⲛ̅ ⲕⲟⲙⲉⲥ· ⲁⲛⲟⲕ",
+      "ⲇⲉ ⲁⲓϫⲓⲧⲕ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲁⲏⲓ· ⲁⲓⲧⲣⲉ ⲛⲁ ϩⲙ̅ϩⲁⲗ",
+      "ⲧⲏⲣⲟⲩ ⲁⲁϩ ⲉ ⲣⲁⲧⲟⲩ ⲉ ⲣⲟⲕ· ⲉⲩϫⲓ ⲙⲁⲛⲓⲁⲕⲏⲥ ⲛ̅",
+      "ⲛⲟⲩⲃ· ⲁⲩⲱ ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲁ ⲡⲁ ⲉⲓⲱⲧ ⲉⲓ ⲉ ϩⲟⲩⲛ·",
+      "ⲁⲓⲡⲁϩⲧ̅ ⲛⲁϥ ⲉϫⲙ̅ ⲡⲕⲁϩ· ϣⲁⲛⲧ ϥ̅ⲡⲓⲑⲉ ⲙ̅ⲙⲟⲓ",
+      "ⲛϥ̅ⲁⲁⲕ ⲛ̅ ⲕⲟⲙⲉⲥ :— ⲧⲉⲛⲟⲩ ϭⲉ ⲙ̅ⲡⲉ ⲕϩⲁⲣⲉϩ ⲉⲩ-",
+      "ϣⲁϫⲉ ⲛ̅ ⲟⲩⲱⲧ· ⲛⲅ̅ ⲧⲟⲟⲃⲉϥ ⲛⲁⲓ· ⲁⲗⲗⲁ ⲁϥⲥⲏϩ",
+      "ϩⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ϫⲉ ⲡⲉⲧ ⲟⲩⲱⲙ ⲙ̅ ⲡⲁ ⲟⲉⲓⲕ ⲛⲙ̅-",
+      "ⲙⲁⲓ· ⲁϥϥⲓ ⲙ̅ ⲡⲉϥϯⲃⲥ̅ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱⲓ· ⲡⲇⲟⲩⲝ ⲇⲉ",
+      "ⲁϥⲧⲣⲉ ⲩϩⲓⲟⲩⲉ ⲉ ϩⲟⲩⲛ ϩⲙ̅ ⲡⲉϥϩⲟ ⲛ̅ ϩⲉⲛ ⲕⲟⲩⲙⲡⲟⲥ·",
+      "ⲁⲩⲱ ⲁϥⲧⲣⲉ ⲩϫⲟⲗⲕϥ̅ ϩⲛ̅ ϩⲉⲛⲗⲱⲣⲟⲥ· ⲁⲩϯ ⲛⲁϥ",
+      "ⲙ̅ ⲙⲛ̅ⲧⲁϥⲧⲉ ⲛ̅ⲉⲓⲁⲟⲩⲃⲁ· ϩⲛ̅ ϩⲉⲛⲙⲟϫⲕϥ̅ ⲉϥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ· ϫⲉ ϯⲛⲁⲃⲁⲍⲁⲛⲓⲍⲉ ⲙ̅ⲙⲟⲕ ϣⲁⲛⲧ ⲕ̅ⲙⲟⲩ",
+      "ⲕⲁⲧⲁ ⲧⲕⲉⲗⲉⲩⲥⲓⲥ ⲙ̅ ⲡⲣ̅ⲣⲟ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ· ⲁϥⲧⲣⲉ ⲩϯ",
+      "ⲡⲉⲛⲓⲡⲉ ⲉ ⲛⲉϥϭⲓϫ ⲙⲛ̅ ⲛⲉϥⲟⲩⲣⲏⲏⲧⲉ· ⲁϥϫⲣ̅ϫⲱ",
+      "ϫⲱⲗϥ̅ ⲧⲏⲣϥ̅ ⲙ̅ ⲡⲉⲛⲓⲡⲉ ϫⲓⲛ ⲧⲉϥⲁⲡⲉ ϣⲁ ⲛⲉϥ-",
+      "ⲟⲩⲣⲏⲏⲧⲉ· ⲁⲩⲛⲟϫϥ̅ ⲉ ⲡⲉϣⲧⲉⲕⲟ· ⲁⲩⲕⲁⲁϥ ϩⲁ ⲡⲉϩⲕⲟ",
+      "ⲙⲛ̅ ⲡⲉⲓⲃⲉ ϣⲁ ⲡⲉϥⲣⲁⲥⲧⲉ",
+      "Ϩⲧⲟⲟⲩⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ϥϣⲱⲡⲉ ⲁ ⲡⲕⲟⲙⲉⲥ ⲧⲣⲉ ⲩⲉⲓⲛⲉ",
+      "ⲛⲁϥ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲁⲩⲉⲛⲧϥ̅ ⲇⲉ ⲉϥⲟⲧⲡ̅ ⲧⲏⲣϥ̅ ⲙ̅",
+      "ⲡⲉⲛⲓⲡⲉ· ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲇⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲙ̅ⲡ ⲉϥⲉϣ-",
+      "ϭⲙ̅ϭⲟⲙ ⲉ ⲙⲟⲟϣⲉ ⲉ ⲧⲃⲉ ⲧⲁϣⲉ ⲛ̅ ⲙ̅ ⲡⲉⲛⲓⲡⲉ ⲉⲧ ⲧⲟ",
+      "ⲉ ⲣⲟϥ· ⲙ̅ⲙⲁⲧⲟⲓ ⲇⲉ ⲛⲉⲩϫⲉⲕ ⲙⲛⲧⲥⲛⲟⲟⲩⲥ ⲉⲩⲃⲱⲱⲣⲉ",
+      "ⲙ̅ⲙⲟϥ· ⲛ̅ ⲧⲉⲣⲉ ϥⲃⲱⲕ ⲇⲉ ⲉ ⲡⲉⲡⲣⲁⲓⲧⲱⲣⲓⲟⲛ· |"
+     ]
+    }
+   ],
+   "ours": [
+    "I was the fourth count in the emperor’s palace, and after the emperor my father was the second. But if I speak of these things, you will say I am proud. O duke, remember the day you came to the office of the count: you entreated him, Make me count of Rakote; and my father did not deign to speak with you. You came and entreated me in secret: Speak to your father for me, and let him take three hundredweight of gold from me and make me count. And I brought you into my house, and made all my servants stand before you, wearing golden collars. After this my father came in, and I bowed to the ground before him until he was persuaded by me and made you count.",
+    "Now, then, you have not kept a single word, and repaid me for it. But it is written in the Gospel: He who eats my bread with me has lifted up his heel against me.",
+    "The duke had him beaten in the face with fists, and had him stretched out with thongs; they gave him fifty blows with rods, saying: I will torture you until you die, according to the emperor’s command. After that he had irons put on his hands and his feet; he bound his whole body with iron from his head to his feet. They threw him into the prison and left him in hunger and thirst until the next day.",
+    "When the morning came, the count had Apa Biktōr brought to him. They brought him, all wrapped in iron. The blessed Apa Biktōr could not walk because of the great weight of iron that was on him; and twelve soldiers were dragging him along."
+   ]
+  },
+  {
+   "n": "22",
+   "label": "Page 22",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 12b ⲕ̅ⲇ̅]⟦/i⟧ ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛⲁϥ· ϫⲉ ⲓⲥ̅ ⲡⲉⲧ ⲕⲡⲓⲥⲧⲉⲩⲉ ⲉ ⲣⲟϥ·",
+      "ⲛⲁⲉϣⲛⲁϩⲙⲉⲕ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲁ ϭⲓϫ· ⲡⲓⲥⲧⲉⲩⲉ ⲛ̅ⲧⲟϥ",
+      "ⲉ ⲡⲁⲡⲟⲗⲗⲟⲛ· ⲡⲉⲧⲉ ⲟⲩⲛ̅ϭⲟⲙ ⲙ̅ⲙⲟϥ ⲧⲟⲩϫⲟⲕ·",
+      "ⲙⲁⲗⲓⲥⲧⲁ ⲧⲁⲣⲧⲉⲙⲓⲥ ⲧⲛⲟϭ ⲛ̅ⲛⲟⲩⲧⲉ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ",
+      "ⲇⲉ ⲡⲉϫⲁϥ ϫⲉ ⲛ̅ ϯⲛⲁⲑⲩⲥⲓⲁⲍⲉ ⲁⲛ· ⲡⲇⲟⲩⲝ ⲇⲉ",
+      "ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲁϣⲧϥ̅ ⲉ ⲡϩⲉⲣⲙⲉⲧⲁⲣⲓⲟⲛ· ⲡⲉ-",
+      "ϫⲁϥ ⲛⲁϥ ϫⲉ ⲕⲛⲁⲑⲩⲥⲓⲁⲍⲉ ϫⲓⲛ ⲙ̅ⲙⲟⲛ· ⲁϥⲟⲩⲱ̅ϣⲃ̅",
+      "ϫⲉ ⲛ̅ ϯⲛⲁⲑⲩⲥⲓⲁⲍⲉ ⲁⲛ· ⲡⲇⲟⲩⲝ ⲇⲉ ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ",
+      "ⲧⲣⲉ ⲩϩⲱⲱⲕⲉ ⲙ̅ⲙⲟϥ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲙ̅ⲡⲉ ϥⲁⲓⲥ-",
+      "ⲑⲁⲛⲉ ⲉ̅ ⲡⲧⲏⲣϥ̅· ⲛ̅ⲕⲉⲥⲧⲱⲛⲁⲣⲓⲟⲥ ⲇⲉ ⲁⲩϩⲓⲥⲉ ⲁⲩⲕⲁ",
+      "ⲧⲟⲟⲧⲟⲩ ⲉ ⲃⲟⲗ· ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛⲁⲩ ϫⲉ ⲉ ⲧⲃⲉ ⲟⲩ",
+      "ⲛ̅ⲧⲉⲧⲛ̅ϩⲱⲱⲕⲉ ⲁⲛ· ⲛ̅ⲧⲟⲟⲩ ⲇⲉ ⲡⲉϫⲁⲩ ϫⲉ ⲙ̅ ⲡⲉⲥ-",
+      "ⲙⲟⲧ ⲛ̅ ⲟⲩϫⲟⲉ· ⲏ̅ ⲟⲩⲱ̅ⲛⲉ ⲉⲧⲉ ⲛϥ̅ⲁⲓⲥⲑⲁⲛⲉ ⲁⲛ ϫⲉ",
+      "ⲥⲉϩⲱⲱⲕⲉ ⲙ̅ⲙⲟϥ ⲉ ⲡⲧⲏⲣϥ̅ :— [ⲁ]ⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ",
+      "ⲁⲩϥⲓ ⲡⲉϥϩⲏⲧ ⲉ ϩⲣⲁⲓ ⲉⲛⲉⲡⲟⲩⲣⲁⲛⲓⲟⲛ ⲛ̅ ⲧⲡⲉ·",
+      "ⲁⲩⲧⲥⲁⲃⲟϥ ⲉⲙ̅ⲙⲛ̅ⲧⲉⲣⲱⲟⲩ ⲛ̅ ⲧⲡⲉ· ⲙⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲛ̅",
+      "ⲛ̅ⲇⲓⲕⲁⲓⲟⲥ· ⲁ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟϥ· ⲁ̅ ⲁ̅ⲃⲉⲗ",
+      "ϯ ⲡⲉϥⲟⲩⲟⲓ ⲙⲛ̅ ⲍⲁⲭⲁⲣⲓⲁⲥ· ⲡⲉϫⲁⲩ ⲛⲁϥ ϫⲉ ⲙⲓⲱⲕ",
+      "ⲧⲱⲛⲟⲩ ⲱ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲡⲉϫⲉ ⲙⲓⲭⲁⲏⲗ ⲛⲁϥ ϫⲉ",
+      "ϩⲩⲡⲟⲙⲉⲓⲛⲉ ⲱ̅ ⲡϣⲟⲉⲓϫ ⲛ̅ ϫⲱⲱⲣⲉ· ⲙ̅ⲡⲣ̅ ⲣ̅ ϩⲟⲧⲉ",
+      "ϩⲏⲧϥ̅ ⲙ̅ ⲡⲉⲓ ⲇⲩⲣⲁⲛⲛⲟⲥ· ϫⲉ ⲁⲛⲟⲕ ϯϣⲟⲟⲡ ⲛⲙ̅ⲙⲁⲕ·",
+      "ⲉⲓⲛⲟⲩϩⲙ̅ ⲙ̅ⲙⲟⲕ· ϯϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲕ· ϫⲉ ⲛ̅ⲑⲉ ⲉⲧⲉ",
+      "ϣⲁⲣⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲟⲛⲟⲙⲁⲍⲉ ⲙ̅ ⲡⲣⲁⲛ ⲛ̅ⲛⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ⲧⲏⲣⲟⲩ ϣⲁⲩⲟ̅ⲛⲟⲙⲁⲍⲉ ⲙ̅ⲙⲟⲕ ⲙⲛ̅ ⲡϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ϩⲁⲅⲓⲟⲥ |",
+      "⟦i⟧[Fol. 13a ⲕ̅ⲉ̅]⟦/i⟧ ⲁⲛⲁⲛⲓⲁ ⲙⲛ̅ ⲁⲍⲁⲣⲓⲁ ⲙⲛ̅ ⲙⲓⲍⲁⲏⲗ· ⲁⲩⲱ ⲡⲕ̅ⲑⲣⲟⲛⲟⲥ",
+      "ⲡⲟⲣϣ̅ ⲛ̅ ⲧⲡⲉ ϩⲁϩ ⲡϫⲥ̅ ⲓⲥ̅· ⲙ̅ ⲡⲛⲁⲩ ϭⲉ ⲉϣⲁⲕϥⲓ ⲛ̅",
+      "ⲛⲉⲕϭⲓϫ ⲉ ϩⲣⲁⲓ ⲉ ⲧⲡⲉ· ϣⲁⲩⲣ̅ ⲡⲉⲥⲙⲟⲧ ⲛ̅ ⲧⲉⲥⲫⲣⲁⲅⲓⲥ",
+      "ⲛ̅ⲧⲡⲉ· ⲉⲩⲣ̅ ⲟⲩⲟⲉⲓⲛ ⲙ̅ ⲡϩⲟⲩⲛ ⲙ̅ ⲡⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ·",
+      "ⲙ̅ ⲡⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲑⲩⲥⲓⲁⲥⲧⲏⲣⲓⲟⲛ· ⲁⲩⲱ ϣⲁⲣⲉ",
+      "ⲟⲩⲥϯ ⲛⲟⲩϥⲉ ⲉⲛⲁϣⲱϥ ϣⲱⲡⲉ ⲙ̅ⲡⲉ ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲙ̅",
+      "ⲡⲉⲓⲱⲧ· ⲉ ⲧⲃⲉ ⲧⲙⲟⲧⲛⲉⲥ ⲛ̅ ⲛⲉⲧ ϩⲏⲛ ⲙ̅ ⲡⲏⲩⲉ̅· ⲁⲩⲱ",
+      "ϣⲁⲣⲉ ⲟⲩⲙⲟⲧⲛⲉⲥ ⲧⲁⲣⲉ ⲛⲉⲧ ϩⲛ̅ ⲛ̅ⲕⲟⲗⲁⲥⲓⲥ·",
+      "Ⲁⲩⲱ ϣⲁⲣⲉ ⲛ̅ ⲁⲅⲅⲉⲗⲟⲥ ⲉⲩⲫⲣⲁⲛⲉ ⲉ ϫⲱⲕ· ⲛ̅ⲧⲉ ⲓⲥ̅",
+      "ⲧⲉⲗⲏⲗ ϩⲓϫⲙ̅ ⲡⲉϥⲑⲣⲟⲛⲟⲥ· ⲛ̅ⲧⲉ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ"
+     ]
+    }
+   ],
+   "ours": [
+    "When he came into the praetorium, the duke said to him: Will Iēsous, whom you trust in, be able to save you from my hands? Trust rather in Apollon, who has power to save you — above all Artemis, the great goddess. Apa Biktōr said: I will not sacrifice.",
+    "The duke ordered him to be hung on the hermetarion. He said to him: Will you sacrifice or not? He answered: I will not sacrifice. The duke ordered them to shave him. But Apa Biktōr felt nothing at all. The executioners grew weary, and stopped. The duke said to them: Why do you not shave him? They said: Like a wall, or a stone, he does not feel at all that they are shaving him.",
+    "For Apa Biktōr — they had lifted his heart up to the heavenly places. They showed him the kingdoms of heaven and the city of the righteous. The holy ones embraced him. Abel turned to him, with Zacharias (Zechariah), and said to him: Blessed are you, O Apa Biktōr! Michaēl (Michael) said to him: Endure, O brave warrior; do not fear this tyrant, for I am with you, saving you.",
+    "I tell you: as the angels name all the holy ones, they name you with the three holy ones, Anania (Ananias), Azaria (Azarias) and Mizaēl (Misael). And your throne is spread in heaven before the Lord Iēsous. So, at the hour when you lift your hands up to heaven, they become like the seal of heaven, shining within the veil before the altar; and a sweet smell rises before the Father, for the rest of those in heaven; and it brings rest to those in torments. And the angels rejoice over you, and Iēsous is glad on his throne, and all the holy ones rejoice with you."
+   ]
+  },
+  {
+   "n": "23",
+   "label": "Page 23",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲣⲁϣⲉ ⲛⲙ̅ⲙⲁⲕ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁ ⲙⲓⲭⲁⲏⲗ ⲕⲱ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ ⲧⲉⲯⲩⲭⲏ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲁⲥⲉⲓ ⲁⲥⲃⲱⲕ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲡⲉϥⲥⲱⲙⲁ ⲛ̅ ⲕⲉ ⲥⲟⲡ· ⲉϥⲧⲁⲗⲏⲩ ⲉ ⲡϩⲉⲣⲙⲉⲧⲁ-",
+      "ⲣⲓⲟⲛ· ⲁⲩⲱ ⲁ ⲙⲓⲭⲁⲏⲗ ⲟⲩⲱ̅ ⲉϥⲧⲁⲙⲟ ⲙ̅ⲙⲟϥ ⲉ",
+      "ϩⲱⲃ ⲛⲓ̈ⲙ ⲉⲧ ⲛⲁϣⲱⲡⲉ ⲙ̅ⲙⲟϥ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲛⲉϥϯ ⲟⲩⲃⲉ ⲡⲇⲟⲩⲝ ⲉⲙⲁⲁⲧⲉ·",
+      "ⲡⲇⲟⲩⲝ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲕⲛⲁⲑⲩⲥⲓⲁⲍⲉ ϫⲓⲛ",
+      "ⲙ̅ⲙⲟⲛ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲙ̅ⲡ ⲉϥⲟⲩⲱ̅ϣⲃ̅ ⲛⲁϥ ⲛ̅ ⲟⲩϣⲁϫⲉ·",
+      "ⲛ̅ ⲧⲉⲣⲉ ϥⲛⲁⲩ ⲇⲉ ⲛ̅ϭⲓ ⲡⲇⲟⲩⲝ ϫⲉ ⲙ̅ⲡⲉ ϥϣⲁϫⲉ·",
+      "ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩϫⲡⲟ ⲥⲟⲉ̅ ⲛ̅ⲗⲁⲙⲡⲁⲥ ⲛ̅ ⲕⲱϩⲧ̅",
+      "ⲉ ϩⲟⲩⲛ ϩⲁ ⲛⲉϥⲥⲡⲓⲣⲟⲟⲩⲉ· ⲁⲩⲱ ⲛ̅ ⲧⲉⲣ ⲟⲩⲣ̅ ⲡⲁⲓ·",
+      "ⲁϥⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲛ̅ ϩⲉⲛϣⲗⲓϭ ⲙ̅ ⲡⲉⲛⲓⲡⲉ ⲉⲩⲗⲟⲃϣ̅ ⲛ̅",
+      "ⲕⲱϩⲧ̅ :— ⲁⲩϫⲡⲟⲟⲩ ϩⲁ ϩⲏⲧϥ̅ ϣⲁⲛⲧ ⲟⲩⲉⲓ ⲉ ⲃⲟⲗ",
+      "ϩⲙ̅ ⲡⲉϥⲥⲟⲓ· ⲛⲉⲩⲉⲓⲣⲉ ⲇⲉ ⲛ̅ ⲛⲁⲓ ⲛⲁϥ ϣⲁ ϣⲟⲙⲛ̅ⲧ̅",
+      "ⲛ̅ⲥⲟⲡ :— | ϣⲁⲛⲧⲉ ⲛⲉϥⲕⲟⲩⲕⲉ ϭⲱⲗ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⟦i⟧[Fol. 13b ⲕ̅ⲋ̅]⟦/i⟧",
+      "ⲡⲉϫⲁϥ ϫⲉ ⲕⲛⲁⲑⲩⲥⲓⲁⲍⲉ ⲁⲛ·",
+      "Ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ̅ ⲧⲣⲉ ⲩϯ ⲛ̅ ϩⲉⲛⲟⲩⲉⲓϫⲉ ⲉϫⲛ̅ ⲧⲉϥⲁⲡⲉ·",
+      "ⲁⲩⲱ ⲛ̅ⲥⲉϯ ⲕⲁⲥⲓⲥ ⲛⲁϥ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲙ̅ⲡ",
+      "ⲉϥϩⲱϣ ϩⲁ ⲧⲉⲓ ⲃⲁⲍⲁⲛⲟⲥ· ⲡⲇⲟⲩⲝ ⲇⲉ ⲁϥⲧⲣⲉ",
+      "ⲩⲕⲁⲁϥ ⲉ ⲡⲉⲥⲏⲧ ϩⲓ ⲡϩⲉⲣⲙⲉⲧⲁⲣⲓⲟⲛ· ⲁϥⲧⲣⲉ",
+      "ⲩⲧⲁⲗⲟϥ ⲉⲩϭⲗⲟϭ ⲙ̅ ⲡⲉⲛⲓⲡⲉ· ⲛ̅ⲥⲉⲥⲁϩⲧ̅ ϩⲁ ⲣⲟϥ·",
+      "ⲁϥⲧⲣⲉ ⲩϣⲟⲩⲟ ⲑⲏⲛ ϩⲓ ⲗⲁⲙϫⲁⲧⲡ̅ ⲉ ⲡⲉⲥⲏⲧ ϩⲛ̅",
+      "ⲧⲉϥϣⲟⲩⲱⲃⲉ· ⲙⲛ̅ ϩⲉⲛⲕⲗⲁⲩⲣⲁ· ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ",
+      "ⲥⲱⲧⲙ̅ ⲛ̅ ⲥⲱⲓ ⲙ̅ⲡⲣ̅ ⲙⲟⲩ ⲕⲁⲕⲱⲥ· ⲙⲏ ⲛⲁⲛⲟⲩⲕ ⲛ̅ⲧⲟⲕ",
+      "ⲡⲁⲣⲁ ⲣⲟⲓ· ⲏ̅ ⲉⲕⲟⲩⲉϣ ⲱ̅ⲛϩ̅ ⲛ̅ϩⲟⲩⲟ ⲉⲣⲟⲓ ⲛⲅ̅ ⲥⲟⲟⲩⲛ",
+      "ⲁⲛ ϫⲉ ⲛⲉⲕϫⲓⲥⲟⲟⲩⲉ ⲛ̅ⲣ̅ⲣⲟ ⲛⲉ ⲛⲧ ⲁⲩⲥϩⲁⲓ ϩⲁ ⲣⲟⲕ",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲙ̅ⲡⲉ ϥϭⲙ̅ϭⲟⲙ ⲛ̅ ⲟⲩⲱ̅ϣⲃ̅ ⲛ̅",
+      "ⲟⲩϣⲁϫⲉ· ⲉ ⲧⲃⲉ ⲡϩⲓⲥⲉ ⲛ̅ ⲛ̅ⲃⲁⲍⲁⲛⲟⲥ· ϫⲉ ⲛⲉⲣⲉ",
+      "ⲡⲉϭⲗⲟϭ ⲙ̅ ⲡⲉⲛⲓⲡⲉ ⲗⲟⲃϣ̅ ϩⲁ ⲣⲟϥ ⲉ ⲡⲉϩⲟⲩⲟ̅·",
+      "Ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛⲁϥ ϫⲉ ⲁϫⲉ ⲟⲩϣⲁϫⲉ ⲛⲁⲓ ⲛ̅ⲧⲁⲕⲁⲁⲕ",
+      "ⲉ ⲃⲟⲗ· ⲱ̅ ⲡⲁⲛϩⲟⲥⲓⲟⲥ ⲛ̅ ⲉⲝⲟⲣⲓⲥⲙⲉⲛⲟⲥ· ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲇⲟⲩⲝ· ϫⲉ ⲉϣϫⲉ ⲙ̅ⲡ",
+      "ⲉⲓⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ⲡⲁ ⲉⲓⲱⲧ ⲙⲛ̅ ⲡⲣ̅ⲣⲟ· ⲉⲩⲡⲁⲣⲁⲕⲁⲗⲉⲓ",
+      "ⲙ̅ⲙⲟⲓ· ϩⲱⲥⲧⲉ ⲁⲓⲕⲱ ⲛ̅ ⲥⲱⲓ ⲛ̅ ⲛⲁ ϩⲩⲡⲁⲣⲭⲟⲛⲧⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "After that Michaēl let the soul of Apa Biktōr go, and it came back into his body again, while he was hanging on the hermetarion. And Michaēl finished telling him everything that would happen to him.",
+    "Apa Biktōr resisted the duke greatly. The duke said to him: Will you sacrifice or not? He did not answer him a word. When the duke saw that he did not speak, he ordered six lamps of fire to be brought under his sides. And when they had done this, he had sheets of iron brought, glowing with fire; they set them under him until they came out of his ribs. They did these things to him three times, until his flesh was scorched. After that he said: Will you not sacrifice?",
+    "He ordered pieces of wood to be put on his head and that they be struck. But Apa Biktōr did not cry out under this torture. The duke had him taken down from the hermetarion; he had him laid on an iron bed and fire lit under him; he had brimstone and asphalt poured down into his mouth, with hot coals (?). He said to him: Listen to me; do not die badly. Are you better than I? Or do you want to live more than I? Do you not know that your accusers are the emperors who have written about you?",
+    "Apa Biktōr could not answer a word, because of the pain of the tortures; for the iron bed was glowing under him all the more. The duke said to him: Say one word to me, and I will let you go, O impious exile. Apa Biktōr said to the duke: If I did not listen to my father and the emperor when they entreated me — so that I left behind me all my possessions — I have renounced this world that will pass away, as it is written: Man will die, and worms and maggots will inherit him."
+   ]
+  },
+  {
+   "n": "24",
+   "label": "Page 24",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲏⲣⲟⲩ· ⲁⲓⲡⲁⲣⲁⲓⲧⲉⲓ ⲙ̅ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ ⲉⲧ ⲛⲁⲡⲁⲣⲁⲅⲉ·",
+      "ⲕⲁⲧⲁ ⲑⲉ ⲉⲧ ⲥⲏϩ· ϫⲉ ⲡⲣⲱⲙⲉ ⲛⲁⲙⲟⲩ· ⲛ̅ⲧⲉ ϩⲉⲛ-",
+      "ϫⲁⲧϥⲉ ⲙⲛ̅ ϩⲉⲛϥⲛⲧ̅ ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲙ̅ⲙⲟϥ· ⲁϥ-",
+      "ϭⲱⲛⲧ ⲇⲉ ⲛ̅ϭⲓ ⲡⲇⲟⲩⲝ· ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲛⲟϫϥ̅",
+      "ⲉ ⲡⲉⲙⲧⲱⲕ ⲛ̅ ⲧⲥⲓ̈ⲟⲟⲩⲛ ⲙ̅ ⲡⲇⲏⲙⲟⲥⲓⲟⲛ ⲛ̅ ⲣⲁⲕⲟⲧⲉ·",
+      "ⲉϥⲥⲟⲛϩ̅ ⲉ ⲧⲟⲟⲧϥ̅ ⲙⲛ ⲣⲁⲧϥ· ⲉϥϫⲓ ⲡⲉⲛⲓⲡⲉ ⲉ ⲛⲉϥ-",
+      "⟦i⟧[Fol. 14a ⲕ̅ⲍ̅]⟦/i⟧ ϭⲓϫ ⲙⲛ̅ ⲛⲉϥⲟⲩⲣⲏⲏ̅ⲧⲉ | ⲁⲩⲱ ⲉⲣⲉ ⲟⲩⲭⲁⲙⲱⲥ ϩⲛ̅",
+      "ⲣⲱϥ· ⲛ̅ⲣⲱⲙⲉ ⲇⲉ ⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲛⲉⲩⲣⲓⲙⲉ ⲛ̅ⲥⲱϥ·",
+      "ⲛ̅ϩⲟⲟⲩ ⲙⲛ̅ ⲛⲉϩⲓⲟⲙⲉ ϫⲉ ⲛⲉ ⲟⲩϣⲏⲣⲉ ϣⲏⲙ ⲡⲉ·",
+      "ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲟⲩⲟⲓ ⲙ̅ ⲡⲉⲓ ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ· ϫⲉ",
+      "ⲉⲣⲉ ⲡⲉϥⲥⲱⲙⲁ ⲛⲁⲁⲛϩⲁⲗⲓⲥⲕⲉ ϩⲙ̅ ⲡⲕⲱϩⲧ̅· ϩⲁⲙⲟⲓ",
+      "ⲉⲛⲉⲛⲧⲁϥⲑⲩⲥⲓⲁⲍⲉ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲁϥⲁⲁϩ ⲉ ⲣⲁⲧϥ̅ ⲁϥϣⲗⲏⲗ ⲛ̅ ⲧⲙⲏⲏⲧⲉ",
+      "ⲙ̅ ⲡⲕⲱϩⲧ̅ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ' ϯⲧⲱⲃϩ̅ ⲙ̅ⲙⲟⲕ ⲡⲁ ϫⲥ̅",
+      "' ⲓⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅ ⲉ ⲧⲣ ⲕ̅ϣⲱⲡⲉ ⲛⲁⲓ ⲛ̅ ⲃⲟⲏ̅ⲑⲱⲥ· ⲛⲅ̅",
+      "' ϯⲧⲟⲟⲧ ϩⲛ̅ ⲛⲁ ⲑⲗⲓⲯⲓⲥ ⲧⲏⲣⲟⲩ· ϫⲉ ⲁⲛⲅ̅ ⲟⲩⲧⲁⲗⲁⲓ-",
+      "' ⲡⲱⲣⲟⲥ ⲛ̅ ⲁⲧ ⲣⲱⲙⲉ· ϫⲉ ⲕⲁⲥ ⲉⲣⲉ ⲧⲉⲓ ⲡⲟⲗⲓⲥ ⲧⲏⲣⲥ̅",
+      "' ⲛⲁⲉⲓⲙⲉ ϫⲉ ⲙⲛ̅ ⲕⲉ ⲛⲟⲩⲧⲉ ⲛ̅ⲥⲁⲃⲗ̅ⲗⲁⲕ ⲟⲩⲁ̅ⲁⲕ·'",
+      "ϩⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲇⲉ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲁϥⲉⲓ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲡⲉ",
+      "ⲛ̅ϭⲓ ⲙⲓⲭⲁⲏⲗ ⲡⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ⲉ̅ⲧ ⲟⲩⲁⲁⲃ· ⲁϥⲃⲱⲕ",
+      "ⲉ̅ ϩⲟⲩⲛ ⲉ ⲡⲙ̅ⲧⲱⲕ ⲛ̅ ⲧⲥⲓⲟⲟⲩⲛ· ⲁϥⲡⲱⲣϣ̅ ϩⲁⲣⲟϥ ⲛ̅",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲛ̅ ⲧⲉϥⲥⲧⲟⲗⲏ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲩⲱ ⲁϥⲧⲣⲉ",
+      "ⲡϣⲁϩ ⲙ̅ ⲡⲕⲱϩⲧ̅ ϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ ⲟⲩⲧⲏⲩ ⲙ̅ ⲡⲛⲁⲩ ⲛ̅",
+      "ϣⲱⲣⲡ̅· ⲁⲩⲱ ⲁϥⲧⲁⲗⲟϥ ⲉϫⲛ̅ ⲛⲉϥⲧⲛϩ̅ ⲛ̅ ⲟⲩⲟⲉⲓⲛ·",
+      "ⲛⲉⲣⲉ ⲡⲧⲉⲛϩ̅ ⲉⲓⲣⲉ ⲛ̅ ⲟⲩⲥϯⲱϩⲉ· ⲁⲩⲱ ⲁ ⲙⲓⲭⲁⲏⲗ",
+      "ⲃⲱⲗ ⲉ ⲃⲟⲗ ⲛ̅ ⲙ̅ⲡⲉⲛⲓⲡⲉ ⲉⲧ ⲙⲏⲣ ⲉ ⲛⲉϥϭⲓϫ ⲙⲛ̅",
+      "ⲛⲉϥⲟⲩⲣⲏⲏ̅ⲧⲉ· ⲁⲩϭⲱ ⲉⲩϣⲁϫⲉ ⲙⲛ̅ ⲛⲉⲩⲉ̅ⲣⲉⲩ ϩⲛ̅",
+      "ⲙ̅ⲙⲏⲥⲧⲏⲣⲓⲟⲛ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲉⲣⲟ ⲛ̅ ⲙ̅ ⲡⲏⲩⲉ ⲙⲛ̅ ⲧⲡⲟⲗⲓⲥ",
+      "ⲛ̅ ⲛ̅ⲇⲓⲕⲁⲓⲟⲥ·",
+      "Ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲙ̅ ⲡⲉϥⲥⲩⲛⲕⲁⲑⲉⲇⲣⲟⲥ ⲙⲛ̅ ⲛ̅",
+      "ⲣⲙ̅ ⲣⲁⲕⲟⲧⲉ ϫⲉ ⲁⲧⲉⲧⲛ̅ⲉⲓⲙⲉ ⲱ̅ ⲛⲁⲗⲉⲝⲁⲛⲇⲣⲉⲩⲥ",
+      "ϫⲉ ⲙ̅ⲡⲉ ⲓⲥ̅ ⲉϣⲛⲁϩⲙⲉϥ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲁ ϭⲓϫ· ⲉ ⲃⲟⲗ",
+      "ϫⲉ ⲙⲛ̅ ⲛⲟⲩⲧⲉ ⲛ̅ⲥ ⲁⲡⲟⲗⲗⲱⲛ ⲙⲛ̅ ⲧⲁⲣⲧⲉⲙⲓⲥ·",
+      "ⲡⲇⲟⲩⲝ ⲇⲉ ⲁϥⲕⲁⲁϥ ⲕⲁ ϩⲏⲩ ϫⲉ ⲉϥⲛⲁⲃⲱⲕ ⲉ ϩⲟⲩⲛ"
+     ]
+    }
+   ],
+   "ours": [
+    "The duke was angry, and ordered that he be thrown into the furnace of the bath of the public baths of Rakote, bound hand and foot, with the irons on his hands and his feet, and a muzzle in his mouth. The people of the city wept for him, men and women, because he was a young man, saying: Woe to this wretched man, that his body will be destroyed in the fire! Would that he had sacrificed!",
+    "Apa Biktōr stood and prayed in the midst of the fire, saying: I beg you, my Lord Iēsous Christ, to be a helper to me, and give me your hand in all my afflictions; for I am a wretched man with no one — so that this whole city may know that there is no other god but you alone.",
+    "In that very hour Michaēl the holy archangel came out of heaven and went into the furnace of the bath. He spread his holy garment over Apa Biktōr, and made the flame of the fire become like a wind at the hour of dawn; and he lifted him up on his wings of light — the wing made a breeze — and Michaēl loosed the irons bound on his hands and his feet. They went on talking with one another about the mysteries of the kingdom of heaven and the city of the righteous.",
+    "After this the duke said to his assessor and the people of Rakote: You have seen, O Alexandrians, that Iēsous could not save him from my hands; for there is no god but Apollō and Artemis. And the duke stripped, to go into the bath and wash."
+   ]
+  },
+  {
+   "n": "25",
+   "label": "Page 25",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉ ⲧⲥⲓⲟⲟⲩⲛ ⲛϥ̅ϫⲱⲕⲙ̅· | ⲁⲩⲱ ⲁ ⲙⲓⲭⲁⲏⲗ ⲧⲱⲟⲩⲛ ⲉ ⟦i⟧[Fol. 14b ⲕ̅ⲏ̅]⟦/i⟧",
+      "ϩⲣⲁⲓ ⲛ̅ ⲛⲉⲡⲗⲁⲝ ⲛ̅ ⲧⲥⲓⲟⲟⲩⲛ· ⲁϥⲛⲉϫ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ",
+      "ⲉ ϩⲣⲁⲓ· ⲉϥⲛⲏⲩ ⲇⲉ ⲉ̅ ϩⲟⲩⲛ ⲛ̅ϭⲓ ⲡϩⲏⲅⲉⲙⲱⲛ ⲉϥⲱϣ",
+      "ⲉ ⲃⲟⲗ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲁⲕϫⲓ ϣⲓⲡⲉ ⲙ̅ ⲡⲟⲟⲩ ⲱ̅",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲙⲛ̅ ⲡⲉⲕⲛⲟⲩⲧⲉ ⲉⲧ ⲕ̅ⲕⲱ ⲛ̅ϩⲏⲧⲕ̅ ⲉ",
+      "ⲣⲟϥ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲇⲟⲩⲝ· ϫⲉ ⲱ̅ ⲡⲁⲛⲟⲙⲟⲥ",
+      "ⲉ ⲧⲃⲉ ⲟⲩ ⲕⲛⲟϭⲛⲉϭ ⲙ̅ ⲡⲁ ⲛⲟⲩⲧⲉ· ⲉⲕⲙⲉⲉⲩⲉ ϫⲉ",
+      "ⲉϥⲧⲱⲛ ⲉ ⲡⲉⲕⲁⲡⲟⲗⲗⲱⲛ· ⲉⲕϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲑⲩⲥⲓ-",
+      "ⲁⲍⲉ ⲛ̅ ϩⲉⲛⲛⲟⲩⲧⲉ ⲛ̅ ⲁⲧ ⲕⲓ̈ⲙ· ⲁⲕⲟⲩⲱ̅ ⲅⲁⲣ ⲉⲕⲉⲓⲙⲉ",
+      "ϫⲉ ⲟⲩⲛ̅ ϭⲟⲙ ⲙ̅ ⲡⲁ ⲛⲟⲩⲧⲉ ⲉ ⲛⲁϩⲙⲉⲧ ⲉ ⲃⲟⲗ ϩⲛ̅",
+      "ⲛⲉⲕⲃⲁⲍⲁⲛⲟⲥ· ϩⲁⲣⲙⲉⲛⲓⲟⲥ ⲇⲉ ⲡⲓⲕⲟⲙⲉⲥ ⲡⲉϫⲁϥ·",
+      "ϫⲉ ⲁⲓⲉⲓⲙⲉ ⲙ̅ ⲡⲟⲟⲩ ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩⲥⲁϩ ⲙ̅ⲙⲁⲅⲟⲥ ⲉⲕⲣ̅",
+      "ⲙⲁⲅⲓ̈ⲁ· ⲁϥⲁⲣⲭⲉⲓ ⲛ̅ϭⲓ ⲡⲇⲟⲩⲝ ⲉ ⲉⲓ ⲉ ⲃⲟⲗ ⲛϥ̅-",
+      "ϩⲙⲟⲟⲥ ⲉϫⲙ̅ ⲡⲉϥϩⲧⲟ ⲉ ϯ ⲁⲡⲟⲫⲁⲥⲓⲥ ⲉ ⲣⲟϥ ⲉ ⲧⲣⲉ",
+      "ⲩϥⲓ ⲛ̅ ⲧⲉϥⲁⲡⲉ:",
+      "Ⲧⲧⲁⲝⲓⲥ ⲇⲉ ⲙⲛ̅ ⲛ̅ ⲣⲙ̅ ⲣⲁⲕⲟⲧⲉ· ⲁⲩⲡⲁⲣⲁⲕⲁⲗⲉ ⲙ̅",
+      "ⲡⲇⲟⲩⲝ ϫⲉ ⲛ̅ⲛⲉ ϥⲙⲟⲟⲩⲧϥ̅ ϩⲛ̅ ⲧⲉⲩⲡⲟⲗⲓⲥ· ⲙⲏⲡⲟⲧⲉ",
+      "ⲛ̅ⲧⲉ ⲡⲉϥⲉⲓⲱⲧ ⲧⲁⲕⲉ ⲧⲡⲟⲗⲓⲥ ⲧⲏⲣⲥ̅ ⲉ ⲧⲃⲏⲏⲧϥ̅· ϫⲉ",
+      "ⲟⲩⲛⲟϭ ⲛ̅ ⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ ⲡⲉ· ⲁⲗⲗⲁ ⲉⲝⲱⲣⲓⲍⲉ",
+      "ⲙ̅ⲙⲟϥ ⲉ ⲣⲏⲥ ⲉ ⲕⲏⲙⲉ ⲛ̅ⲥⲉⲙⲟⲟⲩⲧϥ̅ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ",
+      "ⲙ̅ⲙⲁⲩ· ⲧⲟⲧⲉ ⲁϥⲙⲉⲕⲙⲟⲩⲕϥ̅ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ",
+      "ⲉⲓⲛⲁϯ ϩⲏⲩ ⲛ̅ ⲟⲩ ⲛ̅ⲧⲁⲉⲭⲑⲣⲟⲥ ⲉ ⲡⲉϥⲉⲓⲱⲧ· ⲧⲟⲧⲉ",
+      "ⲡⲇⲟⲩⲝ· ⲁϥϫⲓ ⲛ̅ ⲟⲩⲭⲁⲣⲧⲏⲥ· ⲁϥⲥϩⲁⲓ ⲉ ⲣⲟϥ",
+      "ⲛ̅ ⲧⲉⲓ̈ ϩⲉ· ϫⲉ ⲁⲛⲟⲕ ⲡⲉ ϩⲁⲣⲙⲉⲛⲓⲟⲥ ⲡⲇⲟⲩⲝ ⲛ̅",
+      "ⲣⲁⲕⲟⲧⲉ· ⲉϥⲥϩⲁⲓ ⲛ̅ ⲉⲩⲧⲩⲭⲓⲁⲛⲟⲥ ⲡⲕⲱⲙⲉⲥ ⲛ̅ ⲑⲩ-",
+      "ⲃⲁⲉⲓⲥ :— | ϫⲉ ϩⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲉⲧⲟⲩⲛⲁⲉⲓⲛⲉ ⲛⲁⲕ ⲙ̅ ⲡⲉⲓ ⟦i⟧[Fol. 15a ⲕ̅ⲑ̅]⟦/i⟧",
+      "ⲁⲛϩⲟⲥⲓⲟⲥ ⲛ̅ ⲉⲝⲟⲣⲓⲥⲙⲉⲛⲟⲥ ϫⲉ ⲃⲓⲕⲧⲱⲣ· ⲉⲝⲉⲧⲁⲍⲉ",
+      "ⲙ̅ⲙⲟϥ ⲕⲁⲗⲱⲥ· ⲏ̅ ⲛϥ̅ⲑⲩ[ⲥⲓ]ⲁⲍⲉ· ⲏ̅ ⲛⲅ̅ ⲙⲟⲟⲩⲧ ⲙ̅-",
+      "ⲙⲟϥ· ⲕⲁⲧⲁ ⲡⲉ ⲡⲣⲟⲥⲧⲁⲅⲙⲁ ⲙ̅ ⲡⲉⲛϫⲥ̅ ⲡⲣ̅ⲣⲟ·",
+      "ⲧⲟⲧⲉ ⲁϥⲧⲁⲁϥ ⲉ ⲧⲟⲟⲧⲟⲩ ⲛ̅ ϩⲉⲛⲙⲁⲧⲟⲓ ⲉ ⲧⲣⲉ ⲩϫⲓⲧϥ̅",
+      "ⲉ ⲣⲏⲥ ⲉ ⲑⲏⲃⲁⲉⲓⲥ ⲉ ⲣⲁⲧϥ̅ ⲛ ⲉⲩⲧⲩⲭⲓⲁⲛⲟⲥ ⲡⲇⲟⲩⲝ",
+      "ⲛ̅ ⲑⲏⲃⲁⲉⲓⲥ :—"
+     ]
+    }
+   ],
+   "ours": [
+    "And Michaēl rose up to the vaults of the bath, and cast Apa Biktōr up. As the governor came in, he cried out, saying: You have been put to shame today, O Apa Biktōr, you and your god in whom you trust! Apa Biktōr said to the duke: O lawless one, why do you mock my God, thinking that he is like your Apollō, saying, Sacrifice to gods that cannot move? For you have long known that my God has power to save me from your tortures.",
+    "Armenios the count said: I have learned today that you are a master magician, practising magic. The duke began to come out and sit on his horse, to give sentence against him that they take off his head. But the officials and the people of Rakote entreated the duke not to kill him in their city, lest his father destroy the whole city because of him; for he was a great general. Rather, banish him to the south, to Kēme (Egypt), and let them kill him in that place.",
+    "Then he considered, saying: I will gain nothing by making his father my enemy. Then the duke took a paper and wrote on it thus: I am Armenios, the duke of Rakote, writing to Eutychianos (Eutychianus) the count of the Thēbaeis (Thebaid): in the hour when they bring you this impious exile named Biktōr, examine him well — either let him sacrifice, or kill him, according to the command of our lord the emperor. Then he handed him over to some soldiers to take him south to the Thēbaeis, to Eutychianos the duke of the Thēbaeis."
+   ]
+  },
+  {
+   "n": "26",
+   "label": "Page 26",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲦⲘⲈϨ ϢⲞⲘⲦⲈ· Ⲅ̅· Ⲙ̅ⲘⲀⲢⲦⲨⲢⲒⲀ Ⲙ̅",
+      "ⲠϨⲀⲄⲒⲞⲤ ⲀⲠⲀ ⲂⲒⲔⲦⲰⲢ· ϨⲚ̅ ⲞⲨⲈⲒⲢⲎⲚⲎ",
+      "Ⲛ̅ⲦⲈ ⲠⲚⲞⲨⲦⲈ ϨⲀⲘⲎⲚ·",
+      "—",
+      "Ϩⲣⲁⲓ ⲇⲉ ϩⲛ̅ ⲥⲟⲩ ϫⲟⲩⲱⲧ ⲙ̅ ⲫⲁⲣⲙⲟⲩⲧⲉ· ⲁⲩⲉⲝⲱⲣⲓⲍⲉ",
+      "ⲙ̅ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲁⲩⲉⲛⲧϥ̅ ⲉ ⲣⲏⲥ·",
+      "ⲙ̅ ⲙⲏⲧ ⲛ̅ϩⲟⲟⲩ ϩⲓⲧⲛ̅ ϥⲧⲟⲟⲩ ⲙ̅ⲙⲁⲙⲁⲧⲟⲓ · ⲉⲣⲉ",
+      "ⲟⲩⲕⲟⲗⲗⲁⲣⲓⲟⲛ ϩⲙ̅ ⲡⲉϥⲙⲁⲕϩ̅· ⲉⲣⲉ ⲟⲩϩⲁⲗⲉⲥⲓⲥ",
+      "ϩⲛ̅ ⲛⲉϥϭⲓϫ· ⲉⲣⲉ ⲟⲩⲡⲁⲓⲇⲁⲓⲥ ϩⲛ̅ ⲛⲉϥⲟⲩⲣⲏⲏⲧⲉ·",
+      "ⲁϥⲁⲇⲱⲛⲉⲓ ϩⲓⲧⲛ̅ ⲛ̅ⲃⲁⲍⲁⲛⲟⲥ· ⲙ̅ⲙⲁⲧⲟⲓ ⲇⲉ ⲛ̅ ⲧⲉⲣ",
+      "ⲟⲩⲡⲱϩ ⲉ ⲁⲛϯⲛⲱⲟⲩ· ⲁⲩⲙⲉⲛⲉ ⲡϫⲟⲓ ⲉ ⲡⲉⲕⲣⲟ·",
+      "ⲁⲩϭⲛ̅ⲧϥ̅ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲛ̅ⲧⲁ ⲡϩⲏⲅⲉⲙⲱⲛ",
+      "ⲃⲱⲕ ⲉ ⲣⲏⲥ· ⲁⲩⲛⲉϩ ⲧⲗⲁⲃⲱ[ⲓ] ⲇⲉ ⲁⲩⲣ̅ ϩⲱⲧ ⲉ ⲣⲏⲥ·",
+      "ⲁⲩⲧⲁϩⲉ ⲡⲕⲟⲙⲉⲥ ⲉϥⲙⲟⲟⲛⲉ ⲉⲩⲙⲟⲩⲉⲓ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ",
+      "ⲙ̅ ⲡⲉⲓⲉ̅ⲣⲟ· ϫⲉ ⲛⲉ ⲙⲛ̅ ⲧⲏⲩ ⲛ̅ ⲃⲟⲗ·",
+      "Ⲙ̅ⲙⲁⲧⲟⲓ ⲇⲉ ⲁⲩⲉⲓⲛⲉ ⲛ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲉ ϩⲣⲁⲓ ϩⲙ̅",
+      "ⲡⲟⲩⲉⲛ̅ⲧ̅ ⲙ̅ ⲡϫⲟⲓ· ⲛⲉ ⲡⲉϥⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩ ⲛ̅ ϩⲟⲟⲩ ⲡⲉ",
+      "ⲙ̅ⲡ ϥ̅ⲟⲩⲱⲙ ⲟⲩⲇⲉ ⲙ̅ⲡⲉ ϥⲥⲱ· ⲁⲩⲡⲁⲣⲁⲇⲓⲇⲟⲩ",
+      "ⲙ̅ⲙⲟϥ ⲛ̅ ⲉⲩⲧⲩⲭⲓⲁⲛⲟⲥ ⲡⲇⲟⲩⲝ· ⲁⲩϯ ⲛⲁϥ ⲛ̅",
+      "ⲧⲁⲛⲁⲫⲟⲣⲁ· ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧ ⲁϥⲕⲉⲗⲉⲩⲉ ⲙ̅ⲙⲟⲥ ⲛ̅ϭⲓ",
+      "ⲡⲕⲟⲙⲉⲥ ⲛ̅ ⲣⲁⲕⲟⲧⲉ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ϩⲙ̅",
+      "ⲡⲉϥϩⲏⲧ· ϫⲉ ⲟⲩⲟⲛ ⲡⲉⲧ ⲉⲣⲉ ⲡⲉⲓ ⲁⲛⲟⲙⲟⲥ ⲛⲁⲁϥ",
+      "ⲛⲁⲓ· ⲭⲱⲣⲓⲥ ⲛⲉⲧ ϩⲙ̅ ⲡⲁ ⲥⲱⲙⲁ :— |",
+      "⟦i⟧[Fol. 15b ⲗ̅]⟦/i⟧ Ⲧⲟⲧⲉ ⲁϥⲕⲉⲗⲉⲩⲉ̅ ⲉ ⲧⲣⲉ ⲩⲙⲟⲟⲛⲉ ⲉ ⲡⲉⲕⲣⲟ· ⲛ̅ⲥⲉⲥⲙⲓⲛⲉ",
+      "ⲙ̅ ⲡⲃⲏⲙⲁ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ ⲙ̅ⲙⲁⲩ· ϩⲧⲟⲟⲩⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ",
+      "ϥϣⲱⲡⲉ· ⲁⲩⲧⲁⲙⲓⲟ ⲡⲃⲏⲙⲁ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲁϥⲣ̅",
+      "ⲧⲉⲩϣⲏ ⲧⲏⲣⲥ̅ ⲙ̅ ⲡⲉⲥⲏⲧ ⲙ̅ⲡⲟⲩⲉⲛ̅ⲧ̅ ⲙ̅ ⲡϫⲟⲓ· ⲉϥ-",
+      "ⲥⲙⲟⲩ ⲉ ⲡⲛⲟⲩⲧⲉ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲕⲥⲙⲁⲙⲁⲁⲧ",
+      "ⲡⲣ̅ⲣⲟ ⲛ̅ ⲛⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ· ⲡⲉⲓⲱⲧ ⲡⲡⲁⲛⲧⲱⲕⲣⲁⲧⲱⲣ"
+     ]
+    }
+   ],
+   "ours": [
+    "The Third Part of the Martyrdom of the holy Apa Biktōr, in the peace of God. Amen.",
+    "On the twentieth of Parmoute they banished the blessed Apa Biktōr, and took him south, ten days’ journey, by four soldiers, with a collar on his neck, a chain on his hands and fetters on his feet; and he was faint from the tortures. When the soldiers reached Antinōou (Antinoe), they moored the boat at the bank. They found that day that the governor had gone south. They loosed the rope and sailed south, and overtook the count mooring at an island in the middle of the river, because there was no wind.",
+    "The soldiers brought Apa Biktōr up from the hold of the boat. It was his twelfth day; he had not eaten nor drunk. They handed him over to Eutychianos the duke, and gave him the report, as the count of Rakote had ordered. Apa Biktōr said in his heart: There is nothing this lawless man can do to me, except to what is in my body.",
+    "Then he ordered that they moor at the bank and set up the tribunal in that place. When the morning came, they made the tribunal ready. Apa Biktōr spent the whole night down in the hold of the boat, blessing God, saying: Blessed are you, King of all the ages, the Father Almighty, and your only-begotten Son Iēsous Christ our Lord, who saves me in every place where they take me. Stand with me again, and be with me before this lawless man."
+   ]
+  },
+  {
+   "n": "27",
+   "label": "Page 27",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙⲛ̅ ⲡⲉⲕⲙⲟⲛⲟⲅⲉⲛⲏⲥ ⲛ̅ ϣⲏⲣⲉ ⲓⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅ ⲡⲉⲛϫⲥ̅·",
+      "ⲡⲁⲓ ⲉⲧ ⲛⲟⲩϩⲙ̅ ⲙ̅ⲙⲟⲓ ϩⲙ̅ ⲙⲁ ⲛⲓ̈ⲙ ⲉⲧ ⲟⲩⲛⲁϫⲓⲧ",
+      "ⲉ̅ ⲣⲟϥ· ⲉⲕⲉⲁⲁϩ ⲉⲣⲁⲧⲕ̅ ⲛⲙ̅ⲙⲁⲓ̈ ⲟⲛ· ⲛⲅ̅ ϣⲱⲡⲉ",
+      "ⲛⲙ̅ⲙⲁⲓ· ⲙ̅ ⲡⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲓ ⲁⲛⲟⲙⲟⲥ· ⲧⲟⲧⲉ",
+      "ⲁϥⲕⲉⲗⲉⲩⲉ ⲛ̅ϭⲓ ⲉⲩⲧⲩⲭⲓⲁⲛⲟⲥ· ⲉ ⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲙ̅ⲙⲟϥ",
+      "ⲉ ⲡⲉⲕⲣⲟ· ⲁⲩⲱ ⲡⲉϫⲁϥ ⲛⲁϥ· ϫⲉ ⲛ̅ⲧⲟⲕ ⲡⲉ ⲃⲓⲕⲧⲱⲣ",
+      "ⲡⲙⲁⲅⲟⲥ· ⲧⲉⲛⲟⲩ ϭⲉ ⲉⲕⲣ̅ ⲙⲁⲅⲓⲁ ϩⲛ̅ ⲟⲩ ⲙⲁⲧⲁⲙⲟⲓ·",
+      "ⲙ̅ⲡⲁⲧ ⲉⲓϩⲩⲃⲣⲓⲍⲉ ⲙ̅ⲙⲟⲕ ⲛⲅ̅ ⲙⲟⲩ· ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲇⲟⲩⲝ· ϫⲉ ⲁⲛⲅ̅ ⲟⲩⲙⲁ-",
+      "ⲅⲟⲥ ⲁⲛ· ⲟⲩⲇⲉ ⲛ̅ⲧⲁⲩϫⲡⲟⲓ ⲁⲛ ⲉ ⲡⲉⲓ ϩⲱⲃ· ⲁⲗⲗⲁ",
+      "ⲁⲛⲅ̅ ⲟⲩϩⲙ̅ϩⲁⲗ ⲙ̅ ⲡⲉⲭⲣ̅ⲥ̅ ⲓⲥ̅· ⲡⲁⲓ ⲉⲧ ⲛⲟⲩϩⲙ̅ ⲙ̅-",
+      "ⲙⲟⲓ ϩⲛ̅ ⲛⲁ ⲑⲗⲓⲯⲓⲥ ⲧⲏⲣⲟⲩ·",
+      "Ⲉⲩⲧⲩⲭⲓⲁⲛⲟⲥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁϥ· ϫⲉ ⲉ ⲧⲃⲉ ⲟⲩ ⲣⲱ ⲙ̅ⲡⲉ",
+      "ⲕⲑⲩⲥⲓⲁⲍⲉ ⲙ̅ⲡⲁⲧ ⲉⲕⲃⲱⲕ ϩⲛ̅ ⲛⲉⲓ ⲃⲁⲍⲁⲛⲟⲥ· ⲗⲟⲓⲡⲟⲛ",
+      "ⲧⲉⲛⲟⲩ ⲁⲙⲟⲩ ⲛⲅ̅ ⲑⲩⲥⲓ̈ⲁⲍⲉ· ⲙⲛ̅ ⲣⲱⲙⲉ ⲙ̅ ⲡⲉⲓ ⲙⲁ",
+      "ϫⲉ ⲉⲩⲛⲁⲛⲁⲩ ⲉ ⲣⲟⲕ· ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ·",
+      "ϫⲉ ⲟⲩⲕ ⲟⲩⲛ̅ ⲛ̅ⲧⲁⲓ̈ⲣ̅ | ϩⲟⲧⲉ ϩⲏⲧϥ̅ ⲛ̅ⲣⲱⲙⲉ ⲙ̅ⲡ ⟦i⟧[Fol. 16a ⲗ̅ⲁ̅]⟦/i⟧",
+      "ⲉⲓⲑⲩⲥⲓⲁⲍⲉ· ⲁⲗⲗⲁ ⲛ̅ⲧⲁⲓ̈ⲣ̅ ϩⲟⲧⲉ ϩⲏⲧϥ̅ ⲙ̅ ⲡⲁ ϫⲟⲉⲓⲥ",
+      "ⲓⲥ̅ ⲡⲉⲭⲣⲥ̅· ϥⲥⲏϩ ⲅⲁⲣ ϫⲉ ⲙ̅ⲡⲣ̅ ⲣ̅ ϩⲟⲧⲉ ϩⲏⲧⲟⲩ ⲛ̅",
+      "ⲛⲉⲧ ⲛⲁⲙⲟⲟⲩⲧ ⲙ̅ ⲡⲉⲧⲛ̅ⲥⲱⲙⲁ ϩⲓϫⲙ̅ ⲡⲕⲁϩ· ⲉⲙⲛ̅",
+      "ⲧ ⲟⲩϩⲟⲩⲟ̅ ⲉ̅ ⲡⲁⲓ̅ ⲉ ⲁⲁϥ ⲛⲏⲧⲛ̅· ⲁⲗⲗⲁ ⲁⲣⲓ ϩⲟⲧⲉ ϩⲏⲧϥ̅",
+      "ⲙ̅ ⲡⲉⲧⲉ ⲟⲩⲛ̅ϭⲟⲙ ⲙ̅ⲙⲟϥ ⲉ ⲧⲁⲕⲟ ⲛ̅ⲧⲉⲧⲛ̅ⲯⲩⲭⲏ",
+      "ⲙⲛ̅ ⲡⲉⲧⲛ̅ⲥⲱⲙⲁ ϩⲣⲁⲓ ϩⲛ̅ ⲧⲅⲉϩⲉⲛⲛⲁ·",
+      "Ⲡⲇⲟⲩⲝ ⲇⲉ ⲡⲉϫⲁϥ· ϫⲉ ⲛ̅ⲧⲁⲕⲉⲓ ⲉ ⲡⲉⲓ ⲙⲁ ⲉ ⲡⲓⲑⲉ",
+      "ⲙ̅ⲙⲟⲛ ϩⲛ̅ ⲟⲩϩⲟⲙⲉⲗⲓⲁ ⲉⲥϣⲟⲩⲉⲓⲧ :— ⲉⲕϣⲁⲛⲧⲟⲗⲙⲁ",
+      "ⲛ̅ ⲕⲉ ⲥⲟⲡ ⲉ ϣⲁϫⲉ ⲙ̅ ⲡⲁ ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ· ϯⲛⲁⲧⲣⲉ",
+      "ⲩⲥⲱⲗⲡ̅ ⲙ̅ ⲡⲉⲕⲗⲁⲥ· ⲛ̅ ⲥⲁⲃⲏⲗ ⲅⲁⲣ ⲉ ⲧⲃⲉ ⲡⲉⲕⲉⲓⲱⲧ·",
+      "ⲛ ⲉⲓⲛⲁⲁⲛⲉⲭⲉ ⲛⲁⲕ ⲁⲛ ⲡⲉ· ⲛ̅ⲥⲁⲗⲓⲥⲧⲏⲥ ⲅⲁⲣ ϩⲓ",
+      "ϣⲁⲗⲣ̅ⲡⲉ ⲙⲉⲩⲛⲉϫ ⲗⲁⲁⲩ ⲉ ⲡⲉⲙⲧⲱⲕ ⲛ̅ ⲧⲥⲓⲟⲟⲩⲛ·",
+      "ⲉⲡⲉⲓ ⲇⲏ ⲕⲙ̅ⲡϣⲁ ⲙ̅ ⲡⲙⲟⲩ· ⲁⲩⲭⲣⲱ ⲛⲁⲕ ⲛ̅ⲛⲁⲓ·",
+      "ϥⲕⲉⲗⲉⲩⲉ̅ ⲛ̅ϭⲓ ⲡⲇⲟⲩⲝ ⲉ ⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲛ̅ ⲛⲉϥϭⲓϫ ϩⲓ",
+      "ⲡⲁϩⲟⲩ ⲙ̅ⲙⲟϥ· ⲁⲩⲥⲱⲗⲡ̅ ⲙ̅ ⲡⲉϥⲗⲁⲥ ⲙⲛ̅ ϩⲧⲏⲩ ⲛ̅",
+      "ⲛⲉϥⲥⲡⲟⲧⲟⲩ· ⲁⲩⲱ ⲁϥⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉϥⲁⲛ-",
+      "ⲁⲅⲕⲁⲓⲟⲛ· ⲛ̅ⲥⲉⲡⲉϩⲧ̅ ⲛⲉϩ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲣⲟⲟⲩ ⲉϥⲃⲣ̅ⲃⲣ̅·"
+     ]
+    }
+   ],
+   "ours": [
+    "Then Eutychianos ordered him brought to the bank, and said to him: Are you Biktōr the magician? Now then, by what magic do you practise? Tell me, before I abuse you and you die. Apa Biktōr answered and said to the duke: I am not a magician, nor was I born for this work; but I am a servant of Christ Iēsous, who saves me in all my afflictions.",
+    "Eutychianos said to him: Why did you not sacrifice before you went through these tortures? Well then, come now and sacrifice; there is no one here who will see you. Apa Biktōr answered: It is not because I feared men that I did not sacrifice; but because I feared my Lord Iēsous Christ. For it is written: Do not fear those who will kill your body on the earth, and have nothing more to do to you; but fear the one who has power to destroy your soul and your body in Gehenna.",
+    "The duke said: Have you come here to persuade us with an empty homily? If you dare speak before me again, I will have your tongue cut out. If it were not for your father’s sake, I would not have borne with you. For not even thieves and robbers are thrown into the furnace of the bath. Since you deserve death, these things have been granted you (?).",
+    "The duke ordered his hands tied behind him. They cut out his tongue with his two lips (?); and he had his necessary parts (?) brought out, and boiling oil poured down on them."
+   ]
+  },
+  {
+   "n": "28",
+   "label": "Page 28",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁⲩⲱ ⲁϥⲧⲣⲉ ⲩⲛⲟⲩϫⲉ ⲉ ⲣⲟⲟⲩ ⲛ̅ ϩⲉⲛⲥⲁϩϥ̅ ⲙ̅ ⲡⲉⲛⲓ̈ⲡⲉ·",
+      "ⲙⲛ̅ ϩⲉⲛⲕⲟⲟⲩⲉ ⲉⲩⲗⲟⲃϣ̅ ⲛ̅ ⲕⲱϩⲧ̅· ⲁϥⲧⲁⲁⲩ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲛⲉϥⲙⲁⲁϫⲉ· ⲁⲩϩⲱⲧⲉ ⲙ̅ⲙⲟⲟⲩ ⲛ̅ ϩⲏⲧⲟⲩ :— ϩⲱⲥⲧⲉ",
+      "ⲛϥ̅ⲛⲉϩⲥⲉ ⲛ̅ϭⲓ ⲟⲩⲕⲁⲡⲛⲟⲥ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲙ̅ ⲡⲉϥⲁⲛ-",
+      "ⲕⲉⲫⲁⲗⲟⲥ· ⲁⲩⲱ ⲁϥⲧⲣⲉ ⲩϩⲱⲧⲉ ⲛ̅ ⲛ̅ⲥⲏⲃⲉ ⲛ̅ⲣⲁⲧϥ̅·",
+      "ⲙⲛ̅ ⲡϣⲁⲣ ⲛ̅ ⲧⲉϥⲁⲡⲉ· ⲁⲩⲱ ⲁϥⲧⲣⲉ ⲩⲡⲱⲣϣ̅ ϩⲁⲣⲟϥ",
+      "ⲛ̅ ϩⲉⲛϫⲃ̅ⲃⲥ̅ ⲛ̅ ⲕⲱϩⲧ̅· ⲁϥⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲟⲛ ⲛ̅ ϩⲉⲛⲕⲱϩⲧ̅·",
+      "ⲛ̅ⲥⲉⲛⲟⲩϫⲉ ⲙ̅ⲙⲟⲟⲩ ϩⲁ ⲡⲉϥⲥⲱⲙⲁ· ⲡⲇⲟⲩⲝ ⲇⲉ",
+      "⟦i⟧[Fol. 16b ⲗ̅ⲃ̅]⟦/i⟧ ⲡⲉϫⲁϥ ⲛⲁϥ· | ϫⲉ ⲕⲛⲁⲑⲩⲥⲓⲁ̅ⲍⲉ ϫⲓⲛ ⲙ̅ⲙⲟⲛ·",
+      "ϯⲛⲁⲙⲟⲟⲩⲧ ⲙ̅ⲙⲟⲕ ϩⲛ̅ ϩⲉⲛⲃⲁⲍⲁⲛⲟⲥ ⲉⲩⲛⲁϣⲧ̅·",
+      "ⲁⲩⲱ ⲁϥⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲛ̅ ϩⲉⲛⲕⲣⲁⲩⲗⲁ ⲉⲩⲙⲉϩ ⲛ̅",
+      "ⲗⲁⲙϫⲁⲧ ⲉϥⲃⲣ̅ⲃⲣ̅· ⲁⲩⲡⲁϩⲧⲟⲩ ⲉ ⲡⲉⲥⲏⲧ ϩⲛ̅ ⲧϥ̅ϣ-",
+      "ⲟⲩⲱⲃⲉ·",
+      "Ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛⲁϥ ϫⲉ ⲕⲛⲁⲑⲩⲥⲓⲁⲍⲉ ϫⲓⲛ ⲙ̅ⲙⲟⲛ·",
+      "ⲕⲛⲁⲙⲟⲩ ϩⲛ̅ ⲛ̅ⲃⲁⲍⲁⲛⲟⲥ· ϥⲟⲩⲱ̅ϣⲃ̅ ⲛ̅ϭⲓ ⲡⲙⲁⲕⲁ-",
+      "ⲣⲓⲟⲥ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲡⲉϫⲁϥ ⲛⲁϥ ⲙ̅ ⲡⲇⲟⲩⲝ· ϫⲉ",
+      "ⲟⲩⲟⲓ ⲛⲁⲕ ⲱ̅ ⲡⲇⲟⲩⲝ· ϫⲉ ⲁⲕⲁⲣⲛⲁ ⲙ̅ ⲡⲛⲟⲩⲧⲉ",
+      "ⲉ ⲧⲃⲉ ϩⲉⲛⲙⲟⲩⲛⲅ̅ ⲛ̅ϭⲓϫ ⲥⲉⲛⲁⲕⲟⲗⲁⲍⲉ ⲙ̅ⲙⲟⲕ ⲙⲛ̅",
+      "ⲛⲉⲕⲣ̅ⲣⲱⲟⲩ ϩⲛ̅ ϩⲉⲛ ⲕⲟⲗⲁⲥⲓⲥ ⲉⲩⲛⲁϣⲧ̅· ⲁϥϭⲱⲛⲧ̅",
+      "ⲇⲉ ⲛ̅ϭⲓ ⲉⲩⲧⲩⲭⲓⲁⲛⲟⲥ· ϫⲉ ⲁϥϫⲓ ⲟⲩⲃⲁ ⲉ ⲡⲣ̅ⲣⲟ ⲙⲛ̅",
+      "ⲛ̅ⲛⲟⲩⲧⲉ· ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲉϣϫⲉ ⲕⲛⲁⲑⲩⲥⲓⲁⲍⲉ ⲁⲛ·",
+      "ⲁⲩⲱ ⲁⲕϩⲩⲃⲣⲓⲍⲉ ⲙ̅ ⲡⲇⲓⲕⲁⲥⲧⲏⲣⲓⲟⲛ· ⲁⲡⲟⲗⲁⲩⲉ̅",
+      "ⲙ̅ⲙⲟⲕ ϩⲛ̅ ⲧⲉⲕⲝⲱⲣⲓⲥϯⲁ ϣⲁⲛⲧ ⲉⲕⲙⲟⲩ·",
+      "Ⲁϥⲟⲩ[ⲱ]ϣⲃ̅ ⲛ̅ϭⲓ ⲉⲡⲓⲫⲁⲛⲓⲟⲥ ⲡⲛⲟⲩⲙⲉⲣⲁⲣⲓⲟⲥ· ϫⲉ",
+      "ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲓ ⲛⲧⲁϫⲱ ⲛⲁⲕ ⲙ̅ ⲡⲉⲓ ϣⲁϫⲉ ⲡⲁ ϫⲥ̅",
+      "ⲡⲕⲟⲙⲉⲥ· ⲉⲓⲥ ⲟⲩⲕⲁⲥⲧⲣⲟⲛ ⲥⲁ ⲣⲏⲥ ⲙ̅ⲙⲟⲛ ⲉϥϣⲏϥ·",
+      "ⲉⲙⲛ̅ ⲗⲁⲁⲩ ⲛ̅ ⲣⲱⲙⲉ ⲛ̅ ϩⲏⲧϥ̅· ⲉⲓⲥ ⲁⲙⲛ̅ⲧⲏ ⲛ̅ⲣⲟⲙⲡⲉ",
+      "ϫⲓⲛ ⲧⲁⲓⲣ̅ ⲙⲁⲧⲟⲓ· ⲙ̅ⲡ ⲉⲓⲛⲁⲩ ⲉ ⲣⲱⲙⲉ ⲛ̅ ϩⲏⲧϥ̅·",
+      "ⲧⲉⲛⲟⲩ ϭⲉ ⲉⲝⲱⲣⲓⲍⲉ ⲙ̅ⲙⲟϥ ⲉ ⲡⲙⲁ ⲉⲧ ⲙ̅ⲙⲁⲩ ϣⲁⲛⲧ",
+      "ϥ̅ⲙⲟⲩ·",
+      "Ⲁϥⲕⲉⲗⲉⲩⲉ ⲛ̅ϭⲓ ⲡⲕⲟⲙⲉⲥ ⲛ̅ ⲑⲩⲃⲁⲉⲓⲥ· ⲛ̅ ⲟⲩⲁⲡⲟⲫⲁⲥⲓⲥ",
+      "ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ⲛ̅ ⲧⲉⲓ ϩⲉ· ϫⲉ ⲁⲛⲟⲕ ⲉⲩⲧⲩⲭⲓⲁⲛⲟⲥ·",
+      "ϯⲕⲉⲗⲉⲩⲉ̅ ⲉ ⲧⲣⲉ ⲩϫⲓ ⲙ̅ ⲡⲉⲓ ⲁⲛϩⲟⲥⲓⲟⲥ ϫⲉ ⲃⲓⲕⲧⲱⲣ·",
+      "⟦i⟧[Fol. 17a ⲗ̅ⲅ̅]⟦/i⟧ ⲉ ⲡⲕⲁⲥⲧⲣⲟⲛ ⲛ̅ ϩⲓⲉⲣⲁⲕⲓⲟⲛ· ⲛ̅ⲥⲉⲕⲁⲁϥ ϩⲙ̅ ⲡⲙⲁ ⲉ|ⲧ"
+     ]
+    }
+   ],
+   "ours": [
+    "And he had iron spits thrown on them, and others glowing with fire; he put them into his ears, and they melted within them, so that smoke rose up in the middle of his brain. He had the soles of his feet and the skin of his head cut off, and had coals of fire spread under him; and again he had fire brought and thrown over his body.",
+    "The duke said to him: Will you sacrifice or not? I will kill you with harsh tortures. And he had jars brought full of boiling pitch, and they poured them down on his throat. The duke said to him: Will you sacrifice or not? You will die in the tortures. The blessed Apa Biktōr answered and said to the duke: Woe to you, O duke! For you have denied God for things made by hand; they will punish you and your kings with harsh punishments.",
+    "Eutychianos was angry, because he had cursed the emperor and the gods. He said to him: If you will not sacrifice, and you have insulted the court, enjoy your banishment until you die. Epiphanius the numerarius answered: Listen to me, and let me tell you this word, my lord count. There is a fort south of us, in ruins, with no one in it. It is fifteen years since I became a soldier; I have not seen a man in it. Now then, banish him to that place until he dies.",
+    "The count of the Thēbaeis ordered a sentence, saying thus: I, Eutychianos, order that this impious man named Biktōr be taken to the fort of Hierakion, and left in that place until he dies."
+   ]
+  },
+  {
+   "n": "29",
+   "label": "Page 29",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙ̅ⲙⲁⲩ ϣⲁⲛⲧ ϥ̅ⲙⲟⲩ· ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁ ϥⲧⲟⲟⲩ ⲙ̅-",
+      "ⲙⲁⲧⲟⲓ ϩⲁⲣⲡⲁⲍⲉ ⲙ̅ⲙⲟϥ· ⲁⲩϫⲓⲧϥ̅ ⲉ ⲡⲙⲁ ⲉⲧ",
+      "ⲙ̅ⲙⲁⲩ·",
+      "Ⲡⲅⲉⲛⲛⲁⲓⲟⲥ ⲇⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲛⲉϥⲧⲁϫⲣⲏⲩ ⲡⲉ· ⲁϥ-",
+      "ⲁⲡⲟⲗⲟⲅⲓ̈ⲍⲉ ⲛ̅ϥⲧⲟⲟⲩ ⲛ̅ ⲇⲓⲕⲁⲥⲧⲏⲣⲓⲟⲛ ϣⲁ ⲧⲉⲛⲟⲩ·",
+      "ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲉⲣⲉ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲙ̅ ⲡⲃⲟⲗ",
+      "ⲙ̅ ⲡⲇⲓⲕⲁⲥⲧⲏⲣⲓⲟⲛ ⲛ̅ ⲟⲩϩⲟⲟⲩ· ⲁ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲉⲓ",
+      "ϣⲁ ⲣⲟϥ ⲙ̅ ⲡⲉⲥⲙⲟⲧ ⲛ̅ ⲟⲩⲙⲁⲧⲟⲓ· ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ",
+      "ⲭⲁⲣⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲁⲛⲅ̅ ⲟⲩⲙⲁⲧⲟⲓ ⲛ̅ⲧⲉ ⲡⲡⲁⲗ-",
+      "ⲗⲁⲧⲓⲟⲛ ⲙ̅ ⲡⲣ̅ⲣⲟ· ⲛ̅ⲧⲁ ⲡⲉⲕⲉⲓⲱⲧ ⲧⲛ̅ⲛⲟⲟⲩⲧ ⲛ̅ⲥⲱⲕ·",
+      "ϫⲉ ⲧⲱⲟⲩⲛ ⲁⲙⲟⲩ ⲛⲁⲓ ⲛ̅ⲧⲁⲁⲕ ⲛ̅ ⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ·",
+      "ⲙⲏ ⲙ̅ⲡ ⲉⲓϩⲓⲥⲉ ⲉ ⲣⲟⲕ ϫⲉ ⲁⲙⲟⲩ ⲛ̅ⲧⲁⲁⲕ ⲙ̅ⲡ",
+      "ⲉⲕⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱⲓ· ⲛ̅ⲧⲟⲕ ⲙⲁⲩⲁⲁⲕ ⲡⲉ ⲛⲧⲁⲕⲥⲱⲕ ⲉ",
+      "ϫⲱⲕ ⲛ̅ ⲛⲉⲓ ϩⲓⲥⲉ· ϩⲉⲛ ⲕⲉ ⲁⲗⲗⲱⲧⲣⲓⲟⲛ ⲛⲉⲧ ⲟⲩⲱⲙ",
+      "ⲛ̅ ⲛⲉⲕⲁⲅⲁⲑⲟⲛ :— ⲛⲅ̅ ⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩϣⲏⲣⲉ",
+      "ⲛ̅ ⲟⲩⲱⲧ· ⲁ ⲛⲉⲕⲉⲓⲟⲧⲉ ϩⲉ ⲉ ⲣⲟⲥ ϫⲉ ⲙⲛ̅ ϣⲏⲣⲉ",
+      "ⲛ̅ⲥⲱⲟⲩ· ⲁⲩⲥⲉϩ ⲛϣⲓ ⲛ̅ ⲧⲉⲩϩⲙ̅ϩⲁⲗ ⲛⲁⲩ ⲛ̅ϣⲏⲣⲉ·",
+      "ⲛ̅ⲧⲉϥ ⲧⲉⲛⲟⲩ ⲡⲉⲧ ⲧⲁⲗⲏⲩ ⲉ ⲛⲉϩⲧⲱⲱⲣ· ⲁⲩⲱ ⲁϥⲁϥ",
+      "ⲛ̅ ⲕⲟⲙⲉⲥ ⲉ ⲡⲉⲕⲙⲁ· ⲛⲉⲕϩⲃ̅ⲥⲟⲟⲩⲉ ⲛⲉϥⲫⲟⲣⲉⲓ ⲙ̅-",
+      "ⲙⲟⲟⲩ ⲁⲕⲥⲱⲣⲙ̅ ϩⲱⲱⲕ ⲛ̅ ⲧⲉⲕⲯⲩⲭⲏ ϩⲛ̅ ϩⲉⲛ-",
+      "ⲑⲗⲓⲯⲓⲥ· ⲁⲩⲱ ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲕϣⲟⲟⲡ ϩⲛ̅ ⲧⲉⲓ ⲉⲣⲏⲙⲓⲁ·",
+      "ⲙⲏ ⲛⲅ̅ ⲣ̅ ϩⲟⲧⲉ ⲁⲛ ϫⲉ ⲛ̅ⲛⲉ ⲛ̅ⲥⲟⲟⲛⲉ ⲉⲓ ⲉ ϫⲱⲕ ⲛ̅",
+      "ⲧⲉⲩϣⲏ· ⲧⲟⲧⲉ ⲁϥⲁⲣⲭⲉ ⲛ̅ϭⲓ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲉ ⲉⲓⲛⲉ",
+      "ⲉ ϩⲣⲁⲓ ⲛ̅ ⲟⲩⲭⲁⲣⲧⲏⲥ· ⲁϥⲥⲟⲟⲩⲧⲛ̅ ⲙ̅ⲙⲟϥ ⲉ ⲣⲟϥ",
+      "ⲡⲉϫⲁϥ· ϫⲉ ⲙⲱ ⲛⲅ̅ ⲥⲟⲩⲉⲛ ⲧϭⲓϫ ⲛ̅ ⲥϩⲁⲓ ⲙ̅",
+      "ⲡⲉⲕⲉⲓⲱⲧ ⲙⲛ̅ ⲧⲉϥⲥⲫⲣⲁⲅⲓⲥ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲁϥⲙⲉϩ ⲉⲓⲁⲧϥ̅ ϩⲙ̅ ⲡⲣⲱⲙⲉ ⲁϥ-",
+      "ⲥⲟⲩⲱ̅ⲛϥ̅ ϫⲉ ⲟⲩⲫⲁⲛⲧⲁⲥⲙⲁ ⲡⲉ· ⲡⲉϫⲁϥ ⲛⲁϥ :— |",
+      "ϫⲉ ⲥⲁϩⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅ⲙⲟⲓ· ϫⲉ ⲉ ⲧⲃⲏⲏ̅ⲧⲕ̅ ⲉⲣⲉ ⲡⲕⲟⲥ- ⟦i⟧[Fol. 17b ⲗ̅ⲇ̅]⟦/i⟧",
+      "ⲙⲟⲥ ⲧⲏⲣϥ̅ ϣⲧⲣ̅ⲧⲱⲣ· ⲁⲩⲱ ⲉⲩⲟ̅ ⲛ̅ⲣⲉϥϣⲙ̅ϣⲉ",
+      "ⲉⲓⲇⲱⲗⲟⲛ· ⲁϥⲕⲧⲉ ϩⲣⲁϥ ⲉ ⲡⲓⲉⲃⲧ ⲛ̅ϭⲓ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲡⲉϫⲁϥ· ϫⲉ ϣⲛ̅ ϩⲧⲏⲕ ⲉ ϫⲱⲓ· ⲡϣⲏⲣⲉ",
+      "ⲛ̅ ⲟⲩⲱⲧ ⲛ̅ⲧⲉ ⲡⲉϥⲉⲓⲱⲧ ⲡⲁ ϫⲟⲉⲓ̈ⲥ ⲓⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅· ⲉⲕⲉⲛ-",
+      "ⲟⲩϩⲙ̅ ⲙ̅ⲙⲟⲓ ϩⲛ̅ ⲛⲁ ⲑⲗⲓⲯⲓⲥ ⲧⲏⲣⲟⲩ· ⲁⲩⲱ ⲛ ⲧⲉⲣⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "At once four soldiers seized him and took him to that place. The noble Apa Biktōr was steadfast; he had made his defence before four courts so far.",
+    "It happened one day, while the blessed Apa Biktōr was outside the court, that the devil came to him in the form of a soldier, and said to him: Greetings, Apa Biktōr. I am a soldier of the emperor’s palace; your father has sent me after you: Rise, come to me, and I will make you a general. Did I not press you, Come, and I will make you — and you would not listen to me? It is you alone who have drawn these sufferings upon yourself. Strangers are eating your good things. Do you not know that you are an only son? Your parents have found that they have no son, and they have written a deed of gift for their slave as their son; it is he now who rides the horses, and he has been made count in your place. He wears your clothes, while you have led your own soul astray in afflictions. And see, you are in this desert. Are you not afraid that robbers will come upon you in the night?",
+    "Then the devil began to bring out a paper. He held it out to him and said: Look, do you not know the handwriting of your father and his seal? Apa Biktōr fixed his eyes on the man, and knew that he was an apparition. He said to him: Get away from me! For because of you the whole world is troubled, and they have become idol-worshippers. The blessed Apa Biktōr turned his face to the east and said: Have pity on me, only-begotten Son of the Father, my Lord Iēsous Christ, and save me in all my afflictions. And when the devil heard the name of Iēsous, at once he vanished."
+   ]
+  },
+  {
+   "n": "30",
+   "label": "Page 30",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲥⲱⲧⲙ̅ ⲉ ⲡⲣⲁⲛ ⲛ̅ⲓⲥ̅ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁϥⲣ̅ ⲁⲧ",
+      "ⲟⲩⲱⲛϩ̅ ⲉ ⲃⲟⲗ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲛⲉϥϣⲟⲟⲡ ϩⲙ̅ ⲡⲕⲁⲥⲧⲣⲟⲛ· ⲉⲣⲉ ⲓⲥ̅",
+      "ϣⲟⲟⲡ ⲛⲙ̅ⲙⲁϥ· ϩⲛ̅ ϩⲱⲃ ⲛⲓⲙ ⲉⲛⲉϥⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ·",
+      "ⲡⲅⲉⲛⲛⲁⲓⲟⲥ ⲇⲉ ⲁϥⲙⲉⲕⲙⲟⲩⲕϥ̅ ϩⲣⲁⲓ ⲛ̅ ϩⲏⲧϥ̅· ϫⲉ",
+      "ⲉⲓⲛⲁⲣ̅ ⲁϣ ⲛ̅ⲉⲓⲟⲡⲉ ⲛ̅ⲧⲁⲱ̅ⲛϩ̅ ⲉ ⲣⲟⲥ· ⲛⲉ ⲁϥϫⲓ ⲥⲃⲱ",
+      "ⲅⲁⲣ ⲉ ⲧⲙⲛ̅ⲧ̅ϩⲁⲙϣⲉ ⲡⲉ· ⲁⲩⲱ ⲛⲉ ϣⲁϥⲧⲁⲙⲓ̈ⲉ",
+      "ⲧⲟⲟⲧⲥ̅ ϩⲓ ⲗⲩⲭⲛⲓⲁ· ⲛⲉϥ ϩⲙ̅ ⲡⲕⲁⲥⲧⲣⲟⲛ ⲙⲁⲩⲁⲁϥ·",
+      "ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲛ ⲟⲩϩⲟⲟⲩ ⲉϥϩⲛ̅ ⲧⲉⲝⲱⲣⲓⲥⲧⲉⲓⲁ ⲛ̅ϭⲓ",
+      "ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲁϥⲉⲓ ϣⲁ ⲣⲟϥ ⲛ̅ϭⲓ",
+      "ⲡϫⲥ̅ ⲓⲥ̅· ⲉ ⲁϥϣⲓⲃⲉ ⲙ̅ ⲡⲉϥⲥⲭⲏⲙⲁ· ⲁϥϫⲓ ⲙ̅",
+      "ⲡⲉⲓⲛⲉ ⲛ̅ ⲟⲩⲣⲙ̅ ⲛ̅ ⲥⲕⲓ̈ⲙ ⲛ̅ϩⲗⲗⲟ· ⲛ̅ⲧⲁϥⲉⲓ ϩⲛ̅ ⲟⲩⲙⲁ",
+      "ⲉϥⲟⲩⲏⲏⲩ· ⲁϥⲧⲱϩⲙ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲣⲟ ⲙ̅ ⲡⲕⲁⲥⲧⲣⲟⲛ·",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲁϥⲉⲓ ⲉ ⲃⲟⲗ· ⲛ̅ ⲧⲉⲣⲉ ϥⲛⲁⲩ ⲇⲉ ⲉ",
+      "ⲡⲣⲱⲙⲉ ⲁϥⲱ̅ⲗⲙ̅ ⲉ ϩⲟⲩⲛ ⲉ̅ ⲣⲟϥ· ⲁϥϯⲡⲓ ⲉ ⲣⲱϥ",
+      "ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲁⲙⲟⲩ ⲉ ϩⲟⲩⲛ ⲡⲁ ϫⲥ̅ ⲛ̅ⲥⲟⲛ·",
+      "ⲁⲩⲱ ⲡⲣⲱⲙⲉ ⲉⲧ ⲛⲁⲛⲟⲩϥ· ϫⲉ ⲉⲓⲟ̅ ⲛ̅ⲑⲉ ϩⲱⲥ ⲛ̅ⲧ",
+      "ⲁⲓⲛⲁⲩ ⲉ̅ ⲓⲥ̅ ⲙ̅ ⲡⲟⲟⲩ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲛⲉϥⲥⲟⲟⲩⲛ",
+      "ⲁⲛ ϫⲉ ⲛⲓⲙ ⲡⲉ· ⲁⲩⲙⲟⲟϣⲉ ⲇⲉ ⲙ̅ ⲡⲉⲥⲛⲁⲩ ⲉ ϩⲣⲁⲓ",
+      "ⲉ ⲡⲡⲩⲣⲅⲟⲥ ⲉ ⲛⲉϥ ⲛⲉϥϣⲟⲟⲡ ⲛ̅ ϩⲏⲧϥ̅ :—",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲣⲱⲙⲉ· ⲙⲁⲣⲛ̅ ϣⲗ[ⲏ]ⲗ ⲉ",
+      "ϩⲣⲁⲓ ⲉ̅ ⲡⲛⲟⲩⲧⲉ· ⲓⲥ̅ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲙⲁⲣⲛ̅-",
+      "ϣⲗⲏⲗ· ⲡⲉϫⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲛⲁϥ ϫⲉ ⲧⲱⲟⲩⲛ ⲛ̅ |",
+      "⟦i⟧[Fol. 18a ⲗ̅ⲉ̅]⟦/i⟧ ϣⲟⲣⲡ̅· ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩⲛⲟϭ ⲡⲁⲣⲁ ⲣⲟⲓ· ⲁⲩⲱ ⲕⲟⲩⲁⲁⲃ",
+      "ϫⲉ ⲁⲛⲟⲕ ⲉⲓ ϩⲙ̅ ⲙⲛ̅[ⲧ]ⲯⲓⲥ ⲛ̅ⲣⲟⲙⲡⲉ ⲉ ⲡⲟⲟⲩ· ⲙ̅ⲡⲁⲧⲉ",
+      "ⲙⲁⲉⲓⲛ ⲛ̅ⲧⲉ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ ⲟⲩⲱ̅ⲛϩ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲁ",
+      "ⲥⲱⲙⲁ· ⲟⲩⲇⲉ ⲙ̅ⲡⲉⲕⲁⲕⲓⲁ ⲛ̅ⲧⲉ ⲡⲓⲁⲓⲱⲛ ⲁⲗⲉ ⲉ ϩⲣⲁⲓ",
+      "ⲉϫⲙ̅ ⲡⲁ ϩⲏⲧ ⲉ ⲡⲧⲏⲣϥ̅· ⲡⲉϫⲉ ⲓⲥ̅ ⲛⲁϥ ϫⲉ ⲕⲱ ⲛⲁⲓ",
+      "ⲉ ⲃⲟⲗ ⲡⲁ ⲥⲟⲛ ⲛ̅ⲧⲁⲧⲱⲟⲩⲛ· ⲓⲥ̅ ⲇⲉ ⲁϥⲡⲱⲣϣ̅",
+      "ⲛ̅ⲛⲉϥϭⲓϫ ⲉ ⲃⲟⲗ ⲙⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲁⲥϣⲱⲡⲉ ⲇⲉ",
+      "ⲉⲩϣⲗⲏⲗ· ⲁ ⲡⲙⲏⲧ ⲛ̅ ⲧⲏⲃⲉ ⲛ̅ ⲓⲥ̅ ϣⲱⲡⲉ ⲛ̅ ϩⲉⲛ-",
+      "ⲗⲁⲙⲡⲁⲥ ⲛ̅ ⲕⲱϩⲧ̅· ⲉⲩϫⲱⲧⲉ ⲉ̅ ϩⲟⲩⲛ ϣⲁ ⲡⲉⲑⲣⲟⲛⲟⲥ",
+      "ⲙ̅ ⲡⲉⲓⲱⲧ·",
+      "Ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣ ⲟⲩⲱ̅ ⲉⲩϣⲗⲏⲗ· ⲁϥϯ ⲡⲉϥⲟⲩⲟⲓ"
+     ]
+    }
+   ],
+   "ours": [
+    "Apa Biktōr stayed in the fort, with Iēsous with him in everything he did. The noble one thought within himself: What work shall I do, so that I may live by it? For he had learned the carpenter’s trade, and he used to make lampstands. He was in the fort alone.",
+    "It happened one day, while the blessed Apa Biktōr was in his exile, that the Lord Iēsous came to him, having changed his form; he took the likeness of an old man, who had come from a desert place. He knocked at the door of the fort, and Apa Biktōr came out. When he saw the man, he embraced him and kissed him, saying: Come in, my lord brother, and good man; for I feel as if I have seen Iēsous today. But Apa Biktōr did not know who he was.",
+    "They walked both of them up to the tower where he lived. Apa Biktōr said to the man: Let us pray to God. Iēsous said to him: Let us pray. Apa Biktōr said to him: You rise first, for you are older than I and holier; I am nineteen years old today, and the signs of this world have not yet appeared in my body, nor has the evil of this age risen up in my heart at all. Iēsous said to him: Excuse me, my brother, and I will rise.",
+    "Iēsous spread out his hands with Apa Biktōr. And as they prayed, the ten fingers of Iēsous became lamps of fire, reaching up to the throne of the Father. When they had finished praying, he turned and embraced Iēsous; he did not know who he was."
+   ]
+  },
+  {
+   "n": "31",
+   "label": "Page 31",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁϥⲁⲥⲡⲁⲍⲉ ⲛ̅ ⲓⲥ̅· ⲛⲉϥⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲛⲓⲙ ⲡⲉ·",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁϥ· ϫⲉ ϩⲙⲟⲟⲥ ⲛⲁⲕ",
+      "ⲛ̅ⲧⲁⲥⲉⲓ ⲙ̅ ⲡⲉⲕϩⲟ ϫⲉ ⲉⲓⲥ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ ⲟⲩⲟ̅ⲉⲓϣ",
+      "ⲙ̅ⲡⲉ ⲓⲛⲁⲩ ⲉ ⲣⲱⲙⲉ· ⲁⲩⲱ ϯⲱⲣⲕ̅ ⲉ ⲣⲟⲕ ϫⲉ ⲕⲁⲥ",
+      "ⲉⲕⲉⲧⲁⲙⲟⲓ ϩⲛ̅ ⲟⲩⲱⲣϫ̅ ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩⲣⲙ̅ ⲧⲱⲛ· ϫⲉ",
+      "ⲕⲁⲥ ⲉⲓⲉⲉⲓⲙⲉ ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩⲣⲙ̅ ⲧⲁ ⲡⲟⲗⲓⲥ·",
+      "Ⲓⲥ̅ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁϥ· ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩⲣⲙ̅ ϩⲣⲱⲙⲏ ⲛ̅",
+      "ⲧⲕⲩⲗⲓⲕⲓⲁ· ϩⲣⲱⲙⲁⲛⲟⲥ ⲡⲉ ⲡⲉⲕⲉⲓⲱⲧ· ⲁⲩⲱ ⲙⲁⲣⲑⲁ",
+      "ⲧⲉ ⲧⲉⲕⲙⲁⲁⲩ· ⲁⲩⲱ ⲧⲉⲥϩⲓⲙⲉ ⲛ̅ⲧ ⲁⲩϣⲡ̅ ⲧⲟⲟⲧⲥ̅ ⲛⲁⲕ",
+      "ⲡⲉ ⲑⲉⲟⲛⲱⲏ̅· ⲁⲗⲗⲁ ⲡⲛⲟⲩⲧⲉ ⲥⲟⲧⲡⲕ̅ ⲛⲁϥ· ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲁϥⲣⲓⲙⲉ ⲉ ϩⲟⲩⲛ ⲉ ϩⲣⲁϥ ⲡⲉϫⲁϥ· ϫⲉ",
+      "ⲟ̅ ⲡⲁ ⲥⲟⲛ ⲟⲩⲛⲟϭ ⲧⲉ ⲧⲉⲕⲡⲓⲥⲧⲓⲥ· ϯⲛⲁⲩ ⲉ̅ ⲣⲟⲕ ϫⲉ",
+      "ⲛ̅ⲧⲕ̅ ⲟⲩⲡⲣⲟⲫⲏⲧⲏⲥ· ⲏ̅ ⲛ̅ⲧⲟϥ ⲛ̅ⲧⲕ̅ ⲟⲩⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ⲧⲉ",
+      "ⲡⲛⲟⲩⲧⲉ· ⲙⲁⲧⲁⲙⲟⲓ ⲇⲉ ⲉ ⲧⲃⲉ ⲡⲁ ⲏⲓ· ϫⲉ ⲉⲓⲥ",
+      "ⲟⲩⲏ̅ⲏⲣ ⲛ̅ ⲟⲩⲟ̅ⲉⲓϣ ϫⲓⲛⲧ ⲁⲓⲉⲓ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲁ ⲭⲱⲣⲁ·",
+      "ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲓⲥ̅ ϫⲉ ⲱ̅ ⲡⲁ ⲥⲟⲛ ⲁⲣⲓ ⲟⲩⲙⲛ̅ⲧⲙⲁⲓ",
+      "ⲣⲱⲙⲉ ⲛⲙ̅ⲙⲁⲓ· ⲛⲅ̅ ϯ ⲛⲁⲓ ⲛ̅ ⲟⲩⲟ̅ⲉⲓⲕ· ⲛ̅ⲧⲁⲟⲩⲟ̅ⲙϥ̅·",
+      "ϫⲉ ⲡⲁ ⲙⲉϩ ⲥⲁϣϥ̅ ⲡⲉ ⲡⲟⲟⲩ ⲙ̅ⲡ ⲉⲓⲟⲩⲱⲙ :— |",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ· ϫⲉ ϩⲛ̅ ⲟⲩⲙⲉ ⲡⲁ ⲥⲟⲛ ⲡⲁ ⟦i⟧[Fol. 18b ⲗ̅ⲋ̅]⟦/i⟧",
+      "ⲙⲉϩ ϩⲙⲉ ⲡⲟⲟⲩ· ⲙ̅ⲡⲉ ⲗⲁⲁⲩ ⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲉ ⲧⲁ",
+      "ⲧⲁⲡⲣⲟ· ⲟⲩⲇⲉ ⲙ̅ⲡ ⲉⲓⲕⲁⲁⲧ ⲕⲁ ϩⲏⲩ ⲛ̅ ⲛⲁ ϩⲟⲓⲧⲉ ⲉⲧ",
+      "ϩⲓⲱⲱⲧ· ⲁⲩⲱ ϥⲟⲛϩ̅ ⲛ̅ϭⲓ ⲡϫⲥ̅· ϫⲉ ⲙⲛ̅ ⲟⲉⲓⲕ ⲟⲩⲇⲉ",
+      "ⲙⲟⲟⲩ ϣⲟⲟⲡ ⲛⲁⲓ ϩⲛ̅ ⲧⲉⲓ ⲉⲣⲏⲙⲓⲁ· ⲟⲩⲇⲉ ⲗⲁⲁⲩ ⲛ̅",
+      "ⲉⲓⲇⲟⲥ ⲛ̅ ⲟⲩⲱⲙ· ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ⲥⲟⲛ ⲧⲱⲟⲩⲛ ⲛⲅ̅ ϫⲓ",
+      "ⲛ̅ ⲛⲉⲓ ⲗⲩⲭⲛⲓⲁ ⲙⲛ̅ ⲛⲉⲓ ⲧⲟⲟ̅ⲧⲥ̅· ⲁⲩⲱ ⲡⲁ ⲕⲉ ⲙⲟⲩⲥ·",
+      "ⲛⲅ̅ ⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲉ ⲧⲉⲓ ⲡⲟⲗⲓⲥ ⲛⲅ̅ ⲧⲁⲁⲩ ⲛⲅ̅ ϫⲓ ⲛ̅ⲧⲉⲩ-",
+      "ⲁⲥⲟⲩ· ⲛⲅ̅ ϣⲡ̅ ϩⲉⲛⲟⲉⲓⲕ ⲛⲁⲛ ⲛ̅ⲧⲛ̅ⲟⲩⲱⲙ· ⲙⲏⲡⲟⲧⲉ",
+      "ⲛ̅ⲧⲉ ⲧⲉⲕⲯⲩⲭⲏ ⲥⲱϣⲙ̅· ϫⲉ ⲛ̅ⲧⲁⲕⲉⲓ ϩⲛ̅ ⲟⲩϩⲓⲏ",
+      "ⲉⲥⲟⲩⲏⲏⲩ·",
+      "Ⲁϥⲟⲩⲱ̅ϣⲃ̅ ⲛ̅ϭⲓ ⲓⲥ̅ ϫⲉ ϣⲁⲕϩⲉ ⲉ ⲣⲱⲙⲉ ⲧⲱⲛ ⲛⲅ̅ ϣⲁϫⲉ",
+      "ⲛⲙ̅ⲙⲁϥ ϩⲛ̅ ⲧⲉⲓ ⲉⲣⲉⲙⲓⲁ· ⲏ̅ ⲛⲓⲙ ⲡⲉ ϣⲁϥϥⲓ ⲡⲣⲟ-",
+      "ⲟⲩϣ ⲛ̅ ⲧⲉⲕⲧⲣⲟⲫⲏ· ⲁϥⲟⲩⲱ̅ϣⲃ̅ ⲛ̅ϭⲓ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ",
+      "ϫⲉ ⲟⲩⲟⲓ ⲛⲁⲓ ⲡⲁ ⲥⲟⲛ· ⲙ̅ⲡⲁⲧ ⲉⲓⲡⲱϩ ⲉ ⲡⲕⲉ ⲙⲁ ⲉⲧⲉ",
+      "ⲙⲛ̅ ϫⲓ ϩⲟ ⲛ̅ ϩⲏⲧϥ̅· ⲛⲅ̅ ϩⲉ ⲉ ⲣⲟⲥ ⲉⲣⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲓⲥ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "Apa Biktōr said to him: Sit down, and let me wash your face; for it is a long time since I have seen a man. And I adjure you to tell me truly whether you are a man from that place (?), so that I may know whether you are a man of my city. Iēsous said to him: You are a man of Hrōmē in Kylikia (Cilicia) (?). Hrōmanos is your father, and Martha is your mother; and the woman who was betrothed to you is Theonōē (Theonoe). But God has chosen you for himself.",
+    "Apa Biktōr wept on his face and said: O my brother, your faith is great. I see that you are a prophet, or else an angel of God. Tell me about my house; it is a long time since I came out of my country. Iēsous answered: O my brother, show me some hospitality, and give me a loaf, so that I may eat it; for today is my seventh day without eating.",
+    "Apa Biktōr said: Truly, my brother, today is my fortieth. No one has come in to my door, nor have I laid aside the garments I wear. And the Lord lives: I have no bread nor water in this desert, nor any kind of food. Now then, my brother, rise and take these lampstands and these tools, and my other belt (?), and go into this city and sell them, and take their price and buy us loaves, and let us eat, lest your soul be afflicted because you have come by a desolate road.",
+    "Iēsous answered: Do you find anyone there to speak with in this desert? Or who takes care of your food? Apa Biktōr answered: Woe is me, my brother, before I reach the other place, where there is no respect of persons, and find my Lord Iēsous Christ sitting, with the apostles and the patriarchs sitting, and thousands of thousands and myriads of myriads of angels standing around him."
+   ]
+  },
+  {
+   "n": "32",
+   "label": "Page 32",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉⲭⲣⲥ̅ ϩⲙⲟⲟⲥ· ⲉⲣⲉ ⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲙⲛ̅ ⲙ̅ ⲡⲁⲧⲣⲓ-",
+      "ⲁⲣⲭⲏⲥ ϩⲙⲟⲟⲥ· ⲉⲣⲉ ϩⲉⲛϣⲟ ⲛ̅ ϣⲟ ⲙⲛ̅ ϩⲉⲛⲧⲃⲁ",
+      "ⲛ̅ⲧⲃⲁ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲁⲁϩⲉ̅ ⲣⲁⲧⲟⲩ ⲙ̅ ⲡⲉϥⲕⲱⲧⲉ·",
+      "ⲉϣⲱⲡⲉ ⲟⲩⲣⲉϥⲣ̅ ⲛⲟⲃⲉ ⲡⲉ ⲟⲩⲁ̅· ⲉϥϣⲁⲛⲡⲱϩ ⲉ ⲡⲙⲁ",
+      "ⲉⲧ ⲙ̅ⲙⲁⲩ ⲙⲛ̅ⲧϥ̅ ⲡⲁⲣϩⲏⲥⲓⲁ ⲙ̅ⲙⲁⲩ ⲉ̅ ⲧⲃⲉ ⲛ̅ⲛⲟⲃⲉ",
+      "ⲛ̅ⲧ ⲁϥⲁⲁⲩ· ⲛⲁ ⲡⲉϩⲟⲟⲩ ⲙⲛ̅ ⲛⲁ ⲧⲉⲩϣⲏ· ⲁⲛⲟⲕ ⲡⲉ",
+      "ⲡⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ ⲙ̅ ⲡⲛⲁⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲟⲩⲟⲓ ⲛⲁⲓ ϫⲉ",
+      "ⲟⲩⲟⲃϣⲥ̅ ⲧⲉ ⲛⲧ ⲁⲩⲕⲁⲁⲥ ϩⲓϫⲙ̅ ⲡϩⲏⲧ ⲙ̅ ⲡⲣⲱⲙⲉ·",
+      "ⲉ ⲧⲙ̅ ⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲙ̅ ⲡⲙⲟⲩ· ϣⲁⲛⲧⲉ ⲧⲉⲩⲛⲟⲩ ⲙ̅",
+      "ⲡⲟⲩⲁ ⲡⲟⲩⲁ̅ ⲧⲁϩⲟϥ ⲙ̅ⲡⲁⲧ ϥⲉⲓⲙⲉ :— |",
+      "⟦i⟧[Fol. 19a ⲗ̅ⲍ̅]⟦/i⟧ Ⲟⲩⲟⲓ ⲛⲁⲓ ⲁⲛⲟⲕ ϫⲉ ⲁⲓⲉⲡⲓⲕⲁⲗⲉ ⲙ̅ ⲡⲙⲟⲩ ⲙ̅ⲡⲉ ⲓϩⲉ",
+      "ⲉ ⲣⲟϥ· ⲁⲓⲁⲓⲧⲉⲓ ⲛ̅ ⲟⲩϣⲱⲛⲉ ⲙ̅ⲡⲉ ϥⲉⲓ ⲛⲁⲓ· ⲕⲥⲟⲟⲩⲛ",
+      "ⲡⲁ ϫⲟⲉⲓⲥ ϫⲉ ϯⲁⲓⲧⲉⲓ ⲙ̅ ⲡⲁ ⲙⲟⲩ ⲡⲁⲣⲁ ⲡⲁ ⲱ̅ⲛϩ̅·",
+      "ϫⲉ ⲁⲓⲣ̅ ⲁⲧ ⲉⲓⲱⲧ ϩⲓ ⲙⲁⲁⲩ ϩⲙ̅ ⲡⲓⲁⲓⲱⲛ̅ ϯⲣ̅ ⲙⲛ̅ⲧⲣⲉ",
+      "ⲙ̅ ⲡⲁ ϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲣⲥ̅· ϫⲉ ⲉⲕϣⲁⲛⲃⲱⲕ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧ",
+      "ⲙ̅ ⲡⲟⲟⲩ· ⲉⲕⲉ ⲕⲧⲟⲕ ⲟⲛ ⲛⲅ̅ ϭⲙ̅ ⲡⲁ ϣⲓⲛⲉ· ⲁⲛⲟⲕ",
+      "ⲡⲉⲓ ϩⲙ̅ϩⲁⲗ ⲛ̅ ⲁⲧ ϣⲁⲩ· ⲉϣⲱⲡⲉ ⲉⲓϣⲁⲛⲙⲟⲩ ⲉⲕⲉ-",
+      "ⲧⲱⲙⲥ̅ ⲙ̅ ⲡⲁ ⲥⲱⲙⲁ· ⲙⲏⲡⲟⲧⲉ ⲛ̅ⲧⲉ ⲡⲁ ⲥⲱⲙⲁ ϭⲱ",
+      "ⲉϥⲛⲏϫ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲓ ⲙⲁ· ⲛ̅ⲧⲉ ⲧⲙ̅ ⲗⲁⲁⲩ ⲛ̅ ⲣⲱⲙⲉ",
+      "ⲣ̅ ⲡⲁ ⲙⲉⲉⲩⲉ· ⲓⲥ̅ ⲇⲉ ⲁϥϣⲛ̅ϩⲧⲏϥ ϩⲁ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ",
+      "ⲉϥⲛⲁⲩ ⲉ ⲣⲟϥ ⲉϥⲣⲓⲙⲉ·",
+      "Ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲥⲟⲩⲱ̅ⲛⲧ̅ ϫⲉ ⲁⲛⲅ̅ ⲛⲓⲙ· ⲁⲛⲟⲕ ⲡⲉ ⲛⲧ",
+      "ⲁⲓⲛⲟⲩϩⲙ̅ ⲙ̅ⲙⲟⲕ ϩⲙ̅ ⲡϩⲉⲣⲙⲉⲧⲁⲣⲓⲟⲛ ⲛ̅ ⲣⲁⲕⲟⲧⲉ·",
+      "ⲁⲛⲟⲕ ⲡⲉ ⲛⲧ ⲁⲓⲛⲟⲩϩⲙ̅ ⲙ̅ⲙⲟⲕ ϩⲙ̅ ⲡⲉϭⲗⲟϭ ⲙ̅",
+      "ⲡⲉⲛⲓⲡⲉ· ⲁⲛⲟⲕ ⲡⲉ ⲛ̅ⲧ ⲁⲓⲧⲟⲩϫⲟⲕ ϩⲙ̅ ⲡⲙ̅ⲧⲱⲕ ⲛ̅",
+      "ⲧⲥⲓⲟⲟⲩⲛ· ⲁⲛⲟⲕ ⲡⲉ ⲓⲥ̅ ⲡⲉⲭⲣⲥ̅ ⲡⲉⲧ ⲛⲟⲩϩⲙ̅",
+      "ⲙ̅ⲙⲟⲕ ϩⲛ̅ ⲛⲉⲕⲑⲗⲓⲯⲓⲥ ⲧⲏⲣⲟⲩ· ⲁⲛⲟⲕ ϯϣⲟⲟⲡ",
+      "ⲛⲙ̅ⲙⲁⲕ ϩⲙ̅ ⲙⲁ ⲛⲓⲙ ⲉⲧ ⲕ̅ⲛⲁⲃⲱⲕ ⲉ ⲣⲟϥ· ⲙ̅ⲡⲣ̅",
+      "ⲗⲩⲡⲉⲓ ϫⲉ ⲕϣⲟⲟⲡ ϩⲛ̅ ⲧⲉⲓ ⲉⲣⲉⲙⲓⲁ· ϩⲁⲙⲏⲛ ϯϫⲱ",
+      "ⲙ̅ⲙⲟⲥ ⲛⲁⲕ ϫⲉ ⲕⲛⲁϣⲱⲡⲉ ⲛⲙ̅ⲙⲁⲓ ϩⲛ̅ ⲑⲓⲉⲗⲏ̅ⲙ̅ ⲛ̅",
+      "ⲧⲡⲉ ⲧⲁ ⲡⲟⲗⲓⲥ ⲙ̅ ⲙⲉⲣⲓⲧ· ⲁⲩⲱ ⲕⲁⲧⲁ ⲑⲉ ⲉϣⲁⲓ-",
+      "ϩⲙⲟⲟⲥ ϩⲓ ⲡⲁ ⲑⲣⲟⲛⲟⲥ· ⲕⲛⲁϩⲙⲟⲟⲥ ϩⲱⲱⲕ ϩⲓϫⲙ̅ ⲡⲱⲕ·",
+      "ⲁⲩⲱ ϯⲛⲁⲧⲣⲉ ⲇⲩⲣⲁⲛⲛⲟⲥ ⲛⲓⲙ· ϩⲓ ⲁⲣⲭⲏ ⲛⲓⲙ·",
+      "ⲥⲱⲧⲙ̅ ⲉ ⲧⲃⲉ ⲡⲉⲕⲣⲁⲛ ⲛ̅ⲥⲉⲣ̅ ϣⲡⲏⲣⲉ· ⲁⲩⲱ ϯⲛⲁ-"
+     ]
+    }
+   ],
+   "ours": [
+    "If anyone is a sinner, when he reaches that place he has no boldness, because of the sins he has done by day and by night. I am the wretched one in that hour. Woe is me! For it is a forgetfulness that has been laid upon the heart of man, not to remember death, until the hour of each one overtakes him before he knows it.",
+    "Woe is me! For I have called on death and have not found it; I have asked for sickness, and it has not come to me. You know, my Lord, that I ask for my death rather than my life; for I have become without father or mother in this age, a fellow of my Lord Iēsous Christ. If you go out from me today, come back again and visit me — me, this useless servant. If I die, bury my body, lest my body stay lying out in this place and no one remember me.",
+    "Iēsous had pity on Apa Biktōr, seeing him weeping. He said to him: Know who I am. I am the one who saved you on the hermetarion of Rakote. I am the one who saved you on the iron bed. I am the one who delivered you in the furnace of the bath. I am Iēsous Christ, who saves you in all your afflictions. I am with you in every place where you will go. Do not grieve that you are in this desert.",
+    "Amen, I say to you, you will be with me in the Ierousalēm (Jerusalem) of heaven, my beloved city; and as I sit upon my throne, you too will sit upon yours. And I will make every tyrant and every ruler hear of your name and marvel; and I will make them come to your shrine and bring gifts to you in my name."
+   ]
+  },
+  {
+   "n": "33",
+   "label": "Page 33",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲣⲉⲩⲉⲓ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲉⲕⲧⲟⲡⲟⲥ· ⲛ̅ⲥⲉ ⲛ̅ ⲇⲱⲣⲟⲛ ⲛⲁⲕ",
+      "ϩⲙ̅ ⲡⲁ ⲣⲁⲛ· ϯⲛⲁ ⲧⲣⲉ ϩⲉⲛⲛⲟϭ ⲛ̅ ϣⲡⲏⲣⲉ ⲙⲛ̅",
+      "ϩⲉⲛⲙⲁⲉⲓⲛ ⲟⲩⲱ̅ⲛϩ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲉⲕⲧⲟⲡⲟⲥ· ⲟⲩⲟⲛ",
+      "ⲛⲓⲙ ⲉⲧ ⲛⲁⲉⲓ ⲉ̅ ⲡⲉⲕⲧⲟⲡⲟⲥ ⲛϥ̅ⲉⲣⲏⲧ ⲛϥ̅ ⲧⲙ̅ ⲧⲁⲁⲩ·",
+      "ϯⲛⲁϫⲓ ϩⲁⲡ ⲛⲙ̅ⲙⲁϥ ϩⲁ ⲣⲟⲟⲩ :— | ⲁⲩⲱ ⲡⲉⲓ ⲡⲩⲣⲅⲟⲥ ⟦i⟧[Fol. 19b ⲗ̅ⲏ̅]⟦/i⟧",
+      "ⲉⲧ ⲕⲟⲩⲏⲏϩ ⲛ̅ ϩⲏⲧϥ̅· ⲥⲉⲛⲁⲱ̅ϫⲛ̅ ⲁⲛ ⲛ̅ϭⲓ ⲙ̅ ⲙⲏⲏϣⲉ",
+      "ⲉⲧ ⲛⲏⲩ ⲉ ⲣⲁⲧⲕ̅ ⲛⲉⲕⲡⲟⲗⲩϯⲁ ⲙⲛ̅ ⲛⲉⲕⲙⲛ̅ⲧ̅ϫⲱⲱⲣⲉ",
+      "ⲛⲁⲃⲱⲕ ϣⲁ ⲁⲣⲏϫϥ̅ ⲙ̅ ⲡⲕⲁϩ· ⲕⲛⲁⲣ̅ ⲧⲉⲓ ⲣⲟⲙⲡⲉ",
+      "ϩⲛ̅ ⲧⲉⲝⲱⲣⲓ[ⲥ]ⲧⲉⲓⲁ· ϩⲣⲁⲓ ϩⲛ̅ ⲧⲕⲉ ⲣⲟⲙⲡⲉ ⲥⲉⲛⲁϥⲓ ⲛ̅",
+      "ⲧⲉⲕⲁⲡⲉ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲙ̅ ⲡⲉⲓ ⲕⲁⲥⲧⲣⲟⲛ ϩⲛ̅ ⲧⲥⲏϥⲉ·",
+      "ⲕⲛⲁϣⲉⲡ ϩⲉⲛ ⲕⲉ ⲕⲟⲩⲓ ⲅⲁⲣ ⲛ̅ϩⲓⲥⲉ ⲉϫⲙ̅ ⲡⲁ ⲣⲁⲛ·",
+      "ϯⲛⲏⲩ ⲟⲛ ⲛ̅ⲧⲁϯ ϭⲟⲙ ⲛⲁⲕ ϣⲁⲛⲧ ⲕ̅ϯ ϣⲓⲡⲉ ⲙ̅",
+      "ⲡⲇⲟⲩⲝ ⲙⲛ̅ ⲛⲉϥⲃⲁⲍⲁⲛⲟⲥ·",
+      "Ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲡⲁϩⲧ̅ϥ̅ ⲙ̅ ⲡϫⲥ̅ ⲉϥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ· ϫⲉ ⲁⲛⲅ̅ ⲛⲓⲙ ⲁⲛⲟⲕ ϫⲉ ⲁⲓⲣ̅ [ⲙ̅]ⲡϣⲁ ⲉ ⲧⲣⲕ̅",
+      "ϣⲁϫⲉ ⲛⲙ̅ⲙⲁ[ⲓ] ⲱ̅ ⲡⲁ ϫⲥ̅· ⲁ ⲓⲥ̅ ⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟϥ·",
+      "ⲁϥⲃⲱⲕ ⲉ ϩⲣⲁⲓ ⲉⲙ̅ ⲡⲏⲩⲉ· ⲉⲩϩⲩⲙⲛⲉⲩⲉ̅ ⲉ ⲣⲟϥ ⲛ̅ϭⲓ",
+      "ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲛⲉϥϣⲟⲟⲡ ϩⲙ̅ ⲡⲕⲁⲥⲧⲣⲟⲛ :— ⲉⲣⲉ ⲡϫⲥ̅",
+      "ⲓⲥ̅ ϣⲟⲟⲡ ⲛⲙ̅ⲙⲁϥ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲁϥϣⲱⲡ ⲛⲁϥ",
+      "ⲛ̅ ⲧⲉϥⲕⲁⲓⲥⲉ ⲙⲛ̅ ⲧⲉϥⲧⲁⲓⲃⲉ· ⲡⲕⲁⲥⲧⲣⲟⲛ ⲇⲉ ⲁϥⲁ-",
+      "ϣⲁⲓ ⲙ̅ⲙⲁⲧⲟⲓ̅ ⲉⲙⲁⲧⲉ· ⲉ ⲧⲃⲉ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ· ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲇⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲁϥⲃⲱⲕ ⲛ̅",
+      "ⲛⲉϥϣⲗⲏⲗ ⲉⲧ ϥⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ· ⲁⲩⲱ ⲛⲉϥⲉⲓⲣⲉ ⲛ̅",
+      "ϩⲉⲛⲛⲟϭ ⲛ̅ ⲛⲏⲥⲧⲉⲓⲁ· ⲁⲩⲱ ⲛⲉϥϩⲁⲣⲉϩ ⲉ ⲛⲉϥⲥⲁⲃⲃⲁ-",
+      "ⲧⲟⲛ· ⲉⲣⲉ ⲡϫⲥ̅ ⲓⲥ̅ ϣⲟⲟⲡ ⲛⲙ̅ⲙⲁϥ ϩⲛ̅ ⲟⲩⲉⲓⲣⲏⲛⲏ",
+      "ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ· ⲉⲣⲉ ⲛⲉϥⲥⲙⲟⲩ ⲉⲧ ⲟⲩⲁⲁⲃ ⲛⲁϣⲱⲡⲉ",
+      "ⲛⲙ̅ⲙⲁⲛ ϩⲁⲙⲏⲛ:"
+     ]
+    }
+   ],
+   "ours": [
+    "I will make great wonders and signs appear in your shrine. Everyone who comes to your shrine and makes a vow and does not pay it, I will judge with him for them. And this tower in which you live — the crowds that come to you will not be able to count them. Your way of life and your brave deeds will go to the end of the earth.",
+    "You will spend this year in exile. In the next year they will take off your head in the middle of this fort with the sword. For you will suffer yet a few more hardships for my name. I will come again and give you strength, until you put to shame the duke and his tortures.",
+    "At once Apa Biktōr bowed down to the Lord, saying: Who am I, that I should be worthy for you to speak with me, O my Lord? Iēsous embraced him and went up to heaven, the angels singing hymns to him.",
+    "Apa Biktōr stayed in the fort, the Lord Iēsous being with him. Apa Biktōr received his burial clothes and his coffin (?). The fort filled with soldiers greatly, because of the blessed Apa Biktōr. The blessed Apa Biktōr finished the prayers he used to make; he kept great fasts and kept his sabbaths, the Lord Iēsous being with him, in the peace of God. May his holy blessings be with us. Amen."
+   ]
+  },
+  {
+   "n": "34",
+   "label": "Page 34",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲠⲘⲈϨ ϤⲦⲞ· Ⲇ̅· Ⲙ̅ⲘⲀⲢⲦⲨⲢⲒⲀ· Ⲛ̅ ⲀⲠⲀ",
+      "ⲂⲒ̅Ⲕ̅ ϨⲚ̅ ⲞⲨⲈⲒⲢⲎⲚⲎ Ⲛ̅ⲦⲈ ⲠⲚⲞⲨⲦⲈ· ⲤⲘⲞⲨ·",
+      "ⲈⲢⲞⲚ· ϨⲀⲘⲎⲚ :—",
+      "—",
+      "Ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲙⲛ̅ⲛ̅ⲥⲁ ⲧⲉⲝⲱⲣⲓⲥⲧⲉⲓⲁ ⲙ̅ ⲡϩⲁⲅⲓⲟⲥ ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ· ⲉϥϣⲟⲟⲡ ϩⲙ̅ ⲡⲕⲁⲥⲧⲣⲟⲛ·",
+      "Ⲡⲇⲟⲩⲝ ⲇⲉ ⲥⲉⲃⲁⲥϯⲁⲛⲟⲥ ⲁϥⲉⲓ ⲉ ϩⲣⲁⲓ ⲉ ⲙⲉϣⲧ |",
+      "⟦i⟧[Fol. 20a ⲗ̅ⲑ̅]⟦/i⟧ ⲡⲕⲁⲥⲧⲣⲟⲛ· ⲁⲥⲧⲉⲣⲓⲟⲥ ⲇⲉ ⲡⲉⲡⲣⲁⲓⲧⲱⲣⲓⲟⲥ ⲙ̅ ⲡⲕⲁⲥ-",
+      "ⲧⲣⲟⲛ· ⲁϥⲡⲁϩⲧ̅ϥ̅ ϩⲓ ⲑⲏ ⲙ̅ ⲡⲕⲟⲙⲉⲥ· ⲉⲣⲉ ⲥⲟⲧⲏⲣⲓ-",
+      "ⲭⲟⲥ ⲟ̅ ⲛ̅ⲟⲩⲙⲉⲗⲁⲣⲓⲟⲥ· ⲁϥϯ ⲛⲁϥ ⲙ̅ ⲡⲗⲓ̈ⲃⲉⲗⲗⲟⲥ",
+      "ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲉ ⲧⲣⲉ ϥⲡⲁⲣϩⲓⲥⲧⲁ ⲙ̅ⲙⲟϥ ⲛⲁϥ·",
+      "Ⲧⲟⲧⲉ ⲡⲇⲟⲩⲝ ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲡⲱⲣϣ̅ ⲙ̅ ⲡⲃⲏⲙⲁ",
+      "ⲙ̅ ⲡϩⲟⲩⲛ ⲛ̅ ⲧⲡⲩⲗⲏ ⲙ̅ ⲡⲕⲁⲥⲧⲣⲟⲛ· ϫⲉ ⲕⲁⲥ ⲉϥⲉⲥⲱ-",
+      "ⲧⲙ̅ ⲉ ⲡⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ϩⲧⲟⲟⲩⲉ ⲇⲉ ⲛ̅",
+      "ⲧⲉⲣⲉ ϥϣⲱⲡⲉ ⲁϥϩⲙⲟⲟⲥ ⲉ ⲡⲃⲏⲙⲁ ⲛ̅ϭⲓ ⲡⲇⲟⲩⲝ·",
+      "ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲉ ⲧⲣⲉ ⲩⲡⲁⲣϩⲓⲥⲧⲁ ⲛⲁϥ ⲙ̅ ⲡⲇⲓⲕⲁⲓⲟⲥ·",
+      "ⲛ̅ⲕⲉⲥⲧⲱⲛⲁⲣⲓⲟⲥ ⲇⲉ ⲁⲩϭⲱⲡⲉ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲛ̅",
+      "ϩⲟⲩⲛ ⲛ̅ⲧⲉϥⲣⲓ· ⲉⲣⲉ ϩⲉⲛⲑⲁⲣⲙⲟⲩⲥ ϩⲛ̅ ⲧⲉϥϭⲓϫ",
+      "ⲉϥⲟⲩⲱⲙ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲁϥⲛⲉϫ ⲛ̅ⲑⲁⲣⲙⲟⲩⲥ",
+      "ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲡϣⲟⲩϣⲧ̅ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡⲁ ϫⲟⲉⲓⲥ",
+      "ⲓ̅ⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅ ⲉⲕⲉⲧⲣⲉ ⲛⲉⲓ ⲑⲁⲣⲙⲟⲩⲥ ⲣ̅ ⲱ̅ⲛⲉ ⲛ̅ⲥⲉⲧⲙ̅",
+      "ⲱϫⲛ̅ ϣⲁ ⲉⲛⲉϩ· ⲁⲩⲱ ⲛ̅ⲥⲉϣⲱⲡⲉ ⲙ̅ⲙⲁⲉⲓⲛ ⲛ̅ ⲛ̅ⲅⲉⲛⲉⲁ",
+      "ⲧⲏⲣⲟⲩ ⲉⲧ ⲛⲏⲩ· ⲙⲏⲡⲟⲧⲉ ⲛ̅ⲧⲉ ⲛⲉⲓ ⲁⲥⲉⲃⲏⲥ ϩⲉ ⲉ",
+      "ⲣⲟⲟⲩ· ⲁϥϣⲗⲏⲗ ⲇⲉ ⲛ̅ϭⲓ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲉϥϫⲱ̅",
+      "ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡⲁ ϫⲥ̅ ⲓ̅ⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅ ⲙ̅ⲡⲣ̅ ϯ ϣⲓⲡⲉ ⲛⲁⲓ",
+      "ϩⲓ ⲑⲏ ⲙ̅ ⲡⲉⲓ ⲁⲛⲟⲙⲟⲥ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁϥⲉⲓ ⲉ ⲡⲉⲥⲏⲧ",
+      "ⲙⲛ̅ ⲙ̅ⲙⲁⲧⲟⲓ· ⲁϥⲁⲁϩⲉ ⲣⲁⲧϥ̅ ϩⲓⲑⲏ ⲙ̅ ⲡⲇⲟⲩⲝ·",
+      "Ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛⲁϥ ϫⲉ ϩⲉⲛⲥϩⲁⲓ ⲛⲉ ⲛⲁⲓ· ⲛ̅ⲧⲁ ⲡⲣ̅ⲣⲟ",
+      "ⲧⲛ̅ⲛⲟⲟⲩⲥⲟⲩ ⲉ ⲟϣⲟⲩ ⲉ ⲣⲟⲕ· ϫⲉ ⲉⲕⲉⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲟⲩ"
+     ]
+    }
+   ],
+   "ours": [
+    "The Fourth Part of the Martyrdom of Apa Biktōr, in the peace of God. Bless us. Amen.",
+    "It happened after the exile of the holy Apa Biktōr, while he was in the fort, that the duke Sebastianos (Sebastianus) came up to inspect the fort. Asterius, the praetor of the fort, bowed down before the count, Asterios (Soterichus) being numerarius; he gave him the petition of Apa Biktōr, that he might bring him before him. Then the duke ordered the tribunal to be spread inside the gate of the fort, so that he might hear the holy Apa Biktōr.",
+    "When the morning came, the duke sat on the tribunal, and commanded that the righteous man be brought before him. The executioners took hold of Apa Biktōr inside his cell, with some lupins in his hand which he was eating. Apa Biktōr threw the lupins down into the window, saying: My Lord Iēsous Christ, make these lupins become stone, and never be consumed, and let them become a sign for all the generations to come, lest these impious men find them.",
+    "Apa Biktōr prayed, saying: My Lord Iēsous Christ, do not put me to shame before this lawless man. After that he came down with the soldiers and stood before the duke. The duke said to him: These are letters which the emperor has sent to be read to you, that you may listen to them and sacrifice."
+   ]
+  },
+  {
+   "n": "35",
+   "label": "Page 35",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲅ̅ ⲑⲩⲥⲓⲁⲍⲉ· ⲁϥⲟⲩⲱ̅ϣⲃ̅ ⲛ̅ϭⲓ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ϫⲉ",
+      "ⲁⲛⲟⲕ ⲉⲓⲟ̅ ⲛ̅ ⲟⲩⲣ̅ⲣⲟ ⲛ̅ ⲁⲧ ⲙⲟⲩ· ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲛ̅ ϯⲛⲁ-",
+      "ϣⲙ̅ϣⲉ ⲁⲛ ⲛ̅ⲟⲩⲣ̅ⲣⲟ ⲉϣⲁϥⲙⲟⲩ· ⲉ ⲃⲟⲗ ϫⲉ ⲙ̅",
+      "ⲙⲛⲧ̅ⲉⲣⲱⲟⲩ ⲧⲏⲣⲟⲩ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲛⲁⲃⲱⲗ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ⲥⲉⲧⲁⲕⲟ | ⲡⲉⲟⲟⲩ ⲇⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲟⲩⲁⲧ ⲃⲱⲗ ⲉ ⲃⲟⲗ ⟦i⟧[Fol. 20b ⲙ̅]⟦/i⟧",
+      "ⲡⲉ ϣⲁ ⲉⲛⲉϩ· ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲛ̅ ϯⲛⲁⲑⲩⲥⲓⲁⲍⲉ ⲁⲛ· ϫⲉ",
+      "ⲡϣⲟⲩϣⲟⲩ ⲙ̅ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ ⲟⲩⲗⲁⲁⲩ ⲡⲉ ⲛ̅ ⲛⲁϩⲣⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲁⲗⲏⲑⲱⲥ ϯⲥⲟⲟⲩⲛ ⲙ̅ⲙⲟⲓ ⲉⲓϫⲓ ⲛ̅ⲥⲉ ⲛ̅ⲁⲛⲛⲱⲛⲛⲁ· ⲉⲣⲉ",
+      "ⲡⲁ ⲉⲓⲱⲧ ⲟ̅ ⲛ̅ ⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ· ⲁⲩⲱ ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲙⲟⲥⲧⲉ ⲙ̅ⲙⲟⲓ ϫⲉ ⲉⲓϫⲓ ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ ⲟⲩϫⲓ ⲛϭⲟⲛⲥ̅·",
+      "ⲧⲉⲛⲟⲩ ϭⲉ ⲱ̅ ⲡⲇⲟⲩⲝ· ⲙⲛ̅ ⲛⲟⲩⲃ ⲟⲩⲇⲉ ⲙⲛ̅ ϩⲁⲧ",
+      "ⲛ̅ ⲁϣ ⲛⲉ ϩⲙ̅ ⲡⲣⲱⲙⲉ ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ ⲧⲉϥⲁⲛⲁⲅⲕⲏ· ⲉ",
+      "ⲧⲃⲉ ⲡⲁⲓ ϭⲉ ⲙⲁⲣⲛ̅ ⲙⲓϣⲉ ⲉ ⲣⲟⲛ· ϫⲉ ⲟⲩⲟⲃϣⲥ̅ ⲧⲉ",
+      "ⲛⲧⲁⲩⲕⲁⲁⲥ ϩⲓϫⲙ̅ ⲡⲉⲛϩⲏⲧ· ⲉ ⲧⲙ ⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲙ̅",
+      "ⲡⲙⲟⲩ ⲙ̅ ⲡⲓⲁⲓⲱⲛ· ⲙ̅ⲙⲟⲛ ⲁⲓϫⲓ ⲉ̅ⲟ̅ⲟⲩ ϩⲱ ⲁⲩⲱ",
+      "ⲁⲓϫⲓⲥⲉ· ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲁ ⲡⲉⲧ ⲥⲏϩ ϫⲱⲕ ⲉ ⲃⲟⲗ ⲉ ϫⲱⲓ·",
+      "ϫⲉ ⲡⲉⲧ ϫⲓⲥⲉ ⲙ̅ⲙⲟϥ ⲥⲉⲛⲁⲑⲃ̅ⲃⲓⲟϥ· ⲡⲉⲧ ⲑⲃ̅ⲃⲓⲟ̅ ⲇⲉ",
+      "ⲙ̅ⲙⲟϥ ⲥⲉⲛϫⲁⲥⲧϥ̅·",
+      "Ⲧⲟⲧⲉ ⲥⲉⲃⲁⲥϯⲁⲛⲟⲥ ⲁϥϭⲱⲛⲧ̅ ⲉⲙⲁⲧⲉ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ",
+      "ⲑⲩⲥⲓⲁⲍⲉ· ⲁϥⲟⲩⲱϣⲃ̅ ϫⲉ ⲛ̅ ϯⲛⲁⲑⲩⲥⲓⲁⲍⲉ ⲁⲛ· ⲡⲉⲧ",
+      "ⲉϩⲛⲁⲕ ⲧⲏⲣϥ̅ ⲁⲣⲓϥ ⲛⲁⲓ· ⲉϣϫⲉ ⲁⲓϩⲉ ⲉ ⲧⲟⲟⲧⲟⲩ ⲛ̅ϥ-",
+      "ⲧⲟⲟⲩ ⲛ̅ⲇⲓⲕⲁⲥⲧⲏⲣⲓⲟⲛ ϣⲁ ⲧⲉⲛⲟⲩ· ⲁⲩⲱ ⲙ̅ⲡ ⲉⲓⲣ̅",
+      "ϩⲟⲧⲉ ϩⲏⲧⲟⲩ· ϫⲉ ⲁ ⲡϫⲥ̅ ϯϭⲟⲙ ⲛⲁⲓ ⲛ̅ϩⲏⲧⲟⲩ ⲧⲏⲣⲟⲩ·",
+      "ⲧⲉⲛⲟⲩ ϭⲉ ⲱ̅ ⲡⲇⲟⲩⲝ· ⲛⲧⲁⲩⲉⲝⲱⲣⲓⲍⲉ ⲙ̅ⲙⲟⲓ ⲉ ⲡⲉⲓ",
+      "ⲙⲁ ⲉ̅ ⲧⲃⲉ ⲡⲉⲓ ⲣⲁⲛ ϫⲉ ⲑⲩⲥⲓⲁⲍⲉ· ϯⲟⲩⲱϣ ϭⲉ ⲁⲛ",
+      "ⲉⲧⲣⲁ ϭⲱ ϩⲙ̅ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ ⲉⲧ ⲛⲁⲃⲱⲗ ⲉ ⲃⲟⲗ",
+      "ⲛϥ̅ⲧⲁⲕⲟ· ⲉⲓⲙⲉ ϭⲉ ⲛⲁⲕ ⲱ̅ ⲡⲇⲟⲩⲝ· ϫⲉ ⲉⲕϣⲁⲛ-",
+      "ⲃⲁⲥⲁⲛⲓⲍⲉ ⲙ̅ⲙⲟⲓ ⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ⲥⲟⲡ· ⲉⲕϯ ⲛ̅ⲟⲩⲙⲛ̅ⲧ̅",
+      "ϫⲁⲣϩⲏⲧ ⲛ̅ϩⲟⲩⲟ̅ ⲙ̅ ⲡⲁ ⲗⲟⲅⲓⲥⲙⲟⲥ ⲉⲧ ϩⲙ̅ ⲡⲁ ⲥⲁ ⲛ",
+      "ϩⲟⲩⲛ· ϩⲟϯ ⲙⲉⲛ ϫⲉ ⲁⲓⲣ̅ ⲙ̅ⲡϣⲁ ϩⲱⲗⲱⲥ ⲉ ⲧⲣⲉ",
+      "ⲩⲥⲟϣⲧ̅ ⲉ̅ϫⲙ̅ ⲡⲣⲁⲛ ⲙ̅ ⲡⲉⲭⲣⲥ̅· ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛ̅",
+      "ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ϫⲉ ⲁⲗⲟⲕ ⲉⲕⲟ ⲛ̅ϩⲁϩ ⲛ̅ϣⲁϫⲉ· ⲙⲏ",
+      "ⲛ̅ⲧⲕ̅ ⲟⲩⲇⲓⲁⲕⲟⲛ· | ⲏ̅ ⲛ̅ⲧⲕ̅ ⲟⲩⲁⲛⲁⲅⲛⲱⲥⲧⲏⲥ· ϫⲉ ⟦i⟧[Fol. 21a ⲙ̅ⲁ̅]⟦/i⟧"
+     ]
+    }
+   ],
+   "ours": [
+    "Apa Biktōr answered: I am of an immortal King (?); therefore I will not serve a king who dies. For all the kingdoms of the world will be dissolved and perish, but the glory of God does not dissolve, for ever. Therefore I will not sacrifice; for the vanity of this world is nothing before God.",
+    "Truly, I know myself: I used to receive sixty rations, my father being a general; and God hated me because I received them by violence. Now then, O duke, gold and silver are nothing to a man in the hour of his need. So let us fight against ourselves; for it is a forgetfulness that has been laid upon our heart, not to remember the death of this age. Otherwise I too have received glory and been exalted; therefore what is written has been fulfilled upon me: Whoever exalts himself will be humbled, and whoever humbles himself will be exalted.",
+    "Then Sebastianos was very angry, and said to him: Sacrifice. He answered: I will not sacrifice. Do to me all that pleases you. I have fallen into the hands of four courts until now, and I have not feared them; for the Lord gave me strength in them all. Now then, O duke, they banished me to this place because of this word, Sacrifice. I do not wish to remain in this world which will dissolve and perish. Know, then, O duke, that if you torture me many times, you give more courage to my thought within me. For I have been counted fully worthy to be struck for the name of Christ.",
+    "The duke said to Apa Biktōr: Well, you are full of words! Are you a deacon, or a reader, that you know such wisdom as this?"
+   ]
+  },
+  {
+   "n": "36",
+   "label": "Page 36",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉⲕⲥⲟⲟⲩⲛ ⲛ̅ ⲧⲉⲓ ⲥⲟⲫⲓⲁ ⲛ̅ ⲧⲉⲓ ϭⲟⲧ· ⲡⲉϫⲉ ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ ϫⲉ ϯϣⲡ̅ ϩⲙⲟⲧ ⲛ̅ⲧ ⲙ̅ ⲡⲉⲭⲣⲥ̅· ⲁⲗⲗⲁ ⲛ̅",
+      "ϯⲙ̅ⲡϣⲁ ⲁⲛ ⲙ̅ ⲡⲉⲓ ⲛⲟϭ ⲛ̅ ϩⲙⲟⲧ ⲛ̅ ⲧⲉⲓ ϭⲟⲧ· ⲉ ⲧⲣⲉ",
+      "ⲩⲁⲁⲧ ⲛ̅ ⲇⲓⲁⲕⲟⲛⲟⲥ ϩⲓ ⲁⲛⲁⲅⲛⲱⲥⲧⲏⲥ· ⲁⲗⲗⲁ ⲡⲉϩ-",
+      "ⲙⲟⲧ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϣⲏⲡ ϩⲓⲧⲛ̅ ⲓ̅ⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅· ⲡⲁⲓ ⲉⲧ ϯ",
+      "ⲛ̅ⲟⲩⲙⲛ̅ⲧⲥⲁⲃⲉ ⲛ̅ ⲟⲩⲟⲛ ⲛⲓ̈ⲙ ⲉⲧ ⲉⲣⲉ ⲡⲉⲩϩⲏⲧ ⲥⲟⲩⲧⲱⲛ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟϥ· ⲉ ⲃⲟⲗ ϫⲉ ⲟⲩⲣⲉϥϯ ⲙⲛ̅ⲧ̅ⲣⲙ̅ⲙⲁⲟ",
+      "ⲡⲉ· ⲉⲣⲉ ⲛⲉϥⲁϩⲱⲣ ⲙⲉϩ ⲛ̅ⲥⲟⲫⲓⲁ· ⲉϥϯ ⲛ̅ ⲟⲩⲟⲛ",
+      "ⲛⲓⲙ· ϫⲉ ⲉⲩⲛⲁϯ ϩⲏⲩ ⲛ̅ ϩⲏⲧϥ̅· ⲛ̅ ϩⲉⲛⲁⲅⲁⲑⲟⲛ· ⲛ̅ⲑⲉ",
+      "ⲅⲁⲣ ⲛ̅ ⲟⲩⲟ̅ⲉⲓ ⲉⲛⲁⲛⲟⲩⲛⲟⲩϥ · ⲉϣⲁϥϯ ⲙⲉϩⲣⲟ ⲛ̅",
+      "ⲧⲉϥⲥⲱϣⲉ· ⲛϥ̅ϯ ϭⲟⲙ ⲛⲁⲥ ϣⲁⲛⲧ ⲉⲥϯ ⲙ̅ ⲡⲉⲥⲕⲁⲣ-",
+      "ⲡⲟⲥ· ⲧⲁⲓ ⲧⲉ ⲑⲉ ⲛ̅ⲧⲥⲟⲫⲓⲁ ⲙ̅ ⲡⲛⲟⲩⲧⲉ :— ϣⲁⲥϣⲱⲡⲉ",
+      "ϩⲛ̅ ⲧⲉⲯⲩⲭⲏ ⲙ̅ ⲡⲉⲧ ϣⲓⲛⲉ ⲛ̅ⲥⲱⲥ· ⲙⲉⲥⲕⲁ ⲙ̅ ⲡⲁϣ",
+      "ⲙ̅ ⲡⲙⲟⲩ· ⲙⲛ̅ ⲛ̅ϭⲟⲣϭⲥ̅ ⲙ̅ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲉ ⲣ̅ ϫⲥ̅ ⲉ",
+      "ⲣⲟⲟⲩ· ϫⲉ ⲟⲩϫⲱⲱⲣⲉ ⲡⲉ ⲡϫⲥ̅· ⲁⲩⲱ ⲟⲩⲛ̅ϭⲟⲙ",
+      "ⲙ̅ⲙⲟϥ ⲉ ϩⲱⲃ ⲛⲓⲙ· ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛⲁϥ ϫⲉ ϩⲱⲥⲧⲉ",
+      "ⲛⲟⲩ ⲛ̅ⲧⲁⲕⲥⲱⲧⲡ̅ ⲛⲁⲕ ⲙ̅ ⲡⲙⲟⲩ ⲛ̅ϩⲟⲩⲟ̅ ⲉ ⲡⲱⲛϩ̅·",
+      "ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ϫⲉ ⲡⲉⲓ ⲙⲟⲩ ⲛ̅ ⲟⲩⲙⲟⲩ",
+      "ⲁⲛ ⲡⲉ· ⲁⲗⲗⲁ ⲟⲩⲱⲛϩ̅ ⲡⲉ ϣⲁ ⲉⲛⲉϩ· ⲉⲓϣⲁⲛϩⲩⲡⲟ-",
+      "ⲙⲉⲓⲛⲉ ⲉ ⲛⲉⲕⲃⲁⲥⲁⲛⲟⲥ·",
+      "Ⲧⲟⲧⲉ ⲡⲇⲟⲩⲝ ⲁϥⲧⲣⲉ ⲩⲕⲁⲁϥ ⲕⲁ ϩⲏⲩ ⲛ̅ ⲛⲉϥϩⲟⲓⲧⲉ",
+      "ⲛ̅ⲥⲉⲥⲱⲗⲡ̅ ⲙ̅ ⲡⲉϥⲙⲟⲩⲥ· ⲛ̅ⲥⲉⲉⲓⲛⲉ ⲛ̅ ⲛⲉϥϭⲓϫ ϩⲓ",
+      "ⲡⲁϩⲟⲩ ⲙ̅ⲙⲟϥ· ⲛ̅ⲥⲉⲕⲟⲩⲙⲡⲓⲍⲉ ⲙ̅ⲙⲟϥ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ",
+      "ⲁϥⲧⲣⲉ ⲩϯ ϩⲃⲟϭ ⲛⲁϥ· ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲑⲩⲥⲓⲁⲍⲉ·",
+      "ⲡⲉϫⲁϥ ϫⲉ ⲛ̅ ϯⲛⲁⲑⲩⲥⲓⲁⲍⲉ ⲁⲛ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁϥⲧⲣⲉ",
+      "ⲩⲱ̅ϭⲡ̅ ⲛ̅ⲛⲉϥϣⲧⲙ̅ⲛⲱⲛ ⲙⲛ̅ ⲛⲉϥⲕⲉⲗⲛ̅ⲕⲉϩ· ϣⲁⲛⲧⲉ",
+      "ⲛⲉϥⲕⲉⲉⲥ ϥⲟϭⲟⲩ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲛⲉϥϣⲁⲁⲣ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ",
+      "ⲇⲉ ⲡⲉϫⲁϥ· ϫⲉ ϯϣⲡ̅ ϩⲙⲟⲧ ⲛ̅ⲧⲙ̅ ⲡⲁ ϫⲟⲉⲓⲥ ⲓ̅ⲥ̅",
+      "ⲡⲉⲭⲣⲥ̅· ϫⲉ ⲁϥϩⲱⲛ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲓ ⲛ̅ϭⲓ ⲡⲟⲩⲣⲟⲧ",
+      "ⲧⲏⲣϥ̅ ⲙ̅ ⲡⲉⲭⲥ̅ |",
+      "⟦i⟧[Fol. 21b ⲙ̅ⲃ̅]⟦/i⟧ Ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛⲁϥ· ϫⲉ ⲁⲩⲧⲁⲁⲕ ⲉ ⲧⲟⲟⲧ ϩⲱⲥ ⲙⲁⲅⲟⲥ·",
+      "ⲧⲉⲛⲟⲩ ϭⲉ ⲉⲕⲧⲙ̅ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱⲓ ϯⲛⲁⲃⲁⲍⲁⲛⲓⲍⲉ ⲙ̅-",
+      "ⲙⲟⲕ ⲕⲁⲕⲱⲥ· ⲡⲉϫⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ϫⲉ ⲛ̅ ϯⲛⲁⲑⲩⲥⲓ-",
+      "ⲁⲍⲉ ⲁⲛ·"
+     ]
+    }
+   ],
+   "ours": [
+    "Apa Biktōr said: I give thanks to Christ; but I am not worthy of so great a grace as this, that they should make me a deacon or a reader. But the grace of God belongs to Iēsous Christ, who gives understanding to everyone whose heart is straight toward him. For he is a giver of riches, his treasuries full of wisdom, giving to everyone, so that they may gain good things by it. For as a good husbandman fills his field and strengthens it until it gives its fruit, so it is with the wisdom of God: it comes to be in the soul of the one who seeks it; it does not let the bitterness of death and the snares of the devil be master over them; for the Lord is strong, and has power over everything.",
+    "The duke said to him: So, then, have you chosen death rather than life? Apa Biktōr answered: This death is not a death, but it is life for ever, if I endure your tortures.",
+    "Then the duke had his garments stripped off, and his belt cut, and his hands tied behind him, and had him beaten with fists. After that he had him given a scourging (?). He said to him: Sacrifice. He said: I will not sacrifice. After that he had his loins and his ribs beaten, until his bones jumped out of his skin. Apa Biktōr said: I give thanks to my Lord Iēsous Christ, because the whole joy of Christ has come near to me.",
+    "The duke said to him: They have handed you over to me as a magician. Now then, if you do not listen to me, I will torture you badly. Apa Biktōr said: I will not sacrifice."
+   ]
+  },
+  {
+   "n": "37",
+   "label": "Page 37",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛⲁϥ· ϫⲉ ⲉ ⲧⲃⲉ ⲟⲩ ⲛⲅ̅ ϫⲓ ⲁⲛⲛⲱⲛⲛⲁ",
+      "ⲁⲛ· ⲟⲩⲇⲉ ⲛⲅ̅ ϥⲓ ⲙ̅ ⲡⲣⲟⲟⲩϣ ⲁⲛ ⲛ̅ ⲛⲉⲕϩⲁⲣⲙⲁ ⲙⲛ̅",
+      "ⲛⲉⲕϩⲟⲡⲗⲟⲛ· ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ϫⲉ ⲉ",
+      "ⲃⲟⲗ ϫⲉ ⲉⲩϣⲓⲧⲉ ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ ⲟⲩϫⲓⲛϭⲟⲛⲥ̅· ⲉ ⲧⲃⲉ",
+      "ⲡⲁⲓ ⲛ̅ ϯⲛⲁⲟⲩⲱⲙ ⲁⲛ ⲛ̅ϩⲏⲧⲟⲩ :— ⲟⲩⲛ̅ⲧⲁⲓ ⲙ̅ⲙⲁⲩ ⲛ̅",
+      "ⲧⲉⲧⲣⲟⲫⲏ ⲙ̅ ⲡⲛⲓ̈ⲕⲟⲛ· ⲧⲁⲓ ⲉⲓϣⲁⲛⲟⲩⲱⲙ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ϩⲏⲧⲥ̅· ⲛ̅ ϯⲛⲁϩⲕⲟ ⲁⲛ ϣⲁ ⲉⲛⲉϩ·",
+      "Ⲡⲇⲟⲩⲝ ⲇⲉ ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲕⲁⲁϥ ⲕⲁ ϩⲏⲩ· ⲛ̅ⲥⲉ-",
+      "ⲛⲟϫϥ̅ ⲉⲩϩⲣⲱ ⲛ̅ⲥⲉⲥⲁϩⲧⲉ ϩⲁⲣⲟϥ ⲛ̅ϩⲟⲟⲩ ⲥⲛⲁⲩ·",
+      "ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁⲩⲉⲛⲧϥ̅ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲇⲟⲩⲝ· ⲡⲉϫⲁϥ",
+      "ⲛⲁϥ ϫⲉ ⲕⲁⲕⲏ ⲕⲉⲫⲁⲗⲏ· ⲉⲕⲥⲱⲃⲉ ⲙ̅ⲙⲟⲓ ϩⲛ̅ ϩⲉⲛ-",
+      "ϩⲃⲏⲩⲉ ⲙ̅ ⲙⲁⲅⲓⲁ· ϣⲉ ⲡⲟⲩϫⲁⲓ ⲙ̅ ⲡⲁⲡⲟⲗⲗⲱⲛ·",
+      "ⲧⲉⲕϯⲙⲱⲣⲓⲁ ⲡⲉ ⲁⲛϩⲁⲗⲓⲥⲕⲉ ⲙ̅ ⲡⲉⲕⲥⲱⲙⲁ ϩⲙ̅",
+      "ⲡⲕⲱϩⲧ̅· ⲁϥⲕⲉⲗⲉⲩⲉ ⲛ̅ϭⲓ ⲡⲇⲟⲩⲝ· ⲉ ⲧⲣⲉ ⲩⲧⲱϭ ⲉ..ⲉ",
+      "ⲧⲉⲧⲣⲓⲣ ⲛ̅ⲥⲉⲥⲁϩⲧⲉ ϩⲁ ⲣⲟⲥ ⲛ̅ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ϩⲟⲟⲩ· ⲛ̅ⲥⲉ-",
+      "ⲛⲟϫϥ̅ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲣⲟⲥ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲁϥϣⲗⲏⲗ ⲙ̅ ⲡⲉⲥⲏⲧ ⲛ̅ ⲧⲉⲧⲣⲓ̈ⲣ ⲉϥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲓ̅ⲥ̅ ⲡⲉⲭⲥ̅ ϩⲙ̅ ⲡⲉⲕⲣⲁⲛ ϣⲁⲣⲉ",
+      "ⲑⲁⲗⲗⲁⲥⲁ ϣⲟⲟⲩⲉ· ⲁⲩⲱ ⲛ̅ⲧⲉ ⲡⲕⲱϩⲧ̅ ⲱ̅ϣⲙ̅· ⲛ̅ⲧⲉ",
+      "ⲛ̅ⲧⲟⲩⲉⲓ ⲃⲱⲗ ⲉ ⲃⲟⲗ· ϫⲉ ϥⲥⲙⲁⲙⲁⲁⲧ ⲛ̅ϭⲓ ⲡⲉⲕⲣⲁⲛ",
+      "ϣⲁ ⲉⲛⲉϩ· ⲛ̅ⲉⲛⲉϩ· Ϩⲁⲙⲏⲛ·",
+      "Ⲁⲩⲉⲛⲧϥ̅ ⲇⲉ ⲁⲩⲧⲁϩⲟϥ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲙ̅",
+      "ⲡⲇⲟⲩⲝ· ⲙ̅ⲡⲉ ⲡⲕⲱϩⲧ̅ ϫⲱϩ ⲉ ⲣⲟϥ· ⲉ ⲡⲧⲏⲣϥ̅· ⲧⲟⲧⲉ",
+      "ⲥⲉⲃⲁⲥϯⲁⲛⲟⲥ ⲡⲉϫⲁϥ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ϫⲉ ϣⲉ",
+      "ⲛ̅ⲛⲟⲩⲧⲉ ⲉⲧ ⲧⲁⲓⲏⲩ ⲡⲁⲡⲟⲗⲱⲛ ⲙⲛ̅ ⲧⲁⲣⲧⲉⲙⲓⲥ· ϯⲛⲁ-",
+      "ⲃⲁⲍⲁⲛⲓⲍⲉ ⲙ̅ⲙⲟⲕ· ϣⲁ ⲛⲧⲁϫⲟⲟⲩ ⲛ̅ⲧⲁⲉⲓⲛⲉ ⲛ ⲟⲩⲙⲁ-",
+      "ⲅⲟⲥ ⲉϥⲟⲩⲟⲟⲧⲃ̅ ⲉ ⲣⲟⲕ· ⲛϥ̅ⲃⲱⲗ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉⲕⲙⲁⲅⲓⲁ· |",
+      "Ⲁϥⲕⲉⲗⲉⲩⲉ ⲛϭⲓ ⲡⲇⲟⲩⲝ ⲁϥⲉⲓⲛⲉ ⲙ̅ ⲡⲙⲁⲅⲟⲥ· ⲡⲙⲁⲅⲟⲥ ⟦i⟧[Fol. 22a ⲙ̅ⲅ̅]⟦/i⟧",
+      "ⲇⲉ ⲁϥⲧⲁⲙⲓⲟ ⲛ̅ ϩⲉ[ⲛ] ⲡⲁϩⲣⲉ· ⲟⲩⲕⲗⲟ ⲙⲛ̅ ⲟⲩⲙⲁⲧⲟⲩ",
+      "ⲛ̅ϩⲟϥ· ⲁϥⲉⲡⲓⲕⲁⲗⲉⲓ ⲉ̅ ϩⲣⲁⲓ ⲉ ϫⲱⲟⲩ ⲛ̅ ϩⲉⲛ ⲕⲉ",
+      "ⲙⲏⲏϣⲉ ⲛ̅ⲣⲁⲛ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲡⲉϫⲁϥ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ·",
+      "ϫⲉ ⲙⲟ ⲛⲅ̅ ⲟⲩⲟ̅ⲙⲟⲩ ⲛ̅ⲧⲁⲛⲁⲩ ϫⲉ ⲟⲩⲛ̅ϭⲟⲙ ⲙ̅ⲙⲟⲕ·",
+      "ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲇⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲙⲁⲅⲟⲥ·",
+      "ϫⲉ ⲉϩⲛⲁⲓ ⲙⲉⲛ ⲁⲛ ⲉⲟⲩⲟⲙⲟⲩ· ⲁⲗⲗⲁ ϫⲉ ⲕⲁⲥ ⲉⲕⲉ-"
+     ]
+    }
+   ],
+   "ours": [
+    "The duke said to him: Why do you not take rations, nor take care of your chariots and your weapons? Apa Biktōr answered: Because they are levied by violence, therefore I will not eat of them. I have the spiritual food; if I eat of it, I will never hunger.",
+    "The duke ordered him stripped, and thrown into a well, and left down there for two days. After that they brought him before the duke. He said to him: Evil head, you mock me with works of magic. By the safety of Apollō, your punishment is to destroy your body in the fire. The duke ordered that they fix (?) the furnace and heat it for three days, and throw him down into it.",
+    "Apa Biktōr prayed down in the furnace, saying: My Lord Iēsous Christ, in your name the sea dries up, and the fire is quenched, and the stars are dissolved; for your name is blessed for ever and ever. Amen. They brought him out and set him before the duke; the fire had not touched him at all.",
+    "Then Sebastianos said to Apa Biktōr: By the honoured gods Apollō and Artemis, I will torture you until I send and bring a magician who is greater than you, and he will undo your magic. The duke gave the order and brought the magician. The magician prepared some drugs — a cake and a viper’s venom — and called down upon them a great many other names. After that he said to Apa Biktōr: Come, eat, and let us see whether you have power. The blessed Apa Biktōr said to the magician: It is not fitting to eat; but so that you may know that my God has power to undo all magic —"
+   ]
+  },
+  {
+   "n": "38",
+   "label": "Page 38",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉⲓⲙⲉ ϫⲉ ⲟⲩⲛ̅ϭⲟⲙ ⲙ̅ ⲡⲁ ⲛⲟⲩⲧⲉ ⲉ ⲃⲱⲗ ⲉ ⲃⲟⲗ ⲙ̅",
+      "ⲙⲁⲅⲓⲁ ⲛⲓⲙ· ⲁⲩⲱ ⲁϥⲥⲫⲣⲁⲅⲓⲍⲉ ⲙ̅ⲙⲟϥ ⲉ ⲡⲣⲁⲛ",
+      "ⲙ̅ ⲡⲉⲓⲱⲧ ⲙⲛ̅ ⲡϣⲏⲣⲉ ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ⲉϥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ· ϫⲉ ⲙ̅ⲡⲣ̅ ϯϣⲓⲡⲉ ⲛⲁⲓ ϩⲓⲑⲏ ⲙ̅ ⲡⲉⲓ ⲁⲛⲟⲙⲟⲥ·",
+      "ⲁⲩⲱ ⲁϥⲟⲩⲱⲙ ⲙ̅ⲙⲟⲟⲩ ⲙ̅ⲡⲉ ⲗⲁⲁⲩ· ⲙ̅ ⲙⲉⲗⲟⲥ",
+      "ⲛ̅ⲧⲁϥ ⲉ ⲃⲗⲁⲡⲧⲉⲓ ⲉ ⲡⲧⲏⲣϥ̅· ⲁⲗⲗⲁ ⲛⲉϥⲉⲩⲫⲣⲁⲛⲉ",
+      "ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉⲧ ⲧⲁϩⲉ ϩⲁ ⲡⲏⲣⲡ̅· ⲡⲙⲁⲅⲟⲥ ⲇⲉ ⲁϥⲧⲁⲙⲓⲟ̅",
+      "ⲛ̅ ϩⲉⲛ ⲕⲉ ⲡⲁϩⲣⲉ ⲉⲩⲛⲁϣⲧ̅ ⲛ̅ϩⲟⲩⲟ̅ ⲉⲛ ϣⲟⲣⲡ̅· ϩⲱⲥⲧⲉ",
+      "ⲟⲩⲥⲓϣⲉ ⲙⲛ̅ ϯⲁⲃⲉ ⲛ̅ ⲟⲩⲕⲱⲱⲥ· ⲁϥⲧⲁⲁⲩ ⲉⲩⲁⲡⲟⲧ·",
+      "ⲁϥⲉⲡⲓⲕⲁⲗⲉⲓ ⲛ̅ ϩⲉⲛⲣⲁⲛ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱⲟⲩ· ϩⲱⲥⲧⲉ",
+      "ⲛ̅ⲧⲉ ⲡⲕⲁϩ ⲛⲟⲉⲓⲛ ϩⲓⲧⲙ̅ ⲡⲣⲁⲛ ⲛ̅ ⲛⲉϥⲙⲁⲅⲓⲁ· ⲡⲉϫⲁϥ",
+      "ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ϫⲉ ⲙⲟ ⲙ̅ ⲡⲉⲓ ⲕⲉ ⲥⲟⲡ ⲡⲁ ϫⲥ̅· ⲁⲩⲱ",
+      "ⲣ̅ ⲧⲙ̅ ⲟⲩⲡⲉⲑⲟⲟⲩ ϣⲱⲡⲉ ⲙⲙⲟⲕ ϯⲛⲁⲡⲓⲥⲧⲉⲩⲉ ⲉ",
+      "ⲡⲉⲕⲛⲟⲩⲧⲉ· ⲧⲟⲧⲉ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁϥϫⲓ ⲙ̅ ⲡⲉⲓ ⲕⲉ",
+      "ⲡⲁϩⲣⲉ ⲁϥⲥⲟⲟϥ· ⲁⲩⲱ ⲙ̅ⲡⲉ ⲗⲁⲁⲩ ⲙ̅ ⲡⲉⲑⲟⲟⲩ",
+      "ϣⲱⲡⲉ ⲙ̅ⲙⲟϥ·",
+      "⟦i⟧[Fol. 22b ⲙ̅ⲇ̅]⟦/i⟧ Ⲧⲟⲧⲉ ⲡⲙⲁⲅⲟⲥ ⲡⲉϫⲁϥ· ϫⲉ ϫⲣⲟ ⲡⲉ ⲛⲧ ⲁϥϫⲣⲟ | ϭⲙ̅-",
+      "ϭⲟⲙ ⲡⲉ ⲛⲧ ⲁϥϭⲙ̅ϭⲟⲙ· ϫⲉ ⲁⲕⲛⲟⲩϩⲙ̅ ⲛ̅ ⲟⲩⲯⲩⲭⲏ",
+      "ⲉ ⲡⲙⲟⲩ· ⲉ ⲧⲣ ⲥ̅ⲱ̅ⲛϩ̅ ⲛ̅ ⲕⲉ ⲥⲟⲡ· ⲛ̅ⲑⲉ ⲅⲁⲣ ⲛ̅ ⲟⲩ-",
+      "ⲁⲛⲇⲣⲉⲁⲥ· ⲛ̅ⲥⲉϩⲟⲕϥ̅ ⲉ ⲃⲟⲗ ⲛϥ̅ⲣ ⲃⲣ̅ⲣⲉ ⲛ̅ ⲕⲉ ⲥⲟⲡ·",
+      "ⲧⲁⲓ ⲧⲉ ⲑⲉ ⲛ̅ ⲛⲉ ⲛⲧ ⲁⲩⲥⲱⲣⲙ̅ ϩⲛ̅ ⲛⲉⲩⲛⲟⲃⲉ· ⲉⲩϣⲁⲛⲣ̅",
+      "ϩⲛⲁⲩ ϣⲁⲣⲉ ⲡϫⲥ̅ ⲁⲁⲩ ⲛ̅ⲃⲣ̅ⲣⲉ ⲛ̅ ⲕⲉ ⲥⲟⲡ·",
+      "Ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁ ⲡⲙⲁⲅⲟⲥ ⲁⲡⲟⲧⲁⲥⲥⲉ ⲛ̅ⲛ̅ⲕⲁ ⲛⲓⲙ ⲉⲧⲉ",
+      "ⲟⲩⲛ̅ⲧⲁϥ ⲥⲟⲩ ⲁⲩⲕⲁⲑⲏⲅⲉ ⲙ̅ⲙⲟϥ ⲉ ⲡⲣⲁⲛ ⲛ̅ ⲧⲉⲧⲣⲓⲁⲥ",
+      "ⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲩⲱ ⲛⲉϥϫⲱ[ⲱ]ⲙⲉ ⲧⲏⲣⲟⲩ ⲉⲧ ⲙⲉϩ ⲙ̅",
+      "ⲙⲁⲅⲓⲁ ⲁϥⲣⲟⲕϩⲟⲩ· ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ·",
+      "ϫⲉ ⲁⲣⲓ ⲥⲁⲃⲉ ⲛⲅ̅ ⲑⲩⲥⲓⲁⲍⲉ· ⲡⲉϫⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ",
+      "ⲛⲁϥ· ϫⲉ ⲛ̅ⲟⲩⲟⲉⲓϣ ⲛⲓⲙ ⲁⲛⲅ̅ ⲟⲩⲥⲁⲃⲉ· ⲡⲉϫⲉ",
+      "ⲡⲇⲟⲩⲝ ϫⲉ ⲁⲗⲗⲁ ⲧⲉⲛⲟⲩ ⲁⲕⲣ̅ ⲥⲟϭ· ⲡⲉϫⲉ ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ· ϫⲉ ⲛ̅ⲥⲟϭ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲛⲉ ⲛⲧⲁ ⲡⲛⲟⲩⲧⲉ",
+      "ⲥⲟⲧⲡⲟⲩ ϫⲉ ⲉⲩⲉϯ ϣⲓ̈ⲡⲉ ⲛ̅ ⲛ̅ⲥⲁⲃⲉ· ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ",
+      "ⲛⲁϥ ϫⲉ ⲉⲣⲉ ⲛⲁⲓ ⲥⲏϩ ⲧⲱⲛ· ⲡⲉϫⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ϫⲉ",
+      "ⲡⲁⲩⲗⲟⲥ ⲡⲉ ⲛⲧ ⲁϥⲥⲁϩϥ̅· ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ· ϫⲉ ⲟⲩⲕ",
+      "ⲟⲩⲛ ⲡⲁⲩⲗⲟⲥ ⲟⲩⲛⲟⲩⲧⲉ ⲡⲉ· ⲡⲉϫⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ"
+     ]
+    }
+   ],
+   "ours": [
+    "he sealed it in the name of the Father and the Son and the Holy Spirit, saying: Do not put me to shame before this lawless man. And he ate it, and not one of his members was harmed at all; but he was glad, like those who are drunk with wine.",
+    "The magician prepared other drugs, much harsher than the first, so that they were gall and … of a corpse (?); he put them in a cup; he called down names upon them, so that the earth was shaken by the names of his magic. He said to Apa Biktōr: Drink this one too, my lord; and if no harm happens to you, I will believe in your God. Then the blessed one took this other drug and drank it; and no harm happened to him.",
+    "Then the magician said: The victory belongs to the victor; the power belongs to the one who has prevailed. For you have saved a soul from death, so that it may live again. For like a statue, if they melt it down it is made new again: so are those who have gone astray in their sins; if they repent, the Lord makes them new again. And at once the magician renounced everything he had; they made him a catechumen in the name of the Holy Trinity; and all his books full of magic he burned.",
+    "The duke said to Apa Biktōr: Be wise, and sacrifice. Apa Biktōr said to him: At all times I am wise. The duke said: But now you have become foolish. Apa Biktōr said: It is the foolish of the world that God has chosen to put the wise to shame. The duke said to him: Where are these things written? Apa Biktōr said: It is Paulos who wrote it. The duke said: So then, is Paulos a god? Apa Biktōr said to him: As a wise master builder lays the foundation, and another comes and finds it and builds upon it, so Paulos came last and brought the Scriptures to completion."
+   ]
+  },
+  {
+   "n": "39",
+   "label": "Page 39",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲁϥ· ϫⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲥⲟⲫⲟⲥ ⲛ̅ⲁⲣⲭⲏⲧⲉⲕⲧⲱⲛ ⲉϥ-",
+      "ϣⲁⲛⲕⲱ ⲉ ϩⲣⲁⲓ ⲛ̅ⲧⲥⲛ̅ⲧⲉ· ⲛϥ̅ⲉⲓ̈ ⲛ̅ϭⲓ ⲕⲉ ⲟⲩⲁ ⲛϥ̅ϩⲉ",
+      "ⲉ ⲣⲟⲥ ⲛϥ̅ⲕⲱⲧ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱⲥ· ⲧⲁⲓ ⲧⲉ ⲑⲉ ⲙ̅ ⲡⲁⲩⲗⲟⲥ",
+      "ⲛ̅ⲧⲁϥⲉⲓ ⲛ̅ ϩⲁⲏ· ⲁϥϯ ⲡⲗⲱⲃϣ̅ ⲛ̅ ⲛⲉⲅⲣⲁⲫⲏ· ⲡⲇⲟⲩⲝ",
+      "ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁϥ· ϫⲉ ⲁⲗⲟⲕ ⲉⲕϫⲱ ⲛ̅ ⲛⲉⲓ ϣⲁϫⲉ ⲙ̅",
+      "ⲙⲛ̅ⲧⲥⲟϭ· ⲛⲉⲓ ϩⲃⲏⲩⲉ ⲅⲁⲣ ⲛⲁϯ ϩⲏⲩ ⲙ̅ⲙⲟⲕ ⲁⲛ·",
+      "ⲁⲗⲗⲁ ⲕⲛⲁⲙⲟⲩ ⲉⲕⲟ ⲛ̅ ϣⲏⲣⲉ ϣⲏⲙ· ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱⲓ",
+      "ⲧⲉⲛⲟⲩ ⲛⲅ̅ ⲑⲩⲥⲓⲁⲍⲉ ⲛ̅ⲧⲁⲕⲁⲁⲕ ⲉ ⲃⲟⲗ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ",
+      "ⲇⲉ ⲡⲉϫⲁϥ ϫⲉ ⲁⲛⲅ̅ ⲟⲩ ⲥⲟϭ ⲁⲛ· | ⲁⲗⲗⲁ ⲁⲛⲅ̅ ⲟⲩ- ⟦i⟧[Fol. 23a ⲙ̅ⲉ̅]⟦/i⟧",
+      "ⲥⲁⲃⲉ· ⲉⲓϣⲁⲛⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱⲕ ⲛ̅ⲧⲁⲑⲩⲥⲓⲁⲍⲉ· ⲉⲓⲛⲁϣⲱⲡⲉ",
+      "ⲛ̅ⲥⲟϭ ⲛⲁⲙⲉ· ⲛ̅ⲥⲟϭ ⲙ̅ⲡ ⲟⲩⲙⲟⲟϣⲉ ϩⲛ̅ ⲧⲙⲉ ⲉⲛⲉϩ·",
+      "ⲁⲗⲗⲁ ⲉⲣⲉ ⲡⲉⲩϩⲏⲧ ⲧⲏⲙ ⲉ ⲣⲟⲟⲩ· ⲉⲩⲟ̅ ⲛ̅ⲣⲉϥϫⲓϭⲟⲗ",
+      "ⲛ̅ⲑⲉ ⲙ̅ ⲡⲉⲩⲉⲓⲱⲧ ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ·",
+      "Ⲁϥϭⲱⲛⲧ̅ ⲇⲉ ⲛ̅ϭⲓ ⲡⲇⲟⲩⲝ ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲉ",
+      "ⲃⲟⲗ ⲛ̅ ⲛⲉϥⲙⲉⲗⲟⲥ ϣⲁ ⲡⲉⲥⲏⲧ ⲉ̅ ⲛⲉϥⲟⲩⲣⲏⲏⲧⲉ·",
+      "ⲡⲉϫⲁϥ ⲛ̅ϭⲓ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ϩⲓⲑⲏ ⲙ̅ ⲡⲇⲟⲩⲝ· ϫⲉ",
+      "ⲛ̅ⲛⲉⲩⲣⲱⲛ ⲛ̅ⲧⲁⲕⲉⲛⲧⲟⲩ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲁ ⲥⲱⲙⲁ·",
+      "ⲉⲩⲟ ⲙ ⲡⲉⲥⲙⲟⲧ ⲛ̅ ϩⲉⲛⲥⲣ̅ⲃⲛ̅ⲛⲉ ⲉⲁⲩⲡⲟⲣⲕⲟⲩ ϩⲛ̅",
+      "ⲟⲩⲥⲁϣ· ⲛ̅ⲧⲉ ⲛⲉϥⲙⲟⲩ ⲛ ⲃⲱⲱⲛ ⲧⲏⲣⲟⲩ ⲉⲓ ⲉ ⲃⲟⲗ·",
+      "ⲁⲩⲱ ⲛ̅ⲧⲉ ⲟⲩⲙⲟⲧⲛⲉⲥ ϣⲱⲡⲉ ⲙ̅ ⲡⲥⲱⲙⲁ ⲧⲏⲣϥ̅·",
+      "ⲧⲁⲓ ⲧⲉ ⲧⲁϩⲉ ϩⲱ· ⲧⲉⲛⲟⲩ ⲇⲉ ϯϣⲡ̅ ϩⲙⲟⲧ ⲛ̅ⲧ ⲙ̅ ⲡⲁ",
+      "ϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅· ϣⲁ ⲉⲛⲉϩ· ⲛ̅ ⲉⲛⲉϩ ϩⲁⲙⲏⲛ·",
+      "Ⲡⲇⲟⲩⲝ ⲇⲉ ⲁϥⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲛ̅ ⲟⲩⲛⲉϩ ⲁⲩⲥⲁϩⲧⲉ ϩⲁ ⲣⲟϥ",
+      "ϣⲁⲧ ϥ̅ⲃⲣ̅ⲃⲣ̅· ⲁϥⲧⲣⲉ ⲩⲡⲁϩⲧϥ̅ ⲉϫⲛ̅ ⲛⲉϥⲁⲛⲁⲅⲕⲁⲓⲟⲛ·",
+      "ⲁⲩⲱ ⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲛ̅ⲧⲁⲩⲡⲁϩⲧϥ̅ ⲉ ϫⲱⲟⲩ· ⲁⲩⲥⲱⲗⲡ̅",
+      "ⲁⲩϩⲉ ⲉ ϩⲣⲁⲓ ⲉ̅ϫⲙ̅ ⲡⲕⲁϩ· ⲁϥⲟⲩⲱ̅ϣⲃ̅ ⲛ̅ϭⲓ ⲡⲙⲁⲕⲁ-",
+      "ⲣⲓⲟⲥ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ϫⲉ ⲡⲉⲓ ⲛⲉϩ ⲛ̅ⲧ ⲁⲕⲡⲁϩⲧϥ̅ ⲉ",
+      "ϫⲱⲓ· ⲉϥⲟ ⲙ̅ ⲡⲉⲥⲙⲟⲧ ⲛ̅ ⲟⲩⲙⲟⲩ ⲉϥⲕⲏⲃ· ⲉϣⲁⲣⲉ",
+      "ⲟⲩⲣⲱⲙⲉ ϫⲓⲧⲥ̅ ϩⲛ̅ ⲟⲩⲕⲁⲩⲙⲁ· ⲛϥ̅ⲉⲓⲁⲁϥ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ϩⲏⲧϥ̅· ⲛ̅ⲧⲉ ⲟⲩⲙⲟⲧⲛⲉⲥ ϣⲱⲡⲉ ⲙ̅ ⲡⲥⲱⲙⲁ ⲧⲏⲣϥ̅ ⲉ",
+      "ⲧⲃⲉ ⲑⲙ̅ⲙⲉ·",
+      "Ⲡⲇⲟⲩⲝ ⲇⲉ ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲁϣⲧϥ̅ ⲉ ⲡϩⲉⲣⲙⲉⲧⲁ-",
+      "ⲣⲓⲟ̅ⲛ ⲛ̅ⲥⲉϩⲱⲱⲕⲉ ⲙ̅ⲙⲟϥ· ⲁⲩⲱ ⲁϥⲧⲣⲉ ⲩⲛⲟⲩϫⲉ ⲉ ϩⲟⲩⲛ",
+      "ϩⲁ ⲣⲟϥ ⲛ̅ⲥⲟ ⲉⲛ̅ⲗⲁⲙⲡⲁⲥ ⲛ̅ ⲕⲱϩⲧ̅· ⲁⲩⲱ ⲛⲉⲩϩⲱⲱⲕⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "The duke said to him: Well, you speak these words of folly. These things will not profit you; you will die a young man. Listen to me now, and sacrifice, and I will let you go. Apa Biktōr said: I am not a fool, but I am wise. If I listen to you and sacrifice, I will become a fool indeed. Fools have never walked in the truth; but their heart is closed to them, and they are liars like their father the devil.",
+    "The duke was angry, and ordered that his members be brought out down to his feet. The blessed Apa Biktōr said before the duke: The things (?) you have brought out of my body are like boils (?) lanced with one stroke, so that all their bad fluids come out and rest comes to the whole body. That is my state too. Now I give thanks to my Lord Iēsous Christ, for ever and ever. Amen.",
+    "The duke had oil brought and heated until it boiled, and had it poured on his necessary parts. And at once, when they poured it on them, they broke and fell to the ground. The blessed Apa Biktōr answered: This oil you have poured on me is like cold water which a man takes in a heat and washes in, and rest comes to his whole body because of the heat.",
+    "The duke ordered that he be hung on the hermetarion and shaved, and had six lamps of fire thrown under him. And they shaved him for two hours; and the fire did not touch him at all, for God was with him, giving him strength in all his afflictions."
+   ]
+  },
+  {
+   "n": "40",
+   "label": "Page 40",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙ̅ⲙⲟϥ ⲛ̅ⲁⲟⲩⲛⲟⲩ ⲥⲛ̅ⲧⲉ· ⲁⲩⲱ ⲙ̅ⲡⲉ ⲡⲕⲱϩⲧ̅ ϫⲱϩ ⲉ",
+      "ⲣⲟϥ ⲉ ⲡⲧⲏⲣϥ̅· ⲉ ⲃⲟⲗ ϫⲉ ⲛⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ϣⲟⲟⲡ ⲛⲁϥ·",
+      "ⲁⲩⲱ ⲉϥϯ ϭⲟⲙ ⲛⲁϥ ϩⲛ̅ ⲛⲉϥⲑⲗⲓⲯⲓⲥ ⲧⲏⲣⲟⲩ·",
+      "Ⲡⲇⲟⲩⲝ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁϥ· ϫⲉ ⲕⲁⲕⲏ ⲕⲉⲫⲁⲗⲏ· ⲁⲓϩⲓⲥⲉ",
+      "⟦i⟧[Fol. 23b ⲙ̅ⲋ̅]⟦/i⟧ ⲉⲓϯⲥⲟ ⲉ ⲣⲟⲕ ϫⲉ ⲉⲕⲛⲁϣⲓⲡⲉ :— | ⲁⲩⲱ ⲙⲡⲉ ⲕⲕⲧⲟⲕ·",
+      "ⲧⲉⲛⲟⲩ ϭⲉ ⲙⲟⲩ ⲛⲅ̅ ⲑⲩⲥⲓⲁⲍⲉ ⲛ̅ⲧⲁⲕⲁⲁⲕ ⲉ ⲃⲟⲗ· ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁϥ· ϫⲉ ⲛ̅ⲥⲁϥ ⲁⲕϯⲥⲟ ⲉ ⲣⲟⲓ·",
+      "ⲙ̅ⲡⲟⲟⲩ ⲇⲉ ⲙ̅ⲡⲣ̅ ϯⲥⲟ ⲉ ⲣⲟⲓ· ⲡⲉⲧⲉ ϩⲛⲁⲕ ⲁⲣⲓϥ ⲛⲁⲓ·",
+      "ⲁϥⲕⲉⲗⲉⲩⲉ ⲛ̅ϭⲓ ⲡⲇⲟⲩⲝ ⲉ ⲧⲣⲉ ⲡⲉϩⲧ̅ ϩⲙ̅ϫ̅ ϩⲓ ⲕⲱⲛⲓⲁ",
+      "ⲉ ⲡⲉⲥⲏⲧ ϩⲛ̅ ⲣⲱϥ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ· ϫⲉ",
+      "ⲡⲉⲓ ϩⲉⲙϫ̅ ⲙⲛ̅ ⲡⲉⲓ ⲕⲱⲛⲓⲁ ⲛ̅ⲧ ⲁⲩⲧⲥⲟⲓ ⲙ̅ⲙⲟⲟⲩ· ⲉⲩⲟ",
+      "ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲉⲃⲓⲱ ⲉϥϩⲁⲁⲧⲉ ⲉ ⲡⲉⲥⲏⲧ ϩⲛ̅ ⲧⲁ ϣⲟⲩⲱ̅ⲃⲉ·",
+      "ⲧⲟⲧⲉ ⲡⲇⲟⲩⲝ ⲁϥⲕⲉⲗⲉⲩⲉ̅ ⲉ ⲧⲣⲉ ⲩⲡⲱⲣⲕ̅ ⲙ̅ ⲡⲉϥⲃⲁⲗ",
+      "ⲥⲛⲁⲩ ⲉϥⲟⲛϩ̅· ⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲁⲩⲉⲓ ⲛ̅ϭⲓ ⲕⲉⲥⲧⲱⲛⲁⲣⲓⲟⲥ·",
+      "ⲁⲩⲛⲟⲩϫⲉ ⲛ̅ ϩⲉⲛϣⲗⲓϭ ⲉⲩⲗⲟⲃϣ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲛⲉϥⲃⲁⲗ",
+      "ⲙⲛ̅ ⲛⲉϥⲙⲁⲁϫⲉ· ⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲁ ⲧⲉϥⲁⲗⲱ ⲥⲛ̅ⲧⲉ ⲡⲱⲣⲕ̅",
+      "ⲁⲩϩⲉ ⲉ ϩⲣⲁⲓ ⲉϫⲙ̅ ⲡⲕⲁϩ· ⲁⲩⲱ ⲁ ⲡⲕⲁⲡⲛⲟⲥ ⲉⲓ",
+      "ⲉ ϩⲣⲁⲓ ϩⲙ̅ ⲡⲉϥⲁⲛⲕⲉⲫⲁⲗⲟⲥ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲇⲟⲩⲝ· ϫⲉ ⲕⲁⲛ ⲉⲕ-",
+      "ϣⲁⲛⲁⲁⲧ ⲛ̅ⲃⲗⲗⲉ ϩⲛ̅ ⲛ̅ⲃⲁⲗ ⲉⲧ ϩⲓ ⲃⲟⲗ· ⲟⲩⲛ̅ⲧ ⲁⲓⲟ",
+      "ⲛⲙ̅ⲙⲁⲩ ⲛ̅ ϩⲉⲛⲕⲉ ⲃⲁⲗ ϩⲓ ϩⲟⲩⲛ ⲙ̅ⲙⲟⲓ ⲉⲩⲣ̅ ⲟⲩⲟ-",
+      "ⲉⲓⲛ ⁛— ⲉⲧⲉ ⲛⲁⲓ ⲛⲉ ⲛ̅ⲃⲁⲗ ⲛ̅ ⲧⲁ ⲯⲩⲭⲏ ⲙⲛ̅ ⲡⲁ ϩⲏⲧ·",
+      "ⲕⲁⲧⲁ ⲡⲉ ⲛⲧⲁ ⲡⲉⲧⲣⲟⲥ ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ ϫⲟⲟϥ· ϫⲉ",
+      "ⲉⲥϣⲁⲛ ϣⲱⲡⲉ ⲛ̅ⲧⲉⲧⲛ̅ⲛⲁⲩ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛ̅ⲃⲁⲗ ⲙ̅",
+      "ⲡⲥⲱⲙⲁ ⲧⲉⲧⲛⲁⲛⲁⲩ ⲉ ⲛⲉϩⲃⲏⲩⲉ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲉⲧ",
+      "ϣⲟⲩⲉⲓⲧ· ⲟⲩⲡⲟⲣⲛⲓⲁ ⲙⲛ̅ ⲟⲩⲕⲁⲧⲁⲗⲁⲗⲓⲁ· ⲙⲛ̅ ⲟⲩ-",
+      "ϩⲱⲧⲃ̅ ⲙⲛ̅ ⲟⲩϩⲓⲗⲁ· ⲙⲛ̅ ⲟⲩⲙⲛ̅ⲧϫⲁⲥⲓϩⲏⲧ ⲛⲁⲓ ⲉⲧ",
+      "ⲉⲣⲉ ⲧⲟⲣⲅⲏ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛⲏⲩ ⲉ ⲧⲃⲏⲧⲟⲩ· ⲉ ⲧⲃⲉ ⲡⲁⲓ",
+      "ⲛ̅ ϯⲣ̅ ⲭⲣⲓⲁ ⲁⲛ ⲛ̅ ⲛ̅ⲃⲁⲗ ⲙ̅ ⲡⲁ ⲥⲱⲙⲁ·",
+      "Ⲡⲇⲟⲩⲝ ⲇⲉ ⲁϥⲟⲩⲱ̅ϣⲃ̅ ⲡⲉϫⲁϥ ⲛⲁϥ· ϫⲉ ⲕⲁⲛ ⲁⲅⲕⲁⲍⲉ",
+      "ⲙ̅ⲙⲟⲓ ⲧⲉⲛⲟⲩ· ⲉ ⲧⲣⲁϯ ⲛⲁⲕ ⲛ̅ ϩⲉⲛⲕⲉ ⲛⲟϭ ⲛ̅ ⲃⲁⲍⲁ-",
+      "ⲛⲟⲥ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ· ϫⲉ ⲕⲟⲗⲁⲥⲓⲥ ⲛⲓⲙ",
+      "ⲉⲧ ⲉϩⲛⲁⲕ ⲁⲣⲓϥ ⲛⲁⲓ· ⲁⲛⲟⲕ ϯⲥⲃ̅ⲧⲱⲧ ⲉ ⲧⲱⲟⲩⲛ",
+      "ϩⲁ ⲣⲟⲟⲩ· ⲗⲟⲓⲡⲟⲛ ⲙ̅ⲡⲣ̅ ϯⲥⲟ ⲉ ⲣⲟⲓ· ⲡⲇⲟⲩⲝ ⲇⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "The duke said to him: Evil head, I have toiled sparing you, thinking you would be ashamed and turn back. Now then, come and sacrifice, and I will let you go. Apa Biktōr said to him: Yesterday you spared me; today do not spare me. Do to me what pleases you.",
+    "The duke ordered that vinegar and lye (?) be poured down into his mouth. Apa Biktōr said: This vinegar and lye they have given me to drink are like honey flowing down in my throat. Then the duke ordered that his two eyes be plucked out alive. At once the executioners came; they put glowing spits into his eyes and his ears; at once his two eyeballs were plucked out and fell to the ground, and the smoke came up from his brain.",
+    "Apa Biktōr said to the duke: Even if you make me blind in the outer eyes, I have other eyes inside me that give light — these are the eyes of my soul and my heart. As Petros (Peter) the apostle said: If it happens that you see with the eyes of the body, you will see the vain works of the world: fornication, slander, murder, robbery, folly — the things for which the wrath of God comes. Therefore I have no need of the eyes of my body.",
+    "The duke answered and said to him: Even so, you compel me now to give you other great tortures. Apa Biktōr said: Every punishment that pleases you, do it to me. I am ready to stand against them. So do not spare me. The duke ordered that he be hung head down on a pillar for three days and three nights, with his bonds (?)."
+   ]
+  },
+  {
+   "n": "41",
+   "label": "Page 41",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲁϣⲧϥ̅ ⲛ̅ⲥⲁ ϫⲱϥ ⲉⲩⲥⲧⲩⲗⲗⲟⲥ :— |",
+      "ⲛ̅ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ϩⲟⲟⲩ ⲙⲛ̅ ϣⲟⲙⲧⲉ ⲛ̅ⲟⲩϣⲏ· ⲙⲛ̅ ⲛⲉϥ- ⟦i⟧[Fol. 24a ⲙ̅ⲍ̅]⟦/i⟧",
+      "ϭⲃ̅ϣⲁ· ⲙ̅ⲙⲁⲧⲟⲓ ⲇⲉ ⲁⲩⲁϣⲧϥ̅ ⲁⲩⲃⲱⲕ ⲉⲡⲉⲩⲏⲓ·",
+      "ⲁⲩⲕⲁⲁϥ· ⲙⲛ̅ⲛ̅ⲥⲁ ϣⲟⲙⲛ̅ⲧ̅ ⲇⲉ ⲛ̅ϩⲟⲟⲩ· ⲁ ⲡⲇⲟⲩⲝ",
+      "ⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲩⲕⲁⲁϥ ⲉ ⲡⲉⲥⲏⲧ ⲛ̅ⲥⲉⲉⲛⲧϥ̅ ⲛⲁϥ·",
+      "ⲧⲁⲣⲉ ϥⲉⲓⲙⲉ ϫⲉ ⲛⲉϥⲟ̅ⲛϩ̅ ⲡⲉ ϫⲓⲛ ⲁϥⲙⲟⲩ· ⲙ̅ⲧⲉⲩ-",
+      "ⲛⲟⲩ ⲁⲩⲃⲱⲕ ⲛ̅ϭⲓ ⲛ̅ⲕⲉⲥⲧⲱⲛⲁⲣⲓⲟⲥ· ⲁⲩⲱ ⲛ̅ ⲧⲉⲣ ⲟⲩⲁ-",
+      "ⲙⲁϩⲧⲉ ⲙ̅ⲙⲟϥ· ⲁⲩⲣ̅ ⲃⲗ̅ⲗⲉ· ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ",
+      "ⲡⲉϫⲁϥ· ϫⲉ ϩⲙ̅ ⲡⲣⲁⲛ ⲙ̅ ⲡⲁ ⲛⲟⲩⲧⲉ ⲡⲁⲓ ⲁⲛⲟⲕ ⲉ",
+      "ϯϣⲱⲡ ⲛ̅ ⲛⲉⲓ ϩⲓⲥⲉ ⲧⲏⲣⲟⲩ ⲉ ⲧⲃⲏⲏⲧϥ̅· ⲉⲧⲉⲧⲛⲁⲛⲁⲩ",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲉϥϭⲟⲙ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ",
+      "ⲁⲩⲛⲁⲩ ⲉ ⲃⲟⲗ· ⲡⲇⲟⲩⲝ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ϥⲛⲁⲩ ⲉ ⲡⲉ",
+      "ⲛⲧ ⲁϥϣⲱⲡⲉ· ⲁϥⲕⲉⲗⲉⲩⲉ ϩⲓⲧⲉ ⲙ̅ ⲡⲉϥⲥⲱⲙⲁ· ⲁⲩⲱ",
+      "ⲛ̅ⲥⲉⲥⲱⲗⲡ̅ ⲙ̅ ⲡⲉϥⲗⲁⲥ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲇⲟⲩⲝ· ϫⲉ ⲕⲁⲛ ⲉⲕϣⲁⲛ-",
+      "ϥⲟϣⲧ̅ ⲙ̅ ⲡⲉⲓ ϣⲁⲣ ⲉⲧ ϩⲓ ⲃⲟⲗ ⲙ̅ⲙⲟⲓ· ⲟⲩⲛ̅ⲧⲁⲓ ⲟⲛ",
+      "ⲙ̅ⲙⲁⲩ ⲛ̅ⲕⲉ ϣⲁⲣ ϩⲓ ϩⲟⲩⲛ ⲙ̅ⲙⲟⲓ· ⲡⲁⲓ ⲉⲧⲉ ⲙⲛ̅ϭⲟⲙ",
+      "ⲙ̅ⲙⲟⲕ ⲉ ⲣⲟϥ ⲟⲩⲇⲉ ⲛⲉⲕⲃⲁⲍⲁⲛⲟⲥ· ⲁⲩⲱ ⲟⲛ ⲉⲕ-",
+      "ϣⲁⲛϣⲱⲱⲧ ⲙ̅ ⲡⲁⲗⲁⲥ· ϣⲁⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲣ̅ ⲡϩⲁⲡ ⲛ̅",
+      "ⲛⲉⲧ ⲕⲱ ⲛ̅ⲣⲱⲟⲩ· ⲧⲉⲛⲟⲩ ϭⲉ ⲛⲥ̅ⲙⲉⲗⲉⲓ ⲛⲁⲓ ⲁⲛ ϩⲁ",
+      "ⲛⲉⲕⲃⲁⲍⲁⲛⲟⲥ·",
+      "Ⲉϥϫⲱ ⲇⲉ ⲛ̅ⲛⲁⲓ ⲛ̅ϭⲓ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲉⲓⲥ",
+      "ⲟⲩⲥϩⲓⲙⲉ ⲉ ⲡⲉⲥⲣⲁⲛ ⲡⲉ ⲥⲧⲉⲫⲁⲛⲟⲩ· ⲉⲧⲉ ⲥϩⲓⲙⲉ ⲧⲉ",
+      "ⲛ̅ ⲟⲩⲙⲁⲧⲟⲓ· ⲁⲥϭⲱϣⲧ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲉⲥϣⲟⲩϣⲧ̅· ⲧⲏ̅",
+      "ⲇⲉ ⲛⲉⲥϩⲛ̅ ⲁ ⲙⲛ̅ⲧⲏ ⲛ̅ⲣⲟⲙⲡⲉ· ⲁⲥⲱϣ ⲉ ⲃⲟⲗ ⲉⲥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ· ϫⲉ ⲛⲁⲓⲁⲧⲕ̅ ⲛ̅ⲧⲟⲕ ⲱ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲁⲩⲱ",
+      "ⲕⲥⲙⲁⲁⲧ ϩⲛ̅ ⲛⲉⲕϩⲃⲏⲩⲉ ⲧⲏⲣⲟⲩ· ⲁⲩϣⲉⲡ ⲛⲉⲕⲑⲩⲥⲓⲁ",
+      "ⲧⲏⲣⲟⲩ ⲛ̅ ⲧⲟⲟⲧⲕ̅· ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧⲁⲩϣⲉⲡ ⲛⲉⲑⲩⲥⲓⲁ",
+      "ⲛ̅ ⲁⲃⲉⲗ ⲡⲇⲓⲕⲁⲓⲟⲥ· ϫⲉ ⲁϥⲉⲛⲧⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϩⲛ̅",
+      "ⲟⲩⲥⲟⲟⲩⲧⲛ̅· ⲁ ⲡⲛⲟⲩⲧⲉ ϯϩⲧⲏϥ ⲉ ⲣⲟⲕ ⲛ̅ⲑⲉ ⲛ̅ ⲉⲛⲱⲭ",
+      "ⲛⲉⲅⲣⲁⲙⲙⲁⲧⲉⲩⲥ ⲛ̅ ⲧⲇⲓⲕⲁⲓ̈ⲟⲥⲩⲛⲏ· ⲁⲕϣⲱⲡⲉ ⲛ̅",
+      "ⲧⲉⲗⲓⲟⲥ ⲁⲩⲱ ⲛ̅ ⲇⲓⲕⲁⲓⲟⲥ ϩⲛ̅ ⲧⲉⲕⲅⲉⲛⲉⲁ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲱϩⲉ·",
+      "ⲁⲕⲡⲓⲥⲧⲉⲩⲉ ⲉ ⲡⲛⲟⲩⲧⲉ· | ⲛ̅ⲑⲉ ⲛ̅ ⲁⲃⲣⲁϩⲁⲙ· ⟦i⟧[Fol. 24b ⲙ̅ⲏ̅]⟦/i⟧"
+     ]
+    }
+   ],
+   "ours": [
+    "The soldiers hung him up and went to their homes, and left him. After three days the duke ordered him to be taken down and brought to him, so that he might know whether he was alive or had died. At once the executioners went; and when they took hold of him, they became blind. Apa Biktōr said: In the name of my God, for whom I suffer all these toils, you will see by his holy power. And at once they saw.",
+    "When the duke saw what had happened, he ordered that his body be flayed and his tongue cut out. Apa Biktōr said to the duke: Even if you scrape off this skin that is outside me, I have another skin inside me, which neither you nor your tortures can touch. And again, if you cut out my tongue, God judges for those who are silent. Now, then, I do not care for your tortures.",
+    "As the blessed Apa Biktōr was saying these things, a woman named Stephanou, the wife of a soldier, looked out of her window. She was about fifteen years old. She cried out, saying: Blessed are you, O Apa Biktōr, and blessed in all your works! All your sacrifices have been received from you, as the sacrifices of Abel the righteous were received, because he offered them to God rightly. God has paid heed to you as to Enōch (Enoch), the scribe of righteousness. You have become perfect and righteous in your generation like Nōhe (Noah). You have believed in God like Abraham."
+   ]
+  },
+  {
+   "n": "42",
+   "label": "Page 42",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁⲕⲧⲁⲗⲉ ⲡⲉⲕⲥⲱⲙⲁ ⲉ̅ ϩⲣⲁⲓ ⲛ̅ ⲑⲩⲥⲓⲁ ⲛ̅ⲑⲉ ⲛ̅ ⲓⲥⲁⲁⲕ·",
+      "ⲁⲕϩⲩⲡⲟⲙⲉⲓⲛⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲓⲁⲕⲱⲃ· ⲙ̅ ⲡⲛⲁⲩ ⲉⲧ ⲉⲣⲉ",
+      "ⲏ̅ⲥⲁⲩ ⲡⲏⲧ ⲛ̅ⲥⲱϥ ⲙⲛ̅ ⲗⲁⲃⲁⲛ· ⲁⲕϣⲱⲡⲉ ⲛ̅ ⲥⲁⲃⲉ",
+      "ⲛ̅ⲑⲉ ⲛ̅ ⲇⲁⲛⲓⲏⲗ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ· ⲁⲩⲧⲟⲩⲛⲟⲉⲓⲁⲧⲕ̅",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉⲕⲣⲁⲥⲟⲩ ⲛ̅ⲑⲉ ⲛ̅ ⲓⲱⲥⲏⲫ· ⲁⲕϩⲩⲡⲟⲙⲉⲓⲛⲉ",
+      "ⲛ̅ⲑⲉ ⲛ̅ ⲓⲱ̅ⲃ· ⲡⲣⲱⲙⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲁ ⲡϫⲁϫⲉ ⲕⲱϩ ⲉ",
+      "ⲣⲟⲕ ⲉ ⲣⲟⲕ ⲛ̅ⲑⲉ ⲛ̅ ⲏⲥⲁⲓⲁⲥ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ· ⲡⲁⲓ ⲛ̅ⲧ",
+      "ⲁⲩⲟⲩⲁⲥⲧϥ̅ ϩⲛ̅ ⲟⲩⲃⲁϣⲟⲩⲣ ⲛ̅ ϣⲉ· ⲁⲩⲱ ⲙ̅ⲡⲉ ⲡⲕⲱϩⲧ̅",
+      "ϫⲱϩ ⲉ ⲣⲟⲕ ⲛ̅ⲑⲉ ⲙ̅ ⲡϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ϩⲁⲅⲓⲟⲥ· ⲉⲧⲉ ⲙ̅ⲡⲉ",
+      "ⲡⲕⲱϩⲧ̅ ⲛ̅ ⲛⲁ[ⲃ]ⲟⲩⲭⲟⲇⲟⲛⲟⲥⲟⲣ ϫⲱϩ ⲉ ⲣⲟⲟⲩ· ⲁⲕϯ",
+      "ⲙ̅ ⲡⲉⲕϩⲏⲧ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲇⲁ̅ⲇ̅ ⲡϣⲏⲣⲉ ⲛ̅",
+      "ⲓⲉⲥⲥⲁⲓ :— ϣⲉ ⲡⲉⲕⲟⲩϫⲁⲓ ⲱ̅ ⲁⲡⲁ ⲡⲁ ⲃⲓⲕⲧⲱⲣ·",
+      "ⲉⲓⲥ ⲕⲗⲟⲙ ⲥⲛⲁⲩ ⲁⲩⲭⲁⲗⲁ ⲙ̅ⲙⲟⲟⲩ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲃⲟⲗ",
+      "ϩⲛ̅ ⲧⲡⲉ· ⲉⲩϥⲓ ϩⲁ ⲣⲟⲟⲩ ϩⲓⲧⲛ̅ ϫⲟⲩⲧⲁϥⲧⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ·",
+      "ⲡⲱⲕ ⲅⲁⲣ ⲡⲉ ⲟⲩⲁ̅· ⲡⲱⲓ ϩⲱ ⲡⲉ ⲟⲩⲁ̅· ⲉⲁ ⲛⲅ̅ ⲟⲩ-",
+      "ⲥⲕⲉⲟⲥ ⲛ̅ ϭⲱⲃ· ϯⲛⲁⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲙⲛ̅ ⲛ̅ϫⲱⲱⲣⲉ·",
+      "Ⲛ ⲧⲉⲣⲉ ⲡⲇⲟⲩⲝ ⲇⲉ ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲥ ⲉⲥⲧⲁⲩⲟ̅ ⲛ̅ ⲛⲉⲓ",
+      "ϣⲁϫⲉ· ⲁϥⲕⲉⲗⲉⲩⲉ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲉ ⲧⲣⲉ ⲩⲉⲛⲧⲥ̅ ⲛⲁϥ·",
+      "ⲛ̅ ⲧⲉⲣ ⲟⲩⲉⲛⲧⲥ̅ ⲇⲉ ⲡⲉϫⲉ ⲡⲇⲟⲩⲝ ⲛⲁⲥ· ϫⲉ ⲧⲉ ϩⲛ̅",
+      "ⲟⲩⲏⲏⲣ ⲛ̅ⲣⲟⲙⲡⲉ ⲉⲣⲧⲁⲩⲟ̅ ⲛ̅ ⲛⲉⲓ ϣⲁϫⲉ ⲉⲧ ⲛⲁϣⲧ̅",
+      "ⲛ̅ ⲧⲉⲓ ϩⲉ ⲧⲏⲣⲥ̅· ⲛ̅ⲧⲟⲥ ⲇⲉ ⲡⲉϫⲁⲥ ϫⲉ ϯ ϩⲛ̅ ⲙⲛ̅ⲧⲏ",
+      "ⲛⲣⲟⲙⲡⲉ· ⲙⲛ̅ ϣⲙⲟⲩⲛ ⲛ̅ⲉⲃⲟⲧ· ⲡⲇⲟⲩⲝ ⲇⲉ ⲡⲉϫⲁϥ",
+      "ⲛⲁⲥ· ϫⲉ ⲉⲓⲥ ⲟⲩⲏⲏⲣ ⲛ̅ⲣⲟⲙⲡⲉ ϫⲓⲛ ⲧⲁⲣϫⲓ ϩⲁⲓ·",
+      "ⲡⲉϫⲁⲥ ⲛⲁϥ ϫⲉ ⲉⲓⲥ ⲟⲩⲣⲟⲙⲡⲉ ⲙⲛ̅ ⲥⲟⲟⲩ ⲛ̅",
+      "ⲉⲃⲟⲧ· |",
+      "⟦i⟧[Fol. 25a ⲙ̅ⲑ̅]⟦/i⟧ Ⲁ ⲡⲇⲟⲩⲝ ⲇⲉ ⲟⲩⲱϣⲃ̅ ⲡⲉϫⲁϥ ⲛⲁⲥ ϫⲉ ⲑⲩⲥⲓⲁⲍⲉ ϭⲉ",
+      "ⲧⲉⲛⲟⲩ ⲱ̅ ⲥⲧⲉⲫⲁⲛⲟⲩ ⲙ̅ⲡⲣ̅ ⲙⲟⲩ ⲕⲁⲕⲱⲥ· ⲡⲉϫⲁⲥ",
+      "ϫⲉ ⲡⲁ ⲣⲁⲛ ⲡⲉ ⲥⲧⲉⲫⲁⲛⲟⲩ· ⲉⲧⲉ ⲡⲉϥⲟⲩⲱ̅ϩⲙ̅ ⲡⲉ",
+      "ⲡⲉⲕⲗⲟⲙ ⲛ̅ ⲁⲧ ⲧⲁⲕⲟ· ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲛ̅ ϯⲛⲁⲑⲩⲥⲓⲁⲍⲉ",
+      "ⲁⲛ· ϫⲉ ⲕⲁⲥ ⲉⲓ ⲉϫⲓ ⲙ̅ ⲡⲉⲕⲗⲟⲙ ⲉⲧⲉ ⲡⲁ ⲣⲁⲛ ⲡⲉ·",
+      "ⲧⲟⲧⲉ ⲁϥϭⲱⲛⲧ̅ ⲉⲙⲁⲁⲧⲉ ⲛ̅ϭⲓ ⲡⲇⲟⲩⲝ· ⲁϥⲕⲉⲗⲉⲩⲉ",
+      "ⲉ ⲧⲣⲉ ⲩⲙⲟⲣⲥ̅ ⲉ ⲃⲛ̅ⲛⲉ ⲥⲛ̅ⲧⲉ· ⲛ̅ⲥⲉ ϯ ⲙⲁⲛⲓⲛ ⲛⲁⲩ",
+      "ϣⲁⲛⲧⲉ ϩⲉⲧⲟⲩ ⲧⲱⲣⲕ̅ ⲉ ⲛⲉⲩⲉ̅ⲣⲏⲩ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲛ̅ⲥⲉ",
+      "ⲕⲁⲁⲩ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩⲛ̅ϣⲟⲧ· ⲁⲩⲱ ⲛ̅ ⲧⲉⲓ ϩⲉ ⲁⲥⲡⲱⲣϫ"
+     ]
+    }
+   ],
+   "ours": [
+    "You have offered up your body as a sacrifice like Isaak. You have endured like Iakōb (Jacob), at the time when Ēsau (Esau) pursued him, and Laban. You have become wise like Daniēl (Daniel) the prophet. They have sold you away from your dreams like Iōsēph (Joseph). You have endured like Iōb (Job), the man of God. The enemy has envied you as he envied Ēsaias (Isaiah) the prophet, whom they sawed with a wooden saw. And the fire did not touch you, as it did not touch the three holy ones, whom the fire of Nabouchodonosor (Nebuchadnezzar) did not touch. You have given your heart to God like Daueid the son of Iessai (Jesse).",
+    "By your safety, O my father Apa Biktōr, see — two crowns have been let down from heaven, carried by twenty-four angels. One is yours, and one is mine. If you are a weak vessel, I will inherit with the strong.",
+    "When the duke heard her saying these words, he ordered her brought to him at once. When they had brought her, the duke said to her: How many years old are you, to say such hard words as these? She said: I am fifteen years and eight months. The duke said to her: How many years since you took a husband? She said to him: One year and six months.",
+    "The duke answered and said to her: Sacrifice now, O Stephanou; do not die an evil death. She said: My name is Stephanou, whose meaning is the crown that does not perish. Therefore I will not sacrifice, so that I may take the crown, which is my name. Then the duke was very angry, and ordered that two date palms be bound and bent by a winch until their tops touched each other; after that, that she be tied to them, and they be let go with a snap (?). And so she was torn in the middle, and became two."
+   ]
+  },
+  {
+   "n": "43",
+   "label": "Page 43",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉ ⲧⲉⲥⲙⲏⲏⲧⲉ ⲁⲥⲣ̅ ⲥⲛⲁⲩ· ⲁⲥϫⲱⲕ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲉⲥⲙⲁⲣ-",
+      "ⲧⲩⲣⲓⲁ ϩⲛ̅ ⲟⲩⲉⲓⲣⲏⲛⲏ· ⲁⲥⲃⲱⲕ ⲉⲙⲡⲏⲩ̅ⲉ ϣⲁⲛ ⲡⲉ",
+      "ⲛ̅ⲧⲁⲥⲙⲉⲣⲓⲧϥ̅ ⲡⲉⲭⲥ̅ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲉⲟⲟⲩ ϩⲁⲙⲏⲛ·",
+      "Ⲧⲟⲧⲉ ⲡⲇⲟⲩⲝ ⲁϥϯ ⲁⲡⲟⲫⲁⲥⲓⲥ ⲉ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲉ ⲧⲣⲉ",
+      "ⲩϥⲓ ⲛ̅ⲧⲉϥⲁⲡⲉ· ⲁϥⲟⲩⲱ̅ϣⲃ̅ ⲛ̅ϭⲓ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ",
+      "ⲃⲓⲕⲧⲱⲣ ⲡⲉϫⲁϥ· ϫⲉ ϯϣⲡ̅ ϩⲙⲟⲧ ⲛ̅ⲧ ⲙ̅ ⲡⲁ ϫⲥ̅",
+      "ⲓ̅ⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅ ⲡⲁⲓ ⲛ̅ⲧⲁϥϯ ⲛⲁⲓ̈ ⲛ̅ ⲧⲉⲓ ⲙⲛ̅ⲧ̅ⲣⲙ̅ⲙⲁⲟ ϣⲁ",
+      "ⲉⲛⲉϩ· ⲧⲉⲛⲟⲩ ϭⲉ ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲓ ⲛ̅ⲧⲁϫⲱ ⲛⲏⲧⲛ̅ ⲛ̅ ⲛⲉⲓ",
+      "ϣⲁϫⲉ ⲛ̅ⲧ ⲁⲩϭⲟⲗⲡⲟⲩ ⲛⲁⲓ ⲉ ⲃⲟⲗ· ⲉⲡⲉⲓⲇⲏ ⲙⲛ̅ⲛ̅ⲥⲁ",
+      "ⲡⲁ ⲙⲟⲩ ⲧⲉⲧⲛⲁⲙⲟⲩ ϩⲱⲧ ⲧⲏⲩⲧⲛ̅ ⲙ̅ ⲡϫⲱⲕ ⲙ̅ ⲡⲁ",
+      "ⲙⲛ̅ⲧ̅ⲟⲩⲉ· ⲁⲩⲱ ⲡⲇⲟⲩⲝ ⲥⲉⲃⲁⲥϯⲁⲛⲟⲥ· ⲟⲩⲛ̅ ⲟⲩⲉⲕ-",
+      "ⲥⲧⲁⲥⲓⲥ ⲛⲁϣⲱⲡⲉ ⲛ̅ⲧⲉ ⲛϩⲉⲛϯⲙⲉ ⲟⲩⲱ̅ϭⲥ̅· ⲁⲩⲱ",
+      "ϥⲛⲁⲁⲗⲉ ⲛⲉϥⲉ̅ϫⲏⲩ ⲛϥ̅ⲃⲱⲕ ϫⲉ ⲉϥⲛⲁϣⲟⲗⲟⲩ· ⲉⲩ-",
+      "ϣⲁⲛⲙⲟⲟⲛⲉ ⲇⲉ ⲡⲉⲕⲣⲟ· ⲡⲇⲟⲩⲝ ⲛⲁⲉⲓ ⲉϥⲛⲏⲩ ⲉ",
+      "ⲡⲉⲥⲏⲧ ϩⲙ̅ ⲡⲡⲁϣⲥ̅· ϥⲛⲁⲡⲱϣⲥ̅ ⲛ̅ⲧⲉ ⲡⲙⲟⲛⲟⲃⲟⲗⲓⲥ",
+      "ⲃⲱⲕ ⲉ ϩⲣⲁⲓ ϩⲛ̅ ⲧⲉϥⲟⲩⲣⲏⲏⲧⲉ· ⲛⲥ̅ⲣ̅ ⲟⲩⲟ̅ⲙⲟⲙⲉ ⲉ ⲣⲟϥ",
+      "ⲛϥ̅ⲙⲟⲩ ϩⲙ̅ ⲡϫⲱⲕ ⲙ̅ ⲡⲁ ϫⲟⲩⲧⲁϥⲧⲉ· ⲁⲩⲱ ⲟⲛ",
+      "ⲛⲉⲥⲕⲉⲡⲧⲱⲣ ⲧⲏⲣⲟⲩ ⲙⲛ̅ ⲛⲉ ϩⲣⲏⲧⲱⲣ· ⲛⲁⲃⲱⲕ ⲛ̅ⲥⲉ",
+      "ⲁⲣⲓⲥⲧⲁ ϩⲙ̅ ⲡϫⲱⲕ ⲙ̅ ⲡⲁ ϣⲙⲟⲩⲛ· | ⲛ̅ⲧⲉ ⲡⲏⲓ ⲉⲛⲉⲩ ⲛ̅ ⟦i⟧[Fol. 25b ⲛ̅]⟦/i⟧",
+      "ϩⲏⲧϥ̅ ϩⲉ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱⲟⲩ· ⲛ̅ⲥⲉⲙⲟⲩ ⲧⲏⲣⲟⲩ ϩⲓ",
+      "ⲟⲩⲥⲟⲡ· ⲁⲥⲧⲉⲣⲓⲟⲥ ⲡⲉⲡⲣⲁⲓⲡⲱⲥⲓⲧⲱⲥ ⲙ̅ ⲡⲕⲁⲥⲧⲣⲟⲛ·",
+      "ⲡⲉ ⲛⲧⲁϥϯ ⲗⲓⲃⲉⲗⲗⲟⲥ ϩⲁ ⲣⲟⲓ ⲙ̅ ⲡⲕⲱⲙⲉⲥ ϣⲁⲛⲧ",
+      "ⲁϥⲃⲁⲍⲁⲛⲓⲍⲉ ⲙ̅ⲙⲟⲓ· ϥⲛⲁϩⲱⲕ ⲛ̅ⲧⲉϥⲉⲓⲱ ⲛϥ̅ⲉⲓ ⲉ",
+      "ⲡⲙ̅ϩⲓⲧ ⲙ̅ ⲡⲕⲁⲥⲧⲣⲟⲛ· ⲛϥ̅ϩⲓⲟⲩⲉ̅ ⲉ ⲣⲟⲥ ⲛ̅ⲥⲗⲟⲕⲥϥ̅·",
+      "ⲛϥ̅ϣⲱⲡⲉ ⲛϥ̅ⲙⲟⲩ· ⲁⲩⲱ ⲙⲛ̅ⲛ̅ⲥⲁ ⲙⲏⲧ ⲛ̅ϩⲟⲟⲩ· ⲛⲁ",
+      "ⲣⲱⲙⲉ ⲛⲁⲉⲓ ⲉⲩϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡⲁ ⲥⲱⲙⲁ ⲧⲁⲁϥ ⲛⲁⲩ·",
+      "ⲁⲓⲟⲩⲱ̅ ⲅⲁⲣ ⲉⲓϣⲱⲡ ⲛ̅ ⲧⲁ ⲕⲁⲓⲥⲉ ⲙⲛ̅ ⲧⲁ ⲧⲏⲃⲉ· ϫⲉ",
+      "ⲕⲁⲥ ⲛ̅ⲛⲉ ⲩⲕⲟⲥⲧ̅ ϩⲛ̅ ⲟⲩⲕⲁⲓⲥⲉ ⲛ̅ ϣⲙ̅ⲙⲟ· ⲙⲟⲛⲟⲛ",
+      "ⲙ̅ⲡⲣ̅ ⲕⲱⲗⲩ ⲙ̅ ⲡⲁ ⲥⲱⲙⲁ ⲉ ⲧⲁⲁϥ ⲛⲁⲩ ⲉⲩϣⲁⲛϣⲓⲛⲉ",
+      "ⲛ̅ⲥⲱϥ· ϫⲉ ⲟⲩⲛⲟϭ ⲉⲙⲁⲁⲧⲉ ⲡⲉ ⲡⲉⲥⲕⲩⲗⲙⲟⲥ ⲛ̅",
+      "ⲑⲁⲗⲁⲥⲥⲁ· ⲁⲩⲱ ⲛⲁϣⲉ ⲛ̅ϭⲟⲙ ⲉⲧ ⲟⲩⲛⲁϣⲱⲡⲉ ϩⲙ̅",
+      "ⲡⲙⲁ ⲉⲧ ⲟⲩⲛⲁⲕⲁ ⲡⲁ ⲥⲱⲙⲁ ⲛ̅ ϩⲏⲧϥ̅· ⲁⲩⲱ ⲛⲉ-",
+      "ⲭⲱⲣⲁ ⲧⲏⲣⲟⲩ ⲛⲏⲩ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲁ ⲧⲟⲡⲟⲥ· ⲁⲩⲱ",
+      "ϩⲉⲛⲛⲟϭ ⲛ̅ϭⲟⲙ ⲛⲁϣⲱⲡⲉ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ ⲟⲩⲛⲁϥⲓ ⲛ̅ⲧⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "She finished her martyrdom in peace, and went to heaven, to Christ whom she loved, in great glory. Amen.",
+    "Then the duke gave sentence on Apa Biktōr, that they take off his head. The blessed Apa Biktōr answered and said: I give thanks to my Lord Iēsous Christ, who has given me this wealth for ever. Now then, listen to me, and let me tell you these words which have been revealed to me. Since after my death you too will die, at the completion of my eleventh day: the duke Sebastianos will have an ecstasy, and swarms of locusts (?) will eat up the villages; and he will mount his horse and go, as if to plunder them. When they moor at the bank, the duke will come down by the ladder; he will slip, and the brazier (?) will go up into his feet and inflame them, and he will die at the completion of my twenty-fourth (day). And again, all the exceptors and the rhetors will go to dine at the completion of my eighth (day), and the house they are in will fall upon them, and they will all die together.",
+    "Asterius the praepositus of the fort, who gave a petition about me to the count so that he tortured me — he will shave his head and come to the courtyard of the fort, and he will strike at something and it will sting him (?), and he will die. And after ten days my people will come seeking my body: give it to them. For I have long been receiving my burial clothes and my coffin, so that they may not wrap me in a stranger’s shroud. Only do not hinder my body from being given to them when they seek it. For great is the trouble of the sea; and many are the powers that will take place where they lay my body; and all the countries will come to my shrine; and great powers will take place in the place where they take off"
+   ]
+  },
+  {
+   "n": "44",
+   "label": "Page 44",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁⲡⲉ ⲛ̅ ϩⲏⲧϥ̅· ⲁⲩⲱ ⲛⲉⲭⲱⲣⲁ ⲧⲏⲣⲟⲩ ⲛⲏⲩ ⲉ ⲣⲁⲧϥ̅",
+      "ⲙ̅ ⲡⲁ ⲧⲟⲡⲟⲥ· ⲉ ⲧⲃⲉ ⲛ̅ϭⲟⲙ ⲉⲧ ⲛⲁϣⲱⲡⲉ ⲛ̅ ϩⲏⲧϥ̅·",
+      "ⲉ ⲃⲟⲗ ϫⲉ ⲁⲛⲅ̅ ⲟⲩϣⲏⲣⲉ ϣⲏⲙ ⲉⲓϩⲛ̅ ϫⲟⲩⲱ̅ⲧⲉ",
+      "ⲛ̅ⲣⲟⲙⲡⲉ· ϯϣⲓⲛⲉ ⲉ ⲣⲱⲧⲛ̅ ⲧⲏⲣⲧⲛ̅ ⲛⲁ ϣⲃⲏⲣ ⲙⲁⲧⲟⲓ·",
+      "ϫⲉ ⲉⲓⲛⲁⲃⲱⲕ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲁ ϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅ ϫⲉ ⲡⲁⲓ ⲡⲉ",
+      "ⲡⲉϩⲟⲟⲩ ⲉⲧ ⲉⲓϭⲱϣⲧ̅ ⲉ ⲃⲟⲗ ϩⲏⲧϥ̅· ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁϥ-",
+      "ⲧⲁϩⲟⲓ ⲙ̅ ⲡⲟⲟⲩ· ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲇⲉ ⲁⲩϩⲉⲕ ⲡⲉⲭⲁⲙⲱⲥ",
+      "ⲉ ⲣⲱϥ·",
+      "Ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲇⲉ· ⲡⲉϫⲁϥ ⲙ̅ ⲡⲕⲉⲥⲧⲱⲛⲁⲣⲓⲟⲥ· ϫⲉ",
+      "ⲡⲟⲗϭⲧ̅ ⲉ ⲃⲟⲗ ⲧⲁⲭⲏ ⲉ ⲧⲃⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲉⲧ ⲕⲁⲧⲉⲭⲉ",
+      "ⲉ ⲣⲟⲓ· ⲙⲡ̅ ϥ̅ⲣ▩ ⲛⲁϥ ⲛ̅ϭⲓ ⲡⲕⲉⲥⲧⲱⲛⲁⲣⲓⲟⲥ· ⲁⲗⲗⲁ",
+      "ⲁϥϩⲟⲕϥ̅ ⲛ̅ ⲧⲥⲏϥⲉ· ⲁ ⲧⲉϥⲁⲡⲉ ⲉⲓ ⲛ̅ⲥⲁ ⲧⲕⲟⲩⲕⲉ· ⲁϥ-",
+      "ϣⲱⲡⲉ ⲉϥϩⲁ ⲃⲁⲥⲁⲛⲟⲥ· ⲉⲣⲉ ⲡⲉϥⲡⲛⲁ̅ ϩⲉϫϩⲱϫ ⲛ̅",
+      "ϩⲏⲧϥ̅· ⲁϥϭⲱϣⲧ̅ ⲁϥⲛⲁⲩ ⲉ ϩⲟⲣⲓⲟⲛ ⲡⲕⲟⲩⲣⲥⲟⲛ·",
+      "ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ϫⲓ ⲛ ⲧⲉⲓ ⲥⲏϥⲉ ⲛ̅ ⲧϭⲓϫ ⲙ̅ ⲡⲉⲓ",
+      "ⲁⲛⲟⲙⲟⲥ· ⲛⲅ̅ ϫⲟⲕⲧ̅ ⲉ ⲃⲟⲗ· ϫⲉ ⲁ ⲡⲉⲓ ⲁⲥⲉⲃⲏⲥ",
+      "ⲛ̅ ⲣⲙ̅ ⲥⲓⲟⲟⲩⲧ ⲣ̅ ϩⲁϩ ⲙ̅ ⲡⲉⲑⲟⲟⲩ ⲛⲁⲓ ϩⲙ̅ ⲡⲁ ⲱ̅ⲛϩ̅·",
+      "ϩⲙ̅ ⲡⲁ ⲕⲉ ⲙⲟⲩ ⲟⲛ ⲁϥϩⲉϫϩⲉϫ ⲙ̅ ⲡⲁ ⲡⲛⲁ̅· ⲁⲗⲗⲁ",
+      "ⲉⲣⲉ ⲡϫⲥ̅ ⲧⲱⲱⲃⲉ ⲛⲁϥ ⲕⲁⲧⲁ ⲛⲉ ⲛ̅ⲧ ⲁϥⲁⲁⲩ ⲛⲁⲓ·",
+      "⟦i⟧[Fol. 26a ⲛ̅ⲁ̅]⟦/i⟧ ϩⲟⲣⲓⲟⲛ ⲇⲉ ⲡⲕⲟⲩⲣⲥⲱⲛ | ⲡⲉϫⲁϥ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ·",
+      "ϫⲉ ⲡⲁ ϫⲥ̅ ⲙ̅ⲡⲣ̅ ⲙⲉⲉⲩⲉ ⲉ ⲣⲟⲓ ϩⲙ̅ ⲡⲉⲕ ϩⲏⲧ ϩⲱⲥ ϫⲉ",
+      "ⲉⲓⲛⲁ ⲛ̅ ⲧⲟⲟⲧ ⲉϫⲙ̅ ⲡⲁ ϣⲃⲏⲣ ⲙⲁⲧⲟⲓ· ϣⲉ ⲡⲉⲕⲟⲩ-",
+      "ϫⲁⲓ ⲱ̅ ⲡⲁ ⲥⲟⲛ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ ⲙⲛ̅ ⲧⲁⲛⲁⲅⲕⲏ ⲉⲧ ϩⲓ",
+      "ϫⲱⲕ· ϫⲉ ⲙ̅ⲡ ⲉⲓ ⲛ̅ ⲧⲟⲟⲧ ⲉϫⲛ̅ ⲟⲩϩⲁⲗⲏⲧ ⲉⲛⲉϩ ⲉ",
+      "ⲡⲱϩⲧ̅ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉϥⲥⲛⲟϥ· ⲛ̅ⲛⲉ ⲥϣⲱⲡⲉ ⲉ ⲧⲣⲁ ⲛ̅",
+      "ⲧⲟⲟⲧ ⲉ ϫⲱⲕ· ⲁⲗⲗⲁ ⲁⲣⲓ ⲡⲁ ⲙⲉⲉⲩⲉ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ",
+      "ⲉⲕⲛⲁⲃⲱⲕ ⲉ ⲣⲟϥ· ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ·",
+      "ϫⲉ ⲉⲣⲉ ⲡϫⲥ̅ ⲓ̅ⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅ ⲉϥⲉⲉⲓⲣⲉ ⲛⲙ̅ⲙⲁⲕ ⲛ̅ ⲟⲩⲛⲁ·",
+      "ϫⲉ ϩⲣⲁⲓ ϩⲛ̅ ⲧⲉⲓ ⲣⲟⲙⲡⲉ ⲕⲛⲁⲙⲟⲩ· ⲛ̅ⲧⲉ ⲡϫⲥ̅ ⲕⲱ",
+      "ⲛⲁⲕ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉⲕⲛⲟⲃⲉ· ⲛ̅ⲧⲉ ⲡⲉⲭⲑⲣⲟⲥ ⲛ̅ⲙ̅ ⲙⲁⲣ-",
+      "ⲧⲩⲣⲟⲥ ⲉⲓ ⲉ ⲃⲟⲗ ϩⲁϫⲱⲕ· ⲉⲓⲟⲩⲏⲏϩ ⲛ̅ⲥⲱⲟⲩ ⲉⲓϩⲩⲙ-",
+      "ⲛⲉⲩⲉ ⲛⲙ̅ⲙⲁⲩ:",
+      "Ϩⲟⲣⲓⲟⲛ ⲇⲉ ⲁϥϯ ⲡⲉϥ[ⲥ]ⲟⲩⲇⲁⲣⲓⲟⲛ ⲉⲣⲙ̅ ⲡⲉϥϩⲟ·",
+      "ⲡⲉϫⲁϥ ϫⲉ ϯϣⲓⲛⲉ ⲉ ⲣⲟⲕ ⲧⲱⲛⲟⲩ ⲱ̅ ⲡⲁ ⲙⲉⲣⲓⲧ"
+     ]
+    }
+   ],
+   "ours": [
+    "my head; and all the countries will come to my shrine because of the powers that will take place in it. For I am a young man of twenty years. Farewell to you all, my fellow soldiers; for I am going to my Lord Iēsous Christ, for this is the day I have been watching for — see, it has come upon me today.",
+    "At once they fastened the bit on his mouth. Apa Biktōr said to the executioner: Make an end of me quickly, because of the angels who are waiting for me. The executioner did not […] for him; but he whetted the sword. His head hung by the skin (?), and he was in pain, his spirit straitened within him. He looked and saw Hōriōn (Horion) the cursor, and said to him: Take this sword from the hand of this lawless man, and finish me. For this impious man of Siout has done me much evil in my life, and in my death too he has straitened my spirit. But may the Lord repay him according to what he has done to me.",
+    "Hōriōn the cursor said to Apa Biktōr: My lord, do not think in your heart that I will lay my hand on my fellow soldier. By your safety, O my brother Apa Biktōr, and the necessity that is upon you, I have never laid my hand on a bird to pour out its blood. It will not happen that I lay my hand on you. But remember me in the place you are going to. Apa Biktōr answered: May the Lord Iēsous Christ have mercy on you; for in this year you will die, and the Lord will forgive you your sins, and the choir (?) of the martyrs will come out to meet you. I will be following them, singing hymns with them.",
+    "Hōriōn put his napkin on his face (?), and said: Farewell, blessed one, O my beloved brother."
+   ]
+  },
+  {
+   "n": "45",
+   "label": "Page 45",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ⲥⲟⲛ· ⲁⲩⲱ ⲁϥϩⲟⲕϥ̅ ⲛ̅ ⲧⲥⲏϥⲉ· ⲁ ⲡⲕⲁⲥⲧⲣⲟⲛ ⲛⲟⲉⲓⲛ",
+      "ⲛ̅ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ⲥⲟⲡ· ⲁϥϥⲓ ϭⲉ ⲙ̅ⲧⲉϥⲁⲡⲉ ⲁϥϫⲱⲕ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ ⲧⲉϥⲙⲁⲣⲧⲩⲣⲓⲁ· ϩⲟⲣⲓⲟⲛ ⲇⲉ ⲁϥϥⲓ ⲛ̅ⲉϥⲃⲁⲗ ⲉ",
+      "ϩⲣⲁⲓ ⲉ ⲧⲡⲉ· ⲁϥⲛⲁⲩ ⲉ ⲧⲉⲯⲩⲭⲏ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ·",
+      "ⲉ ⲁⲩⲥⲟⲩⲉⲗ ⲟⲩⲱⲗⲥ̅ ϩⲛ̅ ϩⲉⲛ ⲙⲁⲡⲡⲁ ⲛ̅ ϣⲛⲥ̅· ⲁ ⲛⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲁⲥⲡⲁⲍⲉ ⲛ̅ⲧⲉⲯⲩⲭⲏ ⲛ̅ ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ· ⲁⲩⲱ",
+      "ⲛ̅ ⲧⲉⲣ ⲟⲩϥⲓ ⲛ̅ ⲧⲉϥⲁⲡⲉ· ⲁⲩⲥⲛⲟϥ ⲉⲓ ⲉ ⲃⲟⲗ ⲙⲛ̅",
+      "ⲟⲩⲉⲣⲱⲧⲉ· ⲁϥϫⲱⲕ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲉϥⲙⲁⲣⲧⲩⲣⲓⲁ ⲉⲧ",
+      "ⲧⲁⲓⲏⲩ· ⲛ̅ ⲥⲟⲩ ϫⲟⲩⲧ ⲥⲁϣϥⲉ ⲙ̅ ⲡⲉⲃⲟⲧ ⲡⲁⲣⲡⲁⲣ-",
+      "ⲙⲟⲩⲧⲉ · ⲛ̅ϫⲡ̅ ⲙⲏⲏ̅ⲧⲉ ⲙ̅ ⲡⲉϩⲟⲟⲩ :— ⲁⲩⲱ ϣⲁϫⲉ",
+      "ⲛⲓ̈ⲙ ⲛ̅ⲧ ⲁϥϫⲟⲟⲩ ⲙ̅ⲡⲁⲧ ⲟⲩϥⲓ̈ ⲛ̅ ⲧⲉϥⲁⲡⲉ· ⲁⲩϣⲱⲡⲉ",
+      "ⲛⲁⲙⲉ· ϯⲣⲏⲛⲏ ⲛ̅ ⲟⲩⲟⲛ ⲛⲓⲙ ⲛ̅ⲧ ⲁⲩⲣ̅ ⲙⲁⲣⲧⲩⲣⲟⲥ",
+      "ⲉϫⲙ̅ ⲡⲣⲁⲛ ⲙ̅ ⲡⲉⲛϫⲟⲉⲓⲥ ⲓⲥ̅ ⲡⲉⲭⲣ̅ⲥ̅· ⲡⲁⲓ ⲡⲉ",
+      "ⲟⲟⲩ ⲛⲁϥ· ⲙⲛ̅ ⲡⲉϥⲉⲓⲱⲧ ⲛ̅ ⲁⲅⲁⲑⲟⲥ· ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ⲛ̅ ⲣⲉϥⲧⲁⲛϩⲟ ⲁⲩⲱ ⲛ̅ ϩⲟⲙⲟⲟⲩⲥⲓⲟⲛ· ⲧⲉⲛⲟⲩ",
+      "ⲁⲩⲱ ⲛ̅ ⲟⲩⲟ̅ⲉⲓϣ ⲛⲓⲙ ϣⲁ ⲉⲛⲉϩ ⲛ̅ ⲉⲛⲉϩ ϩⲁⲙⲏⲛ :—",
+      "⟦i⟧COLOPHON⟦/i⟧",
+      "ⲓⲱⲥⲏⲫ ⲉⲗⲁⲭ[ⲓⲥⲧⲟⲥ] ⲇⲓⲁⲕⲟⲛⲟⲩ· ⲡⲁⲓⲥ ⲧⲟⲩ ⲙⲁⲕⲁ-",
+      "ⲣⲓⲟⲩ ⲥⲓⲥⲓⲛⲛⲓⲟⲥ ⲁⲣⲭⲓⲇⲓⲁⲕⲟⲛⲟⲥ· ⲧⲏⲥ ⲁⲅⲓⲁⲥ ⲉⲕⲕⲗⲉ-",
+      "ⲥⲓⲁⲥ ⲧⲟⲩ ⲁⲅⲓⲟⲩ ⲓⲱⲁⲛⲛⲟⲩ ⲡⲣⲟⲇⲣⲟⲙⲟⲩⲥ ⲃⲁⲡⲧⲓⲥⲧⲟⲩ",
+      "ⲡⲟⲗⲉⲱⲥ ⲗⲁⲧⲟⲛ· ⲉⲩⲝⲁⲥⲑⲉ.. ⲉⲣⲉⲙⲟⲩ· ⲉⲅⲱ· ⲟⲧⲁⲗⲁⲥ",
+      "ϩⲁⲙⲁⲣⲧⲱⲗⲟⲩ· ⲁⲙⲏⲛ·"
+     ]
+    }
+   ],
+   "ours": [
+    "And he whetted the sword, and the fort shook three times. He took off his head, and he finished his martyrdom. Hōriōn lifted his eyes to heaven, and saw the soul of Apa Biktōr, which they had wrapped in cloths of linen; the holy ones embraced the soul of Apa Biktōr. And when they took off his head, blood came out with milk. He finished his glorious martyrdom on the twenty-seventh of the month Parmoute, at midday. And every word that he said before they took off his head came true.",
+    "Peace to everyone who has become a martyr for the name of our Lord Iēsous Christ, to whom be glory, with his good Father and the Holy Spirit, the giver of life and of one substance, now and at all times, for ever and ever. Amen.",
+    "Colophon (in Greek): Iōsēph, the least of deacons, son of the blessed Sisinnios, archdeacon of the holy church of Saint Iōhannēs (John) the Forerunner and Baptist in the city of Latopolis (Esna): pray for me, I the wretched sinner. Amen."
+   ]
+  }
+ ],
+ "next": {
+  "id": "cm02",
+  "label": "The Encomium of Celestinus, Archbishop of Rome, on Victor the General"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Coptic text, made for this library and free to read, copy and use. It has been read a second time against the Coptic, word by word, and corrected where the first draft had strayed; the notes point out Coptic words and readings worth noticing. It has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "This is the Sahidic Coptic Martyrdom of Victor the General, from British Museum MS Oriental 7022, written at Latopolis (Esna) by the deacon Joseph (see the colophon). E. A. Wallis Budge published the Coptic with an English translation in Coptic Martyrdoms (1914); our English is our own, made from the Coptic, with Budge’s public-domain English checked at hard places. Pages follow the manuscript pages as printed.",
+   "This is a legend, not a historical record. Victor’s father Romanus, the emperor’s gods of gold, the huge sums and crowds, and the long tortures are the stock material of Coptic martyr romances. Diocletian’s persecution (303–311) was real; these details are not evidence for it.",
+   "Numbers: the Coptic counts gods, gold and crowds in very large figures (for example 600,000 soldiers and 2,000,000 pagans on page 4). We give them as the text has them. “Hundredweight” renders kentenarion, a weight of gold.",
+   "Words marked (?) are uncertain. These include several torture devices and body parts on pages 27, 28, 36, 40 and 44; the gifts on page 5 (“vineyards”); and the predictions on page 43, where the Coptic is hard to follow. On page 31 “Rome in Cilicia” may be a scribal confusion. On page 35 Victor says literally “I am an immortal king,” probably a slip for “I am (a soldier) of an immortal King.”",
+   "Pages 20, 26 and 34 begin new “parts” of the martyrdom with their own headings; we keep these. The “hermetarion” is a frame for hanging prisoners during torture.",
+   "Stephanou (pages 41–43) is the Coptic form of the martyr whom other traditions call Stephanis or Corona; her name is explained by the Greek word for crown.",
+   "Second reading, numbers corrected against the Coptic: on page 23 the lamps are six (ⲥⲟⲉ), not seventy-six; on page 39 again six (ⲛⲥⲟ), not seventy; on page 43 the duke dies at the completion of Victor’s eleventh day (ⲙⲛⲧⲟⲩⲉ), not his thirtieth; on page 45 Victor dies at midday (ⲛϫⲡ ⲙⲏⲏⲧⲉ, “the middle hour”), not the ninth hour; on page 19 the letters are delivered at the third hour of the twentieth of Parmoute.",
+   "Second reading, other corrections: page 9, Victor’s father threatens to take away his “sixty rations” (annona), and the betrothal was made when he was three (?); page 14, the emperor cuts his sixty rations to one, “so that he would not die of hunger,” and has the middle of his head shaved, not struck; page 17, Victor says it was his father, not the emperor, who “took his head”; page 22, “your throne” is spread in heaven (the first draft had a twenty-fourth throne); page 25, it is the duke who mocks Victor as he comes in; page 35, Victor says he has been counted worthy (ⲁⲓⲣ ⲙⲡϣⲁ) to be struck for Christ — the first draft had turned this into its opposite.",
+   "Page 39: the first draft invented an image of “rings strung on a cord.” The Coptic compares what the torturers draw out of his body to sores lanced with a single stroke (ⲥⲁϣ), so that the bad fluid runs out and the body has rest; the word ⲥⲣⲃⲛⲛⲉ is uncertain. Page 44: the first blow leaves Victor’s head hanging by the skin (ⲕⲟⲩⲕⲉ), and Victor promises Horion that the “choir” (ⲭⲟⲣⲟⲥ, written ⲉⲭⲑⲣⲟⲥ) of the martyrs will come out to meet him — the scribe’s spelling looks like the Greek for “enemy,” which the first draft followed.",
+   "Worth noticing: Victor’s monthly “rations” are ⲁⲛⲛⲱⲛⲁ, the Latin annona, the grain and pay allowance of the late Roman army; he refuses them on page 37 because they are raised ⲉⲩϫⲓⲛϭⲟⲛⲥ, “by violence.” Epiphanius and Soterichus are both ⲛⲟⲩⲙⲉⲣⲁⲣⲓⲟⲥ, numerarius, an army paymaster. The tortures use κονία, lye (page 40), and the island on page 26 is ⲙⲟⲩⲉⲓ.",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Biktōr (Victor), Dioklētianos (Diocletian), Iēsous (Jesus), Hrōmē (Rome), Apollō (Apollo), Hrōmanos (Romanus), Basileitēs (Basilides), Eusebios (Eusebius), Basileitēs (Basileites), Satanas (Satan), Mōusēs (Moses), Israēl (Israel), Daueid (David), Pilatos (Pilate), Paulos (Paul), Ioudas (Judas), Hērōdēs (Herod), Isaak (Isaac), Cham (Ham), Rakote (Alexandria), Armenios (Armenius), Sarra (Sarah), Antiochia (Antioch), Zacharias (Zechariah), Michaēl (Michael), Anania (Ananias), Azaria (Azarias), Mizaēl (Misael), Kēme (Egypt), Eutychianos (Eutychianus), Thēbaeis (Thebaid), Antinōou (Antinoe), Kylikia (Cilicia), Theonōē (Theonoe), Ierousalēm (Jerusalem), Sebastianos (Sebastianus), Asterios (Soterichus), Petros (Peter), Enōch (Enoch), Nōhe (Noah), Iakōb (Jacob), Ēsau (Esau), Daniēl (Daniel), Iōsēph (Joseph), Iōb (Job), Ēsaias (Isaiah), Nabouchodonosor (Nebuchadnezzar), Iessai (Jesse), Hōriōn (Horion), Iōhannēs (John). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

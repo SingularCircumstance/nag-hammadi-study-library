@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nag Hammadi Study Library</title>
+<meta name="claude:search" content="A study library of the Nag Hammadi texts and related Gnostic scriptures. Readers browse a shelf of the thirteen Nag Hammadi codices with the Berlin, Askew and Tchacos codices, open any of 58 texts in English or 64 works on the Coptic shelf, and read it in English with a short introduction, manuscript page numbers, the translators’ notes and study questions. The Gospel of Thomas has the original Coptic beside it, and the Gospel of Mary, the Gospel of Philip and all six books of Pistis Sophia have study guides with an outline, a list of who is who and notes on the sayings and hymns explained. It looks like a deep green library with a codex shelf and a clean reader with notes in the margin, like an online study Bible.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Sans+Coptic&family=Noto+Serif+Ethiopic:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1512);--ink:light-dark(#16201b,#e6ebe7);--mute:light-dark(#56635c,#9fb0a6);--band:light-dark(#1f4d3a,#163a2b);--onband:#f3f7f4;--pale:light-dark(#e6eee8,#1a2620);--line:light-dark(#cfdcd3,#2a3a31);--acc:light-dark(#2448b8,#9db4ff);--accbg:light-dark(#e3e9fb,#1c2647);--green:light-dark(#1f4d3a,#a6d8bd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,"Source Serif 4",serif;font-weight:400;line-height:1.08;margin:0}
+a{color:var(--acc)}button,input,select{font:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.cop{font-family:"Noto Sans Coptic","Antinoou","New Athena Unicode",sans-serif;font-size:17px;line-height:1.75}
+.gez{font-family:"Noto Serif Ethiopic","Noto Sans Ethiopic","Abyssinica SIL","Kefa","Nyala",serif;font-size:18px;line-height:1.95}
+.rn{font:italic 14px/1.4 "Source Serif 4",Georgia,serif;color:var(--mute)}
+.sec.al .vr{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr);gap:0 32px}
+body.coptic .sec.al .vr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:760px){body.coptic .sec.al .vr{grid-template-columns:minmax(0,1fr)}body.coptic .sec.al .vr .c{margin-bottom:16px}}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:var(--onband)}
+header .wrap{padding-top:34px;padding-bottom:30px;display:grid;gap:14px}
+header h1{font-size:clamp(34px,5vw,52px)}
+header p{margin:0;max-width:62ch;opacity:.92}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+.facts b{font-family:Marcellus,serif;font-size:24px;font-weight:400;margin-right:6px}
+</style>
+<header id="top">
+  <div class="wrap">
+    <h1>Nag Hammadi Study Library</h1>
+    <p>The writings buried near Nag Hammadi, Egypt, in the fourth century and found in 1945, with the Gospel of Mary and the Pistis Sophia. Open a book on the shelf to read it in English. Each one has a short introduction, and the Gospel of Thomas has the original Coptic beside it.</p>
+    <div class="facts" id="facts"></div>
+  </div>
+</header>
+
+<style>
+#shelf{padding:28px 0 40px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:var(--mute);margin-bottom:18px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.codices{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px}
+.codex{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--bg)}
+.codex h2{background:var(--band);color:var(--onband);font-size:20px;padding:10px 12px}
+.codex h2 small{font-family:"Source Serif 4",serif;font-size:13px;opacity:.85;margin-left:6px}
+.codex ol{list-style:none;margin:0;padding:6px}
+.codex li{display:flex;gap:8px;padding:5px 6px;border-radius:4px;font-size:15px;line-height:1.35}
+.codex li i{font-style:normal;color:var(--mute);width:1.6em;flex:none;text-align:right}
+.codex li.read{background:var(--accbg)}
+.codex li.read a{font-weight:600;text-decoration:none}
+.codex li.read a::after{content:" →"}
+.codex li.next{background:var(--pale)}.codex li.next span{color:var(--ink)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;margin:0 0 18px}
+.codex li.open span{color:var(--mute)}
+</style>
+<section id="shelf" class="wrap" aria-label="The codices">
+  <div class="legend">
+    <span style="--c:var(--accbg)">Ready to read</span>
+    <span style="--c:var(--pale)" id="lgnext">Public-domain translation found, to be added</span>
+    <span style="--c:var(--line)">Fragments only, nothing to publish</span>
+  </div>
+  <div class="feat">
+  <a class="pilot" href="#watch"><b>Watch: the video series →</b><br>Crayon-style videos that tell the texts one episode at a time, in story order, every quote with its page.</a>
+  <a class="pilot" href="#start"><b>New here? Start with these eight →</b><br>A reading path through the library, from the plainest text to the hardest, with a sentence on why each one comes next.</a>
+  <a class="pilot" href="#thread"><b>Sophia and Mary: every passage →</b><br>Each section of the library that names Sophia or Mary, text by text, with a link to every one.</a>
+  <a class="pilot" href="#who"><b>Who's who →</b><br>A map of the cast, from the Invisible Spirit and Barbelo to Sophia, Yaldabaoth, Adam, Eve, Norea and the disciples: how they connect and where each one appears.</a>
+  <a class="pilot" href="#topics"><b>Topic index →</b><br>Sophia, Barbelo, the archons, the bridal chamber, baptism, Fate, the place of rest and more: every passage that mentions each one, text by text.</a>
+  <a class="pilot" href="#otnotes"><b>The Coptic Old Testament: what reads differently →</b><br>Joshua spelled like Jesus, “Tachy” for Shibboleth, Amente for Sheol, Wisdom “created” in Proverbs, and three dozen more, each linked to its chapter.</a>
+  <a class="pilot" href="#words"><b>Words and names →</b><br>Aeon, archon, Barbelo, Sophia, Yaldabaoth and the rest: what each means and which texts use it.</a>
+  <a class="pilot" href="#ps1"><b>Pistis Sophia, all six books, with study guides →</b><br>Sophia’s fall and rescue, the forgiveness of sins, the road of the soul after death and the rite of the first offering, in G. R. S. Mead’s translation of 1921. Each book has its own guide with an outline, a who’s who and a list of words to know.</a>
+  <a class="pilot" href="#pilot"><b>Our own translation: first draft →</b><br>The whole Gospel of Thomas, prologue and all 114 sayings, translated from the Coptic with a word-by-word gloss. A draft awaiting review by a Coptic specialist.</a>
+  </div>
+  <div class="codices" id="codices"></div>
+</section>
+
+<style>
+#reader{display:none;padding-bottom:48px}
+body.reading #reader{display:block}body.reading #shelf{display:none}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px}
+.bar a.back{text-decoration:none;font-size:15px}
+.bar h2{font-size:22px;margin-right:auto}
+.bar input[type=search]{font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:min(220px,100%);min-height:44px}
+.tog{min-height:44px;padding:0 14px;border:1px solid var(--band);border-radius:22px;background:var(--bg);color:var(--ink);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--band);color:var(--onband)}
+.intro{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.intro .meta{font-size:15px;color:var(--mute)}
+.qs{background:var(--pale);border-radius:6px;padding:16px 18px}
+.qs h3{font-size:19px;margin-bottom:8px}.qs ol{margin:0;padding-left:20px}.qs li{margin:6px 0}
+@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}}
+.sec{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 32px;padding:18px 0;border-bottom:1px solid var(--line)}
+body.coptic .sec.has-c{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:760px){body.coptic .sec.has-c{grid-template-columns:minmax(0,1fr)}}
+.sec h3{grid-column:1/-1;font-size:19px}
+.sec h3 a{color:var(--mute);text-decoration:none;font-family:"Source Serif 4",serif;font-size:14px;margin-right:8px}
+.sec p{margin:0 0 10px;max-width:68ch}
+.sec .c{display:none;color:var(--ink)}
+.cpage{margin:0 0 18px}.cl{display:block;padding-left:30px;position:relative}.cl i{position:absolute;left:0;top:3px;font:12px "Source Serif 4",serif;color:var(--mute);font-style:normal}
+body.coptic .sec .c{display:block}
+.pg{font-size:12px;color:var(--green);background:var(--pale);border-radius:3px;padding:0 4px;margin:0 2px;font-family:"Source Serif 4",serif;vertical-align:1px}
+.verse{margin:0 0 10px 18px;font-style:italic}
+.tblw{overflow-x:auto;margin:0 0 14px;border:1px solid var(--line);border-radius:6px}.tbl{border-collapse:collapse;width:100%;min-width:760px;font-size:.92em}.tbl th,.tbl td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.tbl th{font-family:Marcellus,serif;font-weight:400;letter-spacing:.03em;white-space:nowrap}.tbl tr:last-child td{border-bottom:0}.tbl td:first-child{white-space:nowrap}
+.bar select{min-height:44px;font-size:16px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);max-width:100%}
+.sec,.part,.notes,.guide{scroll-margin-top:76px}
+.lines,.quo,.ctr{margin:0 0 12px;max-width:68ch}.quo{margin-left:1.4em;padding-left:.9em;border-left:2px solid var(--line)}.ctr{text-align:center}
+.tdesc{border-left:3px solid var(--line);padding-left:12px;max-width:68ch;font-size:16px}
+.notes p{scroll-margin-top:84px}.qs .gnote{margin:0 0 8px}
+.vn{font:600 11px "Source Serif 4",serif;color:var(--mute);vertical-align:super;line-height:0;margin-right:4px}
+.fn{font-size:12px;line-height:0}.fn a{text-decoration:none;padding:0 1px 0 3px;font-weight:600}
+.seq{display:flex;justify-content:space-between;gap:16px;margin:14px 0 0}.seq a{font-weight:600;text-decoration:none}
+#rbody>.seq{margin:0;padding:22px 0;border-bottom:1px solid var(--line)}
+@media(max-width:760px){.bar{position:static}.sec,.part,.notes,.guide{scroll-margin-top:8px}}
+.side{float:right;clear:right;width:11.5em;margin:3px -13.5em 8px 0;padding-left:10px;border-left:2px solid var(--line);font:italic 14px/1.35 "Source Serif 4",Georgia,serif;color:var(--green)}
+@media(max-width:900px){.side{width:42%;max-width:11.5em;margin:4px 0 6px 14px}}
+body.coptic .has-c .side{width:42%;max-width:11.5em;margin:4px 0 6px 14px}
+.sub{font-family:Marcellus,serif;font-weight:400;font-size:17px;letter-spacing:.04em;margin:14px 0 8px}
+.part{grid-column:1/-1;margin:10px 0 12px;padding:10px 14px;background:var(--band);color:var(--onband);border-radius:6px;font-family:Marcellus,serif;font-size:20px}
+.part span{display:block;font-family:"Source Serif 4",serif;font-size:13px;opacity:.85;letter-spacing:.04em;text-transform:uppercase}
+body.searching .part,body.searching .guide{display:none}
+.guide{padding:24px 0;border-bottom:1px solid var(--line)}
+.guide>h3{font-size:26px}.gnote{font-size:15px;color:var(--mute);margin:4px 0 14px;max-width:80ch}
+.gd{border:1px solid var(--line);border-radius:6px;margin:0 0 10px}
+.gd summary{cursor:pointer;padding:11px 14px;font-family:Marcellus,serif;font-size:19px;min-height:44px}
+.gd[open] summary{background:var(--pale);border-bottom:1px solid var(--line)}
+.gdb{padding:16px}
+.parts{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.parts li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:2px 16px}
+.parts a{font-weight:600}.parts p{margin:2px 0 0;max-width:74ch}
+.map{list-style:none;margin:0;padding:0;max-width:760px;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.map li{display:grid;grid-template-columns:13em minmax(0,1fr);gap:2px 16px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:15px}
+.map li:last-child{border-bottom:0;background:var(--band);color:var(--onband)}
+.map li:nth-child(-n+2){background:var(--pale)}
+.map b{font-family:Marcellus,serif;font-weight:400;font-size:18px;line-height:1.25}
+.map em{display:inline-block;font:600 12px/1.6 "Source Serif 4",serif;background:var(--accbg);color:var(--acc);border-radius:9px;padding:0 8px}
+.kv{margin:0;display:grid;grid-template-columns:fit-content(14em) minmax(0,1fr);gap:10px 20px;max-width:920px}
+.kv dt{font-weight:600}.kv dd{margin:0}
+.rt{border-collapse:collapse;width:100%;font-size:15px}
+.rt th{text-align:left;font-weight:600;border-bottom:2px solid var(--line);padding:6px 14px 6px 0;vertical-align:bottom}
+.rt td{border-bottom:1px solid var(--line);padding:9px 14px 9px 0;vertical-align:top}
+.rt th{white-space:nowrap}.rt td:first-child{font-weight:600;min-width:9em;max-width:15em}.rt td:first-child a{font-weight:400}
+.rt .eng{color:var(--mute)}
+.ml{margin:0;padding-left:20px;max-width:80ch}.ml li{margin:0 0 8px}
+@media(max-width:760px){.parts li,.map li,.kv{grid-template-columns:minmax(0,1fr)}.kv{gap:2px}.kv dd{margin-bottom:10px}
+ .rt thead{display:none}.rt tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.rt td{display:block;border:0;padding:2px 0}.rt td[data-l]::before{content:attr(data-l) ": ";color:var(--mute)}}
+.miss{color:var(--mute);font-style:italic}
+.notes,.credit{padding:22px 0;border-bottom:1px solid var(--line)}
+.notes h3,.credit h3{font-size:20px;margin-bottom:8px}
+.notes p,.credit p{max-width:80ch;font-size:15px}
+.empty{padding:30px 0;color:var(--mute)}
+.pilot{display:block;margin:0;padding:14px 16px;border:2px solid var(--acc);border-radius:6px;text-decoration:none;color:var(--ink);background:var(--accbg)}
+.pilot b{font-family:Marcellus,serif;font-weight:400;font-size:20px;color:var(--acc)}
+.draft{background:var(--accbg);border-radius:6px;padding:14px 18px;margin:22px 0 0;font-size:15px}
+.il{display:flex;flex-wrap:wrap;gap:12px 16px;margin:6px 0 14px}
+.il span{display:inline-flex;flex-direction:column}.il .pg{align-self:flex-start;font-weight:400}
+.il i{font-style:normal;font-size:13px;color:var(--mute);line-height:1.3}
+.ours{font-size:19px;max-width:70ch;margin:0 0 8px}
+.cmp{font-size:15px;color:var(--mute);max-width:80ch;margin:0 0 6px}.cmp b{color:var(--ink);font-weight:600}
+body:not(.gloss) .il i{display:none}body:not(.gloss) .il{gap:6px 10px}
+</style>
+<section id="reader" aria-live="polite">
+  <div class="bar"><div class="wrap">
+    <a class="back" href="#shelf">← Shelf</a>
+    <h2 id="rtitle"></h2>
+    <select id="jump" aria-label="Go to chapter" hidden></select>
+    <input type="search" id="find" placeholder="Search this text" aria-label="Search this text">
+    <button class="tog" id="ctog" aria-pressed="false" hidden>Coptic beside English</button>
+    <button class="tog" id="gtog" aria-pressed="true" hidden>Word-by-word gloss</button>
+  </div></div>
+  <div class="wrap" id="rbody"></div>
+</section>
+
+<style>
+footer{background:var(--band);color:var(--onband);font-size:15px}
+footer .wrap{padding-top:28px;padding-bottom:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+footer h3{font-size:20px;margin-bottom:6px}footer p{margin:0 0 8px}footer a{color:#cfe0ff}
+</style>
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>What can be published</h3>
+      <p>The ancient texts are public domain, but most modern translations are not. This library reproduces only translations that are in the public domain, because the translator released them or because they are old enough, and Coptic editions under open licences. Most of the shelf is filled from the public-domain translations by Samuel Zinner, edited by Mark M. Mattison.</p>
+    </div>
+    <div>
+      <h3>Sources</h3>
+      <p>English: Samuel Zinner, edited by Mark M. Mattison, <a href="https://www.luminescence-llc.net/nag-hammadi">Public Domain Translations of the Nag Hammadi Codices</a>; their Secret Book of John, First Apocalypse of James and Republic excerpt are taken from the copies at <a href="https://othergospels.com/">Other Gospels</a>. Mark M. Mattison’s own public-domain translations of <a href="https://www.luminescence-llc.net/gospels/thomas/">Thomas</a>, <a href="https://www.luminescence-llc.net/gospels/philip/">Philip</a>, <a href="https://www.luminescence-llc.net/gospels/truth/">Truth</a> and <a href="https://www.luminescence-llc.net/gospels/mary/">Mary</a>. G. R. S. Mead, <a href="https://sacred-texts.com/chr/ps/">Pistis Sophia</a> (1921). Each text names its source under “Credits and licence”.</p>
+      <p>Coptic: Paul C. Dilley, ed., <a href="https://data.copticscriptorium.org/texts/thomasgospel/gospel-of-thomas/norm">Gospel of Thomas</a>, Coptic SCRIPTORIUM, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The Coptic beside the other texts comes from the text files distributed with <a href="https://marcion.sourceforge.net/">Marcion</a> by Milan Konvicka, software published under the GPL v2; those files state no separate licence or printed source for the texts, and each page says so where the Coptic is shown. They are decoded with a reader from Adam Johns’s <a href="https://github.com/biganemone/ancient-languages">ancient-languages</a> project (MIT).</p>
+    </div>
+    <div>
+      <h3>Study notes</h3>
+      <p>Introductions, study questions, study guides, the reading path, the page of words and names and the remarks on the Sophia and Mary page were written for this library and are not part of the ancient texts. A line headed “From the translators” is the translators’ own description. Square brackets mark gaps in the manuscripts filled by editors; small numbers in a box mark manuscript pages or, in Pistis Sophia, pages of the first printed Coptic edition. Small grey numbers in the Secret Book of John and the First Apocalypse of James are verse numbers. Small raised numbers lead to the translators’ notes. Notes in the margin of Pistis Sophia are the translator’s.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const shelf=[
+ ['Codex I','Jung Codex',[['Prayer of Paul, the Apostle','i1'],['Secret Book of James','i2'],['Gospel of Truth','truth'],['Treatise on the Resurrection','i4'],['Tripartite Tractate','i5']]],
+ ['Codex II','',[['Secret Book of John','ii1'],['Gospel of Thomas','thomas'],['Gospel of Philip','philip'],['Substance of the Archons','ii4'],['On the Origin of the World','ii5'],['Exegesis on the Soul','ii6'],['Book of Thomas the Contender','ii7']]],
+ ['Codex III','',[['Secret Book of John','ii1-iii-1'],['Sacred Book of the Great Unseen Spirit','iii2'],['Eugnostos the Blessed','iii3'],['Sophia of Jesus Christ','iii4'],['Dialogue of the Savior','iii5']]],
+ ['Codex IV','',[['Secret Book of John','ii1-iv-3'],['Sacred Book of the Great Unseen Spirit','iii2']]],
+ ['Codex V','',[['Eugnostos the Blessed','iii3'],['Apocalypse of Paul','v2'],['First Apocalypse of James','v3'],['Second Apocalypse of James','v4'],['Apocalypse of Adam','v5']]],
+ ['Codex VI','',[['Acts of Peter and the Twelve Apostles','vi1'],['Thunder, Perfect Mind','vi2'],['Authentic Logos','vi3'],['Idea of Our Great Power','vi4'],['Plato, Republic 588a–589b','vi5'],['Discourse on the Eighth and Ninth','vi6'],['Prayer of Thanksgiving','vi7'],['Excerpt from the Perfect Discourse','vi8']]],
+ ['Codex VII','',[['Paraphrase of Shem','vii1'],['Second Discourse of the Great Seth','vii2'],['Apocalypse of Peter','vii3'],['Teachings of Silvanus','vii4'],['Three Steles of Seth','vii5']]],
+ ['Codex VIII','',[['Zostrianos','viii1'],['Letter of Peter to Philip','viii2']]],
+ ['Codex IX','',[['Melchizedek','ix1'],['Thought of Norea','ix2'],['Testimony of Truth','ix3']]],
+ ['Codex X','',[['Marsanes','x1']]],
+ ['Codex XI','',[['Interpretation of Knowledge','xi1'],['A Valentinian Exposition and Liturgical Readings','xi2'],['The Stranger (Allogenes)','xi3'],['Hypsiphrone','xi4']]],
+ ['Codex XII','fragments',[['Sentences of Sextus','xii1'],['Gospel of Truth','truth'],['Unidentified fragments']]],
+ ['Codex XIII','eight leaves',[['Three Forms of Primal Thought','xiii1'],['On the Origin of the World (fragments)','xiii2']]],
+ ['Berlin Codex','Papyrus 8502',[['Gospel of Mary','mary'],['Secret Book of John','ii1-bg-1'],['Sophia of Jesus Christ','iii4'],['Act of Peter','bg4']]],
+ ['Codex Tchacos','four texts',[['Letter of Peter to Philip','viii2-9'],['First Apocalypse of James','v3-ct-1'],['Gospel of Judas','ct3'],['Book of Allogenes','ct4']]],
+ ['Askew Codex','Pistis Sophia',[['Book 1, chapters 1–62','ps1'],['Book 2, chapters 63–101','ps2'],['Book 3, chapters 102–125','ps3'],['Book 4, chapters 126–135','ps4'],['Book 5, chapters 136–143','ps5'],['Book 6, chapters 144–148','ps6']]],
+ ['Bruce Codex','Books of Jeu',[['First Book of Jeu (our draft)','jeu'],['Second Book of Jeu (our draft)','jeu-ii-1']]],
+ ['Related writings','outside the codices',[['Odes of Solomon','odes']]],
+ ['Coptic shelf: New Testament','Sahidic, with our English translation',[['Matthew (with our translation) (with our translation)','cn01'],['Mark (with our translation) (with our translation)','cn02'],['Luke (with our translation) (with our translation)','cn03'],['John (with our translation)','cn04'],['Acts of the Apostles (with our translation)','cn05'],['Letter to the Romans (with our translation)','cn06'],['First Letter to the Corinthians (with our translation)','cn07'],['Second Letter to the Corinthians (with our translation)','cn08'],['Letter to the Galatians (with our translation)','cn09'],['Letter to the Ephesians (with our translation)','cn10'],['Letter to the Philippians (with our translation)','cn11'],['Letter to the Colossians (with our translation)','cn12'],['First Letter to the Thessalonians (with our translation)','cn13'],['Second Letter to the Thessalonians (with our translation)','cn14'],['First Letter to Timothy (with our translation)','cn15'],['Second Letter to Timothy (with our translation)','cn16'],['Letter to Titus (with our translation)','cn17'],['Letter to Philemon (with our translation)','cn18'],['Letter to the Hebrews (with our translation)','cn19'],['Letter of James (with our translation)','cn20'],['First Letter of Peter (with our translation)','cn21'],['Second Letter of Peter','cn22'],['First Letter of John (with our translation)','cn23'],['Second Letter of John','cn24'],['Third Letter of John','cn25'],['Letter of Jude (with our translation)','cn26'],['Revelation of John (with our translation)','cn27']]],
+ ['Coptic shelf: Apocrypha and lives','Coptic with our English translation',[['Book of the Resurrection, by Bartholomew (with our translation)','ca01'],['Repose of Saint John (with our translation)','ca02'],['Mysteries of Saint John (with our translation)','ca03'],['Life of Bishop Pisentius (with our translation)','ca04'],['Encomium on John the Baptist (with our translation)','ca05'],['Instructions of Apa Pachomius (with our translation)','ca06'],['Life of Anthony, by Athanasius (with our translation)','cv01']]],
+ ['English for the Coptic shelf','Budge’s translations of 1913',[['Book of the Resurrection, by Bartholomew, in English','ce01'],['Book of the Resurrection: the Paris fragments, in English','ce07'],['Life of Saint Bartholomew, from the Ethiopic calendar','ce08'],['Repose of Saint John, in English','ce02'],['Mysteries of Saint John, in English','ce03'],['Life of Bishop Pisentius, in English','ce04'],['Life of Pisentius, from the Ethiopic calendar','ce09'],['Encomium on John the Baptist, in English','ce05'],['Instructions of Apa Pachomius, in English','ce06']]],
+ ['Coptic shelf: Martyrs and monks','Coptic with our English translation',[['Martyrdom of Victor the General (with our translation)','cm01'],['Encomium on Victor, by Celestinus (with our translation)','cm02'],['Eustathius and Theopiste (with our translation)','cm03'],['Life of Apa Cyrus (with our translation)','cm04'],['Encomium on Demetrius of Alexandria (with our translation)','cm05'],['Asketikon of Apa Ephraim (with our translation)','cm06'],['Another Epistle of Apa Ephraim (with our translation)','cm07'],['Life of John the Monk (with our translation)','cm08'],['Life of Apa Onnophrios (with our translation)','cm09'],['Discourse on Abbaton, the Angel of Death (with our translation)','cm10']]],
+ ['Coptic shelf: Homilies','Coptic with our English translation',[['On Repentance and Continence (Chrysostom) (with our translation)','ch01'],['On Susanna (Chrysostom) (with our translation)','ch02'],['On Mercy and Judgement (Athanasius) (with our translation)','ch03'],['On Repentance and Continence (Theophilus) (with our translation)','ch04'],['On the Labourers in the Vineyard (Athanasius) (with our translation)','ch05'],['For the Last Sunday in Lent (Proclus) (with our translation)','ch06'],['Preached before Nestorius (Proclus) (with our translation)','ch07'],['On the End of the World (Basil) (with our translation)','ch08'],['On the Soul and the Body (Athanasius) (with our translation)','ch09'],['On the Canaanite Woman (Eusebius) (with our translation)','ch10']]],
+ ['Coptic shelf: Old Testament books','Coptic, with our English translation as each book is finished',[['Joshua (with our translation)','co01'],['Judges (with our translation)','co02'],['Ruth (with our translation)','co03'],['Esther (with our translation)','co04'],['Judith (with our translation)','co05'],['Proverbs (with our translation)','co06'],['Ecclesiastes (with our translation)','co07'],['The Song of Songs (with our translation)','co08'],['The Wisdom of Solomon (with our translation)','co09'],['Lamentations (with our translation)','co10']]],
+ ['Coptic shelf: Other Jewish books','Coptic, with our English translation; 1 Enoch in Ge’ez (classical Ethiopic), with our English translation',[['Tobit (with our translation)','cj01'],['Sirach (with our translation)','cj02'],['Apocalypse of Zephaniah (with our translation)','cj03'],['Apocalypse of Elijah (with our translation)','cj04'],['1 Enoch, from the Ge’ez (with our translation)','enoch']]]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let nNext=0,nAll=0;const readIds=new Set(),copIds=new Set();
+$('codices').innerHTML=shelf.map(([c,sub,ts])=>`<div class="codex"><h2>${esc(c)}${sub?`<small>${esc(sub)}</small>`:''}</h2><ol>${ts.map(([t,s],i)=>{
+  if(c!=='Berlin Codex'&&c!=='Askew Codex'&&c!=='Codex Tchacos'&&c!=='Related writings'&&c!=='Bruce Codex'&&!c.startsWith('Coptic shelf')&&c!=='English for the Coptic shelf')nAll++;
+  const st=!s?'open':s==='next'?'next':'read'; if(st==='read')(c.startsWith('Coptic shelf')?copIds:readIds).add(s.split('-')[0]); if(st==='next')nNext++;
+  return `<li class="${st}"><i>${i+1}</i>${st==='read'?`<a href="#${s}">${esc(t)}</a>`:`<span>${esc(t)}</span>`}</li>`}).join('')}</ol></div>`).join('');
+$('lgnext').hidden=!nNext;
+const COPTIC=new Set(['bg4', 'ct3', 'i1', 'i2', 'i4', 'i5', 'ii1', 'ii4', 'ii5', 'ii6', 'ii7', 'iii2', 'iii3', 'iii4', 'iii5', 'ix1', 'ix2', 'ix3', 'mary', 'philip', 'ps1', 'ps2', 'ps3', 'ps4', 'ps5', 'ps6', 'thomas', 'truth', 'v2', 'v3', 'v4', 'v5', 'vi1', 'vi2', 'vi3', 'vi4', 'vi5', 'vi6', 'vi7', 'vi8', 'vii1', 'vii2', 'vii3', 'vii4', 'vii5', 'viii1', 'viii2', 'x1', 'xi1', 'xi2', 'xi3', 'xi4', 'xii1', 'xiii1', 'xiii2']);
+$('facts').innerHTML=`<span><b>${readIds.size}</b>texts ready to read</span><span><b>${nAll}</b>Nag Hammadi tractates on the shelf</span><span><b>${COPTIC.size}</b>texts with Coptic beside the English</span><span><b>${copIds.size}</b>works on the Coptic shelf</span>`;
+
+const cache={};
+const load=f=>cache[f]||(cache[f]=fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}));
+const fmt=(s,pt,id)=>esc(s).replace(/\s*(?:\{\{n:(\d+)\}\}|⟦n:(\d+)⟧)/g,(m,a,b)=>`<sup class="fn"><a href="#${id||''}-note-${a||b}" aria-label="Note ${a||b}">${a||b}</a></sup>`).replace(/\{\{s:(.*?)\}\}/g,'<span class="side" role="note">$1</span>').replace(/\{(\d+)\}|⟦p:([^⟧]*)⟧/g,(m,a,b)=>`<span class="pg" title="${esc(pt||'Manuscript page')} ${a||b}">${a||b}</span>`).replace(/⟦v:(\d+)⟧/g,'<b class="vn">$1</b>').replace(/⟦(\/?)([ib])⟧/g,'<$1$2>').replace(/⟦n⟧/g,'<span class="rn">').replace(/⟦\/n⟧/g,'</span>').replace(/^\*(.*)\*$/,'<span class="miss">$1</span>');
+const GENERAL_Q=['Who is speaking in this text, and to whom?','What does it say about where we come from and where we are going?','Where does it agree with the Gospels you know, and where does it go its own way?','Which line would you choose to read aloud, and why?'];
+const chs=p=>p.label?esc(p.label):p.from===p.to?`Chapter ${p.from}`:`Chapters ${p.from}–${p.to}`;
+const cl=(id,n,t)=>`<a href="#${id}-${String(n).replace(/[^A-Za-z0-9]+/g,'-').toLowerCase()}">${t||'ch. '+n}</a>`;
+function guideHtml(id,g){
+  const det=(t,inner,o)=>`<details class="gd"${o?' open':''}><summary>${t}</summary><div class="gdb">${inner}</div></details>`;
+  const kv=a=>`<dl class="kv">${a.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
+  return `<section class="guide" id="${id}-guide"><h3>Study guide</h3><p class="gnote">${esc(g.note)}</p>`
+   +det('The book at a glance',`<ol class="parts">${g.parts.map(p=>`<li>${cl(id,p.from,chs(p))}<div><b>${esc(p.title)}</b><p>${esc(p.text)}</p></div></li>`).join('')}</ol>`,1)
+   +(!g.map?'':det(esc(g.map_title||'A map of the worlds'),`<p class="gnote">${esc(g.map_note)}</p><ol class="map">${g.map.map(m=>`<li><b>${esc(m.name)}${m.tag?` <em>${esc(m.tag)}</em>`:''}</b><span>${esc(m.desc)}</span></li>`).join('')}</ol>`))
+   +det('Who’s who',kv(g.cast))
+   +det('Words to know',kv(g.glossary))
+   +(!g.repentances?'':det(esc(g.rep_title||'The thirteen repentances, one by one'),`<p class="gnote">${esc(g.rep_note)}</p><table class="rt"><thead><tr>${(g.rep_cols||['Hymn','What Sophia says','Explained by','Scripture']).map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${g.repentances.map(r=>`<tr><td>${esc(r.what)}<br>${cl(id,r.ch)}</td><td>${esc(r.gist||'')}</td><td data-l="Explained by">${esc(r.by)}, ${cl(id,r.ich)}</td><td data-l="${esc((g.rep_cols||[])[3]||'Scripture')}">${esc(r.src)}${r.eng?`<br><span class="eng">${esc(r.eng)}${/^Psalm/.test(r.eng)?' in most English Bibles':''}</span>`:''}</td></tr>`).join('')}</tbody></table>`))
+   +(!g.mary?'':det(esc(g.mary_title||'Mary in this book'),`<ul class="ml">${g.mary.map(m=>`<li>${cl(id,m.ch,m.label?esc(m.label):'Chapter '+m.ch)}: ${esc(m.text)}</li>`).join('')}</ul><p class="gnote">${esc(g.mary_note)}</p>`))
+   +det('How to read it',`<ul class="ml">${g.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`)
+   +`</section>`;
+}
+$('jump').addEventListener('change',e=>{if(e.target.value){location.hash=e.target.value;e.target.value=''}});
+let copticOn=false;try{copticOn=localStorage.getItem('nhl-coptic')==='1'}catch(e){}
+const setCoptic=v=>{copticOn=v;document.body.classList.toggle('coptic',v);$('ctog').setAttribute('aria-pressed',v);try{localStorage.setItem('nhl-coptic',v?'1':'0')}catch(e){}};
+$('ctog').addEventListener('click',()=>setCoptic(!copticOn));
+$('find').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();let n=0;document.querySelectorAll('#rbody .sec').forEach(s=>{const hit=!q||s.textContent.toLowerCase().includes(q);s.hidden=!hit;if(hit)n++});document.body.classList.toggle('searching',!!q);const nr=$('nores');if(nr)nr.hidden=n>0});
+
+async function open(id,anchor){
+  document.body.classList.add('reading');
+  $('rbody').innerHTML='<p class="empty">Opening…</p>';$('find').value='';document.body.classList.remove('searching');
+  try{
+    const d=await load(id);
+    let cop=null; if(COPTIC.has(id)){try{cop=await load(id+'-coptic')}catch(e){}}
+    $('rtitle').textContent=d.title;
+    const ours=!!(d.copt&&d.ours); const hasC=!!cop||ours; const ol=d.olang||{code:'cop',cls:'cop',name:'Coptic'}; $('ctog').textContent=ol.name+' beside English';
+    $('ctog').hidden=!hasC; document.body.classList.toggle('coptic',hasC&&copticOn); $('ctog').setAttribute('aria-pressed',hasC&&copticOn);
+    const pt=d.pg_title, nid=id, F=v=>fmt(v,pt,id), parts={}; if(d.guide)d.guide.parts.forEach(p=>parts[p.from]=p);
+    const keyOf=s=>id+'-'+String(s.n).replace(/[^A-Za-z0-9]+/g,'-').toLowerCase();
+    const j=$('jump'); j.hidden=d.sections.length<8; let opts='',og=false; d.sections.forEach(s=>{if(s.part){opts+=(og?'</optgroup>':'')+`<optgroup label="${esc(s.part)}">`;og=true} opts+=`<option value="${keyOf(s)}">${esc(s.label)}${s.title?' · '+esc(s.title).slice(0,40):''}</option>`}); if(og)opts+='</optgroup>';
+    j.innerHTML=j.hidden?'':`<option value="">${/^Chapter /.test(d.sections[0].label)?'Go to chapter…':'Go to section…'}</option>`+(d.guide?`<option value="${id}-guide">Study guide</option>`:'')+opts;
+    const seq=(d.prev||d.next)?`<p class="seq">${d.prev?`<a href="#${esc(d.prev.id)}">← ${esc(d.prev.label)}</a>`:'<span></span>'}${d.next?`<a href="#${esc(d.next.id)}">${esc(d.next.label)} →</a>`:''}</p>`:'';
+    const secs=d.sections.map(s=>{
+      const key=keyOf(s);
+      const c0=cop&&(cop.sayings?cop.sayings[s.n]:cop.sections[s.n]); const c=Array.isArray(c0)?c0.map(g=>`<p class="cpage"><b class="pg" title="Manuscript page ${esc(g.p)}">${esc(g.p)}</b><br>${g.lines.map(l=>`<span class="cl"><i>${l[0]%5===0?l[0]:''}</i>${esc(l[1])}</span>`).join('')}</p>`).join(''):c0?fmt(c0):'';
+      const body=s.paras.map(p=>typeof p==='string'?(p.startsWith('## ')?`<h4 class="sub">${F(p.slice(3))}</h4>`:`<p>${F(p)}</p>`):p.verse?`<p class="verse">${p.verse.map(F).join('<br>')}</p>`:p.lines?`<p class="lines">${p.lines.map(F).join('<br>')}</p>`:p.center?`<p class="ctr">${p.center.map(F).join('<br>')}</p>`:p.q?`<p class="quo">${p.q.map(F).join('<br>')}</p>`:p.table?`<div class="tblw"><table class="tbl"><thead><tr>${p.table.head.map(c=>`<th>${F(c)}</th>`).join('')}</tr></thead><tbody>${p.table.rows.map(r=>`<tr>${r.map(c=>`<td>${F(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:'').join('');
+      if(ours&&s.ours&&d.align){const pb3=s.part?`<div class="part">${esc(s.part)}</div>`:'';return `<article class="sec has-c al" id="${key}">${pb3}<h3><a href="#${key}" aria-label="Link to this section">§</a>${esc(s.label)}</h3>${s.paras.map((p,i)=>`<div class="vr"><p>${F(s.ours[i]||'')}</p><p class="c ${ol.cls}" lang="${ol.code}">${F(p)}</p></div>`).join('')}</article>`}
+      if(ours&&s.ours){const en=s.ours.map(p=>`<p>${esc(p).replace(/⟦v:(\d+)⟧/g,'<b class="vn">$1</b>')}</p>`).join('');const pb2=s.part?`<div class="part">${esc(s.part)}</div>`:'';return `<article class="sec has-c" id="${key}">${pb2}<h3><a href="#${key}" aria-label="Link to this section">§</a>${esc(s.label)}</h3><div>${en}</div><div class="c cop" lang="cop">${body}</div></article>`}
+      const pb=parts[s.n]?`<div class="part"><span>${chs(parts[s.n])}</span>${esc(parts[s.n].title)}</div>`:s.part?`<div class="part">${esc(s.part)}</div>`:'';
+      return `<article class="sec${c?' has-c':''}" id="${key}">${pb}<h3>${s.title?`<a href="#${key}">${esc(s.label)}</a>${esc(s.title)}`:`<a href="#${key}" aria-label="Link to this section">§</a>${esc(s.label)}`}</h3><div${d.copt?' class="cop" lang="cop"':''}>${body}</div>${c?`<div class="c cop" lang="cop">${c}</div>`:''}</article>`}).join('');
+    const qs=d.questions||(d.kind==='zinner'?GENERAL_Q:null);
+    $('rbody').innerHTML=`<div class="intro"><div>${d.draft?`<div class="draft"><b>Draft, not yet reviewed.</b> ${esc(d.draft)}</div>`:''}${(d.intro||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${d.desc?`<p class="tdesc"><b>From the translators:</b> ${F(d.desc)}</p>`:''}${ours?`<div class="draft"><b>Our translation, a first draft.</b> ${esc(d.ours.note)}</div>${d.ours.notes&&d.ours.notes.length?`<p class="cmp"><b>Notes on the translation:</b> ${d.ours.notes.map(esc).join(' ')}</p>`:''}`:''}<p class="meta">${esc(d.codex)} · ${ours?`English translation by ${esc(d.ours.by)}, free to use · `:''}${d.copt?esc(d.rights):`English translation by ${esc(d.translator)}, ${esc(d.rights||'public domain')}`}${cop?' · '+esc(cop.credit||'Coptic text CC BY 4.0, Coptic SCRIPTORIUM'):''}</p>${cop&&cop.note?`<p class="meta"><b>About the Coptic.</b> ${esc(cop.note)} Source: <a href="${esc(cop.source_url)}">${esc(cop.source_url)}</a> (${esc(cop.source_file)}).</p>`:''}${seq}</div>${qs?`<div class="qs"><h3>Questions for study</h3>${d.questions?'':'<p class="gnote">General questions that fit any text in the library.</p>'}<ol>${qs.map(q=>`<li>${esc(q)}</li>`).join('')}</ol></div>`:''}</div>${d.guide?guideHtml(id,d.guide):''}${secs}<p class="empty" id="nores" hidden>No passage matches that search.</p>${d.notes&&d.notes.length?`<div class="notes" id="${id}-notes"><h3>Translator's notes</h3>${d.notes.map(n=>{const m=/^(\d+)\.\s/.exec(n);return `<p${m?` id="${id}-note-${m[1]}"`:''}>${n.split(' ¶ ').map(F).join('<br>')}</p>`}).join('')}</div>`:''}${seq}<div class="credit"><h3>Credits and licence</h3><p>${d.copt?'':`English translation by ${esc(d.translator)}. `}${esc(d.license)} Source: <a href="${esc(d.source_url)}">${esc(d.source_url)}</a>.</p>${(d.preface||[]).map(p=>`<p>${F(p)}</p>`).join('')}${d.symbols&&d.symbols.length?`<p>Symbols in this translation: ${d.symbols.map(esc).join('; ')}.</p>`:''}${d.corrections?`<p>${esc(d.corr_label||'Scanning slips in the electronic text corrected in this copy')} (${d.corrections.length}): ${d.corrections.map(esc).join('; ')}.</p>`:''}${cop?`<p>${esc(cop.edition)} <a href="${esc(cop.source_url)}">Source</a> · <a href="${esc(cop.license_url)}">Licence</a>.</p>`:''}</div>`;
+    const t=anchor&&document.getElementById(anchor); (t||$('reader')).scrollIntoView();
+  }catch(e){$('rbody').innerHTML='<p class="empty">This text could not be loaded. Please try again.</p>'}
+}
+let glossOn=true;
+const setGloss=v=>{glossOn=v;document.body.classList.toggle('gloss',v);$('gtog').setAttribute('aria-pressed',v)};
+$('gtog').addEventListener('click',()=>setGloss(!glossOn));
+async function openPilot(anchor){
+  document.body.classList.add('reading');$('rbody').innerHTML='<p class="empty">Opening…</p>';$('find').value='';
+  try{
+    const [d,m]=await Promise.all([load('thomas-pilot'),load('thomas')]);
+    const mt={};m.sections.forEach(s=>mt[s.n]=s.paras.map(p=>typeof p==='string'?p:p.verse.join(' ')).join(' '));
+    $('rtitle').textContent=d.title;$('ctog').hidden=true;$('jump').hidden=true;document.body.classList.remove('searching');document.body.classList.remove('coptic');$('gtog').hidden=false;setGloss(glossOn);
+    $('rbody').innerHTML=`<div class="draft"><b>Draft, not yet reviewed.</b> This is the library's own translation of the whole Gospel of Thomas, the prologue and all 114 sayings, made from the Coptic text (Paul C. Dilley, ed., Coptic SCRIPTORIUM, CC BY 4.0). Each Coptic word has a plain gloss under it so readers can follow how the English was reached. Mark M. Mattison's public-domain translation is shown for comparison. Square brackets and ⟨ ⟩ mark letters restored or corrected by editors.</div>`+d.sayings.map(s=>{
+      const key='pilot-'+s.n;
+      return `<article class="sec" id="${key}"><h3><a href="#${key}">§</a>${esc(s.label)}</h3><div><div class="il cop" lang="cop">${s.w.map(w=>`${w[2]?`<b class="pg" title="Manuscript page ${esc(w[2])}">${esc(w[2])}</b>`:''}<span>${esc(w[0])}<i lang="en">${esc(w[1])}</i></span>`).join('')}</div><p class="ours">${esc(s.t)}</p>${s.note?`<p class="cmp"><b>Note:</b> ${esc(s.note)}</p>`:''}<p class="cmp"><b>Mattison:</b> ${esc(mt[s.n]||'')}</p></div></article>`}).join('')+'<p class="empty" id="nores" hidden>No passage matches that search.</p>';
+    const t=anchor&&document.getElementById(anchor);(t||$('reader')).scrollIntoView();
+  }catch(e){$('rbody').innerHTML='<p class="empty">This text could not be loaded. Please try again.</p>'}
+}
+async function openPage(id,anchor){
+  document.body.classList.add('reading');$('rbody').innerHTML='<p class="empty">Opening…</p>';$('find').value='';document.body.classList.remove('searching');
+  try{
+    const d=await load(id);
+    $('rtitle').textContent=d.title;$('ctog').hidden=true;$('jump').hidden=true;document.body.classList.remove('coptic');
+    const lk=a=>a.map(([h,l])=>`<a href="#${esc(h)}">${esc(l)}</a>`).join(', ');
+    const lead=`<div class="draft"><b>Written for this library.</b> ${d.lead.map(esc).join(' ')}</div>`;
+    const body=d.steps?d.steps.map((s,i)=>`<article class="sec" id="start-${i+1}"><h3><a href="#${esc(s.anchor||s.id)}">${i+1}</a>${esc(s.title)}</h3><div><p>${esc(s.why)}</p><p class="cmp"><b>How to read it:</b> ${esc(s.tip)}</p><p><a href="#${esc(s.anchor||s.id)}">Open ${esc(s.title)} →</a></p></div></article>`).join('')+`<div class="credit"><h3>Where next</h3><p>${esc(d.after)}</p><p>${lk(d.after_links)}</p></div>`
+      :d.groups.map(g=>`<div class="part">${esc(g.name)}</div>`+g.items.map(e=>{const k=e.k||id+'-'+(id==='words'?'':g.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-')+e.t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');return `<article class="sec" id="${k}"><h3><a href="#${k}" aria-label="Link to this entry">§</a>${esc(e.t)}</h3><div>${e.alt?`<p class="cmp"><b>Also:</b> ${esc(e.alt)}</p>`:''}${e.d?`<p>${esc(e.d)}</p>`:''}${e.quote?`<p class="quo">“${esc(e.quote)}”</p>`:''}${e.rel&&e.rel.length?`<p class="cmp"><b>Connections:</b> ${lk(e.rel)}</p>`:''}${e.see?`<p class="cmp"><b>${esc(e.see_label||'Found in')}:</b> ${lk(e.see)}</p>`:''}${e.open?`<p class="cmp"><a href="#${esc(e.open)}">Open the text →</a></p>`:''}</div></article>`}).join('')).join('');
+    $('rbody').innerHTML=lead+(d.map?whoMap(d.map):'')+body+'<p class="empty" id="nores" hidden>Nothing matches that search.</p>';
+    const t=anchor&&document.getElementById(anchor);(t||$('reader')).scrollIntoView();
+  }catch(e){$('rbody').innerHTML='<p class="empty">This page could not be loaded. Please try again.</p>'}
+}
+function whoMap(m){
+  const P={};m.nodes.forEach(n=>P[n.id]=n);
+  const ST={parent:['var(--ink)',''],made:['var(--mute)','6 5'],helps:['#2f8f5b',''],fights:['#c0392b','3 5'],same:['var(--mute)','2 4'],home:['var(--mute)','2 4'],image:['#7a5bc7','8 4'],partner:['#c77d1a',''],teaches:['var(--acc)','']};
+  const bands=m.bands.map(([t,y0,y1],i)=>`<rect x="0" y="${y0}" width="${m.w}" height="${y1-y0}" fill="${i%2?'var(--pale)':'transparent'}" opacity=".7"/><text x="8" y="${y0+18}" font-size="13" fill="var(--mute)" font-style="italic">${esc(t)}</text>`).join('');
+  const edges=m.edges.map(([a,b,k])=>{const A=P[a],B=P[b],st=ST[k]||ST.made;return `<line x1="${A.x}" y1="${A.y}" x2="${B.x}" y2="${B.y}" stroke="${st[0]}" stroke-width="2" ${st[1]?`stroke-dasharray="${st[1]}"`:''} marker-end="url(#ar-${k})"/>`}).join('');
+  const marks=Object.entries(ST).map(([k,[c]])=>`<marker id="ar-${k}" viewBox="0 0 10 10" refX="30" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="${c}"/></marker>`).join('');
+  const nodes=m.nodes.map(n=>{const w=n.id.length*7.6+22;return `<a href="#${esc(n.k)}"><g><rect x="${n.x-w/2}" y="${n.y-15}" width="${w}" height="30" rx="15" fill="var(--bg)" stroke="var(--band)" stroke-width="1.5"/><text x="${n.x}" y="${n.y+5}" text-anchor="middle" font-size="14" fill="var(--ink)">${esc(n.id)}</text></g></a>`}).join('');
+  const key=[['parent','comes from'],['made','made by'],['helps','helps'],['fights','opposes'],['image','pattern for'],['teaches','teaches']].map(([k,t])=>`<span style="white-space:nowrap;margin-right:14px"><svg width="30" height="10" aria-hidden="true"><line x1="0" y1="5" x2="30" y2="5" stroke="${ST[k][0]}" stroke-width="2" ${ST[k][1]?`stroke-dasharray="${ST[k][1]}"`:''}/></svg> ${t}</span>`).join('');
+  return `<div class="whomap" style="overflow-x:auto;margin:18px 0 8px;border:1px solid var(--line);border-radius:8px"><svg viewBox="0 0 ${m.w} ${m.h}" role="img" aria-label="Map of the main beings and people and how they connect. Each name links to its entry below." style="display:block;width:100%;min-width:760px;height:auto;font-family:'Source Serif 4',Georgia,serif"><defs>${marks}</defs>${bands}${edges}${nodes}</svg></div><p class="cmp" style="font-size:15px">${key}</p>`;
+}
+async function openWatch(anchor){
+  document.body.classList.add('reading');$('rbody').innerHTML='<p class="empty">Opening…</p>';$('find').value='';document.body.classList.remove('searching');
+  try{
+    const d=await load('watch');
+    $('rtitle').textContent=d.title;$('ctog').hidden=true;$('jump').hidden=true;$('gtog').hidden=true;document.body.classList.remove('coptic');
+    const lead=`<div class="draft"><b>Made for this library.</b> ${d.lead.map(esc).join(' ')}</div>`;
+    const body=d.seasons.map(s=>`<div class="part">${esc(s.name)}</div><p class="cmp">${esc(s.about)}</p>`+s.episodes.map(e=>`<article class="sec" id="watch-${esc(e.id)}"><h3><a href="#watch-${esc(e.id)}" aria-label="Link to this episode">${esc(e.code)}</a>${esc(e.title)}</h3><div>${e.video?`<video controls preload="metadata" playsinline style="width:100%;max-width:960px;border-radius:6px;background:#000" src="${esc(e.video)}"></video>`:''}<p class="cmp"><b>Source:</b> <a href="#${esc(e.link)}">${esc(e.source)}</a>${e.pages?', '+esc(e.pages):''}</p><p class="cmp"><b>Status:</b> ${esc(e.status)}</p></div></article>`).join('')).join('');
+    $('rbody').innerHTML=lead+body+'<p class="empty" id="nores" hidden>Nothing matches that search.</p>';
+    const t=anchor&&document.getElementById(anchor);(t||$('reader')).scrollIntoView();
+  }catch(e){$('rbody').innerHTML='<p class="empty">This page could not be loaded. Please try again.</p>'}
+}
+const ready=new Set([...readIds,...copIds,'pilot','start','words','thread','topics','who','watch','otnotes']);
+function route(){
+  const h=location.hash.slice(1); const id=h.split('-')[0];
+  if(ready.has(id)){ if($('rbody').dataset.id===id&&h.includes('-')){const t=document.getElementById(h);if(t){t.scrollIntoView();return}} $('rbody').dataset.id=id; if(id==='pilot')openPilot(h.includes('-')?h:null); else if(id==='watch')openWatch(h.includes('-')?h:null); else if(id==='start'||id==='words'||id==='thread'||id==='topics'||id==='who'||id==='otnotes'){$('gtog').hidden=true;openPage(id,h.includes('-')?h:null);} else{$('gtog').hidden=true;open(id,h.includes('-')?h:null);} }
+  else{document.body.classList.remove('reading');$('rbody').dataset.id='';if(h==='shelf')$('shelf').scrollIntoView();}
+}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>

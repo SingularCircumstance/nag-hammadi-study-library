@@ -1,0 +1,1258 @@
+{
+ "id": "cm10",
+ "title": "A Discourse on Abbaton, the Angel of Death, by Timothy, Archbishop of Alexandria",
+ "copt": true,
+ "codex": "British Museum MS Oriental 7025",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Martyrdoms (1914), public domain",
+ "intro": [
+  "A sermon said to rest on an old book found in Jerusalem. It tells how God made Adam, how the angels were sent to bring the clay, and how the angel who brought it was made Abbaton, the angel of death, who comes for every soul. Coptic manuscripts often put sermons under famous names, so the attribution should not be taken as certain.",
+  "Readers of this library will want to set its account of the making of Adam and the fall of the devil beside the very different accounts in the Secret Book of John and On the Origin of the World.",
+  "In the story, the angel Muriel is the only one who will seize the unwilling clay and bring it to God, and for this he is made Abbaton, the king of death, with a terrifying form. Christ also tells the apostles about Adam and Eve, the fall of the proud first angel, the Last Judgement, and the death and rising of the apostle John.",
+  "Our own English translation is printed below, section by section. Turn on Coptic to see the Coptic beside it. Three leaves of the manuscript are missing after page 4."
+ ],
+ "questions": [
+  "Here the clay of Adam begs not to be taken, foreseeing the sins of mankind (page 8), and the Son offers to stand surety for Adam before he is even given breath (page 10). How does this compare with the making of Adam by the rulers in the Secret Book of John and On the Origin of the World?",
+  "The first angel falls because he refuses to worship Adam, the image of God (page 11). The same story is told in the Life of Adam and Eve and in the Qur’an. What is the point of the story in each telling?",
+  "Abbaton is fearful to everyone, but gentle to those who remember him and give alms on his day (page 19). What does this show about why such sermons were read, and what the people listening hoped for?",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic.",
+  "This work comes from the same Egypt, and the same language, as the Nag Hammadi books, but from the church that rejected them. What would its writer and the writer of the Gospel of Truth agree on, and where would they part?"
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Martyrdoms etc. in the Dialect of Upper Egypt (London: British Museum, 1914), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s volume also has an English translation; the English here is our own. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁ Ⲱ̅ Ⲓ̅Ⲥ̅ ✠ Ⲭ̅Ⲥ̅",
+      "ⲞⲨⲈⲄⲔⲰⲘⲒⲞⲚ Ⲉ ⲀϤⲦⲀⲨⲞⲞϤ Ⲛ̅ϬⲒ ⲠⲈⲚ ⟦i⟧[Fol. 1a ⲁ̅]⟦/i⟧",
+      "ⲠⲈⲦ ⲞⲨⲀⲀⲂ Ⲛ̅ ⲈⲒ̈ⲰⲦ ⲈⲦ ⲦⲀⲒ̈ⲎⲨ ⲔⲀⲦⲀ",
+      "ⲤⲘⲞⲦ ⲚⲒⲘ· ⲀⲠⲀ ϮⲘⲞⲐⲈⲞⲤ ⲠⲀⲢⲬⲎ-",
+      "ⲈⲠⲒⲤⲔⲞⲠⲞⲤ Ⲛ̅ ⲢⲀⲔⲞⲦⲈ· Ⲛ̅ⲦⲀϤⲦⲀⲨⲞⲞϤ",
+      "ⲆⲈ Ⲉ ⲦⲂⲈ ⲠⲦⲀϨⲞ̅ Ⲉ ⲢⲀⲦϤ̅ Ⲛ̅ ⲀⲂⲂⲀⲦⲰⲚ",
+      "ⲠⲀⲄⲄⲈⲖⲞⲤ Ⲙ̅ ⲠⲘⲞⲨ· ϨⲘ̅ ⲠⲦⲢⲈ ⲚⲈⲚⲈⲒⲞⲞⲦⲈ",
+      "ⲈⲦ ⲞⲨⲀⲀⲂ Ⲛ̅ ⲀⲠⲞⲤⲦⲞⲖⲞⲤ· ⲀⲒ̈ⲦⲈⲒ Ⲙ̅ ⲠⲤ̅Ⲏ̅Ⲣ̅",
+      "Ⲉ ⲦⲂⲎⲎⲦϤ̅ ϪⲈ ⲈⲨⲈⲦⲀϢⲈⲞⲈⲒϢ Ⲙ̅ⲘⲞϤ Ⲛ̅",
+      "ⲦⲘⲚ̅Ⲧ̅ⲢⲰⲘⲈ ⲦⲎⲢⲤ̅ ⲈⲨⲤⲞⲞⲨⲚ ϪⲈ ⲤⲈⲚⲀ-",
+      "ϢⲒⲚⲈ Ⲛ̅ⲤⲀ ϨⲰⲂ ⲚⲒⲘ Ⲉ ⲂⲞⲖ ϨⲒ̂ ⲦⲞⲞⲦⲞⲨ·",
+      "ⲠⲤ̅Ⲏ̅Ⲣ̅ ⲆⲈ Ⲙ̅ⲠⲈ ϤⲞⲨⲰϢ Ⲉ ⲖⲨⲠⲎ Ⲙ̅ⲘⲞⲞⲨ",
+      "ϨⲚ̅ ⲖⲀⲀⲨ Ⲛ̅ϨⲰⲂ ⲈⲦⲞⲨⲀⲒ̈ⲦⲈⲒ̈ Ⲙ̅ⲘⲞⲞⲨ Ⲉ",
+      "ⲂⲞⲖ ϨⲒ̈ ⲦⲞⲞⲦϤ̅ ⲀϤⲦⲀⲘⲞⲞⲨ ⲆⲈ ϪⲈ",
+      "ⲠⲈϨⲞⲞⲨ ⲚⲦⲈ ⲠⲀ ⲈⲒⲰⲦ ⲦⲀϨⲞϤ Ⲉ ⲢⲀⲦϤ̅",
+      "Ⲛ̅ ϨⲎⲦϤ̅ ⲠⲈ ⲤⲞⲨ ⲘⲚ̅Ⲧ̅ϢⲞⲘⲦⲈ Ⲙ̅ ⲠⲈⲂⲞⲦ",
+      "ⲀⲐⲰⲢ· ⲀϤⲀⲀϤ Ⲛ̅Ⲣ̅ⲢⲞ̅ ⲈϪⲘ̅ ⲠⲤⲰⲚⲦ̅ ⲦⲎⲢϤ̅",
+      "Ⲛ̅ⲦⲀϤⲦⲀⲘⲒ̈ⲞϤ· Ⲉ ⲦⲂⲈ ⲦⲠⲀⲢⲀⲂⲀⲤⲒⲤ Ⲛ̅",
+      "ⲀⲆⲀⲘ ⲘⲚ̅ ⲈⲨϨⲀ· Ⲛ̅ⲦⲞϤ ⲆⲈ ⲞⲚ ⲠⲀⲢⲬⲎ-",
+      "ⲈⲠⲒⲤⲔⲞⲠⲞⲤ ⲈⲚⲈϤⲞⲨⲰϢ | Ⲉ ⲈⲒⲘⲈ Ⲉ ⲐⲈ ⟦i⟧[Fol. 1b ⲃ̅]⟦/i⟧",
+      "Ⲛ̅ⲦⲀ ⲠⲚⲞⲨⲦⲈ ⲀⲀϤ Ⲛ̅ϨⲞⲦⲈ ϨⲒ̈ ϢⲦⲞⲢⲦⲢ̅·"
+     ]
+    }
+   ],
+   "ours": [
+    "Alpha and Omega. Iēsous (Jesus) Christ.",
+    "An encomium pronounced by our holy father, honoured in every way, Apa Timotheos (Timothy), Archbishop of Rakote (Alexandria). He pronounced it about the appointing of Abbatōn (Abbaton), the angel of death.",
+    "Our holy fathers the apostles asked the Saviour about him, so that they might preach him to all mankind, for they knew that everyone would ask them about everything. The Saviour did not wish to grieve them in anything they asked of him, and he told them that the day on which his Father appointed him was the thirteenth of the month Hathor, and that he made him king over the whole creation he had made, because of the transgression of Adam and Heua (Eve).",
+    "The archbishop, for his part, wished to know how God had made him fearful and terrifying,"
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲈϤⲚⲎⲨ ⲚⲤⲀ ⲮⲨⲬⲎ ⲚⲒⲘ ϢⲀⲚⲦ ⲞⲨϮ Ⲙ̅",
+      "ⲠⲈⲨⲠⲚⲀ̅ ϨⲚ̅ ⲞⲨⲘⲚ̅Ⲧ̅ⲈⲂⲒ̈ⲎⲚ· ϨⲘ̅ ⲠⲦⲢⲈ",
+      "ϤⲂⲰⲔ ⲆⲈ ⲐⲒⲈⲖⲎ̅Ⲙ̅ Ⲉ ⲞⲨⲰϢⲦ̅ Ⲙ̅ ⲠⲈⲤ̅Ⲣ̅Ⲟ̅Ⲥ̅",
+      "Ⲙ̅ ⲠⲈⲚⲤ̅Ⲏ̅Ⲣ̅· ⲘⲚ̅ ⲠⲈϤⲦⲀⲪⲞⲤ Ⲛ̅ ⲢⲈϤⲦⲀⲚ-",
+      "ϨⲞ· ⲈⲦⲈ ⲤⲞⲨ ⲘⲚ̅Ⲧ̅ⲤⲀϢϤⲈ ⲠⲈ Ⲙ̅ ⲠⲈⲂⲞⲦ",
+      "ⲐⲞⲞⲨⲦ· ⲀϤϢⲒⲚⲈ ϨⲚ Ⲛ̅ϪⲰⲰⲘⲈ· ⲈⲦ ϨⲚ̅",
+      "ⲦⲂⲒ̈ⲂⲖⲒⲞⲐⲨⲔⲎ Ⲛ̅ ⲐⲒⲈⲖⲎ̅Ⲙ̅ ⲚⲀⲒ Ⲛ̅ⲦⲀ ⲚⲈⲚ-",
+      "ⲈⲒ̈ⲞⲞⲦⲈ ⲈⲦ ⲞⲨⲀⲀⲂ Ⲛ̅ⲀⲠⲞⲤⲦⲞⲖⲞⲤ ⲤⲨⲚ-",
+      "ϨⲒⲤⲦⲀ Ⲙ̅ⲘⲞⲞⲨ ⲀⲨⲔⲀⲀⲨ Ⲛ̅ ϨⲎⲦⲤ̅· ϢⲀⲚⲦ",
+      "Ϥ̅ϬⲒⲚⲈ Ⲙ̅ ⲠⲈϤⲦⲀϨⲞ Ⲉ ⲢⲀⲦϤ̅ ϨⲒ̈ⲦⲚ̅ ⲞⲨ-",
+      "ϨⲖ̅ⲖⲞ̅ Ⲙ̅ ⲠⲢⲈⲤⲂⲨⲦⲈⲢⲞⲤ Ⲛ̅ ⲢⲘ̅ ⲐⲒⲈⲖⲎ̅Ⲙ̅·",
+      "ϨⲘ̅ ⲠⲦⲢⲈ ϤϪⲚⲞⲨϤ Ⲉ ⲦⲀⲒ̈ϮⲀ Ⲙ̅ ⲠϢⲀϪⲈ",
+      "ϪⲈ ⲚⲈⲢⲈ ⲠϢⲀϪⲈ Ⲟ̅ Ⲛ̅ⲢⲞⲞⲨϢ ⲚⲀϤ· ⲀϤ-",
+      "ϢⲀϪⲈ ⲆⲈ ⲞⲚ Ⲉ ⲦⲂⲈ ⲠⲐⲈⲞⲖⲞⲄⲞⲤ ⲀⲨⲰ",
+      "ⲠⲠⲀⲢⲐⲈⲚⲞⲤ ⲠⲀⲠⲞⲤⲦⲞⲖⲞⲤ ⲈⲦ ⲞⲨⲀⲀⲂ",
+      "ⲪⲀⲄⲒⲞⲤ ⲒⲰϨⲀⲚⲚⲎⲤ ϪⲈ ⲚϤ̅ⲚⲀϪⲒ̈ ϮⲠⲈ",
+      "ⲀⲚ Ⲙ̅ ⲠⲘⲞⲨ ϢⲀⲚⲦ ⲞⲨⲤⲞⲂⲦⲈ Ⲛ̅ ⲚⲈ-",
+      "ⲐⲢⲞⲚⲞⲤ ϨⲘ̅ ⲠⲈⲒⲀ Ⲛ̅ Ⲓ̈ⲰⲤⲀⲪⲀⲦ ⲈⲦⲈ",
+      "ⲠⲘⲀ ⲠⲈ ⲈⲦ ⲈⲢⲈ ⲠϨⲀⲎ Ⲛ̅ⲀⲄⲰⲚ Ⲙ̅ ⲠⲔⲞⲤ-",
+      "⟦i⟧[Fol. 2a ⲅ̅]⟦/i⟧ ⲘⲞⲤ ⲚⲀ | ϢⲰⲠⲈ Ⲛ̅ ϨⲎⲦϤ̅ ϨⲚ̅ ⲞⲨⲈⲒⲢⲎⲚⲎ",
+      "Ⲛ̅ⲦⲈ ⲠⲚⲞⲨⲦⲈ ϨⲀⲘⲎⲚ· ⲤⲘⲞⲨ Ⲉ ⲢⲞⲚ·",
+      "— ··· — ··· — ··· — ··· — ··· —",
+      "Ϯⲥⲱⲧⲙ̅ ⲉ ⲡⲁ ϯⲧⲁⲡⲣⲟ ⲉⲧ ϩⲟⲗϭ̅ ⲁⲩⲱ ⲉⲧ ⲙⲏϩ ⲛ̅ ⲉⲩ-",
+      "ⲫⲣⲟⲥⲩⲛⲏ ⲛⲓⲙ ⲡⲁ ϫⲥ̅ ⲁⲩⲱ ⲡⲁ ⲛⲟⲩⲧⲉ ⲉϥⲱϣ ⲉ ⲃⲟⲗ",
+      "ⲉ ⲣⲟⲛ ⲙ̅ ⲙⲏⲏⲛⲉ ϩⲛ̅ ⲛⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉⲧ ⲟⲩⲁⲁⲃ",
+      "Ϫⲉ ⲟⲩⲟⲛ ⲛⲓ̈ⲙ ⲉⲧ ⲁⲓ̈ⲧⲉⲓ ϥⲛⲁϫⲓ· ⲁⲩⲱ ⲡⲉⲧ ϣⲓⲛⲉ ⲛⲁ-",
+      "ϭⲓⲛⲉ· ⲁⲩⲱ ⲡⲉⲧ ⲧⲱϩⲙ̅ ⲥⲉⲛⲁⲟⲩⲱⲛ ⲛⲁϥ·",
+      "Ⲁⲩⲱ ⲟⲛ ϫⲉ ϩⲱⲃ ⲛⲓ̈ⲙ ⲉⲧⲉⲧⲛⲁⲁⲓ̈ⲧⲉⲓ̈ ⲙ̅ⲙⲟⲟⲩ ϩⲙ̅ ⲡⲁ",
+      "ⲣⲁⲛ ⲛ̅ⲧⲙ̅ ⲡⲁ ⲉⲓⲱⲧ ⲥⲉⲛⲁϣⲱⲡⲉ ⲛⲏⲧⲛ̅· ϥϫⲱ",
+      "Ⲟⲛ ⲙ̅ⲙⲟⲥ· ⲛ̅ϭⲓ ⲡⲙⲉⲗⲟⲅⲣⲁⲫⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ ⲇⲁ̅ⲇ̅ ϫⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "coming after every soul until they give up their spirit in misery. When he went to Ierousalēm (Jerusalem) to worship the cross of our Saviour and his life-giving tomb, on the seventeenth of the month Thoout (Thoth), he searched among the books in the library of Ierousalēm, which our holy fathers the apostles had composed and placed there, until he found the account of the angel’s appointing, through an old man, a presbyter of the people of Ierousalēm, when he asked him for the story behind the matter, for the matter weighed on him.",
+    "He spoke also about the theologian and virgin, the holy apostle Saint Iōhannēs (John): that he will not taste death until the thrones are set up in the valley of Iōsaphat (Josaphat), which is the place where the last contest of the world will take place. In the peace of God. Amen. Bless us.",
+    "I hear the sweet mouth of my Lord and my God, full of every gladness, crying out to us daily in the holy Gospels: “Everyone who asks will receive, and he who seeks will find, and to him who knocks it will be opened.” And again: “Whatever you ask my Father in my name will be done for you.” And the holy psalmist Daueid (David) says:"
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲁⲓⲁⲧⲟⲩ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ϩⲓ̈ ⲧⲉϩⲓ̈ⲏ | ⲙⲛ̅ ⲛⲉⲧ ⲙⲟⲟϣⲉ ⟦i⟧[Fol. 2b ⲇ̅]⟦/i⟧",
+      "ϩⲙ̅ ⲡⲛⲟⲙⲟⲥ ⲙ̅ ⲡϫ̅ⲥ·",
+      "Ⲛⲁⲓⲁⲧⲟⲩ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲙⲛ̅ ⲛⲉⲧ ϣⲓⲛⲉ ⲛ̅ⲥⲱⲟⲩ·",
+      "Ⲛⲁⲓⲁⲧⲟⲩ ⲛ̅ ⲛⲉⲧ ⲙⲟⲩϣⲧ̅ ⲛ̅ ⲛϥ̅ⲙⲛ̅ⲧ̅ⲙⲛ̅ⲧ̅ⲣⲉ ⲛⲉⲧ",
+      "ϣⲓ̈ⲛⲉ ⲛ̅ⲥⲱϥ ϩⲙ̅ ⲡⲉⲩϩⲏⲧ ⲧⲏⲣϥ̅·",
+      "Ⲁⲩⲱ ⲟⲛ ϫⲉ ⲛⲉⲧ ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡϫⲟⲉⲓⲥ ⲛ̅ⲥⲉⲛⲁϣⲱⲱⲧ ⲁⲛ",
+      "ⲛ̅ⲁⲅⲁⲑⲟⲛ ⲛⲓⲙ·",
+      "Ⲁϣ ⲛⲉ ⲛⲉⲧ ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡϫⲟⲉⲓⲥ :— Ⲱ ⲛⲁⲙⲉⲣⲁⲧⲉ·",
+      "ⲥⲱⲧⲙ̅ ϩⲛ̅ ⲟⲩϯ ϩⲧⲏϥ ⲱ ⲙ̅ ⲙⲁⲓ̈ ⲥⲱⲧⲙ̅· Ⲛⲉⲧ ϣⲓⲛⲉ",
+      "ⲛ̅ⲥⲁ ⲡϫⲟⲉⲓⲥ ⲡⲉ ⲣⲱⲙⲉ ⲛⲓⲙ ⲉϥⲙⲉⲗⲏⲧⲁ ⲙ̅ ⲡⲉϥⲛⲟ-",
+      "ⲙⲟⲥ ⲙⲛ̅ ⲛⲉϥⲉⲛⲧⲟⲗⲏ ⲙⲛ̅ ⲛⲉϥⲇⲓⲕⲁⲓⲱⲙⲁ ⲙ̅ ⲡⲉ-",
+      "ϩⲟⲟⲩ ⲙⲛ̅ ⲧⲉⲩϣⲏ ⲕⲁⲧⲁ ⲡⲉⲧ ⲥⲏϩ ϫⲉ ⲛ̅ⲛⲉ ⲡⲛⲟⲙⲟⲥ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲥⲛ̅ ⲧⲉⲕⲧⲁⲡⲣⲟ̅ ⲉ ⲃⲟⲗ· ⲁⲩⲱ ⲟⲛ ϫⲉ ϣϣⲉ",
+      "ⲉ ⲣⲱⲙⲉ ⲛⲓⲙ ⲛ̅ | ⲭⲣⲓⲥϯⲁⲛⲟⲥ ⲉ ⲙⲉϩ ϩⲏⲧϥ̅ ⲉ ⲃⲟⲗ ⟦i⟧[Fol. 3a ⲉ̅]⟦/i⟧",
+      "ϩⲛ̅ ⲛ̅ⲕⲁⲣⲡⲟⲥ ⲛ̅ ⲛϥ̅ⲥⲡⲟⲧⲟⲩ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩϩⲣⲉ ⲛ̅",
+      "ⲥⲱⲙⲁϯⲕⲟⲛ·",
+      "Ⲛⲉⲧ ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡϫⲟⲉⲓ̈ⲥ ⲛⲉ ⲣⲱⲙⲉ ⲛⲓ̈ⲙ ⲉⲧ ϣⲓⲛⲉ ⲛ̅ⲥⲁ",
+      "ⲡⲧⲁϩⲟ ⲉ ⲣⲁⲧϥ̅ ⲛ̅ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉⲩⲟⲩⲱⲛϩ̅",
+      "ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲩⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "Ⲛⲉⲧ ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡϫⲟⲉⲓⲥ ⲡⲉ ⲣⲱⲙⲉ ⲛⲓⲙ ⲉⲧ ϣⲓⲛⲉ ⲛ̅ⲥⲁ",
+      "ⲛϥ̅ⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲉⲧ ϥⲓ̈ ⲙ̅ ⲡⲣⲟⲟⲩϣ ⲛ̅ ⲛⲉⲩϩⲓ̈ⲥⲉ· ⲛ̅ⲧ",
+      "ⲁⲩϣⲟⲡⲟⲩ ⲛ̅ⲥⲉⲕⲁⲁⲩ ϩⲛ̅ ⲛⲉⲕⲕⲗⲏⲥⲓ̈ⲁ·",
+      "Ⲛⲉⲧ ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡϫⲟⲉⲓⲥ ⲡⲉ ⲣⲱⲙⲉ ⲛⲓⲙ ⲉϥϯ ⲁⲅⲁⲡⲏ ϩⲓ̈",
+      "ⲡⲣⲟⲥⲫⲟⲣⲁ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϩⲙ̅ ⲡⲉⲩⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲕⲁⲧⲁ ⲧⲉϥϭⲟⲙ·",
+      "Ⲛⲉⲧ ϣⲓⲛⲉ ⲛⲥⲁ ⲡϫⲥ̅ | ⲛⲉ ⲣⲱⲙⲉ ⲛⲓ̈ⲙ ⲉϥⲟ̅ ⲙ̅ ⲙⲁⲓ̈ ⟦i⟧[Fol. 3b ⲋ̅]⟦/i⟧",
+      "ϣⲙ̅ⲙⲟ̅· ⲙ̅ ⲙⲁⲓ̈ ϩⲏⲏⲕⲉ· ⲉϥϯ ϩⲓ̈ⲱⲟⲩ ⲛ̅ ⲛⲉⲧ ⲕⲏ ⲕⲁ",
+      "ϩⲏⲩ ϩⲙ̅ ⲡϣⲁ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲕⲁⲧⲁ",
+      "ⲧⲉϥϭⲟⲙ· Ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ϭⲉ ⲛⲁⲥⲛⲏⲩ ⲛⲁⲙⲉⲣⲁⲧⲉ",
+      "ⲙⲁⲣⲛ̅ϯ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲡⲟⲩⲁ ⲡⲟⲩⲁ",
+      "ⲕⲁⲧⲁ ⲧⲉϥϭⲟⲙ· Ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ϭⲉ ⲛⲁⲥⲛⲏⲩ ⲛⲁⲙⲉ-",
+      "ⲣⲁⲧⲉ· ⲙⲁⲣⲛ̅ϯ ϩⲛ̅ ⲟⲩϩⲏⲧ ⲉϥⲥⲟⲩⲧⲱⲛ ⲙⲛ̅ ⲟⲩⲡⲓⲥϯⲥ",
+      "ⲉⲥϫⲏⲕ· ⲉ ⲃⲟⲗ ϫⲉ ⲕⲁⲥ ⲉⲛⲛⲁϭⲛ̅ⲧⲟⲩ ⲉ ⲣⲟⲛ ϩⲙ̅",
+      "ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡⲉⲛϭⲙ̅ ⲡϣⲓⲛⲉ·"
+     ]
+    }
+   ],
+   "ours": [
+    "“Blessed are those who are blameless in the way, who walk in the law of the Lord. Blessed are those who search his testimonies, who seek him with their whole heart.” And again: “Those who seek the Lord will not lack any good thing.”",
+    "Who are those who seek the Lord? O my beloved, listen attentively, you who love to hear. Those who seek the Lord are everyone who meditates on his law and his commandments and his ordinances day and night, as it is written, “Let not the law of God depart from your mouth.” And again, every Christian must fill his heart with the fruit of his lips, as with food for the body. Those who seek the Lord are everyone who seeks out the appointing of the angels of God, and makes known their holy commemoration. Those who seek the Lord are everyone who seeks out his saints, who takes care of the record of the sufferings they endured and has it set in the churches. Those who seek the Lord are everyone who gives a love-offering or an offering to God on their holy commemoration, each according to his means. Those who seek the Lord are everyone who is hospitable and loves the poor, who clothes the naked on the feast of the saints, each according to his means.",
+    "For this reason, my beloved brothers, let us honour the day of the saints, each according to his means. For this reason, my beloved brothers, let us give with an upright heart and a perfect faith, so that we may find them on the day of our visitation."
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 4a ⲓ̅ⲅ̅]⟦/i⟧ Ⲡⲉⲛⲥ̅ⲏ̅ⲣ̅ ⲧⲁⲙⲟ̅ ⲙ̅ⲙⲟⲛ ϩⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ϫⲉ ⲡⲉⲧ ⲛⲁⲧⲥⲉ ⲟⲩⲁ ⲛ̅ ⲛⲉⲓ ⲕⲟⲩⲓ ⲛ̅ ⲟⲩϫⲱ ⲙ̅ ⲙⲟⲩ",
+      "ⲛ ⲱⲣϣ̅ ⲙ̅ⲙⲁⲧⲉ ⲉ ⲡⲣⲁⲛ ⲛ̅ ⲟⲩⲙⲁⲑⲏⲧⲏⲥ· ϩⲁⲙⲏⲛ",
+      "ϯϫⲱ |",
+      "⟦i⟧[Three leaves wanting]⟦/i⟧",
+      "ϩⲁⲑⲏ ⲛ̅ ⲟⲩϩⲃ̅ⲇⲟⲙⲁⲥ ⲛ̅ϩⲟⲟⲩ ⲉ ⲧⲣⲉ ⲡϣⲁ ⲉⲓ̈",
+      "Ⲁⲩⲱ ⲛ̅ ⲧⲉⲓ ϩⲉ ⲁⲛⲃⲱⲕ ⲉ ⲡⲙⲁⲣⲧⲩⲣⲓ̈ⲟⲛ ⲛ̅ ⲧⲉⲑⲉⲟⲧⲟ-",
+      "ⲕⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ ⲙⲁⲣⲓ̈ⲁ ⲡⲁⲓ̈ ⲛ̅ⲧⲁⲩⲕⲟⲧϥ̅ ⲛⲁⲥ ϩⲙ̅",
+      "ⲡⲉⲓ̈ⲁ ⲛ̅ ⲓⲱⲥⲁⲫⲁⲧ ⲁⲛϫⲓ̈ ⲙ̅ ⲡⲉⲥⲙⲟⲩ ⲁⲛϣⲗ̅ⲏⲗ̅ ⲙⲛ̅",
+      "ⲛⲉ ⲛⲧⲁⲩⲉⲓ ⲉ ⲡϣⲁ· Ⲁⲩⲱ ⲛ̅ ⲧⲉⲓ̈ ϩⲉ ⲁϥⲡⲓⲣⲟⲟⲩϣ",
+      "ⲛ̅ ⲧⲉⲡⲣⲟⲥⲫⲟⲣⲁ· ⲁⲛⲥⲩⲛⲁⲅⲉ ⲙⲛ̅ ⲡⲗⲁⲟⲥ ⲧⲏⲣϥ̅ ⲙ̅",
+      "ⲡⲉϩⲟⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲁ ⲡⲟⲩⲁ ⲡⲟⲩⲁ· ⲃⲱⲕ ⲉ ⲡⲉϥⲏⲓ̈",
+      "ⲉⲛ̅ϭⲱϣⲧ̅ ⲉ ⲃⲟⲗ ϩⲏⲧϥ̅ ⲙ̅ ⲡϣⲁ·",
+      "Ⲁⲛⲟⲕ ⲇⲉ ⲁⲓϩⲙⲟⲟⲥ ϩⲛ̅ ⲧⲉⲕⲕⲗⲏⲥⲓ̈ⲁ :— Ⲉⲧⲉⲓ ⲉⲛϩⲙⲟⲟⲥ",
+      "ⲁϥϯⲡⲉϥⲟⲩⲟⲓ ⲉ ⲣⲟⲓ ⲛ̅ϭⲓ ⲟⲩⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ ⲛ̅ ϩⲗ̅ⲗⲟ̅",
+      "ⲉ ⲡⲉϥⲣⲁⲛ ⲡⲉ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ Ⲉϥⲁⲝⲓⲟⲩ ⲙ̅ⲙⲟⲓ̈ ⲉϥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ ϫⲉ ⲉϣⲱⲡⲉ ⲁ ⲡⲉⲕϩⲙ̅ϩⲁⲗ ϩⲉ ⲉⲩϩⲙⲟⲧ ⲙ̅ⲡⲉⲕ",
+      "⟦i⟧[Fol. 4b ⲓ̅ⲇ̅]⟦/i⟧ ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲙⲁⲣⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲛ̅ ⲉⲓ̈|ⲱⲧ ⲉⲓ̈ ϣⲁ ⲡⲏⲓ",
+      "ⲙ̅ ⲡⲉⲕϩⲙ̅ϩⲁⲗ ⲛ̅ⲧⲛ̅ⲁⲡⲟⲗⲁⲩⲉ ⲙ̅ ⲡⲉⲕⲥⲙⲟⲩ·",
+      "Ⲁⲛⲟⲕ ⲇⲉ ⲛ̅ ⲧⲉⲣ ⲓ̈ⲛⲁⲩ ⲉ ⲧⲉϥⲛⲟϭ ⲙ̅ ⲙⲛ̅ⲧ̅ⲙⲁⲓ ⲣⲱⲙⲉ",
+      "ⲙⲛ̅ ⲧⲉϥⲣⲙ̅ⲣⲁϣ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲁⲓⲧⲱⲟⲩⲛ ⲁⲓ̈ⲃⲱⲕ ⲛⲙ̅ⲙⲁϥ ⲁⲛⲟⲕ ⲙⲛ̅ ⲛⲉⲧ ⲛⲙ̅ⲙⲁⲓ̈·",
+      "ⲉ ⲁϥϫⲓⲧⲛ̅ ⲉ ϩⲣⲁⲓ̈ ⲉⲩⲙⲁ· ⲛ̅ⲧⲡⲉ ϩⲙ̅ ⲡⲉϥⲏⲓ· ⲁⲛ-",
+      "ϣⲗⲏⲗ ⲁⲛϩⲙⲟⲟⲥ ⲕⲁⲧⲁ ⲧⲉⲛⲧⲟⲗⲏ ⲙ̅ ⲡⲉⲛⲥ̅ⲏ̅ⲣ̅· ⲁⲩⲱ",
+      "ⲁϥⲉⲓⲣⲉ ⲉ ⲣⲟⲛ ⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲇⲉⲓⲡⲛⲟⲛ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲉⲧ",
+      "ⲙ̅ⲙⲁⲩ· ⲉ ⲃⲟⲗ ϫⲉ ⲛⲉ ⲟⲩⲙⲁⲓ̈ ⲣⲱⲙⲉ ⲡⲉ ⲉ ⲡⲉϩⲟⲩⲟ",
+      "ⲉ ϩⲟⲩⲛ ⲉⲛϣⲙ̅ⲙⲟ· ⲙⲛ̅ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧ ⲛⲁϭⲟⲓⲗⲉ ⲉ",
+      "ⲧⲉⲕⲕⲗⲏⲥⲓⲁ ⲛ̅ⲑⲉ ⲙ̅ ⲡⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ ⲁⲃⲣⲁϩⲁⲙ·",
+      "Ϩⲧⲟⲟⲩⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ϥϣⲱⲡⲉ· ⲁⲛϣⲁϫⲉ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ",
+      "⟦i⟧[Fol. 5a ⲓ̅ⲉ̅]⟦/i⟧ ⲉ ⲧⲃⲉ ⲛ̅ϭⲟⲙ ⲙⲛ̅ ⲛⲉϣⲡⲏⲣⲉ ⲛ̅ⲧⲁ | ⲡⲉⲛⲥ̅ⲏ̅ⲣ̅ ⲁⲁⲩ",
+      "ⲙⲛ̅ ⲑⲉ ⲛ̅ⲧⲁ ⲛⲓ̈ⲟⲩⲇⲁⲓ̈ ⲛ̅ ⲁⲧ ⲛⲟⲩⲧⲉ· ⲥⲣ̅ⲟ̅ⲩ̅ ⲙ̅ⲙⲟϥ ⲉ",
+      "ⲧⲃⲉ ⲡⲉⲩⲕⲱϩ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟϥ· Ⲁⲩⲱ ⲛ̅ ⲧⲉⲓ̈ ϩⲉ ⲡⲉϫⲁⲓ̈",
+      "ⲙ̅ ⲡϩⲗ̅ⲗⲟ ⲙ̅ ⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ· ϫⲉ ⲡⲁ ϣⲏⲣⲉ ⲉⲧ",
+      "ⲧⲁⲓⲏⲩ ⲙ̅ⲡⲉ ⲡϫⲱⲱⲙⲉ ⲙ̅ ⲡⲧⲁϩⲟ ⲉ ⲣⲁⲧϥ̅ ⲛ̅ ⲁⲃⲃⲁ-"
+     ]
+    }
+   ],
+   "ours": [
+    "Our Saviour told us in the holy Gospel, “Whoever gives one of these little ones a cup of cold water to drink in the name of a disciple, truly I say …”",
+    "[Three leaves of the manuscript are missing here.]",
+    "… a week before the feast was to come. And so we went to the martyr-shrine of the holy Mother of God, Maria (Mary), which they built for her in the valley of Iōsaphat; we received her blessing and prayed with those who had come for the feast. Then the offering was made, and we held the synaxis with all the people that day, and each went to his home to wait for the feast. But I stayed sitting in the church.",
+    "While we were sitting there, an old presbyter named Iōhannēs made his way over to me and asked me, “If your servant has found favour in your sight, let my lord father come to your servant’s house, and we will enjoy your blessing.” When I saw his great love for people and his meekness, like an angel of God, I rose and went with him, I and those who were with me. He took us up to an upper room in his house; we prayed and sat down, as our Saviour commanded, and he made a great dinner for us that day. For he was a great lover of people, above all of strangers and of everyone who came to stay near the church, like the patriarch Abraham.",
+    "When evening came, we talked together about the mighty works and wonders our Saviour did, and how the godless Jews crucified him because of their envy of him. And so I said to the old presbyter, “My honoured son, has the book of the appointing of Abbatōn,"
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲱⲛ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡⲙⲟⲩ ⲉⲓ ⲉ ⲧⲟⲟⲧⲕ̅ ϩⲛ̅ ⲛⲉⲓ",
+      "ϫⲱⲱⲙⲉ ⲧⲏⲣⲟⲩ· ϫⲉ ⲉⲓⲉⲡⲓⲑⲩⲙⲉⲓ ⲉ ⲣⲟϥ ⲛ̅ⲧⲁⲉⲓ̈ⲙⲉ",
+      "ⲉ ⲑⲉ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲁⲁϥ ⲛ̅ⲣ̅ⲣⲟ ⲉϫⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲣⲱⲙⲉ",
+      "ⲧⲏⲣⲥ̅ ⲙⲛ̅ ⲡⲥⲱⲛ̅ⲧ̅ ⲧⲏⲣϥ̅ ⲛ̅ⲧ ⲁϥⲧⲁⲙⲓ̈ⲟϥ· ⲙⲛ̅ ⲑⲉ",
+      "ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲁⲁϥ ⲛ̅ ϩⲟⲧⲉ ϩⲓ̈ ϣⲧⲟⲣⲧⲣ̅ Ⲉϥⲛⲏⲩ",
+      "ⲁⲩⲱ ⲉϥⲃⲏⲕ ⲛ̅ⲥⲁ ⲯⲩⲭⲏ ⲛⲓ̈ⲙ ϣⲁⲛⲧ ⲟⲩϯ ⲙ̅",
+      "ⲡⲉⲡⲛⲁ̅",
+      "Ⲁⲩⲱ ⲡⲉϫⲁϥ ⲛⲁⲓ̈ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲛ̅ϭⲓ ⲡϩⲗ̅ⲗⲟ̅ ⲙ̅ ⲡⲣⲉⲥⲃⲩ-",
+      "ⲧⲉⲣⲟⲥ ϩⲛ̅ ⲟⲩϩⲟ̅ ⲉϥ|ⲙⲏϩ ⲛ̅ ⲭⲁⲣⲓ̈ⲥ ϫⲉ ⲕⲁⲗⲱⲥ ⲁϥ- ⟦i⟧[Fol. 5b ⲓ̅ⲋ̅]⟦/i⟧",
+      "ϫⲟⲟⲥ ⲛ̅ϭⲓ ⲡⲉⲛⲥⲁϩ ⲧⲏⲣⲛ̅ ⲡⲉⲭⲥ̅ ϩⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓ̈ⲟⲛ",
+      "ⲉⲧ ⲟⲩⲁⲁⲃ· ϫⲉ ⲡⲉⲧ ϣⲓⲛⲉ ϥⲛⲁϭⲓⲛⲉ· ⲁⲩⲱ ⲡⲉⲧ",
+      "ⲧⲱϩⲙ̅ ⲥⲉⲛⲁⲟⲩⲱⲛ ⲛⲁϥ· ⲁⲩⲱ ⲡⲉⲧ ⲁⲓ̈ⲧⲉⲓ̈ ϥⲛⲁϫⲓ̈·",
+      "Ⲛ̅ⲧⲟⲕ ⲇⲉ ⲱ ⲡⲁ ⲉⲓⲱⲧ ⲉⲧ ⲟⲩⲁⲁⲃ ⲁⲕϣⲓⲛⲉ ⲁⲕϭⲓⲛⲉ",
+      "ⲁⲕⲧⲱϩⲙ̅ ⲁⲩⲟⲩⲱⲛ ⲛⲁⲕ ⲁⲕⲁⲓ̈ⲧⲉⲓ̈ ⲁⲕϫⲓ̈· Ⲡϫⲟⲉⲓⲥ",
+      "ⲛⲁϫⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲕⲁⲓ̈ⲧⲏⲙⲁ ⲛ̅ⲧ ⲁⲕⲁⲓ̈ⲧⲉⲓ̈ ⲙ̅-",
+      "ⲙⲟϥ·",
+      "Ⲁⲛⲟⲕ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ⲓⲥⲱⲧⲙ̅ ⲉ ⲛⲁⲓ̈ ⲛ̅ ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡϩⲗ̅ⲗⲟ",
+      "ⲙ̅ ⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ ⲁⲓ̈ⲉⲩⲭⲁⲣⲓ̈ⲥⲧⲉⲓ̈ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϫⲉ",
+      "ⲙ̅ⲡⲉ ϥⲗⲩⲡⲏ ⲙ̅ⲙⲟⲓ̈ ϩⲛ̅ ⲗⲁⲁⲩ ⲛ̅ϩⲱⲃ ⲉⲧ ⲉⲓ̈ϣⲓ̈ⲛⲉ",
+      "ⲛ̅ⲥⲱⲟⲩ ⲉ ⲃⲟⲗ ϩⲓ̈ ⲧⲟⲟⲧϥ̅· ⲁⲩⲱ ⲛ̅ ⲧⲉⲓ̈ ϩⲉ ⲁϥⲉⲓ̈ⲛⲉ",
+      "ⲙ̅ⲙⲟϥ ϣⲁ ⲣⲟⲓ̈·",
+      "Ⲁⲩⲱ ⲛ̅ ⲧⲉⲣⲉ ϥⲉⲓ ⲉ ⲧⲟⲟⲧ ⲁⲓ̈ⲣⲁ|ϣⲉ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱϥ ⟦i⟧[Fol. 6a ⲓ̅ⲍ̅]⟦/i⟧",
+      "ⲛ̅ϩⲟⲩⲟ ⲉⲩⲛⲟϭ ⲙ̅ ⲙⲛ̅ⲧ̅ⲣⲙ̅ⲙⲁⲟ̅ ⲉⲛⲁϣⲱⲥ· ⲁⲓⲱϣ",
+      "ⲉ ⲃⲟⲗ ϩⲱ ⲙⲛ̅ ⲡⲣⲉϥⲯⲁⲗⲗⲉⲓ̈ ⲇ̅ⲁ̅ⲇ̅· ⲁⲩⲱ ⲡⲣ̅ⲣⲟ̅",
+      "ⲛ̅ ⲇⲓ̈ⲕⲁⲓ̈ⲟⲥ· ϫⲉ ϯⲛⲁⲧⲉⲗⲏⲗ ⲉϫⲙ̅ ⲡⲉⲕϣⲁϫⲉ ⲛ̅ⲑⲉ ⲙ̅",
+      "ⲡⲉ ⲛⲧ ⲁϥϭⲛ̅ ϩⲁϩ ⲛ̅ ϣⲱⲗ· ⲁⲛⲟⲕ ⲇⲉ ⲁⲓⲱϣ ⲛ̅ ϩⲏⲧϥ̅·",
+      "ⲁⲓ̈ϭⲛ̅ⲧϥ̅ ⲉϥⲥⲏϩ ⲛ̅ ⲧⲉⲓ̈ ϩⲉ·",
+      "Ϫⲉ ⲁⲥϣⲱⲡⲉ ϩⲙ̅ ⲡⲧⲣⲉ ⲡⲉⲛⲥ̅ⲏ̅ⲣ̅ ⲧⲛⲟⲩⲛⲉ ⲧⲏⲣⲥ̅ ⲛ̅",
+      "ⲧⲙⲛ̅ⲧ̅ⲁⲅⲁⲑⲱⲥ ϫⲉⲕ ϩⲱⲃ ⲛⲓ̈ⲙ ⲉ ⲃⲟⲗ· ⲛ̅ⲧⲉ ⲛⲉϩⲟⲟⲩ",
+      "ⲛ̅ ⲧⲉϥⲁⲛⲁⲗⲩⲙⲯⲓ̈ⲥ ϫⲱⲕ ⲉ ⲃⲟⲗ· ⲉ ⲧⲣⲉ ϥⲃⲱⲕ ⲉ",
+      "ϩⲣⲁⲓ ϣⲁ ⲡϥ̅ⲉⲓ̈ⲱⲧ· ⲁϥⲧⲁⲗⲉ ⲧⲟⲟⲧϥ̅ ⲉϫⲙ̅ ⲡⲟⲩⲁ",
+      "ⲡⲟⲩⲁ ⲛ̅ ⲛⲉϥⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· Ⲁϥϣⲗⲏⲗ ⲉ",
+      "ϩⲣⲁⲓ̈ ⲉ ϫⲱⲟⲩ· ⲉ ⲧⲣⲉ ϥϫⲟⲟⲩ ⲥⲟⲩ ⲉ ⲃⲟⲗ ⲉ ⲡⲕⲟⲥ-",
+      "ⲙⲟⲥ ⲧⲏⲣϥ̅· ⲉⲧⲁϣⲉⲟⲉⲓϣ ⲛ̅ ⲧⲉϥⲁⲛⲁⲥⲧⲁⲥⲓⲥ | ⲉⲧ ⟦i⟧[Fol. 6b ⲓ̅ⲏ̅]⟦/i⟧"
+     ]
+    }
+   ],
+   "ours": [
+    "the angel of death, not come into your hands among all these books? For I long to know how God made him king over all mankind and the whole creation he made, and how God made him fearful and terrifying, coming and going after every soul until they give up the spirit.”",
+    "At once the old presbyter said to me, with a face full of grace, “Well did the Saviour of us all, Christ, say in the holy Gospel, ‘He who seeks will find, and to him who knocks it will be opened, and he who asks will receive.’ And you, my holy father, have sought and found, have knocked and it has been opened to you, have asked and received. The Lord will grant the request you have made.” When I heard this from the old presbyter, I gave thanks to God, for he had not grieved me in anything I sought from him. And so he brought it to me. When it came into my hands I rejoiced over it more than over great riches, and cried out with Daueid the psalmist, the righteous king, “I will rejoice over your word like one who has found great spoil.” I read in it, and found it written thus:",
+    "It came to pass, when our Saviour had finished the whole work of his goodness, and the days of his taking up were fulfilled, that he was to go up to his Father. He laid his hand on each one of his holy apostles and prayed over them, to send them out into the whole world to preach his holy resurrection"
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲟⲩⲁⲁⲃ ⲛ̅ ⲛ̅ϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ⲁϥⲙⲟϩⲟⲩ ⲛ̅ϭⲟⲙ ϩⲓ̈ ⲡⲛⲁ̅",
+      "ⲉϥⲟⲩⲁⲁⲃ· ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲩ· ϫⲉ",
+      "Ⲛ̅ϭⲟⲙ ⲙⲛ̅ ⲛⲉϣⲡⲏⲣⲉ ⲛ̅ⲧ ⲁⲓ̈ⲁⲁⲩ· ⲧⲉⲧⲛⲁⲁⲩ ϩⲱⲧ",
+      "ⲧⲏⲩⲧⲛ̅· ⲧⲉⲧⲛⲁⲧⲁⲗⲉ ⲧⲟⲟⲧ ⲧⲏⲩⲧⲛ̅ ⲉϫⲛ̅ ⲛⲉⲧ ϣⲱⲛⲉ",
+      "ⲛ̅ⲥⲉⲙ̅ⲧⲟⲛ· Ⲧⲉⲧⲛⲁϩⲱⲙ ⲉϫⲛ̅ ⲛ̅ϩⲟϥ ⲙⲛ̅ ⲛ̅ⲟⲩⲱϩⲉ·",
+      "Ⲧⲉⲧⲛⲁϥⲓ ⲛ̅ ϩⲉⲛϩⲟϥ ϩⲛ̅ ⲛⲉⲧⲛ̅ϭⲓϫ· ⲉⲧⲉⲧⲛ̅ϣⲁⲛⲥⲱ",
+      "ⲛ̅ⲟⲩⲡⲁϩⲣⲉ ⲙ̅ⲙⲟⲩ ⲛⲥ̅ⲛⲁⲣ̅ ⲃⲟⲟⲛⲉ ⲛⲏⲧⲛ̅ ⲁⲛ·",
+      "Ⲛⲉⲧ ⲛⲁⲡⲓⲥⲧⲉⲩⲉ ⲉ ⲣⲟⲓ̈ ⲙⲛ̅ ⲡⲁ ⲉⲓⲱⲧ ⲛ̅ ⲁⲅⲁⲑⲟⲥ ⲙⲛ̅",
+      "ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲡⲁⲡϯⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲉ ⲡⲣⲁⲛ ⲙ̅",
+      "ⲡⲉⲓ̈ⲱⲧ ⲙⲛ̅ ⲡϣⲏⲣⲉ· ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ· ϣⲁⲓⲕⲱ",
+      "ⲛⲁⲩ ⲉ ⲃⲟⲗ ϩⲱ· Ⲛⲉⲧ ⲛⲁⲡⲓⲥⲧⲉⲩⲉ ⲁⲛ ⲥⲉⲛⲁⲧϭⲁⲓⲟⲟⲩ",
+      "⟦i⟧[Fol. 7a ⲓ̅ⲑ̅]⟦/i⟧ ⲉ ⲡⲙⲟⲩ ⲙ̅ ⲙⲉϩ ⲥⲛⲁⲩ· | ⲃⲱⲕ ϩⲛ̅ ⲟⲩⲉⲓ̈ⲣⲏⲛⲏ· ⲧⲁ",
+      "ⲉⲓⲣⲏⲛⲏ ⲉⲧⲉ ⲧⲱⲓ̈ ⲧⲉ ⲉⲥⲉϣⲱⲡⲉ ⲛⲙ̅ⲙⲏⲧⲛ̅· ⲁⲛⲟⲕ ⲇⲉ",
+      "ⲛ̅ ϯⲛⲁⲗⲟ̅ ⲁⲛ ⲉⲓⲙⲟⲟϣⲉ ⲛⲙ̅ⲙⲏⲧⲛ ϣⲁ ϩⲣⲁⲓ̈ ⲉ",
+      "ⲧⲥⲩⲛⲧⲉⲗⲓ̈ⲁ ⲙ̅ ⲡⲉⲓ̈ ⲁⲓ̈ⲱⲛ·",
+      "Ⲧⲟⲧⲉ ⲡϩⲁⲅⲓⲟⲥ ⲡⲉⲧⲣⲟⲥ ⲡⲛⲟϭ ⲛ̅ ⲁⲡⲟⲥⲧⲟⲗⲟⲥ· ⲡⲉ-",
+      "ⲥⲧⲩⲗⲗⲟⲥ ⲛ̅ ⲧⲉⲕⲕⲗⲏⲥⲓ̈ⲁ· ⲁⲩⲱ ⲡⲟⲓⲕⲟⲛⲟⲙⲟⲥ ⲛ̅",
+      "ⲧⲙ̅ⲛ̅ⲧ̅ⲉⲣⲟ ⲛ̅ ⲙ̅ ⲡⲏⲩⲉ ⁛— Ⲁϥⲟⲩⲱϣⲃ̅ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ",
+      "ⲛⲁϥ ϫⲉ ⲡⲉⲧ ⲕ̅ⲟⲩⲉϣ ϫⲓ̈ⲧϥ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲥ· ϫⲓ̈ⲧϥ̅",
+      "ⲁⲩⲱ ⲡⲉⲧ ⲕ̅ⲟⲩⲉϣ ⲛⲟϫϥ̅ ⲉ ⲃⲟⲗ ⲛⲟϫϥ̅·",
+      "Ⲡⲉϫⲁϥ ⲟⲛ ⲙ̅ ⲡⲥ̅ⲏ̅ⲣ̅· ϫⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲁⲩⲱ ⲡⲁ ⲛⲟⲩⲧⲉ·",
+      "Ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲕⲧⲁⲙⲟⲛ ⲉ ϩⲱⲃ ⲛⲓ̈ⲙ ⲛ̅ⲧⲁⲛⲁⲓ̈ⲧⲉⲓ̈ ⲙ̅-",
+      "ⲙⲟⲟⲩ ⲉ ⲃⲟⲗ ϩⲓ̈ ⲧⲟⲟⲧⲕ̅ ⲙ̅ⲡⲉ ⲕϩⲉⲡ ⲗⲁⲁⲩ ⲉ ⲣⲟⲛ·",
+      "⟦i⟧[Fol. 7b ⲕ̅]⟦/i⟧ ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲁⲩⲱ ⲡⲁ ⲛⲟⲩⲧⲉ | Ⲉⲓⲥ ϩⲏⲏⲧⲉ",
+      "ⲉⲕⲧⲛ̅ⲛⲟⲟⲩ ⲙ̅ⲙⲟⲛ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅ ⲉ",
+      "ⲧⲁϣⲉⲟⲉⲓϣ ⲛ̅ⲧⲉⲕⲁⲛⲁⲥⲧⲁⲥⲓⲥ ⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅ ⲛ̅ϩⲉⲑⲛⲟⲥ",
+      "ⲧⲏⲣⲟⲩ ⲛ̅ϭⲟⲙ ⲙⲛ̅ ⲛⲉϣⲡⲏⲣⲉ ⲛ̅ⲧⲁⲕⲁⲁⲩ ⲁⲛⲛⲁⲩ",
+      "ⲉ ⲣⲟⲟⲩ ϩⲛ̅ ⲛⲉⲛⲃⲁⲗ ⲙⲛ̅ ⲛⲉⲧⲛ̅ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲟⲩ ⲁⲩⲱ",
+      "ⲁⲕⲟⲩⲟⲛϩⲟⲩ ⲉ ⲣⲟⲛ ⲧⲏⲣⲟⲩ· ϣⲁ ϩⲣⲁⲓ̈ ⲉ ⲧⲉⲕⲙⲁⲁⲩ",
+      "ⲙ̅ ⲡⲁⲣⲑⲉⲛⲟⲥ ⲙⲛ̅ ⲡⲉⲕϫⲡⲟ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ⁛—",
+      "Ⲁⲩⲱ ⲕⲥⲟⲟⲩⲛ ⲡⲁ ϫⲟⲉⲓⲥ· ϫⲉ ⲟⲩⲛ̅ ϩⲁϩ ⲙ̅ ⲙⲁⲓ ϯ ⲧⲱⲛ",
+      "ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ϩⲓ̈ ⲁⲡⲓⲥⲧⲟⲥ ⲥⲉⲛⲁϣⲓⲛⲉ ⲛ̅ⲥⲁ ϩⲱⲃ ⲛⲓ̈ⲙ",
+      "ⲉ ⲃⲟⲗ ϩⲓ̈ ⲧⲟⲟⲧⲛ̅· Ⲉⲛⲟⲩⲱϣ ϫⲉ ⲕⲁⲥ ⲉⲛⲉϭ ⲛ̅ⲑⲉ",
+      "ⲛ̅ⲁⲡⲟⲗⲟⲅⲓ̈ⲍⲉ ⲛⲁⲩ ϩⲛ̅ ϩⲱⲃ ⲛⲓⲙ· ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ϫⲥ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "to all the nations. He filled them with power and the Holy Spirit, saying to them, “The mighty works and wonders that I have done, you too will do. You will lay your hands on the sick, and they will recover. You will tread on serpents and scorpions. You will take up serpents in your hands; if you drink a deadly drug, it will do you no harm. Those who believe in me and in my good Father and the Holy Spirit, baptize them in the name of the Father and the Son and the Holy Spirit, and I too will forgive them. Those who do not believe will be condemned to the second death. Go in peace. My peace, which is my own, will be with you; and I will not cease to walk with you until the end of this age.”",
+    "Then the holy Petros (Peter), the great apostle, the pillar of the Church and the steward of the kingdom of heaven, answered him, “Whom you wish to bring in, bring in; and whom you wish to cast out, cast out.” He said again to the Saviour, “My Lord and my God, see, you have told us everything we asked of you; you have hidden nothing from us. Now, my Lord and my God, you are sending us out into the whole world to preach your holy resurrection to all the nations. The mighty works and wonders you have done we have seen with our eyes, together with those we have heard of, and you have revealed them all to us, down to your virgin mother and your holy birth. And you know, my Lord, that there are many quarrelsome people in the world, and unbelievers, who will question us about everything. We want to be able to find a way to answer them on every point. So now, my Lord,"
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉⲛⲟⲩⲱϣ ⲉ ⲧⲣⲉ ⲕⲧⲁⲙⲟⲛ ⲉ ⲡⲉϩⲟⲟⲩ ⲛ̅ⲧⲁⲕⲧⲁϩⲟ̅ ⲉ",
+      "ⲣⲁⲧϥ̅ ⲛ̅ ⲁⲃⲃⲁⲧⲱⲛ ⲛ̅ ⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡⲙⲟⲩ ⲙⲛ̅ ⲑⲉ ⲛ̅ⲧ-",
+      "ⲁⲕⲁⲁϥ ⲛ̅ϩⲟⲧⲉ | ϩⲓ̈ ϣⲧⲟⲣⲧⲣ̅ ⲉϥⲛⲏⲩ ⲛ̅ⲥⲁ ⲯⲩⲭⲏ ⟦i⟧[Fol. 8a ⲕ̅ⲁ̅]⟦/i⟧",
+      "ⲛⲓ̈ⲙ ϣⲁⲛⲧ ⲟⲩϯ ⲙ̅ ⲡⲉⲩⲡⲛⲁ̅·",
+      "Ϫⲉ ⲕⲁⲥ ⲉⲛⲉⲧⲁϣⲉⲟⲉⲓϣ ⲙ̅ⲙⲟϥ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲣⲱⲙⲉ ⲧⲏⲣⲥ̅",
+      "ⲛ̅ⲑⲉ ⲛ̅ⲛⲉϥϣⲃⲏⲣ ⲁⲅⲅⲉⲗⲟⲥ ⲧⲏⲣⲟⲩ ⲛ̅ⲧⲁⲕⲧⲁⲙⲓ̈ⲟⲟⲩ",
+      "ⲉ ⲁⲕⲧⲁⲙⲟⲛ ⲉ ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡⲉⲩⲧⲁϩⲟ ⲉ ⲣⲁⲧϥ̅· ⲁⲩⲱ",
+      "ⲟⲛ ϫⲉ ⲕⲁⲥ ⲣ̅ϣⲁⲛ ⲛ̅ⲣⲱⲙⲉ ⲥⲱⲧⲙ̅ ⲉ ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡϥ̅-",
+      "ⲧⲁϩⲟ̅ ⲉ ⲣⲁⲧϥ̅ ⲛⲥⲉⲣ̅ ϩⲟⲧⲉ ⲛ̅ⲥⲉⲙⲉⲧⲁⲛⲟⲓ̈ ⲛ̅ⲥⲉϯ ⲁⲅⲁⲡⲏ",
+      "ϩⲓ̈ ⲙⲛ̅ⲧ̅ⲛⲁ ϩⲙ̅ ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡⲉϥⲣ̅ ⲡⲙⲉⲉⲩⲉ· ⲛ̅ⲑⲉ ⲙ̅",
+      "ⲙⲓ̈ⲭⲁⲏⲗ ⲙⲛ̅ ⲅⲁⲃⲣⲓⲏⲗ ⲛ̅ⲧⲉ ⲛⲉⲩⲯⲩⲭⲏ ϩⲉ ⲉⲩⲛⲁ·",
+      "ⲙⲛ̅ ⲟⲩⲁⲛⲁⲡⲁⲩⲥⲓⲥ ϩⲙ̅ ⲡⲉϩⲟⲟⲩ ⲛ̅ ⲧⲉⲕⲁⲛⲁⲥⲧⲁⲥⲓⲥ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ",
+      "Ⲡⲥ̅ⲏ̅ⲣ̅ ⲇⲉ ⲡⲁⲛⲁϩⲱⲱⲣ ⲉⲧ ⲙⲏϩ ⲛ̅ⲛⲁ ϩⲓ̈ ⲙⲛ̅ⲧ̅ϣⲁⲛ|- ⟦i⟧[Fol. 8b ⲕ̅ⲃ̅]⟦/i⟧",
+      "ϩⲧⲏϥ ⲛⲓ̈ⲙ ⲡⲙⲁⲓ̈ ⲡⲉⲧ ⲛⲁⲛⲟⲩϥ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲉϥ-",
+      "ⲡⲗⲁⲥⲙⲁ ⲙ̅ⲡⲉ ϥⲟⲩⲱϣ ⲉ ⲗⲩⲡⲏ ⲙ̅ⲙⲟⲛ ϩⲛ̅ ⲗⲁⲁⲩ",
+      "ⲛ̅ϩⲱⲃ ⲉⲧ ⲟⲩⲛⲁⲁⲓ̈ⲧⲉⲓ̈ ⲙ̅ⲙⲟⲟⲩ ⲉ ⲃⲟⲗ ϩⲓ̈ ⲧⲟⲟⲧⲛ̅·",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉ ⲱ ⲛⲉ ⲛⲧ ⲁⲓⲥⲟⲧⲡⲟⲩ ⲟⲩⲧⲉ ⲡⲕⲟⲥⲙⲟⲥ",
+      "ⲧⲏⲣϥ̅ ⲛ̅ ϯⲛⲁϩⲉⲡ ⲗⲁⲁⲩ ⲁⲛ ⲉ ⲣⲱⲧⲛ̅· Ⲁⲗⲗⲁ ϯⲛⲁⲧⲁ-",
+      "ⲙⲱⲧⲛ̅ ⲉ ⲑⲉ ⲛ̅ⲧⲁ ⲡⲁ ⲉⲓⲱⲧ· ⲧⲁϩⲟϥ ⲉ ⲣⲁⲧϥ̅ ⲉϫⲙ̅",
+      "ⲡⲥⲱⲛⲧ̅ ⲧⲏⲣϥ̅· ⲛ̅ⲧ ⲁϥⲧⲁⲙⲓ̈ⲟϥ· ⲉ ⲃⲟⲗ ϫⲉ ⲁⲛⲟⲕ",
+      "ⲙⲛ̅ ⲡⲁ ⲉⲓⲱⲧ ⲁⲛⲟⲛ ⲟⲩⲁ· ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧⲁ ⲫⲓ̈ⲗⲓ̈ⲡⲡⲟⲥ",
+      "ϫⲟⲟⲥ ⲛⲁⲓ̈ ϫⲉ ⲡϫⲥ̅ ⲙⲁⲧⲥⲁⲃⲟⲛ ⲉ ⲡⲉⲕⲉⲓ̈ⲱⲧ ⲁⲩⲱ ϩⲱ",
+      "ⲉ ⲣⲟⲛ",
+      "Ⲡⲉϫⲁⲓ̈ ⲛⲁϥ ϫⲉ ⲙ̅ ⲡⲉⲟⲩⲟⲉⲓϣ ⲧⲏⲣϥ̅ ⲉⲕⲛⲙ̅ⲙⲁⲓ̈ ⲙ̅ⲡⲉ",
+      "ⲕⲥⲟⲩⲱⲛⲧ̅ ⲱ ⲫⲓ̈ⲗⲓ̈ⲡⲡⲉ· ⲡⲉ ⲛⲧ ⲁϥⲛⲁⲩ ⲉ ⲣⲟⲓ ⲁϥ-",
+      "ⲛⲁⲩ | ⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲡⲓⲥⲧⲉⲩⲉ ϫⲉ ϯ ϩⲙ̅ ⲡⲁ ⲉⲓⲱⲧ ⲁⲩⲱ ⟦i⟧[Fol. 9a ⲕ̅ⲅ̅]⟦/i⟧",
+      "ⲡⲁ ⲉⲓⲱⲧ ⲛ̅ ϩⲏⲧ· ⲉϣⲱⲡⲉ ⲙ̅ⲙⲟⲛ ⲡⲓⲥⲧⲉⲩⲉ ⲛⲉϥ-",
+      "ϩⲃⲏⲩⲉ· ⲧⲉⲛⲟⲩ ϭⲉ ⲱ ⲛⲁⲙⲉⲗⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲛⲁⲓ̈",
+      "ⲛ̅ⲧ ⲁⲓⲥⲟⲧⲡⲟⲩ ⲟⲩⲧⲉ ⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅ ⲛ̅ ϯⲛⲁϩⲉⲡ",
+      "ⲗⲁⲁⲩ ⲁⲛ ⲉ ⲣⲱⲧⲛ̅·",
+      "Ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ⲡⲁ ⲉⲓⲱⲧ ⲧⲁⲙⲓⲉ ⲧⲡⲉ ⲙⲛ̅ ⲡⲕⲁϩ",
+      "ⲙⲛ̅ ⲛⲉⲧ ⲛ̅ϩⲏⲧⲟⲩ ⲧⲏⲣⲟⲩ· Ⲁϥϫⲟⲟⲥ ⲁⲩϣⲱⲡⲉ ⲧⲏ-",
+      "ⲣⲟⲩ· ⲉⲓⲧⲉ ⲁⲅⲅⲉⲗⲟⲥ ⲉⲓⲧⲉ ⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ⲙⲛ̅ ⲛⲉ-"
+     ]
+    }
+   ],
+   "ours": [
+    "we want you to tell us the day on which you appointed Abbatōn, the angel of death, and how you made him fearful and terrifying, coming after every soul until they give up their spirit; so that we may preach him to all mankind, just as with all his fellow angels whom you created, for you have told us the days on which they were appointed. And also so that, when people hear the day of his appointing, they may fear and repent and give love-offerings and alms on the day of his commemoration, as they do for Michaēl (Michael) and Gabriēl (Gabriel), and their souls may find mercy and rest on the day of your holy resurrection.”",
+    "The Saviour, the merciful one, full of mercy and all long-suffering, who loves what is good for the creature he has formed, did not wish to grieve us in anything we asked of him. He said to them, “O you whom I have chosen out of the whole world, I will hide nothing from you. I will tell you how my Father appointed him over the whole creation he made; for I and my Father are one. As Philippos (Philip) said to me, ‘Lord, show us your Father, and it is enough for us.’ I said to him, ‘All this time I have been with you, and you have not known me, Philippos? He who has seen me has seen my Father. Believe that I am in my Father and my Father in me; or else believe because of his works.’ Now then, O my holy members, whom I have chosen out of the whole world, I will hide nothing from you.",
+    "“It came to pass, when my Father had made heaven and earth and all that is in them — he spoke, and they all came into being, whether angels or archangels or the"
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲭⲉⲓⲣⲟⲩⲃⲉⲓ̈ⲛ ⲙⲛ̅ ⲛ̅ⲥⲉⲣⲁⲫⲉⲓⲛ· [ⲙⲛ̅] ⲛⲉⲑⲣⲟⲛⲟⲥ ⲙⲛ̅",
+      "ⲙ̅ ⲙⲛ̅ⲧ̅ϫⲟⲉⲓⲥ ⲛ̅ⲁⲣⲭⲏ ⲙⲛ̅ ⲛⲉⲝⲟⲩⲥⲓ̈ⲁ ⲙⲛ̅ ⲛ̅ϭⲟⲙ",
+      "ⲧⲏⲣⲟⲩ ⲛⲙ̅ ⲡⲏⲩⲉ· ⲙⲛ̅ ⲧⲉⲥⲧⲣⲁϯⲁ ⲧⲏⲣⲥ̅ ⲛ̅ ⲧⲡⲉ·",
+      "Ⲡⲕⲁϩ ⲇⲉ ⲟⲛ ⲁϥⲧⲁⲙⲓ̈ⲟ ⲛ̅ⲛⲉⲑⲩⲣⲓⲟⲛ ⲙⲛ̅ ⲛ̅ϫⲁⲧⲃⲉ",
+      "⟦i⟧[Fol. 9b ⲕ̅ⲇ̅]⟦/i⟧ ⲙⲛ̅ ⲛ̅ⲧⲃ̅ⲛⲟ|ⲟⲩⲉ· ⲙⲛ̅ ⲛ̅ϩⲁⲗⲁ[ⲁⲧⲉ] ⲙⲛ̅ ⲛⲉⲧ ⲕⲓ̈ⲙ ⲧⲏ-",
+      "ⲣⲟⲩ ϩⲓ̈ ϫⲱϥ· Ⲁϥⲧⲱⲱϭⲉ ⲟⲛ ⲛ̅ ⲟⲩⲡⲁⲣⲁⲇⲉⲓ̈ⲥⲟⲥ ϩⲙ̅",
+      "ⲡⲥⲁ ⲛ ⲙ̅ ⲙⲁ ⲛ̅ ϣⲁ· Ⲁϥⲛⲁⲩ ⲛ̅ϭⲓ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲉ ⲡⲕⲟⲥ-",
+      "ⲙⲟⲥ ⲧⲏⲣϥ̅ ⲉϥⲟ ⲛ̅ ϫⲁⲓⲉ· ⲉⲙⲛ̅ ⲡⲉⲧ ⲣ̅ ϩⲱⲃ ⲉ ⲣⲟϥ",
+      "Ⲡⲉϫⲁϥ ⲛ̅ϭⲓ ⲡⲁ ⲉⲓ̈ⲱⲧ ϫⲉ ⲙⲁⲣⲛ̅ ⲧⲁⲙⲓ̈ⲟ ⲛ̅ ⲟⲩⲣⲱⲙⲉ",
+      "ⲕⲁⲧⲁ ⲛⲉⲛⲉⲓⲛⲉ ⲙⲛ̅ ⲧⲉⲛϩⲓ̈ⲕⲱⲛ· ⲧⲁⲣⲉϥϭⲱ ⲉϥⲥⲙⲟⲩ",
+      "ⲉ ⲣⲟⲛ· ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲙⲛ̅ ⲧⲉⲩϣⲏ· ⲁⲩⲱ ⲛ̅ⲥⲉⲉⲓ̈ⲙⲉ",
+      "ϫⲉ ⲧϭⲓϫ ⲙ̅ ⲡϫⲟⲉⲓⲥ· ⲧⲉ ⲛⲧ ⲁⲥⲧⲁⲙⲓ̈ ⲉ ⲛⲁⲓ̈ ⲧⲏ-",
+      "ⲣⲟⲩ ϫⲉ ⲁⲛⲟⲕ ϯϣⲟⲟⲡ ⲙ̅ ⲡⲁⲧⲉ ⲛⲁⲓ̈ ϣⲱⲡⲉ· ⲁϥ-",
+      "ⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛ̅ ⲟⲩⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ϭⲓ ⲡⲁ ⲉⲓ̈ⲱⲧ ϫⲉ ⲃⲱⲕ",
+      "ϩⲙ̅ ⲡⲁ ⲟⲩⲱϣ ⲙⲛ̅ ⲡⲁ ⲟⲩⲉϩⲥⲁϩⲛⲉ· ⲉ ⲡⲕⲁϩ ⲛ̅",
+      "ⲉⲇⲉⲙ ⲛⲅ̅ ⲉⲓⲛⲉ ⲛⲁⲓ̈ ⲛⲟⲩⲕⲁϩ ⲙ̅ ⲡⲁⲣⲑⲉⲛⲓⲕⲟⲛ·",
+      "⟦i⟧[Fol. 10a ⲕ̅ⲉ̅]⟦/i⟧ ⲛ̅ⲧⲁⲧⲁⲙⲓ̈ⲟ ⲛ̅ ⲟⲩⲣⲱⲙⲉ ⲕⲁⲧⲁ ⲛⲉⲛ|ⲉⲓⲛⲉ ⲙⲛ̅ ⲧⲉⲛϩⲓ̈-",
+      "ⲕⲱⲛ· ⲧⲁⲣⲉϭⲱ ⲉϥⲥⲙⲟⲩ ⲉ ⲣⲟⲛ· ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲙⲛ̅",
+      "ⲧⲉⲩϣⲏ·",
+      "Ⲡⲁⲅⲅⲉⲗⲟⲥ ⲇⲉ ⲁϥⲃⲱⲕ ⲉ ⲡⲕⲁϩ ⲛ̅ ⲉⲇⲉⲙ· ⲕⲁⲧⲁ",
+      "ⲡⲟⲩⲉϩⲥⲁϩⲛⲉ ⲙ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ Ⲁϥⲁϩⲉ ⲣⲁⲧϥ̅ ⲉϫⲙ̅ ⲡⲟⲙⲉ",
+      "ⲁϥⲥⲟⲟⲩⲧⲛ̅ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲉϥϭⲓϫ ⲉ ϫⲓ̈ⲧϥ̅ ϣⲁ ⲡⲁ ⲉⲓ̈ⲱⲧ·",
+      "Ⲁϥⲱϣ ⲉ ⲃⲟⲗ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϩⲛ̅ ⲟⲩⲛⲟϭ",
+      "ⲛ̅ ⲥⲙⲏ ⲛ̅ϭⲓ ⲡⲟⲙⲉ ϫⲉ ϯⲱⲣⲕ̅ ⲉ ⲣⲟⲕ ⲙ̅ ⲡⲉ ⲛⲧ",
+      "ⲁϥⲧⲛ̅ⲛⲟⲟⲩⲕ ϣⲁ ⲣⲟⲓ Ⲉϣⲱⲡⲉ ϣⲁⲕϫⲓ̈ⲧ ϣⲁ ⲣⲟϥ",
+      "ⲛϥ̅ⲡⲗⲁⲥⲥⲉ ⲙ̅ⲙⲟⲓ ⲛ̅ⲧⲁϣⲱⲡⲉ ⲛ̅ ⲟⲩⲣⲱⲙⲉ· ⲙⲛ̅ ⲟⲩ-",
+      "ⲯⲩⲭⲏ ⲉⲥⲟⲛϩ̅ ⲛ̅ⲧⲉ ϩⲉⲛⲛⲟϭ ⲛ̅ ⲛⲟⲃⲉ· ϣⲱⲡⲉ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ ϩⲏⲧ· Ⲟⲩⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲙ̅ ⲡⲟⲣⲛⲓ̈ⲁ ϩⲓ̈ ⲕⲁⲧⲁⲗⲁⲗⲓ̈ⲁ",
+      "ϩⲓ̈ ⲕⲱϩ ϩⲓ̈ ⲙⲟⲥⲧⲉ ϩⲓ̈ ϯⲧⲱⲛ ⲛⲁϣⲱⲡⲉ ⲉ ⲃⲟⲗ ϩⲓ̈",
+      "⟦i⟧[Fol. 10b ⲕ̅ⲋ̅]⟦/i⟧ ⲧⲟⲟⲧϥ̅· Ⲟⲩⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ ⲣ̅ⲉϥϩⲱⲧⲃ̅ ϩⲓ̈ ⲣⲉϥⲡⲉ | ϩⲧ̅",
+      "ⲥⲛⲟϥ ⲉ ⲃⲟⲗ ⲛⲁϣⲱⲡⲉ ⲉ ⲃⲟⲗ ϩⲓ̈ ⲧⲟⲟⲧϥ̅",
+      "Ⲥⲉⲛⲁⲛⲟⲩϫⲉ ⲙ̅ⲙⲟⲓ̈ ⲛ̅ⲛⲉⲩϩⲟⲟⲣ ⲙⲛ̅ ⲛⲉϣⲁⲩ ⲙⲛ̅ ⲛ̅ϣⲏⲓ",
+      "ⲙⲛ̅ ⲛ̅ϣⲱⲧⲉ· ⲙⲛ̅ ⲙ̅ⲙⲟⲩⲛⲉⲓⲟⲟⲩⲉ· ϩⲁ ⲑⲏ ⲙ̅ ⲡⲁ",
+      "ⲟⲩⲟⲉⲓϣ· Ⲉ ⲡϩⲁⲏ ⲇⲉ ⲛ̅ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ⲥⲉⲛⲁⲛⲟϫⲧ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "cherubim and seraphim, thrones and lordships, principalities and authorities, and all the powers in heaven, and the whole army of heaven. He made the earth too, with the wild beasts and the reptiles and the creeping things, and the birds and everything that moves upon it. And he planted a paradise in the east.",
+    "“My Father saw the whole world lying desert, with no one to work it. My Father said, ‘Let us make a man after our likeness and our image, so that he may go on blessing us day and night, and so that people may know that it was the hand of the Lord that made all these things; for I existed before these came to be.’ My Father commanded an angel, ‘Go, by my will and my command, to the land of Edem, and bring me some virgin earth, so that I may make a man after our likeness and our image, to bless us day and night.’",
+    "“The angel went to the land of Edem, as my Father had commanded. He stood upon the clay and stretched out his hand to take it to my Father. At once the clay cried out with a loud voice, ‘I adjure you by him who sent you to me: if you take me to him and he forms me, and I become a man and a living soul, great sins will come forth from me. A multitude of fornication, slander, envy, hatred and quarrelling will come forth from him. A multitude of murderers and shedders of blood will come forth from him. They will throw me to the dogs and the swine, into pits and cisterns and pools (?), before my time. And at the end of all this they will cast me"
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉⲛⲕⲟⲗⲁⲥⲓⲥ ⲛ̅ⲥⲉⲕⲟⲗⲁⲍⲉ ⲙ̅ⲙⲟⲓ̈ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲙⲛ̅",
+      "ⲧⲉⲩϣⲏ ⲕⲁⲁⲧ ⲉ ⲃⲟⲗ ⲛⲁⲕ ⲉⲓ̈ⲛ̅ⲕⲟⲧⲕ̅ ⲉⲓ̈ⲙⲟⲧⲛ̅ :—",
+      "Ⲡⲁⲅⲅⲉⲗⲟⲥ ⲇⲉ ⲙ̅ ⲡϫⲟⲉⲓ̈ⲥ ⲛ̅ ⲧⲉⲣⲉ ϥⲥⲱⲧⲙ̅ ⲉ ⲛⲁⲓ̈ ⲁϥⲣ̅",
+      "ϩⲟⲧⲉ ϩⲏⲧϥ̅ ⲙ̅ ⲡⲣⲁⲛ ⲙ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ· Ⲁϥⲕⲟⲧϥ̅ ⲁϥⲉⲓ̈",
+      "ϣⲁ ⲡⲁ ⲉⲓ̈ⲱⲧ·",
+      "Ⲡⲉϫⲁϥ ϫⲉ ⲡⲁ ϫⲟⲉⲓ̈ⲥ ⲛ̅ⲧ ⲁⲓ̈ⲥⲱⲧⲙ̅ ⲉ ⲡⲉⲕⲣⲁⲛ· ⲉⲧ ϩⲁ",
+      "ϩⲟⲧⲉ ⲙ̅ⲡ ⲉⲓⲉϣ ⲉⲓ̈ⲛⲉ ⲙ̅ⲙⲟϥ ϣⲁ ⲣⲟⲕ· ⲛ̅ⲧⲉⲩⲛⲟⲩ",
+      "ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲙ̅ ⲡⲙⲉϩ ⲥⲛⲁⲩ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲁϥϫⲟⲟⲩϥ",
+      "ϣⲁ ⲣⲟϥ· ⲙⲛ̅ ⲡⲙⲉϩ ϣⲟⲙⲛ̅ⲧ̅ ϣⲁ ϩⲣⲁⲓ̈ ⲉ ⲡⲙⲉϩ",
+      "ⲥⲁϣϥ̅ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ⲡ ⲟⲩⲉϣ | ϩⲱⲛ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟϥ· ⲉ ⟦i⟧[Fol. 11a ⲕ̅ⲍ̅]⟦/i⟧",
+      "ⲃⲟⲗ ϫⲉ ⲛⲉϥⲱⲣⲕ̅ ⲉ ⲣⲟⲟⲩ ⲛ̅ϩⲉⲛⲛⲟϭ ⲛ̅ⲁⲛⲁϣ ⲛ̅ϩⲟⲧⲉ·",
+      "Ⲛ̅ ⲧⲉⲣⲉ ⲡⲁ ⲉⲓⲱⲧ ⲇⲉ ⲛⲁⲩ ϫⲉ ⲙ̅ⲡ ⲟⲩⲉϣ ⲉⲛⲧϥ̅ ϣⲁ",
+      "ⲣⲟϥ· ⲁϥⲧⲛ̅ⲛⲟⲟⲩ· ⲙ̅ ⲙⲟⲩⲣⲓⲏⲗ ⲡⲁⲅⲅⲉⲗⲟⲥ ϣⲁ ⲣⲟϥ·",
+      "ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁϥ ϫⲉ ⲃⲱⲕ ϩⲙ̅ ⲡⲁ ⲟⲩⲉϩⲥⲁϩⲛⲉ ⲉ",
+      "ⲡⲕⲁϩ ⲛ̅ ⲉⲇⲉⲙ ⲛⲅ̅ ⲉⲓⲛⲉ ⲛⲁⲓ ⲛ̅ ⲟⲩⲟⲙⲉ ⲙ̅ ⲡⲁⲣⲑⲉⲛⲓ-",
+      "ⲕⲟⲛ ⲛ̅ⲧⲁⲡⲗⲁⲥⲥⲉ ⲙ̅ⲙⲟϥ ⲛ̅ ⲟⲩⲣⲱⲙⲉ· ⲕⲁⲧⲁ ⲡⲁ",
+      "ⲉⲓ̈ⲛⲉ ⲙⲛ̅ ⲧⲁ ϩⲓ̈ⲕⲱⲛ ⲧⲁⲣⲉϥⲥⲙⲟⲩ ⲉ ⲣⲟⲛ ⲙ̅ ⲡⲉϩⲟⲟⲩ",
+      "ⲙⲛ̅ ⲧⲉⲩϣⲏ·",
+      "Ⲛ̅ ⲧⲉⲣⲉ ϥⲃⲱⲕ ⲇⲉ ϣⲁ ⲣⲟϥ ⲛ̅ϭⲓ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡϫⲟⲉⲓⲥ",
+      "ⲁϥⲁϩ ⲉ ⲣⲁⲧϥ̅ ϩⲓ̈ ϫⲱϥ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ϭⲟⲙ ⲙⲛ̅ ⲟⲩ-",
+      "ⲧⲁϫⲣⲟ̅ ⲙⲛ̅ ⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛ̅ⲧⲉ ⲡϫⲟⲉⲓⲥ· Ⲁϥⲥⲟⲟⲩⲧⲛ̅",
+      "ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲉϥϭⲓ̈ϫ ⲉ ϫⲓ ⲙ̅ⲙⲟϥ ⁛—",
+      "Ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁϥⲱϣ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲥⲙⲏ ⲛ̅ϭⲓ ⲡⲟⲙⲉ",
+      "ϫⲉ ϯⲱⲣⲕ̅ ⲉ ⲣⲟⲕ ⲙ̅ | ⲡⲉ ⲛⲧⲁϥⲥⲉⲛⲧ̅ ⲧⲡⲉ· ⲙⲛ̅ ⟦i⟧[Fol. 11b ⲕ̅ⲏ̅]⟦/i⟧",
+      "ⲡⲕⲁϩ ⲙⲛ̅ ⲛⲉⲧ ⲛ̅ϩⲏⲧⲟⲩ ⲧⲏⲣⲟⲩ· Ⲉ ϣⲱⲡⲉ ϣⲁⲕϩⲱⲛ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲓ̈ ⲉ ϫⲓ̈ⲧ ϣⲁ ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲙⲟⲩⲣⲓⲏⲗ ⲇⲉ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ⲡⲉ ϥⲣ̅ϩⲟⲧⲉ ϩⲏⲧϥ̅ ⲙ̅ ⲡⲣⲁⲛ",
+      "ⲙ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲉϥⲥⲱⲧⲙ̅ ⲉ ⲣⲟϥ ⲟⲩⲇⲉ ⲙ̅ⲡⲉ ϥϣⲛ̅ϩⲧⲏϥ",
+      "ϩⲁ ⲣⲟϥ· ⲁⲗⲗⲁ ⲁϥϯ ⲡⲉϥⲟⲩⲟⲓ ⲉ ⲣⲟϥ ⲁϥⲁⲙⲁϩⲧⲉ",
+      "ⲙ̅ⲙⲟϥ ϩⲛ̅ ⲟⲩⲙⲛ̅ⲧ̅ⲇⲩⲣⲁⲛⲛⲟⲥ ⲙⲛ̅ ⲟⲩⲙⲛ̅ⲧⲟⲩ-",
+      "ⲁϩⲓ̈ⲏⲧ· ⲁϥⲉⲓⲛⲉ ⲙ̅ⲙⲟϥ ϣⲁ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲁϥⲣⲁϣⲉ ⲉ ϩⲣⲁⲓ̈",
+      "ⲉ ϫⲱϥ· ⲁϥϫⲓ̈ ⲙ̅ ⲡⲟ̅ⲙⲉ ⲛ̅ ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲁⲅⲅⲉⲗⲟⲥ",
+      "ⲁϥⲧⲁⲙⲓ̈ⲟ ⲛ̅ ⲁⲇⲁⲙ· ⲕⲁⲧⲁ ⲡⲉⲛⲉⲓⲛⲉ ⲙⲛ̅ ⲧⲉⲛϩⲓ̈ⲕⲱⲛ·",
+      "ⲁϥⲕⲁⲁϥ ⲉϥⲛⲏϫ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲙⲉ ⲛ̅ ϩⲟⲟⲩ ⲙⲛ̅ ϩⲙⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "into punishments, and they will punish me day and night. Leave me alone, to sleep in peace.’",
+    "“When the angel of the Lord heard this, he was afraid, because of my Father’s name. He turned back, came to my Father and said, ‘My Lord, I heard your fearful name, and I could not bring it to you.’ At once he commanded a second angel and sent him to it, and a third, up to the seventh angel; and none of them could come near it, because it adjured them with great and fearful oaths.",
+    "“When my Father saw that they could not bring it to him, he sent Mouriēl (Muriel) the angel to it, saying to him, ‘Go by my command to the land of Edem and bring me virgin clay, so that I may form it into a man after my likeness and my image, to bless us day and night.’ When the angel of the Lord went to it, he stood over it with great power and firmness, at the command of the Lord, and stretched out his hand to take it. At once the clay cried out with a loud voice, ‘I adjure you by him who created heaven and earth and all that is in them: if you come near me to take me to God …’ But Mouriēl the angel was not afraid when he heard the name of my Father, nor did he pity it. He went straight up to it, seized it with tyranny and harshness (?), and brought it to my Father; and my Father rejoiced over him.",
+    "“He took the clay from the angel’s hand and made Adam after our likeness and our image. He left him lying for forty days and forty"
+   ]
+  },
+  {
+   "n": "10",
+   "label": "Page 10",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ⲟⲩϣⲏ ⲙ̅ⲡⲉ ϥϯ ⲡⲛⲁ̅ ⲉ ⲣⲟϥ· ⲉϥⲁϣⲁϩⲟⲙ ⲉ ϩⲣⲁⲓ̈",
+      "⟦i⟧[Fol. 12a ⲕ̅ⲑ̅]⟦/i⟧ ⲉ ϫⲱϥ ⲙ̅ ⲙⲏⲛⲉ· ϫⲉ ⲟⲩⲛ̅ | ϩⲉⲛⲛⲟϭ ⲛ̅ϩⲓ̈ⲥⲉ ϭⲉⲉⲧⲉ",
+      "ⲡⲁⲓ̈ ⲉⲓ̈ϣⲁⲛϯ ⲡⲛⲁ̅ ⲉ ⲣⲟϥ·",
+      "Ⲡⲉϫⲁⲓ̈ ⲙ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ ϫⲉ ϯ ⲡⲛⲁ̅ ⲉ ⲣⲟϥ ϣⲁⲓϣⲡ̅ⲧⲱⲱⲣⲉ",
+      "ⲙ̅ⲙⲟϥ·",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲓ̈ ⲛ̅ϭⲓ ⲡⲁ ⲉⲓ̈ⲱⲧ ϫⲉ ⲉⲓ̈ϣⲁⲛϯ ⲡⲛⲁ̅ ⲉ ⲣⲟϥ ⲡⲁ",
+      "ϣⲏⲣⲉ ⲙ̅ ⲙⲉⲣⲓ̈ⲧ ⲕⲛⲁϫⲡⲉ ⲃⲱⲕ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲡⲕⲟⲥ-",
+      "ⲙⲟⲥ· ⲛⲅ̅ ϣⲡ̅ ϩⲉⲛⲛⲟϭ ⲛ̅ϩⲓⲥⲉ ⲉ ⲧⲃⲏⲏⲧϥ̅· ϣⲁⲛⲧⲉ",
+      "ⲕⲥⲱⲧⲉ ⲙ̅ⲙⲟϥ· ⲛⲅ̅ ⲕⲧⲟϥ ⲉ ⲧⲉϥⲁⲣⲭⲏ ⲛ̅ⲕⲉ ⲥⲟⲡ·",
+      "Ⲡⲉϫⲁⲓ̈ ⲙ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ· ϫⲉ ϯ ⲡⲛⲁ̅ ⲉ ⲣⲟϥ· ⲁⲛⲟⲕ ϯⲛⲁ-",
+      "ϣⲡ̅ⲧⲱⲱⲣⲉ ⲙ̅ⲙⲟϥ· ⲛ̅ⲧⲁⲃⲱⲕ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲡⲕⲟⲥⲙⲟⲥ",
+      "ⲛ̅ⲧⲁϫⲱⲕ· ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲕⲟⲩⲉϩⲥⲁϩⲛⲉ ⁛—",
+      "Ⲛ̅ ⲧⲉⲣⲉ ϥⲟⲩⲱϣ ⲇⲉ ⲉϯ ⲡⲛⲁ̅ ⲉ ⲣⲟϥ ⲁϥϫⲓ̈ ⲙ̅ ⲡϫⲱⲱⲙⲉ",
+      "⟦i⟧[Fol. 12b ⲗ̅]⟦/i⟧ ⲁϥⲥϩⲁⲓ̈ ⲛ̅ ⲛⲉⲧ ⲛⲁⲉⲓ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧϥ̅ ⲉⲧ ⲛⲁ|ⲃⲱⲕ ⲉ",
+      "ϩⲟⲩⲛ ⲉ ⲧⲙⲛ̅ⲧ̅ⲉⲣⲟ̅· ⲛ ⲙ̅ ⲡⲏⲩⲉ· ⲕⲁⲧⲁ ⲑⲉ ⲉⲧ ⲥⲏϩ",
+      "ϫⲉ ⲛⲁⲓ̈ ⲉⲣⲉ ⲛⲉⲩⲣⲁⲛ ⲥⲏϩ· ⲉ ⲡϫⲱⲱⲙⲉ ⲙ̅ ⲡⲱⲛϩ̅",
+      "ϫⲓ̈ⲛ ⲧⲕⲁⲧⲁⲃⲟⲗⲏ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ· Ⲁⲩⲱ ⲛ̅ ⲧⲉⲓ̈ ϩⲉ ⲁϥϯ",
+      "ⲡⲛⲁ̅ ⲛ̅ ⲱⲛϩ̅ ⲉ ⲣⲟϥ· Ⲁϥⲛⲓ̈ϥⲉ ⲉ ϩⲟⲩⲛ ϩⲙ̅ ⲡⲉϥϩⲟ̅",
+      "ⲛ̅ ⲟⲩⲡⲛⲟⲏ ⲛ̅ ⲱⲛϩ̅ ⲛ̅ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ ⲥⲟⲡ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ",
+      "ϫⲉ ⲱⲛϩ̅· ⲱⲛϩ̅· ⲱⲛϩ̅· ⲕⲁⲧⲁ ⲧⲩⲡⲟⲥ ⲛ̅ ⲧⲁ ⲙⲛ̅ⲧ̅-",
+      "ⲛⲟⲩⲧⲉ ⁛— Ⲁⲩⲱ ⲁϥⲱⲛϩ̅ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁϥϣⲱⲡⲉ ⲛ̅",
+      "ⲟⲩⲯⲩⲭⲏ ⲉⲥⲟⲛϩ̅ ⲕⲁⲧⲁ ⲡⲉⲓⲛⲉ ⲁⲩⲱ ⲕⲁⲧⲁ ⲑⲉⲓ-",
+      "ⲕⲱⲛ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲁⲇⲁⲙ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ϥⲧⲱⲟⲩⲛ ⲉ ϩⲣⲁⲓ̈ ⲁϥⲡⲁϩⲧϥ̅ ⲙ̅",
+      "ⲡⲙ̅ⲧⲟ̅ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲓ̈ⲱⲧ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲡⲁ ϫⲥ̅",
+      "⟦i⟧[Fol. 13a ⲗ̅ⲁ̅]⟦/i⟧ ⲁⲩⲱ ⲡⲁ ⲛⲟⲩⲧⲉ· | ⲁⲕⲧⲣⲁϣⲱⲡⲉ ⲛ̅ ϯϣⲟⲟⲡ ⲁⲛ·",
+      "Ⲁⲩⲱ ⲛ̅ⲧⲉⲓ ϩⲉ ⲁ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲑⲙ̅ⲥⲟϥ ⲉϫⲛ̅ ⲟⲩⲛⲟϭ",
+      "ⲛ̅ⲑⲣⲟⲛⲟⲥ ⲁϥⲕⲱ ϩⲓ̈ ϫⲱϥ ⲛ̅ ⲟⲩⲕⲗⲟⲙ ⲛ̅ ⲉⲟⲟⲩ· ⲙⲛ̅",
+      "ⲟⲩϭⲣⲏⲏⲡⲉ ⲛ̅ ⲣ̅ⲣⲟ̅· Ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛ̅ϭⲓ ⲡⲁ ⲉⲓ̈ⲱⲧ",
+      "ⲉ ⲧⲣⲉ ⲧⲁⲅⲙⲁ ⲛⲓⲙ ⲉⲧ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ ⲉⲓ ⲛ̅ⲥⲉⲟⲩⲱϣⲧ̅",
+      "ⲛⲁϥ· Ⲉⲓ̈ⲧⲉ ⲁⲅⲅⲉⲗⲟⲥ ⲉⲓⲧⲉ ⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ· ⲁ ⲧⲉⲥ-",
+      "ⲧⲣⲁϯⲁ ⲧⲏⲣⲥ̅ ⲛ̅ ⲧⲡⲉ ⲉⲓ ⲁⲩⲟⲩⲱϣⲧ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅",
+      "ϣⲟⲣⲡ̅ ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁⲩⲟⲩⲱϣⲧ̅ ⲛ̅ ⲁⲇⲁⲙ· ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ",
+      "ϫⲉ ⲭⲁⲓ̈ⲣⲉ ⲡⲉⲓⲛⲉ ⲁⲩⲱ ⲑⲉⲓⲕⲱⲛ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⁛—"
+     ]
+    }
+   ],
+   "ours": [
+    "nights without giving him spirit, sighing over him every day and saying, ‘Great sufferings await this one if I give him spirit.’ I said to my Father, ‘Give him spirit; I will be surety for him.’ My Father said to me, ‘If I give him spirit, my beloved Son, you will have to go down into the world and suffer great sufferings for his sake, until you redeem him and bring him back to his beginning once more.’ I said to my Father, ‘Give him spirit. I will be surety for him, and I will go down into the world and fulfil your command.’",
+    "“When he was about to give him spirit, he took the book and wrote in it those who would come forth from him and enter the kingdom of heaven, as it is written, ‘These whose names are written in the book of life from the foundation of the world.’ And so he gave him the spirit of life. He breathed into his face a breath of life three times, saying, ‘Live, live, live, after the pattern of my Godhead.’ At once he lived, and became a living soul after the likeness and the image of God.",
+    "“When Adam rose up, he bowed down before the Father, saying, ‘My Lord and my God, you have brought me into being when I was not.’ And so my Father seated him on a great throne and set on him a crown of glory and a royal sceptre (?). My Father commanded every order in heaven to come and worship him, whether angels or archangels. The whole army of heaven came; they worshipped God first, and after that they worshipped Adam, saying, ‘Hail, likeness and image of God.’"
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Page 11",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁ ⲡⲟⲣⲇⲉⲓⲛⲟⲛ ϩⲱⲱϥ ⲙ̅ ⲡⲁⲣⲭⲏⲡⲗⲁⲥⲙⲁ ⲧⲁϩⲟϥ ⲉ",
+      "ⲧⲣⲉ ϥⲟⲩⲱϣⲧ̅ ⲛⲁϥ ⲡⲉϫⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲛⲁϥ ϫⲉ ⲁⲙⲟⲩ",
+      "ϩⲱⲱⲕ ⲛⲅ̅ ⲟⲩⲱϣⲧ̅ ⲙ̅ ⲡⲁⲉⲓ̈ⲛⲉ ⲙⲛ̅ ⲧⲁϩⲓ̈ⲕⲱⲛ· | Ⲛ̅ⲧⲟϥ ⟦i⟧[Fol. 13b ⲗ̅ⲃ̅]⟦/i⟧",
+      "ⲇⲉ ⲁⲩⲛⲟϭ ⲙ̅ ⲙⲛ̅ⲧ̅ϫⲁⲥⲓϩⲏⲧ· ⲁⲗⲉ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱϥ",
+      "ⲙⲛ̅ ⲟⲩⲙⲛ̅ⲧ̅ ⲁⲧ ϣⲓ̈ⲡⲉ· Ⲡⲉϫⲁϥ ϫⲉ ϣ̅ϣⲉ ⲉ ⲡⲁⲓ̈",
+      "ⲛ̅ⲧⲟϥ ⲛϥ̅ⲉⲓ ⲛϥ̅ⲟⲩⲱϣⲧ̅ ⲛⲁⲓ̈· ϫⲉ Ⲁⲛⲟⲕ ϯϣⲟⲟⲡ",
+      "ⲙ̅ⲡⲁⲧⲉ ϥϣⲱⲡⲉ·",
+      "Ⲛ̅ ⲧⲉⲣⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲛⲁⲩ ⲉ ⲧⲉϥⲛⲟϭ ⲙ̅ ⲙⲛ̅ⲧ̅ϫⲁⲥⲓϩⲏⲧ· ϫⲉ",
+      "ⲁ ⲧⲉϥⲕⲁⲕⲓ̈ⲁ ⲧⲏⲣⲥ̅ ϫⲱⲕ ⲉ ⲃⲟⲗ· ⲙⲛ̅ ⲧϥ̅ⲙⲛ̅ⲧ̅ⲕⲁ-",
+      "ⲕⲟⲩⲣⲅⲟⲥ· ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛ̅ ⲛ̅ⲧⲁⲅⲙⲁ ⲧⲏⲣⲟⲩ ⲛ ⲙ̅",
+      "ⲡⲏⲩⲉ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲩ ϫⲉ ⲁⲙⲏⲓ̈ⲧⲛ̅ ⲛ̅ⲧⲉⲧⲛ̅ϥⲓ̈",
+      "ⲙ̅ ⲡⲉⲭⲁⲣⲧⲏⲥ ϩⲛ̅ ⲧϭⲓϫ ⲙ̅ ⲡϫⲁⲥⲓϩⲏⲧ· ⲛ̅ⲧⲉⲧⲛ̅ϥⲟϣϥ̅",
+      "ⲛ̅ ⲧⲉϥⲡⲁⲛϩⲟⲡⲗⲓ̈ⲁ ⲛ̅ⲧⲉⲧⲛ̅ⲛⲟϫϥ̅ ⲉ ⲡⲉⲥⲏⲧ ⲉϫⲙ̅ ⲡⲕⲁϩ·",
+      "ϫⲉ ⲁ ⲡⲉϥⲟⲩⲟ̅ⲉⲓϣ ϣⲱⲡⲉ· Ⲉⲡⲉⲓ ⲇⲏ ⲛ̅ⲧⲟϥ ⲡⲉ ⲡⲛⲟϭ",
+      "ⲉ ⲣⲟⲟⲩ ⲧⲏⲣⲟⲩ ⲉϥⲟ̅ ⲛ̅ⲁⲡⲉ· ⲉ ϫⲱⲟⲩ· ⲛ̅ⲑⲉ | ⲛ̅ ⟦i⟧[Fol. 14a ⲗ̅ⲅ̅]⟦/i⟧",
+      "ⲟⲩⲣ̅ⲣⲟ̅ ⲉϥⲛⲁϯ ⲛ̅ ⲟⲩⲥⲧⲣⲁⲧⲉⲩⲙⲁ ⲙ̅ ⲙⲁⲧⲟⲓ̈ ⲛ̅ ⲟⲩ-",
+      "ⲥⲧⲣⲁϯⲗⲁⲧⲏⲥ ⲛϥ̅ϣⲱⲡⲉ ⲛ̅ ⲁⲡⲉ ⲉ ϫⲱⲟⲩ ⲉⲣⲉ ⲛⲉⲩⲣⲁⲛ",
+      "ⲥⲏϩ ⲛ̅ ⲧⲟⲟⲧϥ̅·",
+      "Ⲧⲁⲓ̈ ⲧⲉ ⲑⲉ ⲙ̅ ⲡⲉⲓ̈ ⲥⲁ ⲛ ⲕⲣⲟϥ :— Ⲉⲣⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲥϩⲁⲓ̈",
+      "ⲛ̅ ⲧⲟⲟⲧϥ̅· Ⲁⲛⲁⲅⲅⲉⲗⲟⲥ ⲧⲏⲣⲟⲩ ⲥⲱⲟⲩϩ ⲉ ⲣⲟϥ· ⲙ̅ⲡ",
+      "ⲟⲩⲉϣ ϥⲓ̈ ⲙ̅ ⲡⲉⲭⲁⲣⲧⲏⲛ ⲛ̅ ⲧⲟⲟⲧϥ̅ ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ",
+      "ⲛ̅ϭⲓ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲉ ⲧⲣⲉ ⲩⲉⲓⲛⲉ ⲛ̅ ⲟⲩⲁⲥϩϥ̅ ⲉϥⲧⲏⲙ ⲛ̅ⲥⲉ",
+      "ϣⲱⲱⲧ ⲙ̅ⲙⲟϥ ⲉ ⲡⲉⲓ ⲥⲁ ⲙⲛ̅ ⲡⲁⲓ̈ :— Ⲡⲉⲧ ⲛ̅ϩⲟⲩⲛ ϩⲁ",
+      "ⲧⲉϩⲓ̈ⲱⲙⲉ ⲛ̅ ⲧⲉϥϭⲓϫ ⲙ̅ⲡ ⲟⲩⲉϣϥⲓ̈ⲧϥ̅ ⲛ̅ ⲧⲟⲟⲧϥ̅·",
+      "Ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲭⲉⲓ-",
+      "ⲣⲟⲩⲃⲉⲓ̈ⲛ ⲁϥⲣⲁϩⲧϥ̅· ⲁϥⲛⲟϫϥ̅ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲃⲟⲗ ϩⲛ̅",
+      "ⲧⲡⲉ ⲉϫⲙ̅ ⲡⲕⲁϩ | ⲉ ⲧⲃⲉ ⲧⲉϥⲙⲛ̅ⲧ̅ϫⲁⲥⲓ̈ϩⲏⲧ· ⲁϥ- ⟦i⟧[Fol. 14b ⲗ̅ⲇ̅]⟦/i⟧",
+      "ⲟⲩⲱϣϥ̅ ⲙ̅ ⲡⲉϥⲧⲛϩ̅· ⲙⲛ̅ ⲡⲉϥⲥⲡⲓ̈ⲣ· ⲁϥⲁⲁϥ ⲛ̅",
+      "ϭⲱⲃ· ⲛⲉ ⲛⲧⲁϥⲉⲛⲧⲟⲩ ⲉ ⲃⲟⲗ ⲛⲙ̅ⲙⲁϥ ⲁⲩϣⲱⲡⲉ",
+      "ⲛ̅ⲇⲓ̈ⲁⲃⲟⲗⲟⲥ ⲛⲙ̅ⲙⲁϥ· Ⲡⲁ ⲉⲓ̈ⲱⲧ ⲇⲉ ⲁϥⲧⲣⲉ ⲩϫⲓ̈ ⲛ̅",
+      "ⲁⲇⲁⲙ· ⲉ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ ⲉⲩⲯⲁⲗⲗⲉⲓ ϩⲁ ⲧⲉϥ ϩⲏ·",
+      "ⲛ̅ϭⲓ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲁⲩⲕⲁⲁϥ ⲙ̅ⲙⲁⲩ ⲁϥϭⲱ",
+      "ⲉϥⲥⲙⲟⲩ ⲉ ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲁⲇⲁⲙ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ϥϣⲱⲡⲉ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ ⲙⲁⲩⲁⲁϥ"
+     ]
+    }
+   ],
+   "ours": [
+    "“Then it came to the turn of the first-formed one, to worship him. My Father said to him, ‘Come, you too, and worship my likeness and my image.’ But a great pride and shamelessness came over him. He said, ‘It is fitting that this one should come and worship me, for I existed before he came into being.’",
+    "“When my Father saw his great pride — that all his wickedness and his malice had come to their fullness — he commanded all the orders of heaven, saying to them, ‘Come, take the document out of the hand of the proud one, strip him of his armour, and cast him down to the earth, for his time has come.’ For he was the greatest of them all, and head over them; as a king gives an army of soldiers to a general, and he becomes head over them, and their names are written down with him. That is how it was with this deceiver: the angels were written down with him. All the angels gathered against him, but they could not take the document out of his hand. My Father commanded them to bring a sharp sickle and cut him on this side and on that; but what was inside, in the palm of his hand, they could not take from him.",
+    "“At once my Father commanded a great cherub. He struck him and threw him down out of heaven onto the earth, because of his pride. He broke his wing and his side, and made him weak. Those he had brought out with him became devils with him.",
+    "“My Father had Adam taken into paradise, with a multitude of angels singing psalms before him. They left him there, and he went on blessing God. But when Adam was alone in paradise,"
+   ]
+  },
+  {
+   "n": "12",
+   "label": "Page 12",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛϣⲉ ⲛ̅ⲣⲟⲙⲡⲉ ϩⲙ̅ ⲡⲧⲣⲉ ϥϫⲱⲕ ⲇⲉ ⲉ ⲃⲟⲗ ⲛ̅ ⲧϣⲉ",
+      "ⲛ̅ⲣⲟⲙⲡⲉ· ⲉⲣⲉ ⲁⲇⲁⲙ ϣⲟⲟⲡ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ ⲛ̅ⲧⲉ-",
+      "ⲧⲣⲩⲫⲏ ⲉϥϭⲉⲉⲧ ⲙⲁⲩⲁⲁϥ ⲉⲣⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲛⲏⲩ ϣⲁ",
+      "ⲣⲟϥ ⲙ̅ⲙⲏⲏⲛⲉ· ⲡⲉϫⲁϥ ⲛ̅ϭⲓ ⲡⲁ ⲉⲓ̈ⲱⲧ ϫⲉ ⲛⲁⲛⲟⲩⲥ",
+      "ⲁⲛ ⲉ ⲧⲣⲉ ⲡⲣⲱⲙⲉ ϭⲱ ⲙⲁⲩⲁⲁϥ· ⲁⲗⲗⲁ ⲙⲁⲣⲛ̅ⲧⲁ|-",
+      "⟦i⟧[Fol. 15a ⲗ̅ⲉ̅]⟦/i⟧ ⲙⲓ̈ⲟ ⲛⲁϥ ⲛ̅ ⲟⲩⲃⲟⲏⲑⲟⲥ ⲕⲁⲧⲁ ⲣⲟϥ· ⲁϥⲉⲓ̈ⲛⲉ ⲛ̅ⲟⲩ-",
+      "ϩⲓ̈ⲛⲏⲃ ⲉϫⲛ̅ ⲁⲇⲁⲙ· ⲁϥⲱⲃϣ̅ ⲁϥⲉⲓⲛⲉ ⲛ̅ ⲟⲩⲉⲓ ⲛ̅ ⲛⲉϥ-",
+      "ⲃⲉⲧⲥⲡⲓ̈ⲣ· ⲁϥⲙⲁϩⲥ̅ ⲛ̅ⲥⲁⲣⲝ̅ ⲁϥⲧⲁⲙⲓ̈ⲟ ⲛ̅ ⲟⲩⲥϩⲓ̈ⲙⲉ·",
+      "ⲕⲁⲧⲁ ⲡⲧⲩⲡⲟⲥ ⲛ̅ ⲁⲇⲁⲙ·",
+      "Ⲁⲇⲁⲙ ⲛ̅ ⲧⲉⲣⲉ ϥⲛⲉϩⲥⲉ· ⲉ ϩⲣⲁⲓ̈ ϩⲁ ⲡϩⲓ̈ⲛⲏⲃ ⲁϥⲛⲁⲩ ⲉ",
+      "ⲣⲟⲥ Ⲡⲉϫⲁϥ ϫⲉ ⲧⲁⲓ̈ ⲧⲉⲛⲟⲩ ⲟⲩⲕⲉⲉⲥ ⲧⲉ ⲉ ⲃⲟⲗ ϩⲛ̅",
+      "ⲛⲁⲕⲉⲉⲥ ⲁⲩⲱ ⲟⲩⲥⲁⲣⲝ̅ ⲧⲉ ⲧⲁⲓ ⲥⲉⲛⲁⲙⲟⲩⲧⲉ ⲉ ⲣⲟⲥ",
+      "ϫⲉ ⲧⲉⲥϩⲓ̈ⲙⲉ ϫⲉ ⲛ̅ⲧⲁⲩϫⲓ̈ⲧⲥ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲉⲥϩⲟⲟⲩⲧ·",
+      "Ⲉⲡⲉⲓ ⲇⲏ ⲁⲇⲁⲙ ⲡⲉ ⲛⲧⲁϥϯ ⲣⲁⲛ ⲉⲛⲧⲃ̅ⲛⲟⲟⲩⲉ ⲧⲏⲣⲟⲩ",
+      "ⲙⲛ̅ ⲛⲉⲑⲩⲣⲓⲟⲛ ⲙⲛ̅ ⲛ̅ϩⲁⲗⲁⲁⲧⲉ ⲙⲛ̅ ⲍⲱⲟⲛ ⲛⲓ̈ⲙ ⲉⲧ",
+      "ⲕⲓ̈ⲙ ϩⲣⲁⲓ̈ ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ ϣⲁ ϩⲣⲁⲓ ⲉ ⲛⲉⲧ ϩⲛ̅ ⲙ̅ⲙⲟⲩ-",
+      "ⲛⲉⲓⲟⲩⲉ· ⲁⲇⲁⲙ ⲡⲉ ⲛ̅ⲧⲁϥϯ ⲣⲁⲛ ⲉ ⲣⲟⲟⲩ ⲧⲏⲣⲟⲩ",
+      "⟦i⟧[Fol. 15b ⲗ̅ⲋ̅]⟦/i⟧ ⲕⲁⲧⲁ ⲡⲟⲩⲉϩ|ⲥⲁϩⲛⲉ ⲙ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲛ̅ ⲁⲅⲁⲑⲱⲥ·",
+      "Ⲁⲇⲁⲙ ⲇⲉ ⲛ ⲧⲉⲣⲉ ϥϣⲱⲡⲉ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲉⲓⲥⲟⲥ ⲛ̅",
+      "ⲧⲉⲧⲣⲩⲫⲏ ⲛ̅ⲧⲟϥ ⲙⲛ̅ ⲉⲩϩⲁ ⲧⲉϥⲥϩⲓ̈ⲙⲉ ⲛϣⲏⲧ ⲛ̅-",
+      "ⲣⲟⲙⲡⲉ· ⲉⲩⲟ̅ ⲙ̅ ⲡⲁⲣⲑⲉⲛⲟⲥ· ⲉⲩϣⲟⲟⲡ ⲛ̅ⲑⲉ ⲛ̅ ⲛ̅ⲁⲅ-",
+      "ⲅⲉⲗⲟⲥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲙⲛ̅ⲛ̅ⲥⲁ ⲡϫⲱⲕ ⲇⲉ ⲛ̅ ⲥⲛⲁⲩ",
+      "ⲛ̅ϣⲉ ⲛ̅ⲣⲟⲙⲡⲉ ⲉⲩϣⲟⲟⲡ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲉⲓⲥⲟⲥ ⲛ̅ ⲧⲉⲧⲣⲩ-",
+      "ⲫⲏ· Ⲉⲩϩⲁ ⲇⲉ ⲁⲥⲉⲓ̈ ⲉⲥⲡⲁⲣⲁⲅⲉ ⲙ̅ ⲡⲙϩⲓⲧ ⲙ̅",
+      "ⲡⲡⲁⲣⲁⲇⲉⲓⲥⲟⲥ· ϩⲓ̈ⲧⲟⲩⲱϥ ⲙ̅ ⲡϫⲟⲗϫⲗ̅ ⲉ ϫⲓ̈ ⲛ̅ ⲛ̅ⲕⲁⲣ-",
+      "ⲡⲟⲥ ⲛ̅ ⲛ̅ⲧⲃ̅ⲛⲟⲟⲩⲉ· ⲙⲛ̅ ⲛ̅ⲕⲉⲍⲱⲟⲛ ⲧⲏⲣⲟⲩ ⲉ ⲃⲟⲗ ϫⲉ",
+      "ⲁϥϫⲟⲟⲥ ⲛ̅ϭⲓ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲉ ⲧⲣⲉ ⲩϯ ⲛⲁⲩ ⲉ ⲟⲩⲱⲙ",
+      "ⲕⲁⲧⲁ ⲡⲉϥⲟⲩⲉϩⲥⲁϩⲛⲉ· ⲉⲩϫⲓ̈ ⲛ̅ ⲧⲉⲩⲧⲣⲟⲫⲏ ⲛ̅ ⲧⲟⲟⲧϥ̅",
+      "ⲛ̅ ⲁⲇⲁⲙ· ⲙⲛ̅ ⲉⲩϩⲁ·",
+      "⟦i⟧[Fol. 16a ⲗ̅ⲍ̅]⟦/i⟧ Ⲡϩⲟϥ ⲇⲉ ϩⲱⲱϥ· ⲁϥ|ⲉⲓ ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ ⲣⲟⲩϩⲉ· ⲉ ϫⲓ̈",
+      "ⲛ̅ⲧⲉϥⲧⲣⲟⲫⲏ ⲕⲁⲧⲁ ⲧⲉϥⲥⲩⲛⲏⲑⲓ̈ⲁ· Ⲉⲡⲉⲓ ⲇⲏ ⲉⲣⲉ",
+      "ⲫⲟϥ ⲟ̅ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉⲑⲏⲣⲓ̈ⲟⲛ ⲧⲏⲣⲟⲩ· ⲉϥⲙⲟⲟϣⲉ ⲉϫⲛ̅",
+      "ⲛϥ̅ⲟⲩⲣⲏⲏⲧⲉ· ⲛ̅ⲧⲉⲩϩⲉ· ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ ⲇⲉ ⲛⲉϥϣⲟⲟⲡ",
+      "ϩⲓ̈ⲧⲟⲩⲱϥ ⲙ̅ ⲡⲡⲁⲣⲁⲇⲉⲓ̈ⲥⲟⲥ ⲉϥϭⲟⲣϭ̅ ⲉ ⲣⲟⲟⲩ ⲙ̅ ⲡⲉ-"
+     ]
+    }
+   ],
+   "ours": [
+    "for a hundred years. When the hundred years were over, Adam was living in the paradise of delight, alone, and the angels came to him every day. My Father said, ‘It is not good for the man to be alone; let us make him a helper like himself.’ He brought a sleep upon Adam, and he slept. He took one of his ribs, filled it with flesh, and made a woman after the pattern of Adam. When Adam woke from his sleep and saw her, he said, ‘This now is bone of my bones and flesh of my flesh. She will be called woman, because she was taken out of her husband.’ For it was Adam who gave names to all the beasts and the wild animals and the birds and every living thing that moves on the earth, down to the creatures in the waters (?). Adam gave names to them all by the command of my good Father.",
+    "“Adam and his wife Heua lived in the paradise of delight for two hundred years as virgins, living like the angels of God. When the two hundred years in the paradise of delight were over, Heua came, passing along the north side of paradise, beside the fence, to take fruit for the beasts and all the other animals; for my Father had said that they were to be given food by his command, and they received their food from the hand of Adam and Heua. And the serpent came too, at evening, to get its food as it always did; for the serpent was like all the other beasts, walking on its feet as they did. Now the devil was close by the paradise, lying in wait for them day"
+   ]
+  },
+  {
+   "n": "13",
+   "label": "Page 13",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϩⲟⲟⲩ ⲙⲛ̅ ⲧⲉⲩϣⲏ· Ⲛ̅ ⲧⲉⲣⲉ ϥⲛⲁⲩ ⲉ ⲣⲟⲥ ⲙⲁⲩⲁⲁⲥ",
+      "ⲁϥⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲉ ⲡϩⲟϥ ⲡⲉϫⲁϥ ϩⲣⲁⲓ̈ ⲛ̅ ϩⲏⲧϥ̅· ϫⲉ",
+      "ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲓ̈ϩⲉ ⲉ ⲧⲉⲩⲕⲁⲓ̈ⲣⲓ̈ⲁ· ϯⲛⲁϣⲁϫⲉ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲛⲉⲥⲙⲁⲁϫⲉ· ⲧⲁⲛⲁⲩ ϫⲉ ϯⲛⲁⲧⲣⲉ ⲥⲟⲩⲱⲙ ⲉ ⲃⲟⲗ",
+      "ϩⲙ̅ ⲡϣⲏⲛ ⲧⲁⲣⲟⲩ ⲛⲟϫⲟⲩ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲡⲁⲣⲁ-",
+      "ⲇⲓⲥⲟⲥ· ϫⲉ ⲁⲛⲟⲕ ϩⲱⲱⲧ ⲛ̅ⲧⲁⲩⲛⲟϫⲧ̅ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ⲧⲉⲩⲗⲟⲓ̈ϭⲉ·",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲥ· ⲉ ⲃⲟⲗ ϩⲛ̅ ⲣⲱϥ ⲙ̅ ⲫⲟϥ· ϫⲉ ⲉ ⲧⲃⲉ ⲟⲩ",
+      "ⲛ̅ⲧⲉⲧⲛ̅ⲟⲩⲱⲙ ⲁⲛ | ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡϣⲏⲛ ⲉⲧ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⟦i⟧[Fol. 16b ⲗ̅ⲏ̅]⟦/i⟧",
+      "ⲙ̅ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲛ̅ⲑⲉ ⲛ̅ ⲛ̅ϣⲏⲛ ⲧⲏⲣⲟⲩ· ϫⲉ ⲉⲛⲉ-",
+      "ⲥⲱⲟⲩ ⲛ̅ϭⲓ ⲛⲉϥⲕⲁⲣⲡⲟⲥ· Ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ϫⲉ",
+      "ϩⲛ̅ ⲟⲩⲱⲙ ⲁ ⲡϫⲟⲉⲓ̈ⲥ ϫⲟⲟⲥ ⲛⲁⲛ ⲧⲁⲣⲛ̅ⲟⲩⲱⲙ ⲉ",
+      "ⲃⲟⲗ ϩⲛ̅ ϣⲏⲙ ⲛⲓⲙ ⲉⲧ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲉⲓ̈ⲥⲟⲥ ⲉⲓ ⲙⲏ ⲧⲉⲓ̈",
+      "ⲡϣⲏⲛ ⲛ̅ ⲥⲟⲩⲛ̅ ⲡⲡⲉⲧ ⲛⲁⲛⲟⲩϥ ⲙⲛ̅ ⲡⲡⲉⲑⲟⲟⲩ ϩⲙ̅",
+      "ⲡⲉϩⲟⲟⲩ ⲉⲧⲉⲧⲛⲁⲟⲩⲱⲙ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧϥ̅ ϩⲛ̅ ⲟⲩ-",
+      "ⲙⲟⲩⲧⲉ ⲧⲛⲁⲙⲟⲩ·",
+      "Ⲡϩⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲥ ϫⲉ ⲛ̅ⲧⲉⲧⲛⲁⲙⲟⲩ ⲁⲛ· Ⲁⲗⲗⲁ",
+      "ⲧⲉⲧⲛⲁϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉⲓ̈ ⲛⲟⲩⲧⲉ ⲛ̅ⲧⲉⲧⲛ̅ⲉⲓⲙⲉ ⲉ ⲡⲡⲉⲧ",
+      "ⲛⲁⲛⲟⲩϥ ⲙⲛ̅ ⲡⲡⲉⲑⲟⲟⲩ· ⲛ̅ⲧⲉⲧⲛ̅ⲡⲉⲣϫ̅ ⲡⲉⲧ ϩⲟⲗϭ̅",
+      "ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲧ ⲥⲁϣⲉ· Ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ϫⲟⲟⲥ",
+      "ⲛⲏⲧⲛ̅ ⲛ̅ ⲧⲉⲓ̈ ϩⲉ· ϫⲉ | ⲛ̅ⲛⲉⲧⲛ̅ⲟⲩⲱⲙ ⲛ̅ⲧⲉⲧⲛ̅ⲣ̅ ⲑⲉ ⲛ̅ ⟦i⟧[Fol. 17a ⲗ̅ⲑ̅]⟦/i⟧",
+      "ⲛⲓ̈ⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲙ̅ⲡ ϥ̅ⲗⲟ̅ ⲉϥϣⲁϫⲉ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲥ",
+      "ϣⲁⲛⲧ ϥ̅ⲡⲗⲁⲛⲁ ⲙ̅ⲙⲟⲥ ⲛⲥ̅ⲟⲩⲱⲙ· ⲉ ⲃⲟⲗ ϩⲙ̅",
+      "ⲡϣⲏⲛ·",
+      "Ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁⲥϣⲱⲡⲉ ⲉⲥⲕⲏ ⲕⲁ ϩⲏⲩ ⲁⲥⲉⲓⲙⲉ ϫⲉ",
+      "ⲉⲥⲕⲏ ⲕⲁ ϩⲏⲩ· Ⲁⲥϫⲓ̈ ⲛ̅ ϩⲉⲛϭⲱⲱⲃⲉ ⲛ̅ ⲕⲛ̅ⲧⲉ ⲁⲥϩⲱⲃⲥ̅",
+      "ⲙ̅ ⲡⲥ̅ⲕⲱ ⲕⲁ ϩⲏⲩ· Ⲉⲩϩⲁ ⲇⲉ ⲁⲥⲃⲱⲕ ϣⲁ ⲁⲇⲁⲙ·",
+      "ⲁⲇⲁⲙ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ϥⲛⲁⲩ ⲉ ⲣⲟⲥ ⲉⲥⲕⲏ ⲕⲁ ϩⲏⲩ·",
+      "ⲁϥⲗⲩⲡⲏ ⲉⲙⲁⲧⲉ· Ⲁⲩⲱ ⲁϥϣⲱⲡⲉ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅",
+      "ⲙ̅ⲕⲁϩ ⲛ̅ ϩⲏⲧ ⲙⲛ̅ ϩⲉⲛⲣⲙ̅ⲉⲓⲟⲟⲩⲉ ⲉⲛⲁϣⲱⲟⲩ· Ⲡⲉϫⲁϥ",
+      "ⲛⲁⲥ ϫⲉ ⲉ ⲧⲃⲉ ⲟⲩ ⲁⲣϣⲱⲡⲉ ⲛ̅ ⲧⲉⲓ ϩⲉ· ⲉⲓⲥ ϩⲏⲏⲧⲉ",
+      "ⲉⲛⲛⲁⲙⲟⲩ ϫⲓⲛ ⲡⲟ̅ⲟⲩ ⲉ ⲃⲟⲗ· Ⲁⲩⲱ ⲡϫⲟⲉⲓ̈ⲥ ⲛⲁϭⲱⲛⲧ̅",
+      "ⲉ ⲣⲟⲛ ⲛϥ̅ⲛⲟϫⲛ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲡⲁ|ⲣⲁⲇⲉⲓⲥⲟⲥ ⟦i⟧[Fol. 17b ⲙ̅]⟦/i⟧",
+      "Ⲛ̅ⲧⲟⲥ ⲇⲉ ⲡⲉϫⲁⲥ ⲛⲁϥ ϫⲉ ⲁⲙⲟⲩ ⲛⲅ̅ ⲟⲩⲱⲙ ⲣ̅ϣⲁⲛ"
+     ]
+    }
+   ],
+   "ours": [
+    "and night. When he saw her alone, he went into the serpent and said within himself, ‘See, I have found my chance against them. I will speak into her ears and see whether I can make her eat from the tree, so that they are thrown out of paradise; for I too was thrown out because of them.’ He said to her through the serpent’s mouth, ‘Why do you not eat from the tree in the middle of paradise, as from all the trees? For its fruit is sweet.’ She said, ‘Truly, the Lord told us, “Eat from every tree in paradise except the tree of knowing good and evil. On the day you eat from it, you will surely die.”’ The serpent said to her, ‘You will not die. You will be like gods, knowing good and evil, and you will tell the sweet from the bitter. That is why God told you, “Do not eat,” so that you would not become like gods.’ And he did not stop speaking into her ear until he led her astray, and she ate from the tree.",
+    "“At once she became naked, and knew that she was naked. She took fig leaves and covered her nakedness. Heua went to Adam; and when Adam saw her naked, he grieved greatly and was in great grief of heart, with many tears. He said to her, ‘Why have you become like this? See, we will die from this day on, and the Lord will be angry with us and throw us out of paradise.’ She said to him, ‘Come and eat. If"
+   ]
+  },
+  {
+   "n": "14",
+   "label": "Page 14",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲛⲟⲩⲧⲉ ⲁⲡⲉⲓⲗⲏ ⲉ ⲣⲟⲕ ϯⲛⲁⲧⲁⲗⲉ ϩⲱⲃ ⲛⲓ̈ⲙ ⲉ ⲣⲟⲓ̈",
+      "ϩⲁϩⲧⲛ̅ ⲡⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲛ̅ ⲧⲉⲓ̈ ϩⲉ· ⲁϥϫⲓ̈ ⲛ̅ϭⲓ ⲁⲇⲁⲙ",
+      "ⲁϥⲟⲩⲱⲙ ⲁϥⲕⲱ ⲕⲁ ϩⲏⲩ ⲁⲩⲱ ⲁϥⲉⲓ̈ⲙⲉ ⲛ̅ⲧⲉⲩⲛⲟⲩ",
+      "ϫⲉ ⲉϥⲕⲏ ⲕⲁ ϩⲏⲩ· ⲁϥϩⲱⲃⲥ̅ ⲙ̅ ⲡⲉϥⲕⲱ ⲕⲁ ϩⲏⲩ· ϩⲛ̅",
+      "ϩⲉⲛϭⲱⲱⲃⲉ ⲛ̅ ⲕⲛ̅ⲧⲉ ⁛—",
+      "Ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁ ⲧⲉⲥⲙⲏ ⲙ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ ϣⲱⲡⲉ ϣⲁ ⲣⲟϥ ϩⲙ̅",
+      "ⲡⲡⲁⲣⲁⲇⲉⲓⲥⲟⲥ· ϫⲉ ⲁⲇⲁⲙ ⲉⲕ ⲧⲱⲛ· Ⲡⲉϫⲁϥ ϫⲉ ⲡⲁ",
+      "ϫⲟⲉⲓ̈ⲥ ⲛ̅ⲧ ⲁⲓ̈ⲥⲱⲧⲙ̅ ⲉ ⲧⲉⲕⲥⲙⲏ ⲁⲓⲣ̅ ϩⲟⲧⲉ ⲁⲓ̈ϩⲟⲡⲧ̅ ϫⲉ",
+      "ϯⲕⲏ ⲕⲁ ϩⲏⲩ· Ⲡⲉϫⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲛⲁϥ ϫⲉ ⲛⲓ̈ⲙ ⲡⲉ",
+      "ⲛⲧⲁϥϫⲟⲟⲥ ⲛⲁⲕ ϫⲉ ⲟⲩⲱⲙ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡϣⲏⲛ",
+      "⟦i⟧[Fol. 18a ⲙ̅ⲁ̅]⟦/i⟧ ϣⲁⲛⲧⲉ ⲕⲕⲱ ⲕⲁ ϩⲏⲩ· Ⲡⲉϫⲁϥ ϫⲉ ⲡⲁ | ϫⲟⲉⲓⲥ·",
+      "ⲧⲉⲥϩⲓ̈ⲙⲉ ⲛ̅ⲧ ⲁⲕⲧⲁⲧⲁⲁⲥ ⲛⲁⲓ̈ ⲛ̅ ⲃⲟⲏⲑⲟⲥ· ⲛ̅ⲧⲟⲥ",
+      "ⲁⲥⲧⲙ̅ⲙⲟⲓ̈ ⲁⲓⲕⲱ ⲕⲁ ϩⲏⲩ· Ⲡⲉϫⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲛⲁⲥ ϫⲉ",
+      "ⲉ ⲧⲃⲉ ⲟⲩ ⲁⲣⲣ̅ ⲡⲁⲓ̈· Ⲡⲉϫⲁⲥ ϫⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲫⲟϥ ⲡⲉ",
+      "ⲛⲧ ⲁϥⲣ̅ ϩⲁⲗ ⲙ̅ⲙⲟⲓ· ⲁⲓ̈ⲟⲩⲱⲙ ϫⲉ ⲉⲓⲉϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ̅",
+      "ⲛⲓ̈ⲛⲟⲩⲧⲉ ⁛—",
+      "Ⲡⲉϫⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲙ̅ ⲫⲟϥ ϫⲉ ⲉ ⲃⲟⲗ ϫⲉ ⲁⲕⲉⲓⲣⲉ ⲙ̅ ⲡⲁⲓ̈",
+      "ⲕⲥϩⲟⲩⲟⲣⲧ̅ ⲛ̅ⲧⲟⲕ ⲟⲩⲧⲉ ⲛⲉⲑⲩⲣⲓ̈ⲟⲛ ⲧⲏⲣⲟⲩ ⲙ̅ ⲡⲕⲁϩ·",
+      "ⲉⲕⲉϣⲱⲡⲉ ⲉⲕⲙⲟⲟϣⲉ ⲉϫⲛ̅ ϩⲏⲧⲕ̅ ⁛— ⲛ̅ ⲛⲉϩⲟⲟⲩ ⲧⲏⲣⲟⲩ",
+      "ⲙ̅ ⲡⲉⲕⲱⲛϩ̅· ⲙⲛ̅ ⲡⲕ̅ⲥⲡⲣ̅ⲙⲁ ⲧⲏⲣϥ̅ ϣⲁ ⲛ̅ⲅⲉⲛⲉⲁ ⲧⲏ-",
+      "ⲣⲟⲩ ⲙ̅ ⲡⲕⲁϩ· Ⲉⲕⲉϣⲱⲡⲉ ⲉⲕⲟⲩⲙ̅ ⲕⲁϩ ϩⲓ̈ ⲕⲣ̅ⲙⲉⲥ",
+      "ⲙ̅ ⲡⲉⲕⲟⲩⲟⲉⲓϣ ⲧⲏⲣϥ̅· ⲙⲛ̅ ⲛⲉⲧ ⲛⲏⲩ ⲧⲏⲣⲟⲩ ⲉ",
+      "ⲃⲟⲗ ⲛ̅ ϩⲏⲧⲕ̅ ⁛— Ⲁⲩⲱ ⲛ̅ ⲧⲉⲓ̈ ϩⲉ ⲁϥϣⲱⲡⲉ ⲉϥ-",
+      "⟦i⟧[Fol. 18b ⲙ̅ⲃ̅]⟦/i⟧ ⲙⲟⲟϣⲉ | ⲉϫⲛ̅ ϩⲏⲧϥ̅· ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧⲁ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲁⲡⲟ-",
+      "ⲫⲁⲛⲉ ⲉ ϫⲱϥ· Ⲡⲉϫⲁϥ ⲟⲛ ⲛ̅ ⲧⲉⲥϩⲓ̈ⲙⲉ ϫⲉ ⲉ ⲃⲟⲗ·",
+      "ϫⲉ ⲁⲣⲣ̅ ⲡⲁⲓ̈ ⲉⲣⲉϫⲡⲟ ⲛ̅ ⲛⲟⲩϣⲏⲣⲉ ϩⲛ̅ ⲟⲩⲗⲩⲡⲏ",
+      "ⲙⲛ̅ ⲟⲩⲁϣⲁϩⲟⲙ· ⲁⲩⲱ ⲣ̅ⲛⲁⲕⲟⲧⲉ ⲉ ⲡⲟⲩϫⲁⲓ̈· ⲁⲩⲱ",
+      "ⲛ̅ ⲧⲉⲓ̈ ϩⲉ· ⲁϥⲕⲟⲧϥ̅ ⲉ ⲁⲇⲁⲙ· Ⲡⲉϫⲁϥ ⲛⲁϥ· ϫⲉ",
+      "ϥⲥϩⲟⲩⲟⲣⲧ̅ ⲛ̅ϭⲓ ⲡⲕⲁϩ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉⲕϩⲃⲏⲩⲉ· Ⲉⲕⲉ-",
+      "ⲟⲩⲱⲙ ⲙ̅ ⲡⲉⲕⲟⲉⲓⲕ ϩⲛ̅ ⲧϥⲱⲧⲉ ⲙ̅ ⲡⲉⲕϩⲟ̅· ⲙⲛ̅ ⲛⲉⲧ",
+      "ⲛⲏⲩ ⲧⲏⲣⲟⲩ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧⲕ̅· ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲕⲛⲁⲙⲟⲩ",
+      "ϫⲓ̈ⲛ ⲡⲟⲟⲩ ⲉ ⲃⲟⲗ ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩⲕⲁϩ ⲁⲩⲱ ⲉⲕⲛⲁⲕⲟⲧⲕ̅",
+      "ⲟⲛ ⲉ ⲡⲕⲁϩ· Ⲉⲕⲉⲱⲛϩ̅ ϩⲙ̅ ⲡⲱⲛϩ̅ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲙ̅",
+      "ⲯⲓⲥ ⲛ̅ϣⲉ ⲙⲁⲁⲃⲉ ⲛ̅ⲣⲟⲙⲡⲉ· ⲛ̅ⲧⲉ ⲡⲙⲟⲩ ⲉⲓ ⲉ ϩⲣⲁⲓ̈"
+     ]
+    }
+   ],
+   "ours": [
+    "God threatens you, I will take it all upon myself before God.’ And so Adam took and ate, and became naked, and knew at once that he was naked; and he covered his nakedness with fig leaves.",
+    "“At once the voice of my Father came to him in paradise: ‘Adam, where are you?’ He said, ‘My Lord, when I heard your voice I was afraid, and I hid myself, because I am naked.’ My Father said to him, ‘Who told you to eat from the tree, so that you are naked?’ He said, ‘My Lord, the woman you gave me as a helper — she gave it to me to eat, and I am naked.’ My Father said to her, ‘Why have you done this?’ She said, ‘My Lord, it was the serpent that deceived me. I ate so that I might become like the gods.’",
+    "“My Father said to the serpent, ‘Because you have done this, you are cursed above all the wild beasts of the earth. You will go on your belly all the days of your life, you and all your seed, to all the generations of the earth. You will eat earth and ashes all your time, you and all who come from you.’ And so it went on its belly, as my Father decreed against it. He said again to the woman, ‘Because you have done this, you will bear children in grief and sighing, and you will turn back toward salvation (?).’ And so he turned to Adam and said to him, ‘Cursed is the ground because of your deeds. You will eat your bread in the sweat of your face, you and all who come from you. See, you will die from this day on; for you are earth, and you will return to the earth. You will live the life of the world for nine hundred and thirty years, and then death will come"
+   ]
+  },
+  {
+   "n": "15",
+   "label": "Page 15",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉ ϫⲱⲕ ⲛⲅ̅ ⲕⲟⲧⲕ̅ ⲉ ϩⲣⲁⲓ̈ ⲉ ⲡⲕⲁϩ | ⲛ̅ⲕⲉ ⲥⲟⲡ· ⲧⲉⲕ- ⟦i⟧[Fol. 19a ⲙ̅ⲅ̅]⟦/i⟧",
+      "ⲯⲩⲭⲏ ϩⲱⲱⲥ ⲛⲁϣⲱⲡⲉ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ ⲉⲕϩⲙⲟⲟⲥ ϩⲙ̅",
+      "ⲡⲕⲁⲕⲉ ⲉⲧ ϩⲧⲙ̅ⲧⲱⲙ ⲛϥ̅ⲧⲟⲟⲩ· ⲟⲩϭⲁⲥ ⲛ̅ϣⲟ̅",
+      "ⲛ̅ⲣⲟⲙⲡⲉ·",
+      "Ϩⲙ̅ ⲡⲙⲉϩ ϯⲟⲩ ⲟⲩϭⲁⲥ ⲛ̅ϣⲟ̅ ⲛ̅ⲣⲟⲙⲡⲉ· ϯⲛⲁⲧⲛ̅ⲛⲟⲟⲩ",
+      "ⲙ̅ ⲡⲁϣⲏⲣⲉ ⲙ̅ ⲙⲉⲣⲓⲧ ⲉ ⲡⲕⲟⲥⲙⲟⲥ· ⲛϥ̅ϣⲱⲡⲉ ϩⲛ̅",
+      "ⲟⲩⲟⲟⲧⲉ ⲙ̅ ⲡⲁⲣⲑⲉⲛⲓⲕⲏ ⲙ̅ ⲯⲓⲥ ⲛ̅ ⲉⲃⲟⲧ· Ⲉⲧⲉ ⲧⲁⲓ̈",
+      "ⲧⲉ ⲙⲁⲣⲓⲁ ⲧⲡⲁⲣⲑⲉⲛⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲛⲥ̅ϫⲡⲟϥ ⲉϫⲙ̅",
+      "ⲡⲕⲁϩ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩϩⲏⲕⲉ ⲛ̅ⲣⲱⲙⲉ· ⲛⲥ̅ϭⲱ ⲉⲥⲟ̅ ⲙ̅ ⲡⲁⲣ-",
+      "ⲑⲉⲛⲟⲥ ⲛ̅ ⲧⲉⲥϩⲉ ⲧⲉⲥϩⲉ · Ϥⲛⲁⲣ̅ ⲙⲁⲁⲃ ϣⲟⲙⲧⲉ",
+      "ⲟⲩϭⲁⲥ ⲛ̅ⲣⲟⲙⲡⲉ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ· Ϥⲛⲁϫⲓ̈ ⲡⲏⲣⲁ",
+      "ⲛ̅ϩⲱⲃ ⲛⲓⲙ ⲛ̅ⲧⲉ ⲧⲙⲛ̅ⲧ̅ⲣⲱⲙⲉ | ϣⲁⲧ ⲙ̅ ⲡⲛⲟⲃⲉ ⲙ̅- ⟦i⟧[Fol. 19b ⲙ̅ⲇ̅]⟦/i⟧",
+      "ⲙⲁⲧⲉ· Ϥⲛⲁⲉⲓⲣⲉ ⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ϭⲟⲙ ϩⲓ̈ ϣⲡⲏⲣⲉ",
+      "ⲉⲙⲛ̅ ⲏⲏⲡⲉ ⲉ ⲣⲟⲟⲩ· Ϥⲛⲁⲧⲟⲩⲛⲟⲥ ⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ",
+      "ⲛϥ̅ⲛⲟⲩϫⲉ ⲉ ⲃⲟⲗ ⲛ̅ ⲛ̅ⲇⲁⲓⲙⲟⲛⲓⲟⲛ· Ϥⲛⲁⲧⲁⲗϭⲉ ⲛⲉⲧ",
+      "ⲥⲏϭ ⲛϥ̅ⲧⲣⲉ ⲛ̅ϭⲁⲗⲉ ⲙⲟⲟϣⲉ ⲛ̅ⲁⲗ· ϥⲛⲁ ⲧⲣⲉ ⲥⲱⲧⲙ̅",
+      "ⲛ̅ⲙ̅ⲡⲟ ϥⲛⲁⲧⲣⲉⲩϣⲁϫⲉ· Ϥⲛⲁⲧⲃ̅ⲃⲟ̂ ⲛ̅ⲛⲉⲧ ⲥⲟⲃϩ̅ ⲙⲛ̅",
+      "ⲛ̅ϭⲓϫ ⲉⲧ ϣⲟⲩⲱⲟⲩ· Ϥⲛⲁⲟⲩⲱⲛ ⲛ̅ ⲛ̅ⲃⲁⲗ ⲛ̅ ⲛ̅ⲃⲗ̅ⲗⲉ",
+      "ϩⲙ̅ ⲡϣⲁϫⲉ ⲛ̅ ⲧⲉϥϭⲟⲙ·",
+      "Ϩⲁⲡⲗⲱⲥ ⲉⲙⲛ̅ ⲏⲏⲡⲉ ϩⲛ̅ ⲛⲉ ϣⲡⲏⲣⲉ ⲉⲧ ⲉϥⲛⲁⲁⲩ ⲁⲩⲱ",
+      "ϩⲛ̅ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ⲥⲉⲛⲁⲡⲓⲥⲧⲉⲩⲉ ⲉ ⲣⲟϥ ⲁⲛ· ⲉ ⲡϩⲁⲏ ⲇⲉ",
+      "ⲛ̅ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ⁛— Ⲥⲉⲛⲁⲧⲱⲟⲩⲛ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱϥ ⲛ̅ⲥⲉ-",
+      "ⲡⲁⲣⲁⲇⲓ̈ⲇⲟⲩ ⲙ̅ⲙⲟϥ ⲉ ⲡⲙⲟⲩ ⲛ|ⲥⲉⲧⲁⲁϥ ⲉ ⲧⲟⲟⲧϥ̅ ⟦i⟧[Fol. 20a ⲙ̅ⲉ̅]⟦/i⟧",
+      "ⲛ̅ ⲟⲩϩⲏⲅⲉⲙⲱⲛ ϫⲉ ⲡⲓ̈ⲗⲁⲧⲟⲥ ⲛϥ̅ⲕⲣⲓ̈ⲛⲉ ⲙ̅ⲙⲟϥ",
+      "ⲉ ⲧⲃⲏⲏⲧⲕ̅ ⁛— Ϥⲛⲁϣⲱⲡⲉ ϩⲛ̅ ⲟⲩⲙⲟⲣⲫⲏ ⲛ̅ϩⲙ̅ϩⲁⲗ",
+      "ⲉ ⲧⲃⲏⲏⲧⲕ̅ ⁛— Ⲥⲉⲛⲁϯⲁⲁⲥ ⲉ ϩⲟⲩⲛ ϩⲙ̅ ⲡⲉϥϩⲟ̂ ⲉ",
+      "ⲧⲃⲏⲏⲧⲕ̅· Ⲥⲉⲛⲁⲥⲟϣϥ̅ ⲛ̅ⲥⲉⲧϭⲁⲓⲟϥ ⲉ ⲧⲃⲏⲏⲧⲕ̅·",
+      "Ⲥⲉⲛⲁϯ ϩⲁⲡ ⲉ ⲣⲟϥ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲓ̈ϣⲁⲗ ⲣ̅ⲡⲉ :— ⲥⲉⲛⲁⲧⲁ-",
+      "ⲗⲟϥ ⲉϫⲛ̅ ⲟⲩϣⲉ ⲛ̅ ⲥⲣ̅ⲟ̅ⲥ̅ ⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ̅ⲗⲓ̈ⲥⲧⲏⲥ ⲥⲛⲁⲩ",
+      "ⲉ ⲧⲃⲏⲏⲧⲕ̅· Ⲥⲉⲛⲁϯ ⲕⲗⲟⲙ ⲛ̅ϣⲟⲛⲧⲉ· ⲉϫⲛ̅ ⲧⲉϥⲁⲡⲉ·",
+      "Ⲥⲉⲛⲁⲧⲥⲟϥ ⲛ̅ ⲟⲩϩⲙϫ̅ ⲙⲛ̅ ⲟⲩⲥⲓϣⲉ· ⲉ ⲧⲃⲏⲏⲧⲕ̅·",
+      "Ⲥⲉⲛⲁϯ ⲉⲓϥⲧ̅ ⲉ ⲛⲉϥϭⲓϫ ⲙⲛ̅ ⲛⲉϥⲟⲩⲣⲏⲏⲧⲉ ⲉ",
+      "ⲧⲃⲏⲏⲧⲕ̅· Ϥⲛⲁϯ ⲙ̅ ⲡⲉϥⲡⲛⲁ̅ ϩⲓ̈ ⲡⲉⲥⲣ̅ⲟ̅ⲥ̅· ⲛ̅ⲥⲉⲕⲉⲛⲥ̅",
+      "ⲡⲉϥⲥⲡⲓ̈ⲣ ⲛ̅ ⲟⲩⲗⲟⲅⲭⲏ ⲛ̅ⲧⲉ ⲟⲩⲙⲟⲟⲩ ⲙⲛ̅ ⲟⲩⲥⲛⲟϥ"
+     ]
+    }
+   ],
+   "ours": [
+    "upon you, and you will return to the earth again. Your soul will be in Amente, sitting in thick darkness, for four thousand five hundred years.",
+    "“‘In the five thousand five hundredth year I will send my beloved Son into the world. He will be in the womb of a virgin nine months — that is Maria, the holy virgin — and she will bear him on the earth like a poor man, and she will remain a virgin just as she was. He will spend thirty-three and a half years in the world. He will take on himself everything that belongs to mankind, except sin alone. He will do a multitude of mighty works and wonders beyond number. He will raise the dead and cast out demons. He will heal the sick and make the lame walk; he will make the deaf hear and the dumb speak; he will cleanse the lepers and the withered hands; he will open the eyes of the blind by the word of his power. In short, there is no counting the wonders he will do; and for all these they will not believe in him.",
+    "“‘At the end of all these things they will rise up against him and hand him over to death. They will give him into the hands of a governor, Pilatos (Pilate), and he will judge him — for your sake. He will be in the form of a servant for your sake. They will strike him on the face for your sake. They will despise him and condemn him for your sake. They will judge him like an evildoer (?). They will raise him up on a wooden cross between two robbers for your sake. They will set a crown of thorns on his head. They will give him vinegar and gall to drink for your sake. They will drive nails into his hands and his feet for your sake. He will give up his spirit on the cross, and they will pierce his side with a lance, and water and blood"
+   ]
+  },
+  {
+   "n": "16",
+   "label": "Page 16",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 20b ⲙ̅ⲋ̅]⟦/i⟧ ⲉⲓ̈ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧϥ̅ ⁛— | ⲛⲁⲓ ⲉⲧ ⲛⲁⲧⲃ̅ⲃⲟ̅ ⲛ̅ ⲛ̅ⲛⲟⲃⲉ",
+      "ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ",
+      "Ⲥⲉⲛⲁⲕⲁⲁϥ ϩⲛ̅ ⲟⲩⲧⲁⲫⲟⲥ ⲛ̅ⲃⲣ̅ⲣⲉ· ⲛϥ̅ⲧⲱⲟⲩⲛ ⲉ ⲃⲟⲗ",
+      "ϩⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ ϩⲙ̅ ⲡⲙⲉϩ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ϩⲟⲟⲩ ⲛϥ̅ⲉⲓ ⲉ",
+      "ⲡⲉⲥⲏⲧ ⲉ ⲁⲙⲛ̅ⲧⲉ ⲛϥ̅ⲟⲩⲱϣϥ̅ ⲛ̅ ⲛ̅ⲣⲟ ⲛ̅ϩⲟⲙⲛ̅ⲧ̅ ⲛϥ̅-",
+      "ϩⲱⲣⲃ̅ ⲛⲙ̅ⲙⲟⲭⲗⲟⲥ ⲙ̅ ⲡⲉⲛⲓ̈ⲡⲉ· ⲛϥ̅ⲉⲓⲛⲉ ⲙ̅ⲙⲟⲕ ⲉ",
+      "ϩⲣⲁⲓ̈ ⲙⲛ̅ ⲧⲁⲓ̈ⲭⲙⲁⲗⲱⲥⲓ̈ⲁ ⲧⲏⲣⲥ̅ ⲉⲧ ⲛⲙ̅ⲙⲁⲕ ⁛— Ⲉ",
+      "ⲧⲃⲏⲏⲧⲕ̅ ⲱ ⲁⲇⲁⲙ ⲡϣⲏⲣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛⲁϣⲡ̅ ⲛⲁⲓ̈",
+      "ⲧⲏⲣⲟⲩ ϣⲁⲛⲧ ⲉϥⲥⲱⲧⲉ ⲙ̅ⲙⲟⲕ ⲛϥ̅ⲕⲟⲧⲕ ⲉ ⲡⲡⲁⲣⲁ-",
+      "ⲇⲓ̈ⲥⲟⲥ ⲛ̅ⲕⲉⲥⲟⲡ· ⲉ ⲡⲙⲁ ⲛ̅ⲧ ⲁⲕⲉⲓ̈ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧϥ̅ ⲛ̅",
+      "ϣⲟⲣⲡ̅ ϫⲉ ⲁϥϣⲡ̅ ⲧⲱⲱⲣⲉ ⲙ̅ⲙⲟⲕ ⲉⲕⲟ̅ ⲛ̅ ⲟⲙⲉ ⲙ̅ⲡⲁⲧ",
+      "ϥ̅ϯ ⲡⲛⲁ̅ ⲉ ⲣⲟⲕ·",
+      "Ⲁⲛⲟⲕ ⲡⲉ ⲡϣⲏⲣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲁⲓ̈ϣⲡ̅ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ϣⲁⲛ",
+      "⟦i⟧[Fol. 21a ⲙ̅ⲍ̅]⟦/i⟧ ϯⲥⲱⲧⲉ ⲙ̅ ⲡⲣⲱ|ⲙⲉ ⲛ̅ ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ· ⲁⲩⲱ",
+      "ⲁⲧⲉⲧⲛ̅ⲛⲁⲩ ⲉ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ϩⲛ̅ ⲛⲉⲧⲛ̅ⲃⲁⲗ ⲱ ⲛⲁⲁⲡⲟ-",
+      "ⲥⲧⲟⲗⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· Ⲁⲩⲱ ⲛ̅ ⲧⲉⲓ ϩⲉ ⲁ ⲡⲁ ⲉⲓⲱⲧ",
+      "ⲛⲟⲩϫⲉ ⲛ̅ ⲁⲇⲁⲙ ⲙⲛ̅ ⲉⲩϩⲁ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ·",
+      "ⲁϥϣⲱⲧⲙ̅ ⲙ̅ ⲡⲣⲟ̅ ⲁϥⲕⲱ ⲛ̅ ⲟⲩⲇⲩⲛⲁⲙⲓ̈ⲥ ⲛ̅ ⲥⲁⲧⲉ",
+      "ⲉⲥⲣⲟⲉⲓ̈ⲥ· ⲉ ⲡⲣⲟ̅ ⲙ̅ ⲡⲡⲁⲣⲁⲇⲉⲓ̈ⲥⲟⲥ ϫⲉ ⲛ̅ⲛⲉ ⲗⲁⲁⲩ",
+      "ⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟϥ· ϣⲁⲛⲧⲉ ⲛⲉ ⲛⲧⲁϥϫⲟⲟⲩ ⲧⲏⲣⲟⲩ",
+      "ϫⲱⲕ ⲉ ⲃⲟⲗ ⲉϫⲛ̅ ⲁⲇⲁⲙ·",
+      "Ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ ⲇⲉ ⲁϥⲧⲱⲙⲛ̅ⲧ̅ ⲉ ⲁⲇⲁⲙ· ⲙ̅ ⲡⲃⲟⲗ ⲙ̅",
+      "ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ· Ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲱ",
+      "ⲁⲇⲁⲙ ⲛ̅ⲧⲁⲩⲛⲟϫⲧ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲁ ⲉⲟⲟⲩ ⲛ̅ ⲧⲉⲕ-",
+      "ⲗⲟⲓ̈ϭⲉ ⁛— Ⲉⲓⲥ ϩⲏⲏⲧⲉ ϩⲱ ⲁⲓⲧⲣⲉ ⲩⲛⲟϫⲕ̅ ⲉ ⲃⲟⲗ ϩⲙ̅",
+      "ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ ⲛ̅ⲧⲉ ⲧⲣⲩⲫⲏ ⲉ ⲧⲃⲉ ϫⲉ ⲁⲕⲁⲁⲧ ⲛ̅",
+      "ϣⲙ̅ⲙⲟ̅ ⲉ ⲡⲁ ⲙⲁ ⲛ̅ ϣⲱⲡⲉ ϩⲛ̅ ⲧⲡⲉ ⁛— Ⲉⲓⲙⲉ ⲛⲁⲕ",
+      "⟦i⟧[Fol. 21b ⲙ̅ⲏ̅]⟦/i⟧ ϫⲉ ⲛ̅ ϯⲛⲁⲗⲟ̅ ⲁⲛ ⲉⲓϯ ⲧⲱⲛ ⲛⲙ̅ⲙⲁⲕ ⲙⲛ̅ ⲛⲉⲧ|ⲛⲏⲩ",
+      "ⲙⲛ̅ⲛ̅ⲥⲱⲕ ⲛⲉⲧ ⲛⲏⲩ ⲧⲏⲣⲟⲩ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧⲕ̅ ϣⲁⲛ",
+      "ⲧⲁϫⲓ̈ⲧⲟⲩ ⲧⲏⲣⲟⲩ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲁⲙⲛ̅ⲧⲉ ⲛⲙ̅ⲙⲁⲓ·",
+      "Ⲁⲇⲁⲙ ⲇⲉ ⲛ ⲧⲉⲣⲉ ϥⲥⲱⲧⲙ̅ ⲉ ⲛⲁⲓ̈ ⲁϥϣⲱⲡⲉ ϩⲛ̅ ⲟⲩⲙ̅-",
+      "ⲕⲁϩ ⲛ̅ ϩⲏⲧ ⲙⲛ̅ ⲟⲩⲣⲓ̈ⲙⲉ ⲉⲛⲁϣⲱϥ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲙⲛ̅",
+      "ⲧⲉⲩϣⲏ· ⲡⲉϫⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲙ̅ ⲙⲟⲩⲣⲓ̈ⲏⲗ ⲡⲁⲅⲅⲉⲗⲟⲥ",
+      "ϫⲉ ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲉⲓⲥ ⲡⲣⲱⲙⲉ ⲛ̅ⲧ ⲁⲓ̈ⲧⲁⲙⲓ̈ⲟϥ ⲕⲁⲧⲁ ⲡⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "will come out of it, which will cleanse the sins of the world. They will lay him in a new tomb, and he will rise from the dead on the third day. He will go down to Amente, break the gates of brass, shatter the bars of iron, and bring you up, with all the captivity that is with you. For your sake, O Adam, son of God, he will suffer all these things, until he redeems you and brings you back to paradise again, to the place you came out of at first; for he became surety for you while you were still clay, before I gave you spirit.’",
+    "“I am the Son of God. I suffered all these things until I had redeemed man from the hand of the devil; and you have seen all these things with your own eyes, O my holy apostles.",
+    "“And so my Father drove Adam and Heua out of paradise. He shut the gate and set a power of fire to guard the gate of paradise, so that no one should go in until everything he had spoken about Adam was fulfilled.",
+    "“The devil met Adam outside paradise and said to him, ‘See, Adam, they threw me out of my glory because of you. And see, I in turn have had you thrown out of the paradise of delight, because you made me a stranger to my dwelling place in heaven. Know that I will not stop fighting against you and against all who come after you, all who come from you, until I have taken them all down to Amente with me.’ When Adam heard this, he was in grief of heart and great weeping day and night.",
+    "“My Father said to Mouriēl the angel, ‘See, the man I made after my"
+   ]
+  },
+  {
+   "n": "17",
+   "label": "Page 17",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉⲓ̈ⲛⲉ· ⲁϥⲡⲁⲣⲁⲃⲁ ⲛ̅ ⲧⲉⲛⲧⲟⲗⲏ· ⲛ̅ⲧ ⲁⲓ̈ⲧⲁⲁⲥ ⲉ",
+      "ⲧⲟⲟⲧϥ̅· ⲁϥⲟⲩⲱⲙ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡϣⲏⲛ· ⲁϥⲉⲓⲛⲉ ⲛ̅",
+      "ⲟⲩⲛⲟϭ ⲛ̅ ⲟⲥⲉ ⲉϫⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲣⲱⲙⲉ ⲧⲏⲣⲥ̅· Ⲉ ⲧⲃⲉ ⲡⲁⲓ̈",
+      "ϯⲛⲁⲁⲕ ⲛ̅ⲣ̅ⲣⲟ̅ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱϥ· ϫⲉ ⲛ̅ⲧⲟⲕ ⲡⲉ ⲛⲧⲁⲕ-",
+      "ⲉⲓⲛⲉ ⲙ̅ⲙⲟϥ ϣⲁ ⲣⲟⲓ̈ ϩⲙ̅ ⲡⲉϩⲟⲟⲩ ⲡⲁⲓ̈ ⲉⲧⲉ ⲥⲟⲩ",
+      "ⲙⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲡⲉ ⲛ̅ ⲁⲑⲱⲣ·",
+      "Ⲉⲣⲉ ⲡⲉⲕⲣⲁⲛ ⲛⲁϣⲱⲡⲉ | ⲛ̅ ϩⲟⲧⲉ ϩⲛ̅ ⲧⲧⲁⲡⲣⲟ̅ ⲛ̅ ⲟⲩⲟⲛ ⟦i⟧[Fol. 22a ⲙ̅ⲑ̅]⟦/i⟧",
+      "ⲛⲓ̈ⲙ· ⲉⲩⲉⲙⲟⲩⲧⲉ ⲉ ⲣⲟⲕ ϫⲉ ⲁⲃⲃⲁⲧⲱⲛ ⲡⲁⲅⲅⲉⲗⲟⲥ",
+      "ⲙ̅ⲙⲟⲩ· ⲉⲣⲉ ⲡⲉⲕⲉⲓ̈ⲛⲉ ⲙⲛ̅ ⲧⲉⲕϩⲓ̈ⲕⲱⲛ ⲛⲁϣⲱⲡⲉ ϩⲛ̅",
+      "ⲟⲩⲕⲣⲟⲙⲣⲙ̅ ⲙⲛ̅ ⲟⲩϭⲱⲛⲧ̅ ⲙⲛ̅ ⲟⲩⲁⲡⲉⲓ̈ⲗⲏ ⲉ ϩⲟⲩⲛ ⲉ",
+      "ⲯⲩⲭⲏ ⲛⲓ̈ⲙ ϣⲁⲛⲧ ⲟⲩϯ ⲙ̅ ⲡⲉⲩⲡⲛⲁ̅·",
+      "Ⲉⲣⲉ ⲛⲉⲕⲃⲁⲗ ⲙⲛ̅ ⲡⲉⲕϩⲟ̅ ⲛⲁϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲓ̈ⲧⲣⲟ̅ⲭⲟⲥ",
+      "ⲛ̅ⲕⲱϩⲧ̅ ⲉⲩϥⲓ ϩⲟⲉⲓ̈ⲙ ϩⲟⲉⲓ̈ⲙ ϩⲓⲑⲏ ⲙ̅ⲙⲟⲓ̈ :—",
+      "Ⲉⲣⲉ ⲡⲉϩⲣⲟⲟⲩ ⲛϣⲁⲛⲧⲕ̅ ⲛⲁϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲙ̅ ⲡⲉϩⲣⲟⲟⲩ",
+      "ⲛ̅ ⲧⲗⲩⲙⲛⲏ ⲛ̅ ⲥⲁⲧⲉ ⲉⲧ ϫⲉⲣⲟ̅ ϩⲛ̅ ⲟⲩⲕⲱϩⲧ̅ ⲙⲛ̅",
+      "ⲟⲩⲑⲏⲛ·",
+      "Ⲉⲣⲉ ⲡⲉϩⲣⲟⲟⲩ ⲙ̅ⲡϩⲙ̅ϩⲙ̅· ⲛ̅ⲛⲉⲕⲥⲡⲟⲧⲟⲩ ⲛⲁϣⲱⲡⲉ",
+      "ⲛ̅ⲑⲉ ⲙ̅ ⲡⲉϩⲣⲟⲟⲩ ⲛ̅ ⲧⲥⲁϣϥⲉ ⲛ̅ϩⲣⲟⲩⲃⲃⲁⲓ̈ ⲉⲩⲛⲁ-",
+      "ϣⲁϫⲉ ϩⲣⲁⲓ̈ ϩⲛ̅ ⲛⲉⲩⲁⲥⲡⲉ ⁛—",
+      "Ⲉⲣⲉ ⲧⲉⲕⲁⲡⲉ ⲛⲁϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ̅ⲛⲉⲓ̈ ⲛⲟϭ ⲛ̅ⲥⲧⲩⲗⲗⲟⲥ ⲛ̅ ⟦i⟧[Fol. 22b ⲛ̅]⟦/i⟧",
+      "ⲕⲱϩⲧ̅ ϫⲓ̈ⲛ ⲧⲡⲉ ⲉ ⲡⲉⲥⲏⲧ :—",
+      "Ⲉⲣⲉ ⲛⲉⲕⲟⲃϩⲉ ⲛⲁϣⲱⲡⲉ ⲙ̅ ⲡⲃⲟⲗ ⲛ̅ ⲧⲉⲕⲧⲁⲡⲣⲟ̅ ⲛ̅ⲁ-",
+      "ⲟⲩϭⲓⲥ ⲙⲁϩⲉ ⲛ̅ ϣⲓⲏ·",
+      "Ⲉⲣⲉ ⲛ̅ⲧⲏⲏⲃⲉ ⲛ̅ ⲛⲉⲕϭⲓϫ ⲙⲛ̅ ⲛⲁ ⲛⲉⲕⲟⲩⲣⲏⲏⲧⲉ ⲛⲁ-",
+      "ϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉⲓ ⲟⲥϩϥ̅ ⲉⲩⲧⲏⲙ·",
+      "Ⲉⲣⲉ ⲥϣϥⲉ ⲛ̅ⲁⲡⲉ ⲛⲁϣⲱⲡⲉ ϩⲓ̈ ⲧⲡⲉ ⲛ̅ ⲧⲉⲕⲁⲡⲉ ⲉⲩϣⲟⲃⲉ",
+      "ϩⲛ̅ ⲛⲉⲩϩⲓ̈ⲕⲱⲛ ⲙⲛ̅ ⲛⲉⲩⲙⲟⲣⲫⲏ·",
+      "Ⲉⲣⲉ ⲛⲉⲩⲟⲃϩⲉ ⲙ̅ ⲡⲃⲟⲗ ⲛ̅ ⲧⲟⲩⲧⲁⲡⲣⲟ̅ ⲛ̅ⲁⲟⲩϣⲟⲡ ⲥⲛⲁⲩ",
+      "ⲛ̅ϣⲓ̈ⲏ ⲉⲩϭⲱϣⲧ̅ ⲉ ⲡⲉϥⲧⲟⲟⲩ ⲛ̅ⲥⲁ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ·",
+      "ⲉⲕⲉϣⲱⲡⲉ ⲉⲕⲁϣⲉ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲉⲕϩⲙⲟⲟⲥ ⲉ ϩⲣⲁⲓ̈",
+      "ⲉϫⲛ̅ ⲟⲩⲑⲣⲟⲛⲟⲥ ⲛ̅ ⲕⲱϩⲧ̅ :—",
+      "Ⲉⲣⲉ ⲛⲉⲕⲃⲁⲗ ⲛⲁϣⲱⲡⲉ ⲉⲩⲑⲉⲱⲣⲉⲓ ⲛ̅ ⲛⲉⲧ ⲥⲁ ⲡⲉⲥⲏⲧ",
+      "ⲙ̅ ⲡⲕⲁϩ ϣⲁ ϩⲣⲁⲓ̈ ⲉ ⲛⲉⲧ ϩⲛ̅ ⲙ̅ⲙⲟⲟⲩ ⲛⲉⲓⲟⲟⲩⲉ· ⲛ̅ⲛⲉ",
+      "ⲗⲁⲁⲩ ϩⲱⲡ ⲉ ⲣⲟⲕ ϩⲁ ⲣⲟⲥ ⲛ̅ ⲧⲡⲉ ϫⲓ̈ⲛ ϫⲱϥ"
+     ]
+    }
+   ],
+   "ours": [
+    "likeness has transgressed the commandment I gave him. He has eaten from the tree, and he has brought great loss upon all mankind. For this reason I will make you king over him, for it was you who brought him to me, on this day, the thirteenth of Hathor. Your name will be fearful in everyone’s mouth; they will call you Abbatōn, the angel of death. Your likeness and your image will be gloom and wrath and threat toward every soul until they give up their spirit. Your eyes and your face will be like wheels of fire, rolling on and on behind me. The sound of your nostrils will be like the sound of the furnace of fire that burns with fire and brimstone. The roar of your lips will be like the sound of the seven thunders that speak in their own tongues. Your head will be like those great pillars of fire that reach from heaven to the earth below. Your teeth will stick out of your mouth half a cubit (?). The fingers of your hands and the toes of your feet will be like sharp sickles. Seven heads will be on top of your head, each different in its likeness and its form, with teeth sticking out of their mouths two spans (?) long, looking to the four corners of the world. You will be raised up in the middle, sitting on a throne of fire. Your eyes will see what is under the earth, down to what is in the waters. Nothing will be hidden from you under heaven, from one end"
+   ]
+  },
+  {
+   "n": "18",
+   "label": "Page 18",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 23a ⲛ̅ⲁ̅]⟦/i⟧ ⲙ̅ ⲡ|ⲕⲁϩ ϣⲁ ϫⲱϥ ϫⲓⲛ ⲡⲙ̅ϩⲓ̈ⲧ ϣⲁ ⲡⲣⲏⲥ· ϫⲓ̈ⲛ",
+      "ⲡⲓ̈ⲉⲃⲧ̅ ϣⲁ ⲡⲉⲙⲛ̅ⲧ̅ ϩⲙ̅ ⲡⲥⲱⲛⲧ̅ ⲧⲏⲣϥ̅ ⲛ̅ⲧ ⲁⲓ̈ⲧⲁ-",
+      "ⲙⲓ̈ⲟϥ·",
+      "Ⲛ̅ⲛⲉ ⲟⲩⲁ ⲛ̅ⲟⲩⲱⲧ ϯ ⲙ̅ ⲡⲉϥⲡⲛⲁ̅ ϣⲁⲛⲧ· ⲟⲩⲑⲉⲱⲣⲉⲓ̈",
+      "ⲙ̅ⲙⲟⲕ ⲧⲏⲣⲟⲩ·",
+      "Ⲛ̅ⲛⲉⲕϣⲛ̅ϩⲧⲏⲕ ϩⲁ ⲟⲩⲕⲟⲩⲓ̈ ⲟⲩⲇⲉ ⲟⲩⲛⲟϭ ⲉⲕⲉϥⲓⲧⲟⲩ",
+      "ⲧⲏⲣⲟⲩ ⲁϫⲛ̅ ϯⲥⲟ̅· Ⲉⲣⲉ ϩⲉⲛⲉⲝⲟⲩⲥⲓⲁ ⲛⲁϣⲱⲡⲉ ϩⲓ̈ ⲑⲏ",
+      "ⲙ̅ⲙⲟⲕ ⲉⲕⲧⲛ̅ⲛⲟⲟⲩ ⲙ̅ⲙⲟⲟⲩ ⲛ̅ⲥⲁ ⲯⲩⲭⲏ ⲛⲓ̈ⲙ·",
+      "ⲛ̅ⲥⲉϭⲱ ⲉⲩϯ ϩⲟⲧⲉ ⲛⲁⲩ ⲉⲩϣⲟⲃⲉ ϩⲛ̅ ⲛⲉⲩⲙⲟⲣⲫⲏ",
+      "ⲣϣⲁⲛ ⲧⲉⲩⲛⲟⲩ ⲙ̅ ⲡⲉⲩⲁϩⲉ ϫⲱⲕ ⲉ ⲃⲟⲗ· ⲉⲕⲉⲟⲩⲱⲛϩ̅",
+      "ⲉ ⲃⲟⲗ ⲛ̅ⲥⲉ ⲛⲁⲩ ⲉ ⲣⲟⲕ· Ⲉⲩϣⲁⲛⲛⲁⲩ ⲉ ⲡⲉⲕϩⲟ̅ ⲛ̅ⲛⲉ",
+      "ⲧⲉⲩⲯⲩⲭⲏ ϭⲱ ⲛ̅ϩⲏⲧⲟⲩ ⲛ̅ ⲟⲩⲟⲩⲛⲟⲩ ⲛ̅ⲟⲩⲱⲧ ⲁϫⲛ̅ ϯ",
+      "ⲙ̅ ⲡⲉⲩⲡⲛⲁ̅· Ⲉⲕⲉϭⲱ ⲛ̅ ⲧⲉⲓ ϩⲉ ⲉⲕⲟ̅ ⲛ̅ⲣ̅ⲣⲟ̅ ⲉ ϩⲣⲁⲓ̈ ⲉ",
+      "⟦i⟧[Fol. 23b ⲛ̅ⲃ̅]⟦/i⟧ ϫⲱⲟⲩ ϣⲁⲛⲧⲉ ⲧⲡⲣⲟ̅ⲑⲉⲥⲙⲓ̈ⲁ· ⲛ̅ⲧ ⲁⲓⲧⲁⲁⲥ ⲙ̅ | ⲡⲕⲟⲥ-",
+      "ⲙⲟⲥ ϫⲱⲕ ⲉ ⲃⲟⲗ·",
+      "Ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ ⲧⲉⲣ ⲟⲩⲛⲁⲩ ⲉ ⲣⲟϥ ⲁⲩϣⲧⲟⲣⲧⲣ̅ ⲉϫⲛ̅",
+      "ⲛⲉⲩⲉⲣⲏⲩ ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲟⲩⲟⲓ̈· ⲟⲩⲟⲓ̈ ⲛ̅ ⲛ̅ϣⲏⲣⲉ",
+      "ⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲉⲧⲟⲩⲛⲁϫⲡⲟⲟⲩ ⲉ ⲡⲕⲟⲥⲙⲟⲥ ⲉⲓ̈ⲥ ϩⲏⲏⲧⲉ",
+      "ⲁⲛⲟⲛ ϩⲉⲛⲁⲥⲱⲙⲁⲧⲟⲥ ⲁⲛⲃⲱⲗ ⲉ ⲃⲟⲗ ϩⲁ ⲑⲟⲧⲉ·",
+      "Ⲧⲟⲧⲉ ⲁⲃⲃⲁⲧⲱⲛ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡⲙⲟⲩ ⲁϥⲡⲁϩⲧϥ̅ ⲙ̅",
+      "ⲡⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ· ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡⲁ",
+      "ϫⲟⲉⲓ̈ⲥ ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲕⲁⲁⲧ ⲛ̅ϩⲟⲧⲉ ⲡⲁⲣⲁ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ",
+      "ⲧⲏⲣⲟⲩ· ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ϫⲟⲉⲓⲥ ϯⲥⲟⲡⲥⲡ̅ ⲙ̅ⲙⲟⲕ ⲁⲩⲱ",
+      "ϯⲧⲱⲃϩ̅ ⲛ̅ ⲧⲉⲕⲙⲛ̅ⲧ̅ⲁⲅⲁⲑⲟⲥ· ϫⲉ Ⲉϣⲱⲡⲉ ⲣ̅ϣⲁⲛ",
+      "ⲛ̅ϣⲏⲣⲉ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲛⲁⲓ̈ ⲉⲧ ⲟⲩⲛⲁϫⲡⲟⲟⲩ ⲉ ⲡⲕⲟⲥⲙⲟⲥ",
+      "ⲥⲱⲧⲙ̅ ⲉ ⲑⲉ ⲛ̅ⲧⲁⲕⲁⲁⲧ ⲛ̅ϩⲟⲧⲉ ϩⲓ̈ ϣⲧⲟⲣⲧⲣ̅ ⲛ̅ⲥⲉⲣ̅ ϩⲟⲧⲉ",
+      "⟦i⟧[Fol. 24a ⲛ̅ⲅ̅]⟦/i⟧ ⲛ̅|ⲥⲉϯⲁⲅⲁⲡⲏ ϩⲓ̅ ⲙⲛ̅ⲧ̅ⲛⲁ ϩⲙ̅ ⲡⲁ ⲣⲁⲛ ⲛ̅ⲥⲉⲥϩⲁⲓ̈ ⲙ̅",
+      "ⲡϫⲱⲱⲙⲉ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲛ̅ⲧ ⲁⲕⲧⲁϩⲟⲓ̈ ⲉ ⲣⲁⲧ ⲛ̅ ϩⲏⲧϥ̅·",
+      "ⲉⲩⲟⲩⲱⲛϩ̅ ⲉ ⲃⲟⲗ· ⲙ̅ ⲡⲁ ⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲉⲩϣⲓ̈ⲛⲉ ⲛ̅ⲥⲁ",
+      "ⲟⲩⲛⲁ· ⲙⲛ̅ ⲟⲩⲙ̅ⲧⲟⲛ ⲛ̅ ⲛⲉⲩⲯⲩⲭⲏ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲙⲁⲣⲉ ⲡⲉⲕⲛⲁ ⲧⲁϩⲟⲟⲩ ⲛⲅ̅ ϯ ⲛⲁⲓ̈",
+      "ⲛ̅ ⲧⲉⲝⲟⲩⲥⲓ̈ⲁ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲟⲩ ⲧⲁϫⲓ̈ⲧⲟⲩ ⲉⲛⲧⲟⲡⲟⲥ ⲛ̅",
+      "ⲧⲁⲛⲁⲡⲁⲩⲥⲓ̈ⲥ· ⲡⲙⲁ ⲛ̅ ϣⲱⲡⲉ ⲛ̅ ⲛⲉⲧ ⲉⲩⲫⲣⲁⲛⲉ·",
+      "ⲧⲏⲣⲟⲩ ϫⲉ ⲁⲩⲣ̅ ⲡⲁ ⲙⲉⲉⲩⲉ ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ ⲛ̅ⲑⲉ ⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "of the earth to the other, from north to south, from east to west, in the whole creation I have made. Not one will give up his spirit until they have all seen you. You will not pity small or great; you will take them all without sparing. Authorities will be behind you, and you will send them after every soul, and they will be fearful to them, each different in its form. When the hour of their lifespan is complete, you will show yourself and they will see you. When they see your face, their soul will not stay in them a single hour longer, but they will give up their spirit. You will go on like this, king over them, until the term I have given to the world is fulfilled.’",
+    "“When the angels saw him, they were troubled, saying to one another, ‘Woe, woe to the sons of men who will be born into the world! See, even we, who have no bodies, have melted with fear.’",
+    "“Then Abbatōn, the angel of death, bowed down before my Father, saying, ‘My Lord, see, you have made me more fearful than all the angels. Now, my Lord, I beseech you and pray to your goodness: if the sons of men who will be born into the world hear how you made me fearful and terrifying, and fear, and give love-offerings and alms in my name, and write the book of the day on which you appointed me, making known my commemoration, seeking mercy and rest for their souls — then, my Lord, let your mercy reach them, and give me authority over them, so that I may take them to the places of rest, the dwelling of all who rejoice, because they remembered me on earth, as they do"
+   ]
+  },
+  {
+   "n": "19",
+   "label": "Page 19",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲁϣⲃⲏⲣ ⲁⲅⲅⲉⲗⲟⲥ ⲧⲏⲣⲟⲩ· Ⲁⲓ̈ⲟ̅ ⲡⲁ ϫⲟⲉⲓⲥ ⲙⲁⲣⲉ",
+      "ⲡⲉⲕⲛⲁ̅ ⲧⲁϩⲟⲟⲩ :—",
+      "Ⲡⲉϫⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ ϫⲉ ϯϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲕ ⲱ ⲁⲃⲃⲁⲧⲱⲛ",
+      "ⲡⲁⲅⲅⲉⲗⲟⲥ ϫⲉ ⲗⲁⲁⲩ ⲛ̅ⲣⲱⲙⲉ ⲛⲓ̈ⲙ ⲉⲧ ⲛⲁⲣ̅ ϩⲟⲧⲉ",
+      "ϩⲏⲧⲕ̅ ⲛ̅ⲥⲉϯ ⲁⲅⲁⲡⲏ ϩⲓ̈ ⲙⲛ̅ⲧ̅ⲛⲁ ϩⲙ̅ ⲡⲉⲕⲣⲁⲛ ⲛ̅ⲥⲉ-",
+      "ⲙⲉⲧⲁⲛⲟⲓ̈ | ⲛⲥⲉⲥϩⲁⲓ̈ ⲙ̅ ⲡϫⲱⲱⲙⲉ ⲙ̅ ⲡⲉⲕⲧⲁϩⲟ̅ ⟦i⟧[Fol. 24b ⲛ̅ⲇ̅]⟦/i⟧",
+      "ⲣⲁⲧϥ̅ ⲉⲧⲉ ⲥⲟⲩ ⲙⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲡⲉ ⲙ̅ ⲡⲉⲃⲟⲧ ⲁⲑⲱⲣ",
+      "ⲡⲉϩⲟⲟⲩ ⲛ̅ⲧ ⲁⲓ̈ⲧⲁϩⲟⲕ ⲉ ⲣⲁⲧⲕ̅ ⲛ̅ ϩⲏⲧϥ̅ ⲉϫⲛ̅ ⲁⲇⲁⲙ ⲉ",
+      "ⲧⲃⲉ ⲧⲉϥⲙⲛ̅ⲧ̅ ⲁⲧ ⲥⲱⲧⲙ̅ ϯⲛⲁⲥϩⲁⲓ̈ ⲙ̅ ⲡⲉⲩⲣⲁⲛ ⲉ",
+      "ⲡϫⲱⲱⲙⲉ ⲙ̅ ⲡⲱⲛϩ̅· ⲧⲁⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲛⲁⲕ· ϩⲛ̅",
+      "ⲧⲁ ⲙⲛ̅ⲧ̅ⲉⲣⲟ̅ ⲁⲩⲱ ⲛ̅ⲛⲉⲩϫⲓ̈ ⲡⲏⲣⲁ· ⲛ̅ ⲗⲁⲁⲩ ⲛ̅ⲃⲁⲥⲁ-",
+      "ⲛⲟⲥ· ⲁⲩⲱ ⲛ̅ⲛⲉⲕⲃⲱⲕ ϣⲁ ⲣⲟⲟⲩ ϩⲛ̅ ⲛⲉⲓ ⲙⲟⲣⲫⲏ",
+      "ⲛ̅ ϩⲟⲧⲉ· ⲁⲗⲗⲁ ⲉⲕⲉⲃⲱⲕ ϣⲁ ⲣⲟⲟⲩ ⲉⲕⲟ̅ ⲛ̅ ⲣⲙ̅ ⲣⲁϣ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲟⲩ· ϣⲁⲛⲧ ⲉⲕⲉⲓⲛⲉ ⲙ̅ⲙⲟⲟⲩ ⲉ ⲃⲟⲗ",
+      "ϩⲛ̅ ⲥⲱⲙⲁ·",
+      "Ϯⲛⲁϯ ⲛⲁⲕ ⲛ̅ ⲧⲉⲝⲟⲩⲥⲓ̈ⲁ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲟⲩ ⲛⲅ̅ ϫⲓ̈ⲧⲟⲩ",
+      "ⲉⲛⲧⲟⲡⲟⲥ ⲛ̅ ⲧⲁⲛⲁⲡⲁⲩⲥⲓ̈ⲥ· ⲡⲙⲁ ⲛ̅ ϣⲱⲡⲉ ⲛ̅ ⲛⲉⲧ",
+      "ⲉⲩⲫⲣⲁⲛⲉ ⲧⲏⲣⲟⲩ | ϫⲉ ⲁⲛⲅ̅ ⲟⲩⲛⲟⲩⲧⲉ ⲛ̅ ⲁⲅⲁⲑⲱⲥ ⲛ̅ ⟦i⟧[Fol. 25a ⲛ̅ⲉ̅]⟦/i⟧",
+      "ϣⲁⲛϩⲧⲏϥ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲁⲡⲗⲁⲥⲙⲁ·",
+      "Ⲧⲟⲧⲉ ⲁⲃⲃⲁⲧⲱⲛ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲁϥⲡⲁϩⲧϥ̅ ⲙ̅ ⲡⲙ̅ⲧⲟ̅ ⲉ ⲃⲟⲗ",
+      "ⲙ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ· ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ Ⲉⲓⲛⲁⲧⲃ̅ⲃⲉⲟⲩ ⲡϫⲟⲉⲓⲥ",
+      "ⲡⲁ ⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲡⲁ ⲣ̅ⲣⲟ̅ ⲉ ⲡⲙⲁ ⲛ̅ ⲛⲉ ⲛⲧⲁⲕⲁⲁⲩ",
+      "ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ· Ⲧⲉⲛⲟⲩ ϭⲉ ⲱ ⲛⲁⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ⲉⲓⲥ ϩⲏⲏⲧⲉ Ⲁⲓ̈ⲧⲁⲙⲱⲧⲛ̅ ⲉ ⲑⲉ ⲛ̅ⲧⲁ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲉⲓ̈ⲣⲉ",
+      "ⲛ̅ ⲁⲃⲃⲁⲧⲱⲛ ⲛ̅ ϩⲟⲧⲉ ϩⲓ̈ ϣⲧⲟⲣⲧⲣ̅ ⲉ ϩⲣⲁⲓ̈ ⲉϫⲙ̅ ⲡⲥⲱⲛⲧ̅",
+      "ⲧⲏⲣϥ̅ ⲛ̅ⲧⲁϥⲧⲁⲙⲓ̈ⲟϥ ⲉ ⲧⲃⲉ ⲧⲡⲁⲣⲁⲃⲁⲥⲓⲥ ⲛ̅ ⲁⲇⲁⲙ",
+      "ⲙⲛ̅ ⲉⲩϩⲁ· ⲧⲁϣⲉⲟⲉⲓϣ ⲙ̅ⲙⲟϥ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲣⲱⲙⲉ ⲧⲏⲣⲥ̅·",
+      "Ⲁ ⲡϩⲁⲅⲓ̈ⲟⲥ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲡⲁⲣⲑⲉⲛⲟⲥ ⲟⲩⲱϣⲃ̅ ⲉϥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ ϫⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲁⲩⲱ ⲡⲁ ⲛⲟⲩⲧⲉ | ⲡⲛ̅ⲧⲁϥ- ⟦i⟧[Fol. 25b ⲛ̅ⲋ̅]⟦/i⟧",
+      "ⲧⲃ̅ⲃⲟⲓ̈ ⲛⲁϥ· ⲁϥⲕⲁ ⲛⲁⲙⲉⲉⲩⲉ ⲧⲏⲣⲟⲩ ⲉⲩⲧⲏϭ ⲉ",
+      "ⲣⲟϥ· ⲡⲉ ⲛⲧⲁϥϩⲁⲣⲉϩ ⲉ ⲣⲟⲓ̈ ⲉ ⲧⲙ̅ ϫⲓ ⲥϩⲓ̈ⲙⲉ ϩⲙ̅",
+      "ⲡⲉϩⲟⲟⲩ ⲛ̅ⲧⲉⲕⲁⲛⲁⲥⲧⲁⲥⲓⲥ· ⲉⲕⲛⲁⲥⲱⲟⲩϩ ⲉ ϩⲟⲩⲛ ⲙ̅",
+      "ⲡⲉⲕⲡⲗⲁⲥⲙⲁ ⲧⲏⲣϥ̅ ⲉ ⲡⲉⲓ̈ⲁ ⲛ̅ ⲓⲱⲥⲁⲫⲁⲧ ⲛ̅ⲧⲉ ⲡⲟⲩⲁ",
+      "ⲡⲟⲩⲁ ϫⲓ̈ ⲡⲣⲟⲥ ⲛⲉ ⲛⲧⲁϥⲁⲁⲩ· ⲉⲓ̈ⲧⲉ ⲁⲅⲁⲑⲟⲛ ⲉⲓ̈ⲧⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "all my fellow angels. I pray, my Lord, let your mercy reach them.’",
+    "“My Father said, ‘I tell you, O Abbatōn the angel: anyone who fears you, and gives love-offerings and alms in your name, and repents, and writes the book of your appointing on the thirteenth of the month Hathor — the day on which I appointed you over Adam because of his disobedience — I will write their names in the book of life and grant them to you in my kingdom. They will not experience any torment; and you will not go to them in these fearful forms, but you will go to them gently, until you bring them out of the body. I will give you authority over them, and you will take them to the places of rest, the dwelling of all who rejoice; for I am a good God, compassionate toward the creature I have formed.’",
+    "“Then Abbatōn the angel bowed down before my Father, saying, ‘I will cleanse them (?), O Lord my God and my King, for the place of those for whom you have done all these things.’",
+    "“Now then, O my holy apostles, see, I have told you how my Father made Abbatōn fearful and terrifying over the whole creation he made, because of the transgression of Adam and Heua. Preach him to all mankind.”",
+    "The holy Iōhannēs the virgin answered, saying, “My Lord and my God, you who made me pure for yourself, who let all my thoughts cling to you, who kept me from taking a wife: on the day of your resurrection, when you gather all the creatures you have formed into the valley of Iōsaphat, so that each may receive according to what he has done, whether good or"
+   ]
+  },
+  {
+   "n": "20",
+   "label": "Page 20",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉⲑⲟⲟⲩ ⲉⲣⲉ ⲁⲃⲃⲁⲧⲱⲛ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡⲙⲟⲩ ⲛⲁⲉⲓ̈",
+      "ⲟⲛ ϩⲙ̅ ⲡⲉϩⲟⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲉϥϣⲟⲟⲡ ϩⲛ̅ ⲛⲓⲙⲟⲣⲫⲏ",
+      "ⲛ̅ ⲧⲉⲓ̈ ⲙⲉⲓⲛⲉ· ⲉϣⲱⲡⲉ ⲉϩⲉ ⲡⲁ ϫⲟⲉⲓ̈ⲥ ⲙⲛ̅ ⲟⲩⲯⲩⲭⲏ",
+      "ⲛ̅ ⲟⲩⲱⲧ ⲛⲁⲁϩⲉ ⲣⲁⲧⲥ̅ ϩⲙ̅ ⲡⲉⲕⲃⲏⲙⲁ ⲉⲧ ϩⲁ ϩⲟⲧⲉ·",
+      "ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲛⲟⲛ ⲁⲛⲃⲱⲗ ⲉ ⲃⲟⲗ ϩⲁ ⲑⲟⲧⲉ· ⲉⲛⲥⲱⲧⲙ̅",
+      "ⲉ ⲛⲁⲓ̈ ⲉ ⲃⲟⲗ ϩⲓ̈ ⲧⲟⲟⲧⲕ̅·",
+      "⟦i⟧[Fol. 26a ⲛ̅ⲍ̅]⟦/i⟧ Ⲡⲥⲏ̅ⲣ̅ ⲇⲉ· ⲁϥⲛⲉⲧⲃ̅ | ⲣⲱϥ ⲛ̅ⲥⲱⲃⲉ ⲉ ϩⲟⲩⲛ ⲉ ϩⲣⲁϥ ⲛ̅",
+      "ⲓⲱϩⲁⲛⲛⲏⲥ· Ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲱ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲁ",
+      "ⲙⲉⲣⲓ̈ⲧ :— Ⲡⲉ ⲛⲧⲁϥⲛⲟϫϥ̅ ⲉϫⲛ̅ ⲧⲁⲙⲉⲥⲑⲏⲧ ⲉ ⲧⲃⲉ",
+      "ⲡⲧⲃ̅ⲃⲟ̅ ⲙ̅ ⲡⲉϥϩⲏⲧ ⲙⲛ̅ ⲡⲧⲃ̅ⲃⲟ̅ ⲙ̅ ⲡⲉϥⲥⲱⲙⲁ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ⲙⲛ̅ ⲧⲉϥⲡⲁⲣⲑⲉⲛⲓ̈ⲁ :— Ⲉⲓⲉ ⲛⲅ̅ ⲥⲟⲟⲩⲛ ⲁⲛ",
+      "ϫⲉ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲛ̅ ⲧⲁⲁⲛⲁⲥⲧⲁⲥⲓ̈ⲥ ⲉⲧ ⲟⲩⲁⲁⲃ ⲙⲉⲩϫⲓ̈",
+      "ⲥϩⲓ̈ⲙⲉ ⲟⲩⲇⲉ ⲙⲉⲩϩⲙⲟⲟⲥ ⲙⲛ̅ ϩⲁⲓ̈· ⲟⲩⲇⲉ ⲙⲛ̅ ⲙⲟⲩ",
+      "ⲛⲁϣⲱⲡⲉ· ⲉ ⲃⲟⲗ ϫⲉ ⲁⲛⲁⲣⲭⲁⲓⲟⲛ ⲟⲩⲉⲓⲛⲉ ⲉⲓ̈ ⲙⲏ ⲧⲉⲓ̈",
+      "ⲡⲙⲟⲩ ⲙ̅ ⲙⲉϩ ⲥⲛⲁⲩ ⲛ̅ ⲛⲉⲧ ⲛⲁⲕⲁⲧⲁⲛⲧⲁ ⲉ ⲣⲟϥ·",
+      "Ⲡⲉϩⲟⲟⲩ ⲛ̅ ⲧⲁⲁⲛⲁⲥⲧⲁⲥⲓ̈ⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· ϯⲛⲏⲩ ϩⲓ̈ϫⲛ̅",
+      "ⲛⲉⲕⲗⲟⲟⲗⲉ ⲛ̅ ⲧⲡⲉ· ⲛ̅ⲧⲉ ⲃⲁⲗ ⲛⲓⲙ ⲛⲁⲩ ⲉ ⲣⲟⲓ̈ ⲛ̅ⲥⲉ-",
+      "⟦i⟧[Fol. 26b ⲛ̅ⲏ̅]⟦/i⟧ ⲛⲉϩⲡⲉ ⲧⲏⲣⲟⲩ ⲛ̅ϭⲓ ⲛⲉⲫⲩⲗⲏ ⲙⲛ̅ ⲛ̅ⲁⲥⲡⲉ | ⲉⲣⲉ ϫⲉ ⲛϣⲟ̅",
+      "ⲛ̅ϣⲟ̅ ⲙⲛ̅ ϩⲉⲛⲧⲃⲁ ⲛ̅ⲧⲃⲁ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ϩⲓ̈ⲑⲏ ⲙ̅ⲙⲟⲓ̈· Ⲉⲣⲉ",
+      "ⲡⲁ ⲥⲣ̅ⲟ̅ⲥ̅ ⲥⲱⲕ ϩⲓ̈ⲑⲏ ⲙ̅ⲙⲟⲓ̈ ⲛ̅ⲑⲉ ⲛ̅ ⲛ̅ⲥⲓⲅⲛⲟⲛ ϩⲓ̈ⲑⲏ ⲙ̅",
+      "ⲡⲉⲩⲣ̅ⲣⲟ̅· ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧⲁⲓ̈ϫⲟⲟⲥ ⲛⲏⲧⲛ̅ ϫⲉ ⲡϣⲏⲣⲉ ⲙ̅",
+      "ⲡⲣⲱⲙⲉ ⲛⲉⲩ ϩⲙ̅ ⲡⲉϥⲉⲟⲟⲩ ⲙⲛ̅ ⲡⲁ ⲡϥ̅ⲉⲓ̈ⲱⲧ ⲙⲛ̅ ⲛⲉϥ-",
+      "ⲁⲅⲅⲉⲗⲟⲥ ⲧⲏⲣⲟⲩ ⲛⲙ̅ⲙⲁϥ·",
+      "Ϯⲛⲁⲟⲩⲉϩⲥⲁϩⲛⲉ· ⲙ̅ ⲡⲁ ⲛⲟϭ ⲛ̅ⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲙⲓ̈ⲭⲁⲏⲗ· ⲛϥ̅ⲥⲁⲗⲡⲓ̈ⲍⲉ ϩⲙ̅ ⲡⲉⲓ̈ⲁ ⲛ̅ⲓ̈ⲱⲥⲁⲫⲁⲧ",
+      "ⲛ̅ⲧⲉ ⲛⲉⲧ ⲙⲟⲟⲩⲧ· ⲧⲱⲟⲩⲛ ⲉⲩⲟ̅ ⲛ̅ⲁⲧ ⲧⲁⲕⲟ̅ ⲉⲙⲛ̅",
+      "ⲟⲩⲯⲩⲭⲏ ⲛ̅ⲟⲩⲱⲧ· ⲛⲁϣϭⲱ ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ· ⲁϫⲛ̅",
+      "ⲧⲱⲟⲩⲛ ϫⲓⲛ ⲁⲇⲁⲙ ⲡϣⲟⲣⲡ̅ ⲛ̅ ⲣⲱⲙⲉ ϣⲁ ϩⲣⲁⲓ̈ ⲉ",
+      "ⲡϩⲁⲏ ⲛ̅ ⲣⲱⲙⲉ· ⲉⲧⲟⲩⲛⲁϫⲡⲟϥ ⲉ ⲡⲕⲟⲥⲙⲟⲥ ⲛⲉⲓ̈",
+      "⟦i⟧[Fol. 27a ⲛ̅ⲑ̅]⟦/i⟧ ⲧⲏⲣⲟⲩ ⲉ ⲡⲉⲓ̈ⲁ ⲛ̅ ⲓⲱⲥⲁ|ⲫⲁⲧ ⲛ̅ⲧⲉ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ϫⲓ",
+      "ⲉ ⲃⲟⲗ ϩⲓⲧⲙ̅ ⲡⲉϥⲥⲱⲙⲁ ⲡⲣⲟⲥ ⲛⲉ ⲛⲧⲁϥⲁⲁⲩ· ⲉⲓ̈ⲧⲉ",
+      "ⲁⲅⲁⲑⲟⲛ ⲉⲓ̈ⲧⲉ ⲡⲉⲑⲟⲟⲩ· ⲉⲩⲁϩⲉ ⲣⲁⲧⲟⲩ ϩⲛ̅ ⲟⲩϩⲟⲧⲉ",
+      "ⲙⲛ̅ ⲟⲩⲥⲧⲱⲧ ⲉⲩϭⲱϣⲧ̅ ⲉ ⲃⲟⲗ ϩⲏⲧϥ̅ ⲙ̅ ⲡⲛⲁ̅ ⲙ̅ ⲡⲁ",
+      "ⲉⲓ̈ⲱⲧ :—"
+     ]
+    }
+   ],
+   "ours": [
+    "evil — will Abbatōn, the angel of death, come again on that day in such forms as these? If so, my Lord, not a single soul will be able to stand at your fearful judgement-seat. See, we have melted with fear just hearing these things from you.”",
+    "The Saviour opened his mouth with a smile toward Iōhannēs’s face and said to him, “O Iōhannēs, my beloved — you who leaned on my breast because of the purity of your heart, the purity of your holy body, and your virginity — do you not know that on the day of my holy resurrection they do not marry or live with husbands, nor will there be any death? For the old things have passed away, except the second death for those who come to it.",
+    "“On the day of my holy resurrection I will come on the clouds of heaven, and every eye will see me, and all the tribes and tongues will mourn. Thousands of thousands and ten thousands of ten thousands of angels will be before me. My cross will be drawn along before me, like the standards carried before a king; as I told you, ‘The Son of Man will come in his glory and the glory of his Father, and all his angels with him.’ I will command my great archangel, holy Michaēl, and he will sound the trumpet in the valley of Iōsaphat, and the dead will rise incorruptible. Not a single soul will be able to stay on the earth without rising, from Adam the first man down to the last man who will be born into the world. All of them will come to the valley of Iōsaphat, so that each may receive, through his body, according to what he has done, whether good or evil, standing in fear and trembling, looking to the mercy of my Father."
+   ]
+  },
+  {
+   "n": "21",
+   "label": "Page 21",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲛ̅ⲧⲟⲕ ⲇⲉ ⲱ ⲡⲁ ⲙⲉⲣⲓ̈ⲧ ⲓⲱϩⲁⲛⲛⲏⲥ ⲛⲅ̅ ⲛⲁⲙⲟⲩ ⲁⲛ",
+      "ϣⲁⲛⲧ ⲟⲩⲥⲟⲃⲧⲉ ⲛ̅ ⲛⲉⲑⲣⲟⲛⲟⲥ ϩⲙ̅ ⲡⲉϩⲟⲟⲩ ⲛ̅ ⲧⲁⲛⲁ-",
+      "ⲥⲧⲁⲥⲓ̈ⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲉⲡⲉⲓ ⲇⲏ ⲥⲉⲛⲁⲉⲓ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲃⲟⲗ",
+      "ϩⲛ̅ ⲧⲡⲉ ⲛ̅ϭⲓ ϩⲉⲛⲑⲣⲟⲛⲟⲥ ⲛ̅ⲉⲟⲟⲩ ⲛ̅ⲧⲉⲧⲛ̅ϩⲙⲟⲟⲥ ⲉ",
+      "ϩⲣⲁⲓ̈ ⲉ ϫⲱⲟⲩ ⲉⲓϩⲙⲟⲟⲥ ϩⲛ̅ ⲧⲉⲧⲛ̅ ⲙⲏⲏⲧⲉ ⁛ Ⲛⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ ⲛⲁⲛⲁⲩ ⲉ ⲡⲧⲁⲓ̈ⲟ ⲉ ϯⲛⲁⲧⲁⲁϥ ⲛⲁⲕ",
+      "ⲱ ⲡⲁ ⲙⲉⲣⲓ̈ⲧ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· ϯⲛⲁⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛ̅ ⲁⲃⲃⲁ-",
+      "ⲧⲱⲛ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲛϥ̅ⲉⲓ ϣⲁ ⲣⲟⲕ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲉⲧ",
+      "ⲙ̅ⲙⲁⲩ ⲉ ⲙⲛ̅ ⲗⲁⲁⲩ ⲙ̅ | ⲙⲟⲣⲫⲏ ⲛ̅ ϩⲟⲧⲉ ϣⲟⲟⲡ ⟦i⟧[Fol. 27b ⲝ̅]⟦/i⟧",
+      "ⲙ̅ⲙⲟϥ ⲁⲗⲗⲁ ⲉϥⲛⲁⲉⲓ ϣⲁ ⲣⲟⲕ ⲉϥⲟ ⲛ̅ ⲣⲙ̅ ⲣⲁϣ ϩⲙ̅",
+      "ⲡϥ̅ϩⲟ̅ ⲛ̅ⲑⲉ ⲙ̅ ⲙⲓ̈ⲭⲁⲏⲗ ⲛϥ̅ϫⲓ̈ ⲛ̅ ⲧⲉⲕⲯⲩⲭⲏ ⲛϥ̅ⲉⲓ-",
+      "ⲛⲉ ⲙ̅ⲙⲟⲥ ϣⲁ ⲣⲟⲓ̈·",
+      "Ⲛ̅ⲛⲉ ⲡⲉⲕⲥⲱⲙⲁ ϣⲱⲡⲉ ϩⲛ̅ ⲧⲁⲫⲟⲥ ϣⲁ ⲉⲛⲉϩ Ⲟⲩⲇⲉ",
+      "ⲛ̅ⲛⲉ ⲕⲁϩ ϣⲱⲡⲉ ϩⲓ̈ ϫⲱϥ ϣⲁ ⲉⲛⲉϩ ⁛— Ⲛⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ⲧⲏⲣⲟⲩ ⲛⲁⲣ̅ϣⲡⲏⲣⲉ ⲙ̅ⲙⲟⲕ ⲉ ⲃⲟⲗ ϫⲉ ⲛ̅ⲥⲉⲛⲁϣϯ",
+      "ϩⲁⲡ ⲁⲛ ϣⲁⲛⲧⲉ ⲕϯ ϩⲁⲡ ⲛⲙ̅ⲙⲁⲩ ⲕⲛⲁⲣ̅ ϣⲟⲙⲧⲉ",
+      "ⲟⲩϭⲁⲥ ⲛ̅ ⲟⲩⲛⲟⲩ ⲉⲕⲙⲟⲟⲩⲧ ⲉⲕⲛ̅ⲕⲟⲧⲕ̅ ϩⲓ̈ϫⲙ̅ ⲡⲉⲕ-",
+      "ⲑⲣⲟⲛⲟⲥ ⲉⲩⲑⲉⲱⲣⲉⲓ̈ ⲙ̅ⲙⲟⲕ ⲧⲏⲣⲟⲩ ⲛ̅ϭⲓ ⲡⲥⲱⲛⲧ̅",
+      "ⲧⲏⲣϥ̅· ϯⲛⲁⲕⲧⲉ ⲧⲕ̅ⲯⲩⲭⲏ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲉⲕⲥⲱⲙⲁ ⲛ̅ⲕⲉ",
+      "ⲥⲟⲡ ⲛⲅ̅ ⲧⲱⲟⲩⲛ ⲉⲕϭⲟⲟⲗⲉ ⲛ̅ ⲟⲩⲥⲧⲟⲗⲏ ⲛ̅ ⲉⲟⲟⲩ ⲛ̅ⲑⲉ",
+      "ⲛ̅ ⲟⲩⲁ ⲛ̅ⲧⲁϥⲧⲱⲟⲩⲛ ϩⲛ̅ ⲟⲩⲙⲁ ⲛ̅ ϣⲉ|ⲗⲉⲉⲧ· ⲛ̅ⲧⲉⲧⲛ̅ ⟦i⟧[Fol. 28a ⲝ̅ⲁ̅]⟦/i⟧",
+      "ϯϩⲁⲡ ⲉⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅ ⲕⲁⲧⲁ ⲑⲉ ⲛⲧ ⲁⲓ̈ⲥⲙⲛ̅ⲧⲥ̅ ⲛⲙ̅-",
+      "ⲙⲏⲏⲧⲛ̅· ϫⲉ ⲧⲉⲧⲛⲁϩⲙⲟⲟⲥ ϩⲓ̈ ⲛⲉⲑⲣⲟⲛⲟⲥ ⲛ̅ⲧⲉⲧⲛ̅-",
+      "ⲕⲣⲓⲛⲉ ⲛ̅ ⲧⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲙ̅ ⲫⲩⲗⲏ ⲙ̅ ⲡⲓⲏ̅ⲗ̅·",
+      "Ⲁⲩⲱ ⲁⲓ̈ϫⲟⲟⲥ ϩⲛ̅ ⲧⲧⲁⲡⲣⲟ ⲙ̅ ⲡⲁⲩⲗⲟⲥ· ϫⲉ ⲧⲛ̅ⲛⲁ-",
+      "ⲕⲣⲓ̈ⲛⲉ ⲛ̅ ϩⲉⲛⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡⲁⲧⲛ̅ⲡⲱϩ ⲣⲱ ⲉⲛⲁ",
+      "ⲡⲕⲟⲥⲙⲟⲥ· Ⲡⲉϩⲟⲟⲩ ⲅⲁⲣ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲧⲉ ⲕⲧⲏⲥⲓⲥ",
+      "ⲧⲏⲣⲥ̅ ⲛⲁⲁϩⲉ ⲣⲁⲧⲥ̅ ϩⲛ̅ ⲟⲩϩⲟⲧⲉ ⲙⲛ̅ ⲟⲩⲥⲧⲱⲧ· ϯⲛⲁ-",
+      "ϫⲟⲟⲥ ⲛ̅ⲥⲉⲡⲟⲣϫⲟⲩ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩ-",
+      "ϣⲱⲥ ⲉϣⲁϥⲡⲉⲣϫ ⲛⲉⲥⲟⲟⲩ ⲉ ⲃⲟⲗ ⲛ̅ ⲛ̅ⲃⲁⲁⲙⲡⲉ·",
+      "Ⲛ̅ⲇⲓ̈ⲕⲁⲓ̈ⲟⲥ ⲙⲉⲛ ϩⲓ̈ ⲟⲩⲛⲁⲙ· Ⲛ̅ⲣⲉϥⲣ̅ ⲛⲟⲃⲉ ϩⲱⲟⲩ ϩⲓ̈",
+      "ϩⲃⲟⲩⲣ ⲙⲛ̅ ⲟⲩⲁ ⲛⲁϣϯ ⲛ̅ ⲧⲉϥⲥⲙⲏ· ϣⲁⲛⲧⲉ ⲡⲛⲟϭ |",
+      "ϩⲛ̅ ⲛⲉϥϩⲟⲟⲩ ⲕⲉⲗⲉⲩⲉ ⲛⲁϥ ϯⲛⲁϭⲱϣⲧ̅ ⲉϫⲙ̅ ⲡⲁ ⟦i⟧[Fol. 28b ⲝ̅ⲃ̅]⟦/i⟧",
+      "ⲡⲗⲁⲥⲙⲁ ⲧⲏⲣϥ̅ ⲛ̅ⲧⲁⲛⲁⲩ ϫⲉ ϥⲛⲁⲃⲱⲕ ⲉ ⲡⲧⲁⲕⲟ̅·"
+     ]
+    }
+   ],
+   "ours": [
+    "“But you, O my beloved Iōhannēs, will not die until the thrones are set up on the day of my holy resurrection. For thrones of glory will come down from heaven, and you will sit on them, with me sitting in your midst. All the saints will see the honour I will give you, O my beloved Iōhannēs. I will command Abbatōn the angel, and he will come to you on that day without any fearful form at all, but he will come to you gentle in his face, like Michaēl, and take your soul and bring it to me. Your body will not stay in a tomb for ever, nor will earth lie on it for ever. All the saints will marvel at you, for they will not be able to judge until you judge with them (?). You will spend three and a half hours dead, lying on your throne, while the whole creation looks on at you. I will put your soul back into your body, and you will rise, clothed in a robe of glory, like one who has risen in a bridal chamber.",
+    "“And you will judge the whole world, as I promised you, that you will sit on thrones and judge the twelve tribes of Israēl (Israel); and I said through the mouth of Paulos (Paul), ‘We will judge angels, not to speak of the things of the world.’ For on that day the whole creation will stand in fear and trembling. I will speak, and they will be separated from one another, as a shepherd separates the sheep from the goats: the righteous on the right, and the sinners on the left; and no one will be able to make a sound until the Ancient of Days gives the word. I will look over the whole creation I have formed, and I will see that it is going to destruction."
+   ]
+  },
+  {
+   "n": "22",
+   "label": "Page 22",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϯⲛⲁⲱϣ ⲉ ϩⲣⲁⲓ̈ ⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ· ϫⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ ⲟⲩ ⲡⲉ ϩⲏⲩ",
+      "ⲙ̅ ⲡⲁ ⲥⲛⲟϥ ⲉϥⲛⲁⲃⲱⲕ ⲉ ⲡⲧⲁⲕⲟ̅ ⁛—",
+      "Ⲛ̅ⲧⲉⲩⲛⲟⲩ ϣⲁⲣⲉ ⲧⲉⲥⲙⲏ ⲙ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ ϣⲱⲡⲉ ϣⲁ ⲣⲟⲓ̈",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲙⲉϩ ⲥⲁϣϥⲉ ⲙ̅ ⲡⲉ ⲉⲙⲛ̅ ⲗⲁⲁⲩ ⲥⲱⲧⲙ̅ ⲉ",
+      "ⲣⲟⲥ ⲉⲓ̈ ⲙⲏ ⲧⲉⲓ̈ ⲁⲛⲟⲕ ⲙⲁⲩⲁⲁⲧ· Ⲉ ⲃⲟⲗ ϫⲉ ⲁⲛⲟⲕ",
+      "ⲙⲛ̅ ⲡⲁ ⲉⲓⲱⲧ ⲁⲛⲟⲛ ⲟⲩⲁ· ϫⲉ Ⲧⲉⲝⲟⲩⲥⲓⲁ ⲧⲟ̅ ⲛⲁⲕ",
+      "ⲡⲁ ϣⲏⲣⲉ ⲉ ⲉⲓⲣⲉ ⲙ̅ ⲡⲉⲧⲣ̅ ⲁⲛⲁⲕ ϩⲙ̅ ⲡⲉⲕⲡⲗⲁⲥⲙⲁ ⁛—",
+      "Ⲁⲩⲱ ϯⲛⲁϫⲟⲟⲥ ϩⲱ ϩⲙ̅ ⲡⲉϩⲟⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲉⲓⲣⲁϣⲉ",
+      "ϫⲉ ⲁⲕⲡⲉϩ ⲧⲁ ϭⲟⲟⲩⲛⲉ ⲁⲕⲙⲟⲣⲧ̅ ⲛ̅ ⲟⲩⲟⲩⲛⲟϥ ϫⲉ ⲉⲣⲉ",
+      "ⲧⲁ ⲟⲩⲛⲁⲙ ⲛⲁⲥⲙⲟⲩ ⲉ ⲣⲟⲕ ⲛ̅ⲧⲁ ⲧⲙ̅ ⲙ̅ⲕⲁϩ· |",
+      "⟦i⟧[Fol. 29a ⲝ̅ⲅ̅]⟦/i⟧ Ϯⲛⲁϫⲟⲟⲥ ⲛⲏⲧⲛ̅ ϩⲙ̅ ⲡⲉϩⲟⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲱ ⲛⲁⲁⲡⲟ-",
+      "ⲥⲧⲟⲗⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲩⲱ ⲛⲁⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ :—",
+      "Ⲉⲓ̈ⲧⲉ ⲁⲅⲅⲉⲗⲟⲥ ⲉⲓ̈ⲧⲉ ⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ :— Ⲉⲓ̈ⲧⲉ ⲡⲣⲟ-",
+      "ⲫⲏⲧⲏⲥ· ⲉⲓ̈ⲧⲉ ⲇⲓ̈ⲕⲁⲓ̈ⲟⲥ ⁛ ⲛ̅ϩⲟⲩⲟ̅ ⲇⲉ ⲧⲁ ⲙⲁⲁⲩ ⲙ̅",
+      "ⲡⲁⲣⲑⲉⲛⲟⲥ ⲙⲛ̅ ⲡⲁ ⲛⲟϭ ⲛ̅ⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ⲙⲓ̈ⲭⲁⲏⲗ",
+      "ⲙⲛ̅ ⲅⲁⲃⲣⲓⲏⲗ· ⲉⲓ̈ϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲩ ϫⲉ ⲗⲁⲁⲩ ⲛ̅ⲣⲱⲙⲉ",
+      "ⲛⲓ̈ⲙ ⲉⲁϥⲣ̅ ⲡⲉⲧⲛ̅ⲙⲉⲉⲩⲉ ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ ⲉ ⲁϥϯ ⲛ̅ⲟⲩⲟⲉⲓⲕ",
+      "ϩⲙ̅ ⲡⲉⲧⲛ̅ⲣⲁⲛ ⲙ̅ⲡⲣ̅ ⲕⲁⲁϥ ⲉ ⲃⲱⲕ ⲉ ⲡⲧⲁⲕⲟ·",
+      "Ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ ⲛⲁϯ ⲙ̅ ⲡⲉⲩⲟⲩⲟⲓ̈",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲟⲩ ⲡⲟⲩⲁ̂ ⲡⲟⲩⲁ̂ ⲛⲁϭⲱⲡⲉ ⲛ̅ ⲛⲉⲧⲉ ⲛⲟⲩϥ",
+      "⟦i⟧[Fol. 29b ⲝ̅ⲇ̅]⟦/i⟧ ⲛⲉ ⲟⲩⲟⲛ ⲛⲓⲙ· ⲉ ⲁϥⲣ̅ ⲡⲉⲧⲛ̅ⲙⲉ | ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ ⲛ̅ⲥⲉ-",
+      "ⲕⲧⲟⲟⲩ ⲧⲏⲣⲟⲩ ϩⲁϩⲧⲛ̅ ⲛ̅ⲕⲟⲟⲩⲉ ⲉⲧ ϩⲓ̈ ⲟⲩⲛⲁⲙ· ⲧⲟⲧⲉ",
+      "ϣⲁⲣⲉ ⲛ̅ⲕⲟⲟⲩⲉ ⲱϣ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲥⲙⲏ ⲛ̅",
+      "ⲣⲓ̈ⲙⲉ· ⲉⲩⲙⲟⲕϩ̅ ⲛ̅ ϩⲏⲧ ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲡϫⲥ̅",
+      "ⲡⲛⲁⲏⲧ· ⲡϣⲏⲣⲉ ⲙ̅ ⲡⲛⲁⲏⲧ ⲛⲁ ⲛⲁⲛ ϩⲱⲱⲛ· ⲛ̅ⲧⲉⲩ-",
+      "ⲛⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ ϣⲁⲣⲉ ⲡϣⲏⲣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲣⲓⲙⲉ",
+      "ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱⲟⲩ ⲛϥ̅ϫⲟⲟⲥ ⲛⲁⲩ· ϫⲉ ϭⲱ ⲧⲁ ϣⲁϫⲉ",
+      "ⲙⲛ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ·",
+      "Ⲛ̅ⲧⲉⲩⲛⲟⲩ ϣⲁⲣⲉ ⲡⲁ ⲉⲓ̈ⲱⲧ ϣⲧⲁⲙ ⲛ̅ ⲛ̅ⲣⲟ̅ ⲛ̅ ⲧⲡⲉ· ⲛϥ̅-",
+      "ⲁⲛⲁⲭⲱⲣⲉⲓ̈· ϯⲛⲁϫⲟⲟⲥ ⲛⲁⲩ ⲛ̅ⲧⲉⲩⲛⲟⲩ ϫⲉ ⲙ̅ⲡⲉ ⲡⲁ",
+      "⟦i⟧[Fol. 30a ⲝ̅ⲉ̅]⟦/i⟧ ⲉⲓ̈ⲱⲧ ⲟⲩⲉϣ ⲛⲁ ⲛⲏⲧⲛ̅· Ⲁⲩⲱ ⲥⲉⲛⲁⲱϣ | ⲉ ⲃⲟⲗ",
+      "ⲛ̅ϩⲟⲩⲟ ϫⲉ ⲛⲁ ⲛⲁⲛ· ϫⲉ ⲙ̅ⲡⲉ ⲡⲇⲓ̈ⲁⲃⲟⲗⲟⲥ ⲕⲁⲁⲛ",
+      "ⲉ ⲙⲉⲧⲁⲛⲟⲓ̈ ⲉⲛⲉ ⲛⲧⲁⲛⲉⲓ̈ⲙⲉ· ϫⲉ ⲛⲁⲓ ϣⲟⲟⲡ· ⲁⲛ-",
+      "ⲙⲉⲧⲁⲛⲟⲓ̈ ϣⲁ ϩⲣⲁⲓ̈ ⲉ ⲡⲉϩⲧ̅ ⲉ ⲡⲉϩⲧ̅ ⲥⲛⲟϥ ⲉ ⲃⲟⲗ· ⲁⲩⲱ"
+     ]
+    }
+   ],
+   "ours": [
+    "“I will cry out to my Father, ‘My Father, what profit is there in my blood if it goes to destruction?’ At once the voice of my Father will come to me from the seventh heaven — no one hears it but me alone, for I and my Father are one — saying, ‘The authority is yours, my Son, to do with the creature you have formed whatever pleases you.’ And I too will say on that day, rejoicing, ‘You have loosed my sackcloth and girded me with gladness, so that my glory may bless you and I may not be grieved.’",
+    "“On that day I will say to you, O my holy apostles, and to all my saints — angels and archangels, prophets and righteous ones, and above all my virgin mother and my great archangels Michaēl and Gabriēl — I will say to them, ‘Anyone who remembered you on earth and gave bread in your name, do not let him go to destruction.’ At once all the saints will come forward, and each will take hold of those who belong to him, everyone who remembered him on earth, and bring them all over to the others on the right.",
+    "“Then the rest will cry out with a great voice of weeping, grieved at heart, saying, ‘Lord, merciful one, Son of the merciful one, have mercy on us too.’ At that hour the Son of God will weep over them and say to them, ‘Let me speak with my Father.’ At once my Father will shut the doors of heaven and withdraw. Then I will say to them, ‘My Father did not wish to have mercy on you.’ And they will cry out all the more, ‘Woe to us! The devil did not let us repent. If we had known that these things were real, we would have repented, even to the shedding of our blood.’ And"
+   ]
+  },
+  {
+   "n": "23",
+   "label": "Page 23",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ⲧⲉⲩⲛⲟⲩ ϯⲛⲁⲥϩⲟⲩⲣ̅ ⲡⲥⲁⲧⲁⲛⲁⲥ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲉⲧ ⲙ̅-",
+      "ⲙⲁⲩ ⲛ̅ⲧⲁ ⲧⲣⲉ ⲩϭⲟⲡϥ̅ ⲛ̅ⲥⲉⲥⲱⲛϩ̅ ⲙ̅ⲙⲟϥ ϩⲛ̅ ϩⲉⲛ-",
+      "ⲙⲣ̅ⲣⲉ ⲛ̅ ⲁⲧ ⲃⲱⲗ ⲉ ⲃⲟⲗ· ⲙⲛ̅ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ ⲛ̅",
+      "ⲛⲟⲩϫ· ⲉⲧ ⲡⲗⲁⲛⲁ ⲛ̅ ⲛ̅ϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ· ⲙⲛ̅ ⲡⲁⲛ-",
+      "ϯⲭⲣ̅ⲥ̅ ⲡϣⲏⲣⲉ ⲙ̅ ⲡⲧⲁⲕⲟ̅ ⲛ̅ⲥⲉⲛⲟϫⲟⲩ ⲉ ϩⲣⲁⲓ̈ ⲉ",
+      "ⲧⲗⲩⲙⲛⲏ ⲛ̅ ⲥⲁⲧⲉ ⲉⲧ ϫⲉⲣⲟ̅ ϩⲛ̅ ⲟⲩⲕⲱϩⲧ̅ ⲙⲛ̅ ⲟⲩⲑⲏ̅ⲛ",
+      "ⲙⲛ̅ ⲛⲉ ⲛⲧⲁⲟⲩⲁϩⲟⲩ ⲛ̅ⲥⲱϥ ⲧⲏⲣⲟⲩ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲕⲟⲥ-",
+      "ⲙⲟⲥ· Ⲛ̅ⲥⲉⲛⲁϫⲓ̈ ⲙ̅ⲧⲟⲛ ⲁⲛ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲙⲛ̅ ⲧⲉⲩϣⲏ",
+      "ⲟⲩⲇⲉ | ⲡⲉⲩϥⲛⲧ̅ ⲛⲁⲙⲟⲩ ⲁⲛ ⲁⲩⲱ ⲧⲉⲩⲥⲁⲧⲉ ⲛⲁϫⲉ- ⟦i⟧[Fol. 30b ⲝ̅ⲋ̅]⟦/i⟧",
+      "ⲛⲁ ⲁⲛ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲱ ⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲉⲓⲥ ϩⲏⲏⲧⲉ",
+      "ⲁⲓ̈ⲧⲁⲙⲱⲧⲛ̅ ⲉ ϩⲱⲃ ⲛⲓ̈ⲙ ⲛ̅ⲧⲁ ⲧⲉⲧⲛ̅ⲁⲓ̈ⲧⲉⲓ ⲙ̅ⲙⲟⲟⲩ ⲉ",
+      "ⲃⲟⲗ ϩⲓ̈ ⲧⲟⲟⲧ ⲙⲛ̅ ⲑⲉ ⲛ̅ⲧⲁ ⲁⲇⲁⲙ ⲡⲁⲣⲁⲃⲁ ϣⲁⲛⲧ",
+      "ⲉ ⲡⲙⲟⲩ ⲉⲓ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲕⲟⲥⲙⲟⲥ· Ⲙⲛ̅ ⲑⲉ ⲛ̅ⲧⲁ",
+      "ⲁⲃⲃⲁⲧⲱⲛ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲣ̅ⲣ̅ⲣⲟ̅ ⲉ ϩⲣⲁⲓ̈ ⲉϫⲙ̅ ⲡⲥⲱⲛⲧ̅",
+      "ⲧⲏⲣϥ̅· ⲧⲁϣⲉⲟⲉⲓϣ ⲧⲉⲛⲟⲩ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡⲉϥⲣ̅",
+      "ⲡⲙⲉⲉⲩⲉ ϫⲉ ⲉⲣⲉ ⲛ̅ϣⲏⲣⲉ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲛⲁⲣ̅ ϩⲟⲧⲉ ⲛ̅",
+      "ⲥⲉⲙⲉⲧⲁⲛⲟⲓ̈·",
+      "Ⲁϫⲓ̈ⲥ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲣⲱⲙⲉ ⲧⲏⲣⲥ̅ ⲉⲧⲉⲧⲛ̅ϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡⲉⲧ",
+      "ⲛⲁⲉⲓ̈ⲣⲉ ⲛ̅ ⲟⲩⲡⲉⲧ ⲛⲁⲛⲟⲩϥ ⲉⲩⲁⲛⲁⲥⲧⲁⲥⲓⲥ ⲛ̅ ⲱⲛϩ̅·",
+      "Ⲡⲉⲧ ⲛⲁⲉⲓⲣⲉ | ⲛ̅ ⲟⲩⲡⲉⲑⲟⲟⲩ ⲉⲩⲁⲛⲁⲥⲧⲁⲥⲓⲥ ⲛ̅ ⲕⲣⲓ̈ⲥⲓ̈ⲥ· ⟦i⟧[Fol. 31a ⲝ̅ⲍ̅]⟦/i⟧",
+      "Ⲧⲟⲧⲉ ⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ· ⲁⲩⲟⲩⲱϣⲧ̅ ⲙ̅ ⲡⲥ̅ⲏ̅ⲣ̅ ⲉⲩϫⲱ ⲙ̅-",
+      "ⲙⲟⲥ ϫⲉ ⲡⲛ̅ϫⲟⲉⲓ̈ⲥ ⲁⲩⲱ ⲡⲛ̅ⲛⲟⲩⲧⲉ· ⲁⲕⲙⲁϩⲛ̅ ⲛ̅ⲥⲙⲟⲩ",
+      "ⲛⲓ̈ⲙ ϫⲉ ⲙ̅ⲡⲉ ⲕⲗⲩⲡⲏ ⲙ̅ⲙⲟⲛ ϩⲛ̅ ⲗⲁⲁⲩ ⲛ̅ϩⲱⲃ ⲉⲛⲁⲓ̈-",
+      "ⲧⲉⲓ ⲙ̅ⲙⲟϥ ⲉ ⲃⲟⲗ ϩⲓ̈ ⲧⲟⲟⲧⲕ̅· Ⲡⲥ̅ⲏ̅ⲣ̅ ⲇⲉ· ⲁϥⲁⲥⲡⲁⲍⲉ",
+      "ⲙ̅ⲙⲟⲟⲩ ⲛⲁⲅⲅⲉⲗⲟⲥ ϥⲓⲧϥ̅ ⲉ ϩⲣⲁⲓ̈ ⲉ ⲧⲡⲉ ⲉⲩϭⲱϣⲧ̅",
+      "ⲛ̅ⲥⲱϥ· ⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲇⲉ ϩⲱⲟⲩ ⲁⲩⲟⲩⲱϣⲧ̅ ⲛⲁϥ",
+      "ⲁ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲃⲱⲕ ⲉ ⲧⲁϣⲉⲟⲉⲓϣ· ⲕⲁⲧⲁ ⲑⲉ ⲟⲛ",
+      "ⲛ̅ⲧⲁϥϩⲱⲛ ⲉ ⲧⲟⲟⲧⲟⲩ",
+      "Ⲉⲓⲥ ⲛⲁⲓ̈ ⲙⲉⲛ ⲁⲛϫⲟⲟⲩ ⲉⲣⲱⲧⲛ̅ ⲱ ⲛⲁⲙⲉⲣⲁⲧⲉ ⲡⲣⲟⲥ ⲛⲉ",
+      "ⲛⲧⲁⲛϩⲉ ⲉ ⲣⲟⲟⲩ ϩⲛ̅ ⲧⲃⲓ̈ⲃⲗⲓ̈ⲟⲑⲩⲕⲏ· ⲛ̅ ⲑⲓⲉⲗⲏ̅ⲙ̅ ⲛⲁⲓ̈",
+      "ⲛ̅ⲧⲁ ⲛⲉⲛ|ⲉⲓⲟⲟⲧⲉ ⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅ⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲥⲩⲛϩⲓ̈ⲥⲧⲁ ⟦i⟧[Fol. 31b ⲝ̅ⲏ̅]⟦/i⟧",
+      "ⲙ̅ⲙⲟⲟⲩ ⲁⲩⲕⲁⲁⲩ ⲛ̅ ϩⲏⲧⲥ̅· ⲉ ⲧⲃⲉ ⲙ̅ ⲡⲓⲥⲧⲟⲥ ⲙⲛ̅",
+      "ⲡⲟⲩϫⲁⲓ̈ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲛ̅ⲁⲡⲓⲥⲧⲟⲥ· ⲧⲉⲛⲟⲩ ϭⲉ ⲛⲁⲙⲉ-"
+     ]
+    }
+   ],
+   "ours": [
+    "at once I will curse Satanas (Satan) on that day. I will have him seized and bound in chains that cannot be loosed, together with the false prophet who leads all the nations astray, and the Antichrist, the son of destruction; and they will be thrown into the lake of fire that burns with fire and brimstone, with all who followed him out of the world. They will have no rest day or night; their worm will not die, and their fire will not be quenched.",
+    "“Now then, O my holy apostles, see, I have told you everything you asked of me: how Adam transgressed so that death came into the world, and how Abbatōn the angel became king over the whole creation. Preach now the day of his commemoration, so that the sons of men may fear and repent. Say to all mankind: he who does good will come to a resurrection of life; he who does evil, to a resurrection of judgement.”",
+    "Then the apostles worshipped the Saviour, saying, “Our Lord and our God, you have filled us with every blessing, for you have not grieved us in anything we asked of you.” The Saviour greeted them, and angels carried him up to heaven while they watched him go. The apostles worshipped him, and each one went off to preach, as he had charged them.",
+    "See, my beloved, we have told you these things just as we found them in the library of Ierousalēm, which our holy fathers the apostles composed and placed there, for the sake of the faithful and the salvation of unbelieving men. Now then, my beloved,"
+   ]
+  },
+  {
+   "n": "24",
+   "label": "Page 24",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲣⲁⲧⲉ ⲙⲁⲣⲛ̅ⲥⲡⲟⲩⲇⲁⲍⲉ ⲉ ϯ ⲁⲅⲁⲡⲏ ϩⲓ̈ ⲙⲛ̅ⲧ̅ⲛⲁ ϩⲙ̅",
+      "ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲛ̅ ⲁⲃⲃⲁⲧⲱⲛ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲙ̅",
+      "ⲡⲙⲟⲩ· ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲕⲁⲧⲁ ⲧⲉϥϭⲟⲙ· ⲁⲣⲓ ⲡⲙⲉ-",
+      "ⲉⲩⲉ ⲙ̅ ⲡⲉⲧ ⲥⲏϩ ϩⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓ̈ⲟⲛ ⲛ̅ⲧⲁ ⲡⲉⲛⲥ̅ⲏ̅ⲣ̅",
+      "ⲙⲁⲕⲁⲣⲓⲍⲉ ⲛ̅ ⲧⲉⲥϩⲓ̈ⲙⲉ ⲛ̅ϩⲏⲕⲉ ⲛ̅ⲧⲁⲥⲛⲟⲩϫⲉ ⲙ̅ ⲡⲗⲉⲡ-",
+      "ⲧⲟⲛ ⲥⲛⲁⲩ ⲡⲁⲣⲁ ⲛⲉ ⲛⲧⲁⲩⲛⲟⲩϫⲉ ⲧⲏⲣⲟⲩ ⲉ ⲡⲕⲁⲍⲱ-",
+      "ⲫⲩⲗⲁⲕⲓ̈ⲟⲛ· ⲛⲁⲓ̈ Ⲡⲉϫⲁϥ ⲛ̅ⲧⲁⲩⲛⲟⲩϫⲉ ⲧⲏⲣⲟⲩ ⲉ",
+      "ⲃⲟⲗ ϩⲙ̅ ⲡⲉⲧ ⲣ̅ ϩⲟⲩⲟ ⲉ ⲣⲟⲟⲩ· Ⲧⲁⲓ̈ ⲇⲉ ϩⲱⲱⲥ ⲡⲉⲥ-",
+      "⟦i⟧[Fol. 32a ⲝ̅ⲑ̅]⟦/i⟧ ϣⲱⲱⲧ ⲧⲏⲣϥ̅ ⲁⲥⲧⲁⲁϥ | ⲡⲛⲟⲩⲧⲉ ⲡⲛ̅ⲧⲁϥⲁⲁⲛ ⲛⲙ̅ⲡϣⲁ",
+      "ⲛ̅ ⲥⲱⲟⲩϩ ⲉ ⲡⲉⲓ̈ ⲙⲁ ⲙ̅ⲡⲟⲟⲩ ⲉⲡⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲛ̅ ⲁⲃⲃⲁ-",
+      "ⲧⲱⲛ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡⲙⲟⲩ· ⲡⲉ ⲛⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲁⲁϥ",
+      "ⲛ̅ⲣ̅ⲣⲟ̅ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱⲛ· Ⲉϥⲉⲁⲁⲛ ⲛⲙ̅ⲡϣⲁ ⲛ̅ ⲥⲱⲟⲩϩ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲧⲉϥⲙⲛ̅ⲧ̅ⲉⲣⲟ̅ ⲉⲧ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ·",
+      "Ⲁⲛⲟⲛ ⲧⲏⲣⲛ̅ ⲱ ⲛⲁⲙⲉⲣⲁⲧⲉ ⲧⲛ̅ⲣ̅ ⲭⲣⲓ̈ⲁ ⲙ̅ ⲡⲛⲁ̅ ⲙ̅ ⲙⲛ̅-",
+      "ⲛⲟⲩⲧⲉ· ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧⲁ ⲟⲩⲥⲟⲫⲟⲥ ϫⲟⲟⲥ ϫⲉ Ⲛ̅ⲑⲉ ⲉ",
+      "ϯⲟⲩⲱϣ ⲉ ⲱⲛϩ̅ ϯⲟⲩⲱϣ ⲉ ⲧⲣⲉ ⲟⲩⲟⲛ ⲛⲓⲙ ⲱⲛϩ̅·",
+      "Ⲅⲉⲛⲟⲓⲧⲟ̂ ⲇⲉ ⲱ ⲛⲁⲙⲉⲣⲁⲧⲉ ⲛϥ̅ⲁⲁⲛ ⲛⲙ̅ⲡϣⲁ ⲛ̅",
+      "ⲥⲱⲧⲙ̅ ⲉ ⲧⲉⲥⲙⲏ ⲙ̅ ⲙⲁⲕⲁⲣⲓ̈ⲁ Ⲉⲧ ⲙⲏϩ ⲛ̅ ⲉⲩⲫⲣⲟ-",
+      "ⲥⲩⲛⲏ ⲛⲓⲙ ϫⲉ ⲁⲙⲏⲓ̅ⲧⲛ̅ ⲛⲉⲧ ⲥⲙⲁⲁⲧ ⲛ̅ⲧⲉ ⲡⲁ ⲉⲓⲱⲧ",
+      "⟦i⟧[Fol. 32b ⲟ̅]⟦/i⟧ ⲛ̅ⲧⲉⲧⲛ̅ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲛ̅|ⲧⲙⲛ̅ⲧ̅ⲉⲣⲟ ⲛ̅ⲧⲁⲩⲥⲃ̅ⲧⲱⲧⲥ̅ ⲛⲏⲧⲛ̅",
+      "ϫⲓ̈ⲛ ⲧⲕⲁⲧⲁⲃⲟⲗⲏ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ· Ϩⲓⲧⲛ̅ ⲧⲉⲭⲁⲣⲓⲥ ⲙⲛ̅",
+      "ⲧⲙⲛ̅ⲧ̅ⲙⲁⲓ̈ⲣⲱⲙⲉ· ⲙ̅ ⲡⲉⲛϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅· ⲡⲁⲓ̈ ⲉ ⲃⲟⲗ ϩⲓ̈",
+      "ⲧⲟⲟⲧϥ̅ ⲡⲉⲟⲟⲩ ⲛⲁϥ ⲙⲛ̅ ⲡϥ̅ⲉⲓⲱⲧ ⲛ̅ⲁⲅⲁⲑⲱⲥ ⲙⲛ̅ ⲡⲉ",
+      "ⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ϣⲁ ⲉⲛⲉϩ ⲛ̅ ⲉⲛⲉϩ ϩⲁⲙⲏⲛ :—",
+      "⟦i⟧COLOPHON⟦/i⟧",
+      "Ⲁⲣⲓ ⲡⲁ ⲙⲉⲉⲩⲉ ⲛⲁⲅⲁⲡⲏ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧ ⲛⲁⲱϣ ϩⲙ̅",
+      "ⲡⲉⲓ ϫⲱⲱⲙⲉ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ ⲕⲱ ⲛⲁⲓ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲁϣⲁⲓ",
+      "ⲛ̅ ⲛⲁⲛⲟⲃⲉ ⲁⲛⲟⲕ ⲑⲉⲟⲡⲓⲥⲧⲟⲥ ⲡⲓ̈ⲉⲗⲁⲭ[ⲓⲥⲧⲟⲥ]",
+      "Ⲉⲅⲣⲁⲫⲓ ⲙⲏⲛⲉ ⲑⲱⲑ ⲓ̅ⲁ̅ ⲓⲛⲇ ⟦i⟧V̅⟦/i⟧ ⲁⲡⲟ ⲧⲱⲛ ⲁⲅⲓⲱⲛ ⲙⲁⲣ-",
+      "[ⲧⲩⲣⲱⲛ] ⲭ̅ϥ̅ⲏ̅ :—",
+      "ⲥⲩⲑⲛ ϩⲓⲧⲛ̅ ⲧⲉⲥⲡⲟⲩⲇⲏ ⲙⲛ̅ ⲧⲙⲛ̅ⲧ̅ϥ[ⲁⲓⲣⲟⲟⲩ]ϣ ⲙ̅ ⲡⲛ̅",
+      "ⲙⲁⲓ̈ ⲛⲟⲩⲧⲉ ⲛ̅ ⲥⲟⲛ ⲉⲧⲟⲩⲧ ⲭⲁⲏⲗ ⲡϣ[ⲏⲣⲉ ⲙ̅ ⲡ]ⲙⲁ-"
+     ]
+    }
+   ],
+   "ours": [
+    "let us make haste to give love-offerings and alms on the day of the commemoration of Abbatōn, the angel of death, each according to his means. Remember what is written in the Gospel: our Saviour called blessed the poor woman who put in two lepta, above all who put money into the treasury. He said, “They all put in out of their abundance; but she gave all her living.” God has made us worthy to gather in this place today to commemorate Abbatōn, the angel of death, whom God made king over us. May he make us worthy to be gathered into his kingdom in heaven. All of us, my beloved, need the mercy of God; as a wise man said, “As I wish to live, so I wish everyone to live.” May it be, my beloved, that he makes us worthy to hear that blessed voice, full of every gladness: “Come, you blessed of my Father, inherit the kingdom prepared for you from the foundation of the world.” Through the grace and the love for mankind of our Lord Iēsous Christ, through whom be glory to him and to his good Father and the Holy Spirit for ever and ever. Amen.",
+    "[Colophon.] Remember me in love, everyone who reads in this book of God, and forgive me the multitude of my sins: I, Theopistos, the least. Written on the 11th of the month Thoout, in the fifth (?) indiction, in the year 698 of the holy Martyrs.",
+    "Through the zeal and diligence of our God-loving brother Chaēl (Chael), son of the blessed Stephanos (Stephen),"
+   ]
+  },
+  {
+   "n": "25",
+   "label": "Page 25",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲕⲁⲣⲓⲟⲥ ⲥⲧⲉⲫⲁⲛⲟⲥ ⲡⲟⲩⲟⲉⲓ ⲙ̅ ⲙⲟⲩⲓ̈ ⲛϥ̅ϥⲓ ⲡⲣⲟⲟⲩϣ ⲙ̅",
+      "ⲡⲉⲓ ⲕⲟⲩⲓ ⲛϫⲱⲱⲙⲉ ϩⲛ̅ ⲛϥ̅ϩⲓⲥⲉ ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟϥ ⲁϥⲇⲱ-",
+      "ⲣⲓⲍⲉ ⲙ̅ⲙⲟϥ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ ⲙ̅ ⲫⲁⲅⲓⲟⲥ",
+      "ⲙⲉⲣⲕⲟⲩⲣⲓⲟⲥ ⲛ̅ ⲧⲡⲟⲗ[ⲓⲥ] ⲧⲃⲱ ϩⲁ ⲡⲟⲩϫⲁⲓ ⲛ̅ ⲧⲉϥⲯⲩⲭⲏ",
+      "ϫⲉ ⲕⲁⲥ ⲉⲧⲣⲉⲩⲱϣ ⲛ̅ ϩⲏⲧϥ̅ ⲉ ⲡⲣⲁⲛ ⲛ̅ ⲁⲃⲃⲁⲧⲱⲛ ⲡⲁⲅ-",
+      "ⲅⲉⲗⲟⲥ ⲙ̅ ⲡⲙⲟⲩ ϫⲉ ⲕⲁⲥ ⲉⲣⲉ ⲡϩⲁⲅⲓⲟⲥ ⲙⲉⲣⲕⲟⲩⲣⲓⲟⲥ",
+      "ⲛⲁⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ ⲡⲭⲥ̅ ⲉ ϫⲱϥ ⲛϥ̅ⲥⲙⲟⲩ ⲉ ⲣⲟϥ ϩⲛ̅",
+      "ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ ⲛϥ̅ⲧⲟⲩϫⲟϥ ⲉⲛϭⲟⲣϭⲥ̅ ⲧⲏⲣⲟⲩ ⲙ̅ ⲡⲇⲓⲁ-",
+      "ⲃⲟⲗⲟⲥ ⲙⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲛ̅ⲡⲟⲛⲩⲣⲟⲥ ⲛϥ̅ϯⲓ ⲧⲟⲟⲧϥ̅ ϩⲛ̅ ϩⲱⲃ",
+      "ⲛⲓⲙ ⲉ ⲡ(?)ⲁⲅⲁⲑⲟⲛ ⲁⲩⲱ ⲉϥϣⲁⲛⲉⲓ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲉⲓ ⲃⲓⲟⲥ",
+      "ⲛ̅ⲧⲉ ⲡⲁⲣⲭ[ⲁⲅ]ⲅⲉⲗⲟⲥ ⲁⲃⲃⲁⲧⲱⲛ ϫⲓ ϩⲙⲟⲗⲧ ⲉ ϫⲱϥ",
+      "ⲛ̅ⲛⲁϩⲣⲛ̅ ⲡⲛⲟⲩⲧⲉ ⲛϥ̅ⲕⲱ ⲛⲁϥ ⲉ ⲃⲟⲗ ⲛϥ̅ⲛⲟⲃⲉ ⲉⲥⲉϣⲱⲡⲉ",
+      "ⲁⲙⲏⲛ ϥ̅ⲑ̅·"
+     ]
+    }
+   ],
+   "ours": [
+    "the farmer of Moui (?), who took care of this little book from his own labours and gave it to the monastery of Saint Merkourios (Mercurius) of the city of Tbo, for the salvation of his soul; so that they may read in it in the name of Abbatōn, the angel of death; and so that Saint Merkourios may plead with Christ for him, and bless him in this world, and save him from all the snares of the devil and of evil men, and help him in everything toward the good; and when he leaves this life, may the archangel Abbatōn show him favour before God, and may God forgive him his sins. So be it. Amen. Amen."
+   ]
+  }
+ ],
+ "prev": {
+  "id": "cm09",
+  "label": "The Life of Apa Onnophrios, the Anchorite"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Coptic text, made for this library and free to read, copy and use. It has been read a second time against the Coptic, word by word, and corrected where the first draft had strayed; the notes point out Coptic words and readings worth noticing. It has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "This is the Sahidic Coptic Discourse on Abbaton, the Angel of Death, from British Museum MS Oriental 7025, as published by E. A. Wallis Budge in Coptic Martyrdoms (1914). Our English is our own, made from the Coptic. Three leaves are lost after page 4, so the story of the bishop’s journey to Jerusalem breaks off and picks up again in the middle.",
+   "The sermon is put under the name of Timothy, archbishop of Rakote (Alexandria); it was not written by him. The “old book found in Jerusalem” is a common way of giving a story authority. Abbaton’s feast is the 13th of Hathor (November).",
+   "The book draws on older Jewish and Christian legends: the angels sent one after another to fetch earth for Adam, the devil’s refusal to worship Adam, and Adam’s four and a half thousand years in the underworld (Amente) before Christ comes to free him. The name Abbaton probably comes from Abaddon, “Destruction”, in Revelation 9:11.",
+   "The closing note names the scribe, Theopistos, and dates the copy to the 11th of Thoth, year 698 of the Martyrs (about A.D. 981). It says a man named Chael, son of Stephen, paid for the book and gave it to the monastery of Saint Mercurius at Tbo (Edfu).",
+   "Words marked (?) are uncertain: “pools” among the places on page 8, the measurements of Abbaton’s teeth on page 17, the indiction number in the closing note (a numeral seems to be missing), the place-name “Moui”, and a few phrases on pages 9, 10, 14, 15, 19 and 21.",
+   "Corrections made on the second reading: on page 3 the Christian must fill his heart with “the fruit of his lips” (ⲛⲕⲁⲣⲡⲟⲥ ⲛ ⲛⲉϥⲥⲡⲟⲧⲟⲩ, Hebrews 13:15), not “the fruits of his saints”; on page 12 Eve passes along the north (ⲙϩⲓⲧ) side of paradise, which is certain; on page 17 Abbaton’s teeth stand out “half (ϭⲓⲥ) a cubit”, not a cubit and a half; and on page 19 Abbaton’s reply begins “I will cleanse them” (ⲧⲃⲃⲟ), where the first draft had guessed “bring”.",
+   "Words worth noticing: Muriel seizes the clay “with tyranny” (ⲙⲛⲧⲇⲩⲣⲁⲛⲛⲟⲥ) on page 9 — the angel who will not pity the earth becomes the angel of death. On page 10 the Son offers himself as “surety” (ϣⲡⲧⲱⲱⲣⲉ) for Adam while Adam is still clay, before he has breath; and God breathes into him three times, “Live, live, live”, “after the pattern of my Godhead” — a Trinitarian touch on Genesis 2:7. On page 11 the devil holds a “document” (ⲭⲁⲣⲧⲏⲥ) in the palm of his hand, the roll of the angels written under him, which no one can take from him. On page 14 the curse on Eve ends “and you will turn back to salvation (ⲡⲟⲩϫⲁⲓ)”, which echoes 1 Timothy 2:15. The ages of the world are counted out exactly on page 15: 4,500 years in Amente, the Son sent “in the five thousand five hundredth year”, thirty-three and a half years on earth.",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Rakote (Alexandria), Iēsous (Jesus), Timotheos (Timothy), Abbatōn (Abbaton), Heua (Eve), Ierousalēm (Jerusalem), Thoout (Thoth), Iōhannēs (John), Iōsaphat (Josaphat), Daueid (David), Maria (Mary), Petros (Peter), Michaēl (Michael), Gabriēl (Gabriel), Philippos (Philip), Mouriēl (Muriel), Pilatos (Pilate), Israēl (Israel), Paulos (Paul), Satanas (Satan), Chaēl (Chael), Stephanos (Stephen), Merkourios (Mercurius). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

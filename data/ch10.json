@@ -1,0 +1,558 @@
+{
+ "id": "ch10",
+ "title": "A Discourse on the Canaanite Woman, attributed to Eusebius of Caesarea",
+ "copt": true,
+ "codex": "British Museum MS Oriental 5001",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Homilies (1910), public domain",
+ "intro": [
+  "Budge’s heading for it reads: “The Discourse which Apa Eusebius, Bishop of Caesarea of Cappadocia, pronounced concerning the Canaanitish woman”.",
+  "A sermon under the name of Eusebius, praising the church that grows under attack, telling the call of Matthew the tax collector, and then dramatising the Canaanite woman who would not be turned away (Matthew 15). It ends with practical advice on praying anywhere, briefly and from the heart. The attribution should not be taken as certain.",
+  "Our own English translation is printed below, section by section. Turn on Coptic to see the Coptic beside it."
+ ],
+ "questions": [
+  "Why does the preacher begin with Matthew the tax collector before turning to the Canaanite woman? What do the two stories have in common?",
+  "He imagines the woman’s own words at length — her daughter’s symptoms, her refusal to go to magicians, her acceptance of being called a dog. What does this add to the short Gospel account?",
+  "What does the sermon teach about how and where to pray, and how does the woman serve as the example?",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic.",
+  "This work comes from the same Egypt, and the same language, as the Nag Hammadi books, but from the church that rejected them. What would its writer and the writer of the Gospel of Truth agree on, and where would they part?"
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Homilies in the Dialect of Upper Egypt (London: British Museum, 1910), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s volume also has an English translation; the English here is our own. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲞⲨⲖⲞⲄⲞⲤ Ⲛ̅ⲦⲈ ⲀⲠⲀ ⲈⲨⲤⲈⲂⲒⲞⲤ ⲠⲈⲠⲒ- ⟦i⟧[Fol. 162b col. 1]⟦/i⟧",
+      "ⲤⲔⲞⲠⲞⲤ Ⲛ Ⲧ̅ⲔⲎⲤⲀⲢⲒⲀ Ⲛ Ⲧ̅ⲔⲀⲠⲠⲀⲆⲞⲔⲒⲀ",
+      "Ⲉ ⲀϤⲦⲀⲨⲞϤ ⲈⲦⲂⲈ ⲦⲈ ⲤϨⲒⲘⲈ Ⲛ̅ ⲬⲀ-",
+      "ⲚⲀⲚⲀⲒⲀ·",
+      "◈ — ◈ — ◈ — ◈ — ◈ — ◈ — ◈",
+      "Ⲛⲁϣⲉ ⲡⲉⲭⲓⲙⲱⲛ· ⲁⲗⲗⲁ ⲙ̅ⲡ ϥ̅ⲉϣⲕⲱⲗⲩ ⲙ̅",
+      "ⲡⲟⲩⲣⲟⲧ̅ ⲛ̅ ⲛⲉ ⲛⲧ ⲁⲩⲉⲓ̈· ⲛⲁϣⲉ ⲙ̅ ⲡⲓⲣⲁⲥⲙⲟⲥ·",
+      "ⲁⲗⲗⲁ ⲙ̅ⲡ ⲟⲩⲃⲉⲗ ⲡⲉⲧⲛ̅ϩⲓⲥⲉ ⲉ ⲃⲟⲗ· ⲧⲉⲕⲕⲗⲏⲥⲓⲁ",
+      "ⲛⲁⲗⲟ̅ ⲁⲛ ⲉⲛⲉϩ ⲉⲩⲙⲓϣⲉ ⲛⲙ̅|ⲙⲁⲥ ⲉⲛⲉϩ ⲉⲥϫⲣⲁⲉⲓⲧ· ⟦i⟧[Fol. 162b col. 2]⟦/i⟧",
+      "ⲉⲩⲉⲡⲓⲃⲟⲩⲗⲉⲩⲉ ⲉ ⲣⲟⲥ ⲉⲥϭⲱⲧⲡ̅ ⲙ̅ⲙⲟⲟⲩ ϩⲟⲥⲟⲛ ⲥⲉ-",
+      "ⲙⲉⲉⲩⲉ ⲉ ⲣⲟⲥ ⲉ ⲡⲡⲉⲑⲟⲟⲩ· ϣⲁⲥⲁⲩⲝⲁⲛⲉ ⲛ̅ ϩⲟⲩⲟ̅·",
+      "ϣⲁⲣⲉ ⲛ̅ ϩⲓⲙⲏ̅ ⲃⲱⲗ ⲉ ⲃⲟⲗ ϩⲁⲣⲓ ϩⲁⲣⲟⲟⲩ·",
+      "Ⲧⲉⲓ̈ ⲡⲉⲧⲣⲁ ⲇⲉ ⲛ̅ⲧⲟⲥ ⲥⲁϩⲉ ⲣⲁⲧⲥ̅ ⲉⲥⲟ̅ ⲛ ⲁⲧ ⲕⲓⲙ·",
+      "ⲡϣⲁϫⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲟⲩ ⲁⲧ ⲕⲓⲙ ⲡⲉ· | ⲛ̅ⲧⲟϥ ⲡⲉ ⲛⲧ ⟦i⟧[Fol. 163a col. 1 ⲣ̅ⲓ̅ⲏ̅]⟦/i⟧",
+      "ⲁϥϫⲟⲟⲥ ϫⲉ ⲙ̅ ⲡⲩⲗⲏ ⲛ ⲁⲙⲛ̅ⲧⲉ ⲛⲁϣϭⲙ̅ϭⲟⲙ ⲉ",
+      "ⲣⲟⲥ ⲁⲛ· ⲡ ⲉⲧ ⲡⲟⲗⲉⲙⲉⲓ ⲉϥⲃⲱⲗ ⲙ̅ⲙⲟϥ ⲉ ⲃⲟⲗ",
+      "ⲙⲁⲩⲁⲁϥ· ⲧⲉⲕⲕⲗⲏⲥⲓⲁ ⲇⲉ ϩⲱⲱⲥ ⲉϥⲧⲁϫⲣⲟ̅ ⲙ̅ⲙⲟⲥ",
+      "ⲛ̅ ϩⲟⲩⲟ̅·",
+      "Ⲓ̈ⲱⲃ ⲇⲉ ⲛⲁⲛⲟⲩϥ ⲡⲉ ϩⲁ ⲑⲏ̅ ⲙ̅ ⲡ̅ⲡⲓⲣⲁⲥⲙⲟⲥ·",
+      "ⲁⲗⲗⲁ ⲛⲉϩⲟⲟⲩ ⲉⲧ ϥ̅ⲟⲩⲟϫ ϩⲙ̅ ⲡⲉϥⲥⲱⲙⲁ̅ ⲛ̅ⲥⲉⲟ̅ | ⲁⲛ ⟦i⟧[Fol. 163a col. 2]⟦/i⟧",
+      "ⲛ̅ ⲑⲉ ⲛ̅ ⲛⲉϩⲟⲟⲩ ⲉⲛⲧⲁ ⲧⲉϥⲉⲓ̈ⲁⲁⲃⲉ ϣⲛⲧ̅ ⲡⲉⲕⲗⲟⲙ",
+      "ⲁⲥⲧⲁⲗⲟϥ ⲉϫⲛ̅ ⲧⲉϥⲁⲡⲉ· ⲙ̅ⲡⲣ̅ ⲣ̅ ϩⲟⲧⲉ ϩⲏⲧϥ̅ ⲙ̅",
+      "ⲡⲓⲣⲁⲥⲙⲟⲥ ⲉⲛⲉϩ ⲉϣⲱⲡⲉ ⲧⲉⲕⲯⲩⲭⲏ ⲥⲃ̅ⲧⲱⲧ̅·",
+      "Ⲛ̅ ⲑⲉ ⲅⲁⲣ ⲙ̅ ⲡⲛⲟⲩⲃ ⲉⲧ ⲉⲙ ⲁⲣⲉ ⲧⲉϩⲣⲱ̅ ⲣ̅ ⲃⲟⲟⲛⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "A discourse of Apa Eusebios (Eusebius), bishop of Kaisareia (Caesarea) in Kappadokia (Cappadocia) (?), which he spoke concerning the Canaanite woman.",
+    "The storm was severe, but it could not hinder the zeal of those who came. The temptation was severe, but it did not undo your toil. The church never ceases to be fought against and never to be strengthened; to be plotted against, and to overcome them. The more they think evil against her, the more she grows; the waves break against themselves, but this rock stands unmoved. The word of God cannot be moved; it is he who said that the gates of Amente will not prevail against her. The one who fights against her undoes himself alone, while the church is strengthened all the more.",
+    "Iōb (Job) was good before the temptation; but the days when he was whole in his body were not like the days when his sickness wove the crown and set it upon his head. Never be afraid of temptation, if your soul is ready. For as gold is not harmed by the furnace,"
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲁϥ· ⲧⲁⲓ̈ ⲧⲉ ⲑⲉ ⲙ̅ ⲡⲉⲧ ϥⲓ ⲉ ⲣⲟϥ ϩⲛ̅ ⲟⲩⲙⲛⲧ̅ϫⲱⲱ|",
+      "⟦i⟧[Fol. 163b col. 1]⟦/i⟧ ⲣⲉ· ⲉⲙ ⲁⲣⲉ ⲧⲉⲑⲗⲓⲯⲓⲥ ⲣ̅ ⲃⲟⲟⲛⲉ ⲛⲁϥ· ⲉϣⲁⲣⲉ",
+      "ⲧⲉϩⲣⲱ̅ ⲣ̅ ⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲃ ⲉϣⲁⲥⲧⲃ̅ⲃⲟϥ ⲛ̅ ϩⲟⲩⲟ̅· ⲧⲁⲓ̈",
+      "ⲧⲉ ⲑⲉ ⲉⲙ̅ ⲡⲉⲧ ⲧⲱⲟⲩⲛ ϩⲁ ⲧⲉⲑⲗⲓⲯⲓⲥ ⲉϣⲁⲣⲉ ⲑⲩⲡⲟ-",
+      "ⲙⲟⲛⲏ̅ ⲉⲓ ⲛⲁϥ ⲛⲥ̅ϫⲁⲥⲧϥ·",
+      "Ϣⲁⲣⲉ ⲧⲙⲛ̅ⲧⲣⲉϥϫⲛⲁⲁⲩ ⲟⲩⲉⲗⲥ̅ ⲧⲉⲯⲩⲭⲏ· ⲁⲩⲱ",
+      "ϣⲁⲣⲉ ⲟⲩⲡⲓⲣⲁⲥⲙⲟⲥ ϯ ϫⲣⲟ̅ ⲛ ⲛ̅ ⲗⲁⲓ̈ⲕⲟⲥ· ⲉⲓ̈ⲙⲉ ϫⲉ",
+      "⟦i⟧[Fol. 163b col. 2]⟦/i⟧ ⲛ̅ⲧⲁ ⲛⲉⲧⲉ ⲛⲟⲩⲟⲩⲛ ⲉⲣⲟⲩ· | ⲁⲩϫⲓ ϣⲓⲡⲉ· ⲁⲩⲱ ⲛ̅ⲧⲁ",
+      "ⲛⲟⲩⲛ ϩⲱⲱⲛ ⲣⲟⲩ ϩⲛ̅ ⲧⲙⲛ̅ⲧⲥⲱⲧⲡ̅· ⲉⲩⲧⲱⲛ ⲛⲉⲧ ⲏⲡ̅ ⲉ",
+      "ⲣⲟⲟⲩ· ⲟⲩⲇⲉ ⲣⲱ ⲥⲉⲟⲩⲟⲛϩ̅ ⲉⲃⲟⲗ ⲁⲛ·",
+      "Ϯⲛⲏⲩ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲁⲅⲟⲣⲁ· ⲁⲩⲱ ϯⲛⲁⲩ ⲁ ⲛⲉⲗⲁⲁⲩ·",
+      "ϩⲉⲛϭⲱⲃⲉ ⲛⲉ ⲉⲁ ⲡⲧⲏⲩ ⲉⲓ̈ ⲉ ⲃⲟⲗ ⲁⲩⲥⲣⲟϥⲣⲉϥ· ⲟⲩⲧⲱϩ",
+      "⟦i⟧[Fol. 164a col. 1 ⲣ̅ⲓ̅ⲑ̅]⟦/i⟧ ⲡⲉ ⲉ ⲁⲩⲛⲉϥⲧϥ̅ | ⲉ ⲃⲟⲗ· ⲁ ⲡⲉⲥⲟⲩⲟ̅ ϭⲱ̅ ⲉϥⲧⲃ̅ⲃⲏⲩ·",
+      "ⲛⲓⲙ ⲡ ⲉⲧ ⲙⲓϣⲉ ⲛⲙ̅ⲙⲁⲩ· ⲁⲗⲗⲁ ⲧⲉⲩⲥⲩⲛⲏⲇⲏⲥⲓⲥ",
+      "ⲧⲉⲓ̅ ϯ ϭⲱⲧⲡ̅ ⲛⲁⲩ ⲉⲧ ⲙⲓϣⲉ ⲛⲙ̅ⲙⲁⲩ· ⲁⲛⲟⲛ ⲧⲛ̅-",
+      "ⲛⲁⲥⲙⲛ̅ ⲧⲉⲛ ⲧⲣⲁⲡⲉⲍⲁ ⲟⲛ·",
+      "Ⲥⲁϥ ⲁ ⲡⲁⲩⲗⲟⲥ ⲟⲩⲉϩ ⲧⲉϥⲧⲣⲁⲡⲉⲍⲁ ϩⲁ ⲣⲟⲛ·",
+      "ⲙ̅ⲡⲟⲩ ϩⲱⲱϥ ⲙⲁⲑⲁⲓⲟⲥ ⲡⲉ· ⲥⲁϥ ⲡⲣⲉϥⲧⲁⲙⲉⲓ̈ⲉ",
+      "⟦i⟧[Fol. 164a col. 2]⟦/i⟧ ⲥⲕⲏⲛⲏ | ⲡⲉ· ⲡⲟⲟⲩ ⲡ ⲧⲉⲗⲱⲛⲏⲥ ⲡⲉ· ⲥⲁϥ̅ ⲡⲣⲉϥ-",
+      "ϫⲓⲟⲩⲁ̅ ⲡⲉ̅· ⲡⲟⲟⲩ ⲇⲉ ⲡⲣⲉϥⲥⲱⲧⲙ̅ ⲡⲉ· ⲥⲁϥ ⲡⲇⲓⲱⲕ-",
+      "ⲧⲏⲥ ⲡⲉ· ⲡⲟⲟⲩ ⲇⲉ ⲡⲙⲁⲓ̈ⲧⲟ̅ ⲛ̅ ϩⲟⲩⲟ̅ ⲡⲉ· ⲁⲗⲗⲁ",
+      "ⲙ̅ⲡⲉ ⲡⲣⲉϥϫⲓⲟⲩⲁ̅ ϭⲱ̅ ⲉϥⲟ̅ ⲛ̅ ⲣⲉϥϫⲓⲟⲩⲁ̅· ⲁⲗⲗⲁ",
+      "ⲁϥϣⲱⲡⲉ ⲛ ⲁⲡⲟⲥⲧⲟⲗⲟⲥ·",
+      "Ⲁⲩⲱ ⲙ̅ⲡⲉ ⲡⲣⲉϥⲧⲱⲣⲡ̅ ϭⲱ̅ ⲉϥⲟ̅ ⲛ̅ ϥⲟϭϥ̅ ⲁⲗⲗⲁ",
+      "⟦i⟧[Fol. 164b col. 1]⟦/i⟧ ⲛ̅ⲧⲁϥⲣ̅ ⲉⲩⲁⲅⲅⲉⲗⲓⲥ|ⲧⲏⲥ· ϯⲛⲁⲧⲁⲩⲉ̅ ⲧϣⲟⲣⲡ̅ ⲛ̅ ⲕⲁⲕⲓⲁ̅",
+      "ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲧⲉⲩⲁⲣⲉⲧⲏ̅· ⲛ̅ⲧⲁ ⲛⲉⲧⲛ̅ⲥⲁϩ ⲡⲓⲣⲉ ⲁⲛ ⲉ ⲃⲟⲗ",
+      "ϩⲙ̅ ⲡⲛⲟⲃⲉ ⲛ̅ ϣⲟⲣⲡ̅· ⲁⲗⲗⲁ ⲛ̅ⲧⲁⲩⲣ̅ ⲟⲩⲟⲉⲓⲛ ϩⲛ̅",
+      "ⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ⲉ ⲡϩⲁⲉ̅· ⲛ̅ ⲧⲉⲗⲱⲛⲏⲥ ⲅⲁⲣ ⲙⲛ̅ ⲛ̅",
+      "ⲣⲉϥϫⲓⲟⲩⲁ̅ ⲛⲉ ⲛ ⲁⲛϫⲱϫ ⲙ̅ ⲡⲕⲁϩ·",
+      "Ⲟⲩ ϭⲉ ⲡⲉ ⲙⲁ̅ ⲛ̅ ⲧⲉⲗⲱⲛⲏⲥ· ⲟⲩⲙⲁ̅ ⲡⲉ ⲉⲩⲧⲱⲣⲡ̅",
+      "ⲛ̅ ϩⲏⲧϥ̅ ⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲙ̅ ⲡⲉϩⲟⲟⲩ· ⲕⲁⲧⲁ ⲡⲛⲟⲙⲟⲥ",
+      "⟦i⟧[Fol. 164b col. 2]⟦/i⟧ ⲙⲉⲛ ⲟⲩϫⲓⲛ|ϭⲟⲛⲥ̅ ⲉϥⲟⲩⲟⲛϩ̅ ⲉ ⲃⲟⲗ ⲡⲉ· ⲟⲩϫⲓⲛϭⲟⲛⲥ̅",
+      "ⲟⲛ ⲡⲉ ⲉⲩⲛ̅ⲧϥ̅ ⲟⲩⲛⲟⲙⲟⲥ ⲙ̅ⲙⲁⲩ· ⲡⲣⲉϥϣⲁϫⲉ ⲡⲉ",
+      "ⲉϫⲛ̅ ⲛ̅ ⲥⲟⲟⲛⲉ ⲡⲉ·"
+     ]
+    }
+   ],
+   "ours": [
+    "so the one who bears it with courage is not harmed by affliction. As the furnace does for gold, making it purer, so it is with the one who stands firm in affliction: endurance comes to him and strengthens him. Idleness slackens the soul; and temptation gives strength to the laity.",
+    "Know that those who were outside have been put to shame, and those who were inside have shone out in their chosen state. Where now are those who belonged to them? Yet they do not show themselves. I go out into the market place and see no one of them. They are leaves: when the wind came out, they withered; they are chaff, which was winnowed out, and the wheat was left pure. Who walks with them? But their own conscience walks with them and convicts them.",
+    "Let us set our table again. Yesterday Paulos (Paul) set his table for us; today it is Mathaios (Matthew). Yesterday it was the tent-maker, today the tax collector; yesterday the blasphemer, today the listener (?); yesterday the persecutor, today the greedy man. But the blasphemer did not remain a blasphemer: he became an apostle. And the robber did not remain a plunderer: he became an evangelist. I will tell of his former wickedness and after it his virtue. Your teachers did not blossom out of the sin of their beginning; but they shone in righteousness at the end. For the tax collectors and the thieves were the shameless ones of the earth. What, then, is the tax office? It is a place where they rob in the middle of the day. According to the law it is an open injustice; it is an injustice that has a law; it is a speaker on behalf of robbers."
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲡⲗⲏⲥⲧⲏⲥ ⲉⲩϣⲁⲛϭⲟⲡϥ̅ ⲉϥϫⲓⲟⲩⲉ ϣⲁϥϣⲓⲡⲉ ⲡⲁⲓ̈",
+      "ϩⲱⲱϥ ⲡⲧⲉⲗⲱⲛⲏⲥ ϥ̅ⲡⲁⲣⲣⲏⲥⲓⲁⲍⲉ ⲙ̅ⲙⲟϥ ⲉϥⲧⲱⲣⲡ̅·",
+      "ⲁⲗⲗⲁ ϩⲛ̅ ⲟⲩϣⲥⲛ̅ⲛⲉ ⲁϥⲣ̅ ⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ· ϩⲛ̅ ⲟⲩⲏ̅ϩ",
+      "ⲛ̅ ⲁϣ ⲛ̅ ⲥⲙⲟⲧ̅· ⲛ̅|ⲧⲁ ⲓⲥ̅ ⲡⲁⲣⲁⲅⲉ ⲁϥⲛⲁⲩ ⲉ ⲣⲟϥ ⟦i⟧[Fol. 165a col. 1 ⲣ̅ⲕ̅ⲁ̅]⟦/i⟧",
+      "ⲉϥϩⲙⲟⲟⲥ ϩⲓ ⲡⲉϥⲧⲉⲗⲱⲛⲓⲟⲛ· ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲧⲱⲟⲩⲛ",
+      "ⲛⲅ̅ ⲟⲩⲁϩⲕ̅ ⲛ̅ⲥⲱⲓ̈·",
+      "Ⲱ̅ ⲧϭⲟⲙ ⲙ̅ ⲡⲗⲟⲅⲟⲥ ⲁⲥⲉⲓ̈ ⲛ̅ϭⲓ ⲧⲟⲉⲓⲙ ⲁⲥϭⲉⲗϫ̅",
+      "ⲡⲉⲭⲙⲁⲗⲱⲧⲟⲥ ⲁⲥϩⲟⲕϥ̅ ⲙ̅ ⲙⲁⲧⲟⲓ̈· ⲁⲥⲉⲓ̈ ⲛ̅ϭⲓ ⲧⲟⲉⲓⲙ",
+      "ⲁⲥ ⲧⲣⲉ ⲡⲟⲟⲙⲉ ⲣ̅ ⲛⲟⲩⲃ· ⲉϥϩⲙ̅ ⲡϣⲓⲕ ⲛ ⲧ̅ⲕⲁⲕⲓⲁ·",
+      "ⲁⲥϫⲓⲧϥ̅ ϣⲁⲁ ⲑⲁⲯⲓⲥ ⲛ̅ ⲧⲁⲣⲉⲧⲏ· ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲗⲁⲁⲩ·",
+      "ⲉⲓ̈|ⲁ ⲧⲟⲟⲧϥ̅ ⲛ̅ⲥⲁ ⲡⲉϥⲟⲩϫⲁⲓ̈· ⲙⲛ̅ ⲧⲉ ⲛⲉϩⲃⲏⲩⲉ ⲅⲁⲣ ⟦i⟧[Fol. 165a col. 2]⟦/i⟧",
+      "ⲉⲑⲟⲟⲩ ⲫⲩⲥⲓⲥ ⲙ̅ⲙⲁⲩ ⲉⲛⲉϩ· ⲛ̅ⲧⲁⲩⲧⲁⲙⲉⲓ̈ ⲟⲛ ⲅⲁⲣ",
+      "ϩⲛ̅ ⲟⲩⲙⲛⲧ̅ⲣⲙ̅ϩⲉ·",
+      "Ⲕⲁⲛ ⲛ̅ⲧⲕ̅ ⲟⲩⲧⲉⲗⲱⲛⲏⲥ ⲟⲩⲛϣϭⲟⲙ ⲙ̅ⲙⲟⲕ ⲉⲣ̅",
+      "ⲉⲩⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ· ⲕⲁⲛ ⲛ̅ⲧⲕ̅ ⲟⲩⲗⲏⲥⲧⲏⲥ ⲟⲩⲛϣϭⲟⲙ",
+      "ⲙ̅ⲙⲟⲕ ⲉ ⲟⲩⲱϩ ϩⲙ̅ ⲡⲁⲣⲁⲇⲓⲥⲟⲥ· ⲕⲁⲛ ⲛ̅ⲧⲕ̅ ⲟⲩⲙⲁⲅⲟⲥ",
+      "ⲟⲩⲛ [ϣ]ϭⲟⲙ ⲙ̅ⲙⲟⲕ ⲉ ⲟⲩⲱϣⲧ̅ ⲙ̅ | ⲡⲉⲕϫⲟⲉⲓⲥ· ⲙⲛ̅ ⟦i⟧[Fol. 165b col. 1]⟦/i⟧",
+      "ⲗⲁⲁⲩ ⲅⲁⲣ ⲛ ⲕⲁⲕⲓⲁ ⲉⲛ ⲧⲙⲉⲧⲁⲛⲟⲓ̈ⲁ ⲕⲱ̅ ⲙ̅ⲙⲟϥ ⲉ",
+      "ⲃⲟⲗ ⲁⲛ· ⲉⲧⲃⲉ ⲡⲁⲓ̈ ⲅⲁⲣ ⲛ̅ ⲛⲟϭ ⲛ̅ ⲣⲉϥⲣ̅ⲛⲟⲃⲉ ⲙ̅",
+      "ⲡⲕⲁϩ ⲛⲉ ⲛⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲥⲟⲧⲡⲟⲩ ϫⲉ ⲕⲁⲥ ⲉⲛⲉ ⲡⲣⲱⲙⲉ",
+      "ⲉⲓ̈ⲁ ⲧⲟⲟⲧϥ̅ ⲛ̅ ⲥⲱϥ ⲙⲁⲩⲁⲁϥ·",
+      "Ⲙ̅ⲡⲣ̅ ϫⲟⲟⲥ ϫⲉ ⲁⲓ̈ⲣ̅ ⲛⲟⲃⲉ ⲉϣⲁⲣⲉ ⲟⲩ ⲅⲁⲣ ϣⲱⲡⲉ·",
+      "ⲟⲩⲛⲧⲕ̅ ⲟⲩⲥⲁⲉⲓⲛ ⲙ̅ⲙⲁⲩ ⲉϣⲁϥⲣ̅ ⲡⲁϩⲣⲉ ⲡⲣⲟⲥ ⲡⲉ-",
+      "ⲕⲟⲩⲱϣ· | ⲙⲏ̅ ⲛⲧⲁϥ ⲧⲁⲙⲉⲓ̈ⲟⲕ ⲁⲕⲉⲕϣⲟⲟⲡ̅ ⲁⲛ ⟦i⟧[Fol. 165b col. 2]⟦/i⟧",
+      "ⲁϥ ⲧⲣⲉ ⲕϣⲱⲡⲉ· ⲛ̅ⲧⲁϥⲧⲁⲙⲓⲟⲕ ⲁⲛ ⲛ̅ ⲑⲉ ⲛ̅ ϣⲟⲣⲡ̅",
+      "ⲛ̅ⲧⲁϥϫⲓ ⲛ̅ ⲟⲩⲕⲁϩ ⲁϥⲡⲗⲁⲥⲥⲉ ⲙ̅ⲙⲟϥ ⲙ̅ ⲡⲣⲱⲙⲉ·",
+      "Ⲁⲗⲗⲁ ⲛ̅ⲧⲁϥ ⲧⲣⲉ ⲡⲕⲁϩ ⲡⲱⲱⲛⲉ ⲁϥⲣ̅ ⲥⲁⲣⲝ̅ ⲛ̅ ⲑⲉ",
+      "ⲛ ⲙ̅ⲙⲟⲩⲧ̅ ⲙⲛ̅ ⲛ̅ ⲕⲉⲉⲥ ⲙⲛ̅ ⲡϥⲱ̅ ⲙⲛ̅ ⲛ̅ ⲃⲟⲩϩⲉ ⲙⲛ̅",
+      "ⲛ̅ ⲃⲁⲗ· ⲙⲛ̅ ⲛ̅ ⲛϩ̅ ⲙⲛ̅ ⲧ|ⲙⲉⲥⲑⲏⲧ̅ ⲙⲛ̅ ⲛ̅ϭⲓϫ ⲙⲛ̅ ⟦i⟧[Fol. 166a col. 1 ⲣ̅ⲕ̅ⲅ̅]⟦/i⟧",
+      "ⲛ̅ ⲟⲩⲉⲣⲏⲧⲉ ⲙⲛ̅ ⲡⲕⲉ ⲥⲉⲉⲡⲉ ⲧⲏⲣϥ̅· ⲙⲏ̅ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ",
+      "ⲟⲩⲕⲁϩ ⲁⲛ ⲡⲉ ⲧⲉⲩⲟⲩⲥⲓⲁ·",
+      "Ⲁⲥⲉⲓ̈ ⲉ ϩⲟⲩⲛ ⲛ̅ϭⲓ ⲧⲧⲉⲭⲛⲏ · ⲁⲥⲧⲁⲙⲉⲓ̈ⲟ̅ ⲙ̅ ⲡⲥⲱⲛⲧ̅",
+      "ⲧⲏⲣϥ̅ ⲛ ⲟⲩⲁⲧⲟ̅ ⲛ̅ ⲥⲙⲟⲧ· ⲙ̅ⲡⲣ̅ ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡⲉⲥⲙⲟⲧ̅·",
+      "ⲟⲩⲇⲉ ⲙ̅ⲡⲣ̅ ⲡⲉⲣⲓⲉⲣⲕⲁⲍⲉ ⲥⲁ ⲡⲉⲧ ϣⲟⲟⲡ̅· ⲁⲗⲗⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "When a robber is caught stealing, he is ashamed; but this one, the tax collector, robs boldly. Yet in a moment he became an evangelist. In what way? Iēsous (Jesus) passed by and saw him sitting at his tax booth, and said to him, “Arise and follow me.” O, the power of the Word! Grace came and snatched away the captive and enlisted him as a soldier. Grace came and made the dross gold, while it was in the pit of wickedness, and brought it to the height of virtue.",
+    "Let no one despair of his salvation; for evil deeds never have a nature of their own; they were made by free will. Even if you are a tax collector, you can become an evangelist; even if you are a thief, you can dwell in paradise; even if you are a magician, you can worship your Lord. For there is no wickedness that repentance does not forgive. That is why God chose the great sinners of the earth, so that a man might despair of himself alone.",
+    "Do not say, “I have sinned; what can be done?” You have a physician who brings the remedy according to your will. Did he not make you when you did not exist? He made you come into being. He did not make you as at first, when he took earth and formed it into a man; but he made the earth change and become flesh: sinews and bones and hair and eyelashes and eyes and nails and the liver and hands and feet and everything else. Are not all these things earth, in their substance? The art came in and made the whole creation in a form beyond description. Do not seek its form, nor be curious about what exists; but"
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 166a col. 2]⟦/i⟧ ⲉⲕⲉⲡⲓⲥ|ⲧⲉⲩⲉ ⲇⲉ ⲛ̅ⲧⲟϥ ⲛ̅ ϩⲟⲩⲟ̅ ⲉ ⲧⲉϣⲡⲏⲣⲉ· ⲙⲏ̅",
+      "ⲕⲛⲁϣⲧⲁⲩ ⲉ ⲡⲉⲥⲙⲟⲧ̅ ⲛ̅ ⲑⲉ ⲉⲛⲧ ⲁⲩⲁⲁϥ· ⲉϣϫⲉ ϣⲁⲣⲉ",
+      "ⲡⲕⲱϩⲧ̅ ⲉⲓ̈ ⲉϫⲛ̅ ⲛ̅ ϣⲟⲛⲧⲉ ⲛϥ̅ⲟϫⲛⲟⲩ·",
+      "Ⲡⲟⲥⲟ ⲙⲁⲗⲗⲟⲛ ⲛ̅ ϣⲁϫⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϣⲁⲩ ⲧⲣⲉ ⲛ̅",
+      "ⲛⲟⲃⲉ ⲟⲩⲃⲁϣ ⲛ̅ⲥⲉⲱϫⲛ̅· ⲁⲗⲗⲁ ⲕⲁⲛ ⲉⲕϣⲁⲛ ϫⲟⲟⲥ ϫⲉ",
+      "⟦i⟧[Fol. 166b col. 1]⟦/i⟧ ⲁⲓ̈ⲣ̅ ⲛⲟⲃⲉ ⲉⲙⲁ|ⲧⲉ· ⲛⲓⲙ ϭⲉ ⲡⲉ ⲡ ⲁⲧ ⲛⲟⲃⲉ ⲛⲉ· ϯ",
+      "ϫⲱ ⲙ̅ⲙⲟⲟⲩ ⲛ̅ⲧⲟⲕ ϩⲱⲱⲕ ⲕϫⲱ ⲙ̅ⲙⲟⲟⲩ· ϫⲓ ⲛⲉⲕ-",
+      "ⲛⲟⲃⲉ ⲛ̅ ϣⲟⲣⲡ̅ ⲧⲁⲣ ⲉⲕⲧⲙⲁⲉⲓ̈ⲟ̅· ⲉϣϫⲉ ⲁⲕⲣ̅ ⲛⲟⲃⲉ",
+      "ϭⲉⲡⲏ̅ ⲧⲁϩⲟⲕ ⲉ ⲣⲁⲧⲕ̅· ϣⲱⲡⲉ ⲉⲕⲟⲕⲙ̅· ⲁⲩⲱ ⲙⲁⲣⲉ",
+      "ⲡⲉⲕϩⲏⲧ̅ ⲟⲩⲱⲙ ⲛ̅ⲥⲱⲕ· ⲡⲱϩⲧ̅ ⲛ̅ ⲛⲉⲕⲣⲙ̅ⲉⲓ̈ⲟⲟⲩⲉ·",
+      "ϩⲱⲱⲕ·",
+      "Ⲙⲏ̅ ⲅⲁⲣ ⲛ̅ⲧⲁ ⲧⲉⲥϩⲓⲙⲉ ⲛ̅ⲣⲉϥⲣ̅ⲛⲟⲃⲉ ⲣ̅ ⲕⲉ ⲥⲙⲟⲧ",
+      "⟦i⟧[Fol. 166b col. 2]⟦/i⟧ ⲥⲁ ⲧⲣⲉ ⲥⲡⲱϩⲧ̅ | ⲛ̅ ⲛⲉⲥⲣⲙ̅ⲉⲓ̈ⲟⲟⲩⲉ ⲁⲩⲱ ⲁⲥϫⲓ ⲛ ⲧ̅ⲙⲉ-",
+      "ⲧⲁⲛⲟⲓⲁ· ⲓⲥ̅ ϭⲉ ⲁϥⲉⲓ̈ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛ̅ ⲧⲟϣ ⲛ̅ ⲧⲩⲣⲟⲥ",
+      "ⲙⲛ̅ ⲥⲓⲇⲱⲛ· ⲁⲩⲱ ⲉⲓⲥ ⲟⲩⲥϩⲓⲙⲉ ⲁⲥϯ ⲙ̅ ⲡⲉⲥ ⲛ̅ ⲟⲩⲟⲉⲓ̈",
+      "ⲉ ⲣⲟϥ· ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ ⲣ̅ ϣⲡⲏⲣⲉ·",
+      "Ⲉⲓⲥ ⲟⲩⲥϩⲓⲙⲉ ⲡⲉϫⲁϥ ⲡⲛⲟϭ ⲛ̅ ϩⲟⲡⲗⲟⲛ ⲙ̅ ⲡⲇⲓⲁ-",
+      "⟦i⟧[Fol. 167a col. 1 ⲣ̅ⲕ̅ⲉ̅]⟦/i⟧ ⲃⲟⲗⲟⲥ· ⲧⲙⲁⲁⲩ ⲙ̅ ⲡⲛⲟⲃⲉ· ⲧⲁⲣⲭⲏ ⲛ ⲧ̅|ⲡⲁⲣⲁ-",
+      "ⲛⲟⲙⲓⲁ· ⲧⲉ ⲛⲧⲁⲥ ⲛⲟϫⲥ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡ̅ⲡⲁⲣⲁⲇⲓⲥⲟⲥ·",
+      "ⲧⲁⲓ̈ ⲧⲉ ⲧⲉⲫⲩⲥⲓⲥ ⲧⲁⲓ̈ ⲧⲉ ⲧⲉⲥϩⲓⲙⲉ·",
+      "Ⲱ̅ ⲛⲉⲓ̈ ϩⲃⲏⲩⲉ ⲛ̅ ⲃⲣ̅ⲣⲉ ⲁⲩⲱ ⲛ̅ ϣⲡⲏⲣⲉ· ⲛⲓⲟⲩⲇⲁⲓ̈",
+      "ⲡⲏⲧ̅ ⲉ ⲃⲟⲗ ⲧⲉⲥϩⲓⲙⲉ ⲡⲏⲧ̅ ⲉ ϩⲟⲩⲛ ⲉⲥⲡⲁⲣⲁⲕⲁⲗⲉⲓ",
+      "ⲙ̅ⲙⲟϥ· ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲡϣⲏⲣⲉ ⲛ̅ ⲇⲁⲩⲉⲓⲇ ⲛⲁ̅",
+      "⟦i⟧[Fol. 167a col. 2]⟦/i⟧ ⲛⲁⲓ̈· ϭⲱϣⲧ̅ ⲉ ⲧⲉⲓ̈ ⲥϩⲓⲙⲉ ⲛ̅ⲧⲁⲥ ⲣ̅ ⲣⲉϥⲧⲁϣⲉ|ⲟⲉⲓϣ·",
+      "ⲛ̅ ⲑⲉ ⲛ̅ⲧⲁⲥϩⲟⲙⲟⲗⲟⲅⲉⲓ ⲛ̅ ⲧⲟⲓⲕⲟⲛⲟⲙⲓⲁ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲡⲉϫⲁⲥ ϫⲉ ⲡϫⲟⲉⲓⲥ· ⲉⲧⲉ ⲧⲙⲛⲧ̅ⲛⲟⲩⲧⲉ ⲧⲉ· ⲡϣⲏⲣⲉ ⲛ̅",
+      "ⲇⲁⲩⲉⲓⲇ· ⲉⲧⲉ ⲧⲉϥⲁⲛⲁⲗⲩⲙⲯⲓⲥ ⲧⲉ·",
+      "Ⲛⲁ̅ ⲛⲁⲓ̈ ϫⲉ ⲙⲛ̅ ⲧⲁⲓ̈ ϩⲱⲃ ⲉ ⲛⲁⲛⲟⲩϥ ⲙ̅ⲙⲁⲩ ⲉ ⲡⲁ",
+      "ⲡⲉⲓ̈ ⲕⲟⲥⲙⲟⲥ ⲡⲉ· ϭⲱϣⲧ̅ ⲉ ⲧⲉⲓ̈ ⲯⲩⲭⲏ̅ ⲙ̅ ⲫⲓⲗⲟⲥⲟⲫⲟⲥ",
+      "⟦i⟧[Fol. 167b col. 1]⟦/i⟧ ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲛⲁ̅ | ⲛⲁⲓ̈· ⲙⲛ̅ ⲧⲁⲓ̈ ⲡⲟⲗⲩⲧⲓⲁ ⲙ̅ⲙⲁⲩ",
+      "ⲉ ⲛⲁⲛⲟⲩϥ· ⲉ ⲡⲁ ⲡⲉⲓ̈ ⲃⲓⲟⲥ ⲡⲉ· ⲛ̅ⲧⲁⲓ̈ϩⲱϣ ⲁⲓ̈ⲡⲱⲧ̅ ⲉ",
+      "ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲛⲁ̅· ⲁⲣⲁ̅ ⲕⲛⲁϫⲛ̅ⲟⲩⲓ̈ ⲁⲛ ⲉ ⲛⲁ ⲛⲟⲃⲉ· ϯ",
+      "ⲡⲟⲩϫⲁⲓ̈ ⲛⲁⲓ̈ ⲙ̅ⲙⲁⲧⲉ· ϩⲟⲡⲟⲩ ⲡⲙⲁ̅ ⲙ̅ ⲡⲛⲁ̅ ⲙ ⲉⲩϫ-",
+      "ⲛ̅ⲟⲩⲟⲩ ⲉ ⲛⲟⲃⲉ·"
+     ]
+    }
+   ],
+   "ours": [
+    "believe him all the more for the wonder. Will you be able to tell how it was done? If fire comes upon thorns and devours them, how much more do the words of God make sins pale and swallow them up!",
+    "But if you say, “I have sinned greatly,” who, then, is without sin? I say this; you too say it. Tell your sins first, so that you may be justified. If you have sinned, quickly set yourself upright; be grieved, and let your heart eat at you; pour out your tears yourself. For did the sinful woman do anything else than pour out her tears, and she received repentance?",
+    "Iēsous, then, went out into the borders of Tyros (Tyre) and Sidōn (Sidon); and behold, a woman set her mind toward him. The evangelist wonders: “Behold, a woman,” he says — the great weapon of the devil, the mother of sin, the beginning of lawlessness, the one who cast him out of paradise — this is the nature, this is the woman. O these new and wonderful things! The Jews flee away; the woman runs in to entreat him, saying, “Son of Daueid (David), have mercy on me.”",
+    "Look at this woman, how she became a preacher, how she confessed the dispensation of God. She said, “Lord” — that is, the Godhead; “Son of Daueid” — that is, his taking up of flesh. “Have mercy on me, for I have no good work belonging to this world.” Look at this soul, a lover of wisdom, saying, “Have mercy on me; I have no good way of life belonging to this life. I have hurried and run to mercy. Will you not question me about my sins? Give me salvation only. Where mercy is, they do not question about sins.”"
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲱ̅ ⲧⲉⲥϩⲓⲙⲉ ⲛ̅ⲧⲁⲣⲉ ⲛⲁⲩ ⲉ ⲟⲩ· ⲛ̅ⲧⲉ ⲟⲩⲡⲁⲣⲁⲛⲟⲙⲟⲥ",
+      "ⲁⲩⲱ ⲙ̅ ⲡⲟⲣⲛⲏ̅· ⲛ̅ⲧⲁⲣⲉ ⲧⲟⲗⲙⲁ ⲛ ⲁϣ ⲛ̅ ϩⲉ ⲉ ϯ",
+      "ⲙ̅ ⲡⲟⲩⲟⲉⲓ̈ ⲉ ⲣⲟϥ: ϭⲱϣⲧ̅ ⲉ ⲧ|ⲙⲛⲧ̅ⲥⲁⲃⲏ̅ ⲛ̅ ⲧⲉⲓ̈ ⲥϩⲓⲙⲉ ⟦i⟧[Fol. 167b col. 2]⟦/i⟧",
+      "ⲙ̅ⲡ ⲥ̅ ⲡⲁⲣⲁⲕⲁⲗⲉⲓ̈ ⲛ ⲁⲡⲟⲥⲧⲟⲗⲟⲥ ϫⲉ ϫⲓⲧ̅ ⲛⲁϥ ⲉ ϩⲟⲩⲛ·",
+      "ⲙ̅ⲡ ⲥ̅ ⲥⲟⲡⲥ̅ ⲙ̅ ⲡⲉⲧⲣⲟⲥ· ⲟⲩⲇⲉ ⲙ̅ⲡ ⲥ̅ⲣ̅ ⲭⲣⲓⲁ ⲛ ⲛ̅",
+      "ⲕⲟⲟⲩⲉ ϯⲣ̅ ⲭⲣⲓⲁ ⲙⲉⲛ ⲛⲁⲩ·",
+      "Ⲁⲗⲗⲁ ϯⲣ̅ ⲭⲣⲓⲁ ⲁⲛ ⲛ̅ ⲣⲱⲙⲉ ⲉ ⲧⲣⲉ ϥⲉⲓ̈ ⲉ ⲧⲁ",
+      "ⲙⲏⲏⲧⲉ ⲉⲧⲃⲉ ⲟⲩ· ⲉ ⲃⲟⲗ ϫⲉ ⲁϥⲉⲓ̈ ⲉ ⲡⲉⲥⲏⲧ̅ ⲁϥϫⲓ ⲛ̅",
+      "ⲟⲩⲥⲁⲣⲝ̅ ⲧⲁⲣ ⲟⲩϣⲁϫⲉ ⲛⲙ̅ⲙⲁϥ ϩⲛ̅ ⲧⲥⲁⲣⲝ̅·",
+      "Ⲱ̅ | ⲧⲉⲓ ⲛⲟϭ ⲙ̅ ⲙⲛⲧ̅ⲙⲁⲓ̈ⲣⲱⲙⲉ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ· ⲡⲉⲧ ⟦i⟧[Fol. 168a col. 1 ⲣ̅ⲕ̅ⲍ̅]⟦/i⟧",
+      "ⲉⲣⲉ ⲛⲉⲭⲉⲣⲟⲩⲃⲓⲛ ⲥⲧⲱⲧ̅ ϩⲏⲧϥ̅ ϩⲣⲁⲓ̈ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ ϫⲉ",
+      "ⲉⲣⲉ ⲟⲩⲥϩⲓⲙⲉ ⲛ̅ ⲣⲉϥⲣ̅ⲛⲟⲃⲉ ⲛⲁⲁϩⲉ ⲣⲁⲧⲥ̅ ⲛⲥ̅ϣⲁϫⲉ",
+      "ⲛⲙ̅ⲙⲁϥ ϩⲓϫⲙ̅ ⲡⲕⲁϩ·",
+      "Ⲛⲁ̅ ⲛⲁⲓ̈ ⲡⲉϫⲁⲥ ⲉⲧⲃⲉ ⲡⲁⲓ̈ ⲛ̅ⲧⲁⲕϫⲓ ⲥⲁⲣⲝ̅· ⲁⲩⲱ",
+      "ⲛ̅ⲧⲁⲕ ⲕⲁ ⲣⲁⲧⲕ̅ ⲉ ⲃⲟⲗ ⲁⲕⲉⲓ̈ ⲉ ⲡⲕⲟⲥⲙⲟⲥ ⲉⲧⲃⲉ ⲟⲩ-",
+      "ⲣⲉϥⲣ̅ⲛⲟⲃⲉ | ⲛ̅ ⲧⲁ ⲙⲓⲛⲉ· ⲥⲉⲥⲧⲱⲧ ϩⲏⲧϥ̅ ϩⲛ̅ ⲧⲡⲉ̅· ⟦i⟧[Fol. 168a col. 2]⟦/i⟧",
+      "ⲥⲉϣⲁϫⲉ ⲛⲙ̅ⲙⲁϥ ⲡⲁⲣⲣⲏⲥⲓⲁ ϩⲓϫⲙ̅ ⲡⲕⲁϩ· ⲛⲁ̅ ⲛⲁⲓ̈·",
+      "ⲟⲩ ⲡ ⲉⲧ ⲉⲣⲉ ⲟⲩⲟϣϥ̅· ⲉⲓ̈ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡⲛⲁ̅·",
+      "Ⲉⲣ ⲟⲩⲉϣ ⲟⲩ· ⲧⲁ ϣⲉⲉⲣⲉ ϩⲓⲧⲉ ⲉⲙⲁⲧⲉ· ⲡⲉⲓ̈ ϩⲏⲃⲉ",
+      "ⲛⲁϣⲧ̅· ⲙⲁ ⲧⲟⲩϫⲉ ⲛⲁ ⲥⲁ ⲛ ϩⲟⲩⲛ ϫⲉ ⲥⲉⲣⲱⲕϩ̅ ⲙ̅ⲙⲟⲓ̈",
+      "ⲛⲁ ⲥⲡⲗⲁⲅⲭⲛⲟⲛ ϥⲓ ⲟⲩⲱϩ· ϣⲱⲡ ⲉ ⲣⲟⲓ̈ ϩⲙ̅ ⲡⲉⲓ̈",
+      "ϩⲙⲟⲙ· ⲉⲓ̈|ⲛⲁⲣ ⲟⲩ ϯⲛⲁⲙⲟⲩ· ⲉⲧⲃⲉ ⲟⲩ ⲙ̅ⲡ ⲥϫⲟⲟⲥ ⟦i⟧[Fol. 168b col. 1 ⲣ̅ⲕ̅ⲏ̅]⟦/i⟧",
+      "ϫⲉ ⲛⲁ̅ ⲛ̅ ⲧⲁ ϣⲉⲉⲣⲉ· ⲁⲗⲗⲁ ⲛ̅ⲧⲁⲥϫⲟⲟⲥ ϫⲉ ⲛⲁ̅ ⲛⲁⲓ̈",
+      "ⲧⲁ ϣⲉⲉⲣⲉ ⲁⲓⲥⲑⲁⲛⲉ ⲁⲛ ⲉ ⲡⲉⲙⲕⲁϩ ⲙ̅ ⲡϣⲱⲛⲉ ϫⲉ",
+      "ⲥϩⲓⲧⲉ· ⲡⲉⲓ ⲛⲟϭ ⲛ̅ ϫⲃⲓⲛ ⲛ̅ ϣⲱⲛⲉ ⲕⲱⲧⲉ ⲉ ⲣⲟⲥ ⲉⲧⲃⲉ",
+      "ϫⲉ ⲛⲥ̅ⲁⲓⲥⲑⲁⲛⲉ ⲁⲛ ⲉ ⲣⲟⲥ· ⲛⲁ̅ ⲛⲁⲓ̈ ϫⲉ ϯⲛⲁⲩ ⲉ ⲡⲉⲓ̈",
+      "ⲑⲉⲁⲧⲣⲟⲛ ⲙ̅ ⲙⲏⲏⲛⲉ·",
+      "Ⲟⲩⲛⲟϭ ⲡⲉ ⲡⲁ ϩⲏⲃⲉ· ⲉⲓ̈ⲛⲁⲙⲟⲩⲧⲉ ⲉ ⲣⲟⲥ ϫⲉ ⲛⲓⲙ·",
+      "ⲧⲁⲙⲟⲩ|ⲧⲉ ⲉ ⲣⲟⲥ ϫⲉ ⲕⲱⲱⲛⲥ̅ ⲁⲗⲗⲁ ⲥⲕⲓⲙ ⲁⲩⲱ ⟦i⟧[Fol. 168b col. 2]⟦/i⟧",
+      "ⲥⲟⲛϩ̅· ⲁⲗⲗⲁ ⲥ̅ⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲉⲥⲣ̅ ⲟⲩ·",
+      "Ⲁⲛⲟⲕ ⲅⲁⲣ ϯⲥⲟⲟⲩⲛ ⲁⲛ ⲙ̅ ⲡⲣⲁⲛ ϫⲉ ⲉⲓ̈ⲉ ⲉⲓ̈ⲙⲉ ⲉ",
+      "ⲧⲙⲓⲛⲉ ⲙ̅ ⲡϣⲱⲛⲉ· ⲉ ⲛⲉ ⲛⲧⲁ ⲧⲁϣⲉⲉⲣⲉ ⲙⲟⲩ· ⲡⲙⲟⲩ",
+      "ⲅⲁⲣ ⲡⲁ ⲟⲩⲟⲛ ⲛⲓⲙ ⲡⲉ· ⲉⲛ ⲉⲓ̈ⲛⲁⲛⲁⲩ ⲛ ⲁϣ ⲛ̅ ϩⲉ·",
+      "ⲉⲛ ⲃⲁⲗ ⲉⲛⲧ ⲁⲩⲥⲱⲧⲣ̅ ϩⲁ ⲡⲉⲥⲧⲱⲧ̅· ⲙⲛ̅ ⲛ̅ ϭⲓϫ ⲛ̅ⲧⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "O woman, what have you seen, being a lawless one and a harlot? How did you dare to set your mind on him? Look at the wisdom of this woman: she did not beg the apostles, “Bring me in to him”; she did not entreat Petros (Peter); nor did she need others — “I need them, yes; but I do not need a man to come between me (and him). Why? Because he came down and took flesh, so that they might speak with him in the flesh.” O, this great love of mankind of God! He before whom the cherubim tremble in heaven — a sinful woman will stand and speak with him on earth!",
+    "“Have mercy on me,” she said. “For this reason you took flesh and came forth; you came into the world for a sinner like me. They tremble before him in heaven; they speak with him boldly on earth. Have mercy on me. What is it that you need? I seek mercy. What is the matter? My daughter is grievously afflicted. This mourning is hard. Save my inward parts, for they are burning me; my bowels are tormented. Receive me in this fever. What shall I do? I shall die.”",
+    "Why did she not say, “Have mercy on my daughter,” but said, “Have mercy on me, my daughter”? She (the daughter) does not feel the pain of the sickness, that she is afflicted; this great weakness of sickness surrounds her, because she does not feel it. “Have mercy on me, for I see this theatre every day. Great is my mourning. What shall I call her? Shall I call her a corpse? But she moves and is alive. But she does not know what she is doing. For I do not know the name, so that I might know the kind of sickness. Would that my daughter had died! For death belongs to everyone. How shall I see the eyes turned in trembling, and the hands"
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 169a col. 1 [ⲣ̅ⲕ̅ⲑ̅]]⟦/i⟧ ⲛⲉⲩⲕⲉⲉⲥ ⲃⲱⲗ ⲉ ⲃⲟⲗ· ⲙⲛ̅ ⲡϥⲱ̅ ⲉⲧ ⲡ|ⲣⲉⲥⲣⲁⲥⲧ̅ ϩⲁ",
+      "ⲡϩⲓⲧⲉ· ⲙⲛ̅ ⲧ̅ⲧⲁⲡⲣⲟ̅ ⲉⲧ ⲧⲁⲩⲉ ϩⲃⲏⲏⲧⲉ ⲉ ⲃⲟⲗ· ⲉⲣⲉ",
+      "ⲡⲉⲧ ⲙⲓϣⲉ ⲛⲙ̅ⲙⲁⲥ ⲗⲏϭ ϩⲓ ϩⲟⲩⲛ ⲙ̅ⲙⲟⲥ ⲉⲛϥ̅ⲟⲩⲟⲛϩ̅",
+      "ⲉ ⲃⲟⲗ ⲁⲛ·",
+      "Ⲛⲁ̅ ⲛⲁⲓ̈ ⲡⲁ ϩⲟⲉⲓⲙ ⲛⲁϣⲧ· ⲧⲙⲓⲛⲉ ⲙ̅ ⲡⲁ ϣⲱⲛⲉ",
+      "ⲙ̅ⲙⲁⲩ· ⲁⲩⲱ ⲑⲟⲧⲉ ⲙ̅ ⲡⲇⲁⲓⲙⲟⲛⲓⲟⲛ· ⲛⲁ̅ ⲛⲁⲓ̈· ⲁⲛⲁⲩ",
+      "ⲉ ⲧⲙⲛⲧ̅ⲥⲁⲃⲏ̅ ⲛ̅ ⲧⲉⲓ̈ ⲥϩⲓⲙⲉ· ⲉⲧⲃⲉ ⲟⲩ ⲙ̅ⲡ ⲥ̅ⲃⲱⲕ ϣⲁⲁ",
+      "⟦i⟧[Fol. 169a col. 2]⟦/i⟧ ϩⲉⲛ ⲙⲁ|ⲅⲟⲥ· ⲏ̅ ϩⲉⲛⲉⲝⲟⲣⲅⲓⲥⲧⲏⲥ· ⲏ̅ ϩⲉⲛⲥϩⲓⲙⲉ",
+      "ⲛ̅ ⲣⲉϥⲛ̅ⲕⲱⲱⲛⲥ̅ ⲉ ϩⲟⲩⲛ· ⲏ̅ ϩⲉⲛⲣⲉϥϣⲓⲛⲉ ⲛⲁⲓ̈ ⲉϣⲁⲩ-",
+      "ⲧⲓⲙⲁ̅ ⲛ ⲛ̅ ⲇⲁⲓⲙⲟⲛⲓⲟⲛ· ⲁⲩⲱ ⲛ̅ⲥⲉ ⲧⲣⲉ ⲙ̅ ⲡⲁⲑⲟⲥ ⲛ",
+      "ⲛ̅ ϣⲱⲛⲉ ⲁϣⲁⲓ ⲛ̅ⲥⲉ ⲧⲣⲉ ⲡⲥⲁϣ ⲣ̅ ⲛⲟϭ·",
+      "Ⲁⲗⲗⲁ ⲁⲥⲕⲁ ⲡⲉⲧⲕⲁⲥⲧⲏⲣⲓⲟⲛ ⲙ̅ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲛ̅",
+      "ⲥⲱⲥ ⲁⲥⲉⲓ̈ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲣⲉϥⲥⲱⲧⲉ ⲛ ⲛⲉⲯⲩⲭⲟⲟⲩⲉ· ⲛⲁ̅",
+      "⟦i⟧[Fol. 169b col. 1]⟦/i⟧ ⲛⲁⲓ̈ ⲧⲁϣⲉ | ⲉⲣⲉ ϩⲓⲧⲉ ⲉⲙⲁⲧⲉ· ⲁⲕⲛⲁⲩ ⲉ ⲙⲛⲧ̅ϫⲱⲱⲣⲉ",
+      "ϩⲓ ϩⲩⲡⲟⲙⲟⲛⲏ· ⲙⲛ̅ ⲑⲉ ⲛ̅ⲧⲁ ϯⲥϩⲓⲙⲉ ⲧⲱⲟⲩⲛ ⲛ̅ⲧⲟϥ",
+      "ⲇⲉ ⲙ̅ⲡ ϥ̅ⲟⲩⲟϣⲃⲉⲥ ⲛ̅ ⲟⲩϣⲁϫⲉ·",
+      "Ⲱ̅ ⲛⲉⲓ̈ ϩⲃⲏⲩⲉ ⲛ̅ ⲕⲟⲓⲛⲟⲛ· ⲥ̅ⲥⲟⲡⲥ̅ ⲙ̅ⲙⲟϥ ⲥⲕⲱⲣϣ",
+      "ⲥⲡⲁⲣⲁⲕⲁⲗⲉⲓ· ⲁⲩⲱ ⲙ̅ⲡ ϥ̅ⲟⲩⲟϣⲃⲉⲥ ⲛ̅ ⲟⲩϣⲁϫⲉ·",
+      "ⲡϣⲱⲛⲉ ⲁⲩⲝⲁⲛⲉ· ⲡⲥⲁϩ ⲕⲱ̅ ⲛ̅ ⲣⲱϥ· ⲧⲉⲡⲗⲏⲅⲏ ⲧⲏⲙ",
+      "ⲁⲩⲱ ϣ̅ϣⲟⲧⲙ̅ ⲡⲗⲟⲅⲟⲥ ⲕⲱ ⲛ̅ ⲣⲱϥ· ⲡⲥⲁⲉⲓⲛ ⲁⲙⲁϩ|",
+      "⟦i⟧[Fol. 169b col. 2]⟦/i⟧ ⲧⲉ ⲛ̅ ⲧⲟⲟⲧϥ̅· ⲟⲩ ⲡⲉ ⲡⲓϩⲱⲃ ⲛ̅ ⲃⲣ̅ⲣⲉ ⲁⲩⲱ ⲛ̅ ϣⲡⲏⲣⲉ·",
+      "ⲕⲡⲏⲧ̅ ⲛ̅ⲥⲁ ϩⲉⲛⲕⲟⲟⲩⲉ· ⲉⲕϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲁⲙⲏⲉⲓⲛ ϣⲁⲁ",
+      "ⲣⲟⲓ̈ ⲧⲁⲧⲁⲗϭⲱⲧⲛ̅· ⲧⲉⲧ ⲡⲏⲧ̅ ϩⲱⲱⲥ ⲛ̅ⲥⲱⲕ ⲕⲡⲏⲧ̅ ⲉ ⲃⲟⲗ",
+      "ⲙ̅ⲙⲟⲥ·",
+      "Ⲛⲁ̅ ⲛⲁⲓ̈ ⲙ̅ⲡ ⲟⲩⲧⲛ̅ⲛⲟⲟⲩⲧ̅ ⲉ ⲗⲁⲁⲩ ⲉ ⲗⲁⲁⲩ ⲉ ⲙⲏⲧⲧⲉⲓ ⲉ",
+      "ⲛⲉⲥⲟⲟⲩ ⲉⲛⲧ ⲁⲩⲥⲱⲣⲙ̅ ⲛ̅ⲧⲉ ⲡⲏⲓ̈ ⲙ̅ⲡⲓⲏⲗ· ⲁⲩϯ ⲙ̅",
+      "⟦i⟧[Fol. 170a col. 1 ⲣ̅ⲗ̅ⲁ̅]⟦/i⟧ ⲡⲉⲩⲛ̅ⲟⲩⲟⲉⲓ̈ ⲉ | ⲣⲟϥ ⲛ̅ϭⲓ ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ⲁⲩⲥⲉⲡⲥⲱⲡϥ̅",
+      "ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲕⲱ ⲙ̅ⲙⲟⲥ ⲉ ⲃⲟⲗ ϫⲉ ⲥϫⲓϣⲕⲁⲕ ⲉ",
+      "ⲃⲟⲗ ϩⲓ ⲡⲁϩⲟⲩ ⲙ̅ⲙⲟⲛ· ⲕⲛⲁⲩ ϩⲱⲱⲕ ⲉ ⲡⲁ ϣⲕⲁⲕ",
+      "ⲉⲧ ϩⲓ ⲃⲟⲗ ⲛⲁϣⲉ ⲡⲁ ϣⲕⲁⲕ ⲟⲛ ⲙ̅ ⲡⲉⲥ ⲕⲉ ϩⲏⲧ̅",
+      "ⲛⲁϩⲣⲁⲕ·",
+      "Ⲁⲩⲱ ⲟⲛ ⲡⲉϫⲁⲩ ⲛⲁϥ ϩⲱⲥ ϫⲟⲉⲓⲥ ⲁⲩⲱ ⲙ̅ ⲙⲁⲓ̈-",
+      "ⲣⲱⲙⲉ ϫⲉ ϯ ⲡⲟⲩϫⲁⲓ̈ ⲛ̅ ⲧⲉⲓ ⲥϩⲓⲙⲉ· ⲟⲩ ⲡⲉ ϯⲛⲁ-",
+      "⟦i⟧[Fol. 170a col. 2]⟦/i⟧ ⲧⲁⲁϥ· ⲙ̅ⲡ ⲟⲩⲧⲛ̅ⲛⲟⲟⲩⲧ̅ ⲉ ⲗⲁⲁⲩ ⲉ ⲙⲏⲧ|ⲧⲉⲓ"
+     ]
+    }
+   ],
+   "ours": [
+    "whose bones are loosened, and the hair torn out from the fear, and the mouth that speaks indecent things, while the one who walks with her is hidden inside her and does not show himself? Have mercy on me; my wave is hard — the kind of my sickness, and the fear of the demon. Have mercy on me.”",
+    "See the wisdom of this woman. Why did she not go to magicians, or exorcists, or women who bring in the dead (?) (necromancers), or diviners who honour the demons, and make the passion of the sickness grow, and make the wound great? But she left the camp of the devil behind and came to the redeemer of souls. “Have mercy on me; my daughter is grievously afflicted.” You have seen courage and endurance, and how the woman stood up; but he did not answer her a word. O these common things! She entreats him, she implores, she supplicates; and he did not answer her a word. The sickness grows; the physician is silent; the wound is closed and shut up (?); the Word is silent; the physician holds back his hand. What is this new and wonderful thing? You run after others, saying, “Come to me, and I will heal you”; and she runs after you, and you run away from her. “Have mercy on me.” — “I was not sent to anyone, except to the sheep that have gone astray of the house of Israēl (Israel).”",
+    "His disciples set their mind to him and begged him, saying, “Send her away, for she is crying out after us.” “You too see my crying out outside; my crying out is also great in the other heart (the heart within) before you.” And again they said to him, as to a lord and a lover of mankind, “Give salvation to this woman.” “What shall I give? I was not sent to anyone except"
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉ ⲛⲉⲥⲟⲟⲩ ⲉⲛⲧ ⲁⲩⲥⲱⲣⲙ̅ ⲛ̅ⲧⲉ ⲡⲏⲓ̈ ⲙ̅ ⲡⲓ̅ⲏ̅ⲗ̅· ⲡⲁⲓ̈ ⲣⲱ",
+      "ⲡⲉ ⲡϩⲱⲃ ⲧⲏⲣϥ̅·",
+      "Ⲉⲧⲃⲉ ⲡⲁⲓ̈ ⲣⲱ̅ ⲛ̅ⲧⲁⲕϫⲓ ⲥⲁⲣⲝ̅ ϫⲉ ⲕⲁⲥ ⲉⲕⲛⲁⲛⲉ ϩⲙ̅",
+      "ⲟⲩⲥϩⲓⲙⲉ ⲉⲥⲛⲁⲧⲁⲕⲟ̅· ⲟⲩⲕ ⲟⲩⲛ ⲉⲕⲛⲁⲕⲁ ⲧⲟⲓⲕⲟⲩⲙⲉⲛⲏ",
+      "ⲉⲥⲟ̅ ⲛ̅ ϫⲁⲓ̈ⲉ· ⲛⲉⲥⲕⲏⲑⲏⲥ ⲙⲛ̅ ⲛ̅ ⲁⲣⲁⲃⲟⲥ ⲙⲛ̅ ⲛⲁⲓⲗⲁ-",
+      "ⲙⲓⲧⲏⲥ ⲙⲛ̅ ⲧⲕⲩⲗⲓⲕⲓⲁ̅ ⲙⲛ̅ ⲧⲕⲁⲡⲡⲁⲇⲟⲕⲓⲁ ⲙⲛ̅ ⲛ̅",
+      "ⲥⲩⲣⲟⲥ | ⲙⲛ̅ ⲛ̅ ⲣⲙ̅ ⲧⲉⲫⲟⲓⲛⲓⲕⲏ̅ ⲙⲛ̅ ⲙⲁ̅ ⲛⲓⲙ ⲉⲣⲉ ⲡⲣⲏ̅ ⟦i⟧[Fol. 170b col. 1]⟦/i⟧",
+      "ⲉⲓ̈ⲱⲣϩ̅ ⲙ̅ⲙⲟϥ· ⲉⲓ̈ⲉ ⲛ̅ⲧⲁⲕⲉⲓ̈ ⲉ ⲡⲉⲓ̈ ⲙⲁ ⲙ̅ⲙⲁⲧⲉ ⲉⲧⲃⲉ",
+      "ⲛⲓⲟⲩⲇⲁⲓ̈· ⲛⲅ̅ ⲕⲁ̅ ⲛ̅ ϩⲉⲑⲛⲟⲥ ϩⲱⲟⲩ ⲉⲩⲟ̅ ⲛ̅ ϫⲁⲓ̈ⲉ· ⲉⲓ̈ⲉ",
+      "ⲉⲕⲛⲁⲟⲃϣⲕ̅ ⲉⲩϣⲱⲥ ⲙ̅ ⲡⲉⲕⲉⲓ̈ⲱⲧ̅ ⲁⲩⲱ ⲉⲩϣⲙ̅ϣⲉ",
+      "ⲉⲓ̈ⲇⲱⲗⲟⲛ·",
+      "Ⲛ ⲁϣ ⲛ̅ ϩⲉ ⲇⲁⲩⲉⲓⲇ ϫⲱ ⲙ̅ⲙⲟⲥ ⲕⲁⲧⲁ ⲥⲁⲣⲝ̅ ϫⲉ",
+      "ⲁⲓⲧⲓ ⲙ̅ⲙⲟⲓ̈ ⲧⲁϯ ⲛⲁⲕ ⲛ̅ ϩⲉⲛ ϩⲉⲑⲛⲟⲥ ⲉ ⲧⲉⲕⲕⲗⲏⲣⲟ-",
+      "ⲛⲟⲙⲓⲁ ⲁⲩⲱ ⲡⲉⲕⲁⲙⲁϩⲧⲉ ϣⲁⲁ ⲣⲏϫϥ̅ ⲙ̅ ⲡⲕⲁϩ· ⲛ̅",
+      "ⲧⲉⲓ̈ | ϩⲉ ⲟⲛ ⲏⲥⲁⲓ̈ⲁⲥ· ⲡ̅ⲉ ⲛⲧ ⲁϥⲛⲁⲩ ⲉ ⲛ ⲥⲉⲣⲁⲫⲓⲛ· ϥ̅ ⟦i⟧[Fol. 170b col. 2]⟦/i⟧",
+      "ϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲥⲛⲁϣⲱⲡⲉ ⲛ̅ϭⲓ ⲧⲛⲟⲩⲛⲉ ⲛ ⲓⲉⲥⲥⲁⲓ̈ ⲁⲩⲱ",
+      "ⲡⲉⲧ ⲛⲁⲧⲱⲟⲩⲛ ⲉ ⲁⲣⲭⲉⲓ ⲉ ⲛ ϩⲉⲑⲛⲟⲥ· ⲛ̅ ϩⲉⲑⲛⲟⲥ",
+      "ⲛⲁϩⲉⲗⲡⲓⲍⲉ ⲉ ⲣⲟϥ·",
+      "Ⲁⲩⲱ ⲟⲛ ϫⲉ ⲉⲛⲉ ⲁⲣⲭⲱⲛ ⲱϫⲛ̅ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲓ̈ⲟⲩⲇⲁ̅·",
+      "ⲟⲩⲇⲉ ϩⲩⲕⲟⲩⲙⲉⲛⲟⲥ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉϥⲙⲏⲣⲟⲥ ϣⲁⲛⲧ",
+      "ⲟⲩⲉⲓ̈ ⲛ̅ϭⲓ ⲛⲉⲧ ⲕⲏ ⲛⲁϥ | ⲉ ϩⲣⲁⲓ̈· ⲁⲩⲱ ⲛ̅ⲧⲟϥ ⲡ ⲉⲧ ⟦i⟧[Fol. 171a col. 1 ⲣ̅ⲗ̅ⲅ̅]⟦/i⟧",
+      "ⲉⲣⲉ ⲛ̅ ϩⲉⲑⲛⲟⲥ ϭⲱϣⲧ̅ ⲉ ⲃⲟⲗ ϩⲏⲧϥ̅· ⲁⲩⲱ ⲟⲛ ϫⲉ ⲛ̅",
+      "ϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ϫⲁⲕ ⲛⲉⲧⲛ̅ ϭⲓϫ·",
+      "Ⲛ̅ⲧⲟⲕ ⲟⲛ ⲱ̅ ⲡⲙⲁⲓ ⲯⲩⲭⲏ ⲛⲓⲙ ⲡⲉ ⲛⲧⲁⲕϫⲟⲟⲥ ⲛ̅",
+      "ⲛⲉⲕⲙⲁⲑⲏⲧⲏⲥ ϫⲉ ⲃⲱⲕ ⲛ̅ⲧⲉⲧⲛ̅ ⲃⲁⲡⲧⲓⲍⲉ ⲛ ⲛ̅ ϩⲉⲑⲛⲟⲥ",
+      "ⲧⲏⲣⲟⲩ ⲉ ⲡⲣⲁⲛ ⲙ̅ ⲡⲓⲱⲧ̅ ⲙⲛ̅ ⲡϣⲏⲣⲉ ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ⲉⲡⲓⲇⲏ ⲧⲉⲓ̈ | ⲥϩⲓⲙⲉ ⲟⲩⲭⲁⲛⲁⲛⲁⲓⲁⲧⲉ ⲁⲥϭⲙ̅ ⟦i⟧[Fol. 171a col. 2]⟦/i⟧",
+      "ⲡ[ⲧⲥ̅]ⲧⲏⲩ ⲉⲧ ⲛⲁⲛⲟⲩϥ· ⲁⲥⲉⲓ̈ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲙⲁ̅ ⲙ̅",
+      "ⲡⲗⲓⲃⲉ ⲙⲛ̅ ⲡ̅ⲡⲱϣⲥ̅ ⲡⲙⲁ̅ ⲉⲩϣⲙ̅ϣⲉ ⲉⲓ̈ⲇⲱⲗⲟⲛ ⲛ̅",
+      "ϩⲏⲧϥ̅·",
+      "Ⲁⲥⲉⲓ̈ ⲛ̅ϭⲓ ⲧⲉⲓ̈ ⲉⲃⲓⲏⲛ̅ ⲉⲥⲥⲟⲡⲥ̅ ϩⲁ ⲡϩⲱⲃ ⲉⲛⲧⲁϥⲧⲁϩⲉ",
+      "ⲧⲉⲥϣⲉⲉⲣⲉ· ⲁⲩⲱ ⲡⲉϫⲁⲕ ϫⲉ ⲙ̅ⲡ ⲟⲩⲧⲛ̅ⲛⲟⲟⲩⲧ̅ ⲉ ⲗⲁⲁⲩ",
+      "ⲉⲙⲏⲧⲧⲉⲓ̈ ⲉ ⲛⲉⲥⲟⲟⲩ ⲉⲛⲧⲁⲩⲥⲱⲣⲙ̅ ⲛ̅ⲧⲉ ⲡⲏⲓ̈ ⲙ̅ ⲡⲓ̅ⲏ̅ⲗ̅· |",
+      "ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ⲧⲟϥ ⲛ̅ⲧⲁ ⲡϩⲉⲕⲁⲧⲟⲛⲧⲁⲣⲭⲟⲥ ⲉⲓ̈ ⲛⲁⲕ ⟦i⟧[Fol. 171b col. 1]⟦/i⟧"
+     ]
+    }
+   ],
+   "ours": [
+    "to the sheep that have gone astray of the house of Israēl.” Is this, then, the whole matter? Was it for this, then, that you took flesh — so that you might be gracious to a woman who will perish? Then will you leave the inhabited world a desert — the Scythians and the Arabs and the Elamites, and Kylikia (Cilicia) and Kappadokia, and the Syrians and the men of Phoinikē (Phoenicia), and every place the sun looks upon? If you came to this place only for the sake of the Jews, and leave the nations a desert, then will you forget them, while they despise your Father and serve idols? How, then, does Daueid say according to the flesh, “Ask of me, and I will give you the nations for your inheritance, and your possession to the ends of the earth”? So again Ēsaias (Isaiah), the one who saw the seraphim, says, “There will be the root of Iessai (Jesse), and the one who will rise to rule the nations; in him the nations will hope”; and again, “A ruler shall not fail from Iouda (Judah), nor a leader from his loins, until those for whom it is laid up come; and he it is to whom the nations look”; and again, “All you nations, clap your hands.”",
+    "You too, O lover of souls — who is it that said to your disciples, “Go and baptise all the nations in the name of the Father and the Son and the Holy Spirit”? Since this woman is a Canaanite, she found the good food (?); she came out of the place of madness and the delusion, the place where they serve idols. This wretched woman came, entreating about the thing that had overtaken her daughter. And you said, “I was not sent to anyone except to the sheep that have gone astray of the house of Israēl.” At that time, then, when the centurion came to you"
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉϫⲁⲕ ϫⲉ ϯⲛⲏⲩ ⲧⲁⲣ̅ ⲡⲁϩⲣⲉ ⲉ ⲣⲟϥ· ⲁⲩⲱ ⲟⲛ ⲙ̅",
+      "ⲡⲛⲁⲩ ⲙ̅ ⲡⲗⲏⲥⲧⲏⲥ ⲡⲉϫⲁⲕ ⲛⲁϥ ϫⲉ ⲙ̅ⲡⲟⲟⲩ ⲕⲛⲁ-",
+      "ϣⲱⲡⲉ ⲛⲙ̅ⲙⲁⲓ̈ ϩⲙ̅ ⲡⲁ ⲡⲁⲣⲁⲇⲓⲥⲟⲥ·",
+      "Ⲁⲩⲱ ⲟⲛ ⲡⲣⲱⲙⲉ ⲉⲧ ⲥⲏϭ ⲉⲛⲧⲁⲕ ⲧⲣⲉ ϥϥⲓ ⲙ̅",
+      "ⲡⲉϥϭⲗⲟϭ ⲁϥⲙⲟⲟϣⲉ· ⲁⲩⲱ ⲟⲛ ⲗⲁⲍⲁⲣⲟⲥ ⲛ̅ⲧⲁⲕ-",
+      "⟦i⟧[Fol. 171b col. 2]⟦/i⟧ ⲙⲟⲩⲧⲉ ⲉ ⲣⲟϥ ⲉ ⲡⲉϥⲙⲉϩ ϥ̅ⲧⲟⲟⲩ | ⲛ̅ ϩⲟⲟⲩ ⲡⲉ· ⲉϥ ϩⲙ̅",
+      "ⲡⲧⲁⲫⲟⲥ· ⲛⲉⲧ ⲙⲟⲟⲩⲧ̅ ⲕⲧⲟⲩⲛⲟⲥ ⲙ̅ⲙⲟⲟⲩ· ⲛⲉⲧ ⲃⲏⲗ ⲉ",
+      "ⲃⲟⲗ ⲕϩⲱⲕ ⲙ̅ⲙⲟⲟⲩ· ⲙ̅ ⲡⲟⲣⲛⲏ̅ ⲕⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ ⲛ̅",
+      "ϩⲁⲕ ⲛ̅ ϩⲟⲩⲉ ⲉⲙ ⲡⲁⲣⲑⲉⲛⲟⲥ· ϫⲉ ⲟⲩ ⲛ̅ⲧⲟⲥ ⲧⲉ ϯ",
+      "ⲉⲃⲓⲏⲛ̅ ⲛ ⲭⲁⲛⲁⲛⲁⲓⲁ ⲙ̅ⲡ ⲕ̅ⲟⲩⲱϣⲃ̅ ⲛⲁⲥ·",
+      "Ⲡⲉϫⲁϥ ϫⲉ ⲛⲁϥⲓ ⲡⲟⲉⲓⲕ ⲛ ⲛ̅ ϣⲏⲣⲉ ⲉⲛⲟⲩϫⲉ",
+      "ⲙ̅ⲙⲟϥ ⲛ̅ ⲛⲉⲩϩⲟⲟⲣ̅· ⲱ̅ ⲧⲙⲛⲧ̅ϥⲁⲓ̈ⲣⲟⲟⲩϣ ⲙ̅ ⲡⲉⲓ̈ |",
+      "⟦i⟧[Fol. 172a col. 1 ⲣ̅ⲗ̅ⲉ̅]⟦/i⟧ ⲥⲁⲉⲓⲛ· ϥ̅ⲥⲟⲟⲩⲛ ⲙ̅ⲙⲟⲥ ⲉⲥⲧⲥ̅ⲧⲏⲩ ⲉ ⲃⲟⲗ· ⲛⲓ̈ϣⲁϫⲉ",
+      "ⲇⲉ ⲧⲏⲣⲟⲩ ⲉⲩϣⲟⲟⲡ ⲉⲩϣⲓⲡⲉ ⲛ ⲛ̅ ⲓ̈ⲟⲩⲇⲁⲓ̈ ϫⲉ",
+      "ⲥⲉⲙⲟⲩⲧⲉ ⲉ ⲣⲟⲟⲩ ϫⲉ ϣⲏⲣⲉ ⲁⲩϫⲓ ⲛ̅ ⲧⲉⲫⲩⲥⲓⲥ ⲛ̅",
+      "ⲛⲉⲩϩⲟⲟⲣ·",
+      "Ⲛ̅ⲑⲉ ⲉⲛⲧⲁ ⲡⲁⲩⲗⲟⲥ ϫⲟⲟⲥ ϫⲉ ϯϩⲧⲏ ⲧⲛ̅ ⲉ ⲛⲉⲩϩⲟⲟⲣ·",
+      "ϯϩⲧⲏ ⲧⲛ̅ ⲉ ⲛⲉⲓ ⲉⲣⲅⲁⲧⲏⲥ ⲉⲑⲟⲟⲩ· ϯϩⲧⲏ ⲧⲛ̅ ⲉ ⲡⲥⲃ̅ⲃⲉ·",
+      "⟦i⟧[Fol. 172a col. 2]⟦/i⟧ ⲁⲩⲱ ⲟⲛ ⲡⲉϫⲁⲥ ϫⲉ ⲛⲁ̅ | ⲛⲁⲓ̈· ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ϫⲉ",
+      "ⲛⲁⲛⲟⲩ ϥⲓ ⲡⲟⲉⲓⲕ ⲁⲛ ⲛ ⲛ̅ ϣⲏⲣⲉ ⲉ ⲛⲟϫϥ̅ ⲛ̅",
+      "ⲛⲉⲩϩⲟⲟⲣ·",
+      "Ⲥⲉ ⲡϫⲟⲉⲓⲥ ⲕⲙⲟⲩⲧⲉ ⲉ ⲣⲟⲓ̈ ϫⲉ ⲟⲩϩⲟⲣ ϯϩⲟⲙⲟⲗⲟⲅⲉⲓ",
+      "ⲕⲉⲓⲣⲉ ⲙ̅ⲙⲟⲓ̈ ϩⲱⲥ ⲟⲩϩⲟⲣ· ⲡϫⲟⲉⲓⲥ ⲙⲁ ⲛⲁⲓ̈ ϩⲱⲥ",
+      "ⲟⲩϩⲟⲣ̅ ϯⲡⲁⲣⲉⲧⲉⲓ ⲁⲛ ⲙ̅ ⲡⲛⲟϭⲛⲉϭ· ⲙⲁ ⲛⲁⲓ̈ ϩⲱⲱⲕ",
+      "ⲛ̅ ⲛⲉⲧ ⲉⲛⲟⲩⲕ ⲛⲉ· ⲕⲙⲟⲩⲧⲉ ⲉⲣⲟⲓ̈ ϫⲉ ⲟⲩϩⲟⲣ ⲙⲁ",
+      "⟦i⟧[Fol. 172b col. 1]⟦/i⟧ ⲛⲁⲓ̈ ⲛ̅ ⲛⲉⲥⲣⲉϥⲣⲉϥ· | ⲕⲁⲓ ⲅⲁⲣ ⲛⲉⲩϩⲟⲟⲣ ϣⲁⲩⲟⲩⲱⲙ",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉⲥⲣⲉϥⲣⲓϥ̅ ⲉⲧ ϩⲏⲩ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲉⲧⲣⲁ-",
+      "ⲡⲉⲍⲁ ⲛ̅ ⲛⲉⲩϫⲓⲥⲟⲟⲩⲉ· ⲛ̅ⲧⲁϥ ϫⲟⲟⲥ ⲛⲁⲥ ϫⲉ ⲟⲩ",
+      "ⲛ̅ϭⲓ ⲡⲉⲧ ⲡⲁⲣⲉⲧⲉⲓ ϣⲁⲁ ⲧⲉⲛⲟⲩ· ⲡⲉⲧ ⲇⲓⲱⲕⲉ ⲁⲩⲱ",
+      "ⲉⲧ ⲛⲟⲩϫⲉ ⲉ ⲃⲟⲗ· ϫⲉ ⲱ̅ ⲧⲉⲥϩⲓⲙⲉ ⲁⲣϫⲓ ⲡⲧⲟⲩⲉⲓⲟ̅",
+      "ⲛ̅ ⲧⲉⲩⲛⲟⲩ·",
+      "Ⲡⲛⲟⲩⲧⲉ ϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲱ̅ ⲧⲉⲥϩⲓⲙⲉ· ⲙⲁⲣⲟⲩ",
+      "⟦i⟧[Fol. 172b col. 2]⟦/i⟧ ⲥⲱⲧⲙ̅ ⲛ̅ϭⲓ ⲛⲉⲧ ϣⲗⲏⲗ· ⲙ̅ ⲡⲛⲁⲩ ⲉ | ϯⲛⲁϫⲟⲟⲥ ϫⲉ",
+      "ⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲛ̅ⲥⲉⲡⲥⲱⲡϥ̅· ⲛⲅ̅ ϫⲟⲟⲥ"
+     ]
+    }
+   ],
+   "ours": [
+    "you said, “I am coming to heal him.” And again, at the hour of the thief, you said to him, “Today you will be with me in my paradise.” And again, the paralysed man you made take up his bed and walk. And again, Lazaros (Lazarus) you called on the fourth day, while he was in the tomb. The dead you raise; the lepers you cleanse; harlots you make chaste rather than virgins. Why is it that this wretched Canaanite woman — you have not answered her?",
+    "He said, “It is not right to take the children's bread and throw it to the dogs.” O the carefulness of this physician! He knows how he is preparing the remedy. All these words are a shame to the Jews: for they are called children, and they took the nature of dogs, as Paulos said: “Beware of the dogs; beware of these evil workers; beware of the mutilation.”",
+    "And again she said, “Have mercy on me.” And he said, “It is not good to take the children's bread and throw it to the dogs.” “Yes, Lord. You call me a dog; I confess it. Treat me as a dog. Lord, give to me as to a dog; I do not refuse the insult. Give to me, you too, from what is yours. You call me a dog: give me the crumbs. For the dogs eat of the crumbs that fall from the table of their masters.” Then he said to her — what was it that he refused until now, who drove her away and cast her out? — “O woman, receive your reward (ⲧⲟⲩⲉⲓⲟ, repayment) at once.” God says, “O woman.” Let those who pray hear this, at the time when I will say, “Beseech God and entreat him”; and you say"
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϩⲱⲱⲕ ϫⲉ ⲁⲓ̈ⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟϥ ⲛ ⲟⲩⲥⲟⲡ̅ ⲁⲩⲱ",
+      "ⲁⲓ̈ϣⲗⲏⲗ ⲛ̅ ⲥⲟⲡ̅ ⲥⲛⲁⲩ ⲁⲩⲱ ϣⲟⲙⲛⲧ̅ ⲛ̅ ⲥⲟⲡ· ⲁⲩⲱ",
+      "ⲙⲏⲧ̅ ⲁⲩⲱ ϫⲟⲩⲱⲧ̅ ⲛ̅ ⲥⲟⲡ ⲁⲓ̈ⲕⲉⲗϫ̅ ⲡⲁⲧ·",
+      "Ⲁⲕⲕⲉⲗϫ̅ ⲡⲁⲧ ⲙⲉⲛ ⲁⲩⲱ ⲧⲉⲕⲧⲁⲡⲣⲟ̅ ϣⲁϫⲉ· ⲁⲗⲗⲁ",
+      "ⲡⲉⲕϩⲏⲧ̅ ϥⲓⲱⲡ̅ ⲉⲛⲉⲙⲏⲏⲥⲉ¹ · | ⲕⲙⲉⲉⲩⲉ ⲉ ⲃⲟⲗ ⲉ ⲛⲉⲕ- ⟦i⟧[Fol. 173a col. 1 ⲣ̅ⲗ̅ⲍ̅]⟦/i⟧",
+      "ϣⲃⲉⲉⲣ ⲙⲛ̅ ⲛⲉⲕⲟⲩⲥⲓⲁ· ⲧⲉⲕⲯⲩⲭⲏ̅ ⲁϩⲉ ⲣⲁⲧⲥ̅ ϩⲓⲣⲙ̅",
+      "ⲡⲣⲟ̅· ⲙ̅ⲡⲣ̅ ⲥⲁ ϩⲱⲕ ⲉ ⲃⲟⲗ ϣⲁⲛⲧ ⲕ̅ϫⲓ ⲙ̅ ⲡⲉⲕ",
+      "ⲁⲓⲧⲏⲙⲁ·",
+      "Ϣⲁⲥϣⲱⲡⲉ ⲅⲁⲣ ⲛ̅ ϩⲟⲓ̈ⲛⲉ ⲉⲩϣⲁⲛⲃⲱⲕ ⲉ ⲧⲉⲕⲕⲗⲏ-",
+      "ⲥⲓⲁ ⲛ̅ⲥⲉⲧⲁⲩⲉ ϩⲉⲛⲧⲃⲁ̅ ⲛⲥ̅ⲧⲓⲭⲟⲥ ⲛ ϣⲁϫⲉ· ⲡⲛⲟⲩⲧⲉ",
+      "ⲅⲁⲣ ⲣ̅ ⲭⲣⲓⲁ ⲁⲛ ⲛ ϩⲁϩ ⲛ̅ ϣⲁϫⲉ· ⲉϥⲣ̅ ⲭⲣⲓⲁ",
+      "ⲙ̅ⲙⲁⲧⲉ ⲙ̅ ⲡⲉⲕϣⲗⲏⲗ· | ⲉ ⲧⲣⲉ ⲕⲧⲛ̅ⲧⲱⲛⲅ̅ ⲉ ⲧⲉⲓ ⟦i⟧[Fol. 173a col. 2]⟦/i⟧",
+      "ⲭⲁⲛⲁⲛⲁⲓⲁ ϣⲗⲏⲗ ϩⲙ̅ ⲡⲙⲁ̅ ⲉⲧⲕ̅ ⲛ̅ ϩⲏⲧϥ̅·",
+      "Ⲕⲁⲛ ⲉⲕ ϩⲛ̅ ⲧⲥⲓⲟⲟⲩⲛⲉ ⲏ̅ ⲉⲕ ϩⲙ̅ ⲡϩⲓ ⲣ̅ ϣⲗⲏⲗ·",
+      "ⲕⲁⲛ ⲉⲩϣⲁⲛ ⲡⲁⲣϩⲓⲥⲧⲁ̅ ⲙ̅ⲙⲟⲕ ⲛ ⲟⲩⲇⲓⲕⲁⲥⲧⲏⲥ",
+      "ϣⲗⲏⲗ· ⲁ ⲡⲇⲓⲕⲁⲥⲧⲏⲥ ⲧⲛ̅ⲛⲟⲟⲩ ⲛ̅ⲥⲱⲕ ⲙⲁⲣⲉ ⲡⲉⲕ-",
+      "ϣⲗⲏⲗ ⲃⲱⲕ ϩⲁ ⲧⲉⲕϩⲏ̅ ϣⲁⲁ ⲡⲛⲟⲩⲧⲉ· ⲉϥϣⲓⲛⲉ",
+      "ⲁⲛ ⲛ̅ⲥⲁ ⲙⲁ̅· ⲁⲗⲗⲁ ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ϣⲓⲛⲉ ⲛ̅ⲥⲁ",
+      "ⲟⲩⲥⲙⲟⲧ̅ ⲉ | ⲛⲁⲛⲟⲩϥ· ⲓ̈ⲉⲣⲏⲙⲓⲁⲥ ⲉϥϩⲙ̅ ⲡϣⲏⲓ̈ ⲙ̅ ⟦i⟧[Fol. 173b col. 1]⟦/i⟧",
+      "ⲡⲗⲟⲓ̈ϩⲉ ⲁϥϭⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙ̅ⲙⲁⲩ ⲁϥϣⲗⲏⲗ ⲉ ϩⲣⲁⲓ̈",
+      "ⲉ ⲣⲟϥ·",
+      "Ⲇⲁⲛⲓⲏⲗ ⲉϥ ϩⲙ̅ ⲡϣⲏⲓ̈ ⲛ ⲙ̅ⲙⲟⲩⲓ̈ ⲁ ⲡⲛⲟⲩⲧⲉ",
+      "ⲃⲟⲏⲑⲉⲓ ⲉ ⲣⲟϥ· ⲡϣⲟⲙⲛⲧ̅ ⲛ̅ ϩⲁⲅⲓⲟⲥ ⲉⲩ ϩⲛ̅ ⲧⲉϩⲣⲱ̅",
+      "ⲁⲩϩⲉ ⲉ ⲡⲛⲟⲩⲧⲉ ⲁⲩⲥⲉⲡⲥⲱⲡϥ̅· ⲓ̈ⲱⲃ ⲉϥ ϩⲛ̅ ⲧⲕⲟⲡⲣⲓⲁ",
+      "ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ ⲛ̅ ϥⲛⲧ̅ ⲁϥϩⲉ ⲉ ⲡⲛⲟⲩⲧⲉ ⲁϥⲉⲡⲓⲕⲁⲗⲉⲓ",
+      "ⲙ̅ⲙⲟϥ· ⲛ̅ⲧⲟⲕ ϩⲱⲱⲕ ⲟⲛ ⲉⲕϣⲁⲛ ⲉⲡⲓⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟϥ",
+      "ϥⲛⲁⲥⲱⲧⲙ̅ ⲉ | ⲣⲟⲕ ϩⲙ̅ ⲡⲉⲕϣⲗⲏⲗ· ⲧⲛ̅ⲧⲱⲛⲅ̅ ⲉ ⲧⲉⲓ ⟦i⟧[Fol. 173b col. 2]⟦/i⟧",
+      "ⲭⲁⲛⲁⲛⲁⲓⲁ· ⲉⲕϣⲁⲛⲃⲱⲕ ⲅⲁⲣ ⲉϩⲟⲩⲛ ⲉ ⲧⲉⲕⲕⲗⲏⲥⲓⲁ",
+      "ⲛ ⲙ̅ ⲡⲉⲣⲥⲟⲥ ⲙⲛ̅ ⲛ̅ ⲕⲟⲩⲑⲟⲥ· ⲙⲛ̅ ⲛ̅ ϩⲛ̅ⲧⲟⲩ ⲙⲛ̅",
+      "ⲙ̅ⲙⲁⲩⲣⲟⲥ· ⲕⲛⲁⲥⲱⲧⲙ̅ ⲉ ⲡⲉⲭⲥ̅ ⲉϥϫⲓϣⲕⲁⲕ ⲉ ⲃⲟⲗ",
+      "ϫⲉ ⲱ̅ ⲧⲉ ⲥϩⲓⲙⲉ ⲟⲩⲛⲟϭ ⲧⲉ ⲧⲟⲩⲡⲓⲥⲧⲓⲥ·",
+      "Ⲁⲩⲱ ⲉⲓⲥ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ ⲟⲩⲟⲉⲓϣ ϫⲓⲛ ⲛ̅ⲧⲁⲥⲙⲟⲩ"
+     ]
+    }
+   ],
+   "ours": [
+    "yourself, “I have besought him once, and I have prayed twice, and three times, and ten and twenty times; I have bent the knee.” You have bent the knee, yes, and your mouth speaks; but your heart is occupied with interest (ⲙⲏⲏⲥⲉ, money lent at interest): you are thinking about your friends and your property. Let your soul stand at the door; do not cease until you receive your request. For it happens that some go to church and recite ten thousand verses of words. But God has no need of many words; he needs only your prayer.",
+    "So that you may become like this Canaanite woman, pray in the place where you are. Even if you are in the bath-house (ⲥⲓⲟⲟⲩⲛⲉ), or in the street, pray. Even if they set you before a judge, pray. If the judge has sent for you, let your prayer go before you to God. He does not seek a place; but God seeks a good manner. Ierēmias (Jeremiah), in the pit of mud, found God there and prayed to him. Daniēl (Daniel), in the lions' den — God helped him. The three holy ones in the furnace found God and besought him. Iōb, on the dunghill in the midst of the worms, found God and called upon him. You too, if you call on him, he will hear you in your prayer. Become like this Canaanite woman. For if you go into the church of the Persians and the Goths, and the Indians and the Moors, you will hear Christ crying out, “O woman, great is your faith.” And behold, a great time since she died,"
+   ]
+  },
+  {
+   "n": "10",
+   "label": "Page 10",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 174a col. 1 ⲣ̅ⲗ̅ⲑ̅]⟦/i⟧ ⲁⲩⲱ ⲡⲧⲁⲓ̈ⲟ̅ | ⲙ̅ ⲡⲉⲥⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲙⲏⲛ̅ ⲉ ⲃⲟⲗ ⲉϥ-",
+      "ⲡⲣ̅ⲉⲓ̈ⲱⲟⲩ·",
+      "Ⲕⲁⲛ ⲉϣϫⲉ ⲙⲛ̅ⲧⲕ̅ ϣⲉⲉⲣⲉ ⲙ̅ⲙⲁⲩ ⲉϥⲟ̅ ⲛ̅ ⲇⲁⲓ-",
+      "ⲙⲟⲛⲓⲟⲛ· ⲁⲗⲗⲁ ⲟⲩⲛ̅ⲧⲁⲕ ⲙ̅ⲙⲁⲩ ⲛ̅ⲧⲉⲕⲯⲩⲭⲏ ⲉⲥⲣ̅",
+      "ⲛⲟⲃⲉ· ⲡⲉⲧⲟ̅ ⲛ̅ ⲇⲁⲓⲙⲟⲛⲓⲟⲛ ϣⲁϥⲛⲁ̅ ⲛⲁϥ· ⲡⲉⲧ ⲣ̅",
+      "ⲛⲟⲃⲉ ϩⲱⲱϥ ϣⲁϥⲙⲉⲥⲧⲱϥ· ⲡⲉⲧⲟ̅ ⲛ̅ ⲇⲁⲓⲙⲟⲛⲓⲟⲛ ⲙ",
+      "ⲉⲩϥⲓⲱⲡ̅ ⲛⲙ̅ⲙⲁϥ· ⲡⲉⲧ ⲣ̅ ⲛⲟⲃⲉ ϩⲱⲱϥ ⲙ ⲛ̅ⲧⲁϥⲁⲡⲟ-",
+      "⟦i⟧[Fol. 174a col. 2]⟦/i⟧ ⲗⲟⲅⲓⲁ ⲙ̅ⲙⲁⲩ· ⲛ̅ⲧⲁ ⲧⲉ ⲭⲁⲛⲁⲛⲁⲓⲁ· ⲛⲉϫ | ⲡⲇⲁⲓ-",
+      "ⲙⲟⲛⲓⲟⲛ ⲉ ⲃⲟⲗ ⲛⲁϣ ⲛ̅ ⲛⲁⲩ· ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ⲧⲁ ⲛ̅ⲧⲁ ⲡⲉⲭⲥ̅",
+      "ϫⲟⲟⲥ ⲛⲁⲥ ϫⲉ ⲱ ⲧⲉⲥϩⲓⲙⲉ ⲟⲩⲛⲟϭ ⲧⲉ ⲧⲟⲩⲡⲓⲥⲧⲓⲥ·",
+      "ⲡϣⲏⲣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛⲉϥⲛⲉϫ ⲇⲁⲓⲙⲟⲛⲓⲟⲛ ⲉ ⲃⲟⲗ· ⲙⲏ",
+      "ⲅⲁⲣ ⲟⲩ ⲣⲱⲙⲉ ⲧⲁⲣⲉ ϥⲃⲱⲕ ⲉ ⲡⲙⲁ ⲉⲧϥ̅ ⲛ̅ ϩⲏⲧϥ̅·",
+      "ⲁⲗⲗⲁ ⲟⲩⲛⲟⲩⲧⲉ ⲡⲉ ⲉϥⲙⲟⲩϩ ⲙ̅ⲙⲁ ⲛⲓⲙ·",
+      "Ⲉϥϣⲁⲛⲟⲩⲉϣ ⲃⲱⲕ ϣⲁ ⲟⲩⲁⲣⲭⲱⲛ ⲛ ⲟⲩⲥⲟⲡ̅· ⲙ",
+      "ⲁⲣⲉ ⲡⲉⲧ ϩⲁ ⲣⲁⲧϥ̅ ⲟⲩⲟϣⲃⲉⲕ· ⲏ̅ ⲙ̅ⲙⲟⲛ ϣⲁϥ ϫⲟ|",
+      "⟦i⟧[Fol. 174b col. 1]⟦/i⟧ ⲟⲥ ⲛⲁⲕ ϫⲉ ϥⲥⲣⲟϥⲧ̅ ⲁⲛ· ⲏ̅ ϫⲉ ⲉϥⲛ̅ⲕⲟⲧⲕ̅· ⲡⲛⲟⲩⲧⲉ",
+      "ⲇⲉ ⲧⲉϥϩⲉ ⲁⲛ ⲧⲉ ⲧⲁⲓ̈· ⲙ̅ ⲡⲛⲁⲩ ⲉⲧ ⲕ̅ⲛⲁⲙⲟⲩⲧⲉ",
+      "ⲟⲩⲃⲏϥ ϥ̅ⲛⲁⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲕ· ⲛ̅ ⲛⲁⲩ ⲛⲓⲙ· ⲙⲛ̅ ⲙ̅ⲛⲟⲩⲧ̅",
+      "ⲕⲱⲗⲩ ⲙ̅ⲙⲟⲕ· ⲟⲩⲇⲉ ⲟⲓⲕⲟⲛⲟⲙⲟⲥ· ⲁϫⲓⲥ ϩⲱⲱⲕ ϫⲉ",
+      "ⲛⲁ̅ ⲛⲁⲓ̈ ⲛ̅ ⲑⲉ ⲛ̅ ⲧⲉⲓ ⲭⲁⲛⲁⲛⲁⲓⲁ ⲁⲩⲱ ϥⲛⲁⲉⲓ̈ ⲛⲁⲕ ⲛ̅ⲧⲉⲩ-",
+      "ⲛⲟⲩ· ϭⲱϣⲧ̅ ⲉ ⲧⲉⲓ̈ ⲗⲉⲝⲓⲥ ⲉⲥⲟⲩⲱⲛϩ̅ ⲉ ⲃⲟⲗ ⲙ̅ ⲡϣⲏⲣⲉ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅ ⲑⲉ ⲙ̅ ⲡⲉϥⲉⲓ̈ⲱⲧ ⲉϥⲧⲟⲛⲧⲛ̅ ⲙ̅ⲙⲟϥ ⲉⲣⲟϥ· |",
+      "⟦i⟧[Fol. 174b col. 2]⟦/i⟧ ⲙ̅ ⲡⲛⲁⲩ ϭⲉ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲉⲓ ⲉ̅ ⲧⲡⲉ̅ ⲡⲉϫⲁϥ ϫⲉ",
+      "ⲙⲁⲣⲉ ⲟⲩⲡⲉ ϣⲱⲡⲉ ⲁⲩⲱ ⲁⲥϣⲱⲡⲉ· ⲁⲩⲱ ⲙⲁⲣⲉ",
+      "ⲟⲩⲕⲁϩ ϣⲱⲡⲉ ⲁϥϣⲱⲡⲉ· ⲙⲁⲣⲉ ⲡⲟⲩⲁⲏⲣ ϣⲱⲡⲉ",
+      "ⲁϥϣⲱⲡⲉ· ⲙⲁⲣⲉ ⲡⲣⲏ̅ ⲙⲛ̅ ⲡⲟⲟϩ ϣⲱⲡⲉ ⲁⲩⲱ ⲁⲩ-",
+      "ϣⲱⲡⲉ·",
+      "Ⲱ̅ ⲧⲙⲛ̅ⲧ̅ⲁⲅⲁⲑⲟⲥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉϥⲧⲁⲙⲟ̅ ⲙ̅ⲙⲟⲛ ⲉ",
+      "ⲡϣⲏⲣⲉ ⲉⲧ ϣⲏϣ ⲙⲛ̅ ⲡⲓⲱⲧ ⲛ ⲁⲅⲁⲑⲟⲥ ϩⲛ̅ ϩⲱⲃ",
+      "⟦i⟧[Fol. 175a col. 1]⟦/i⟧ ⲛⲓⲙ· ϩⲛ̅ ⲧⲙ̅ⲛ̅ⲧ|ⲛⲟⲩⲧⲉ· ⲁ ⲡⲓⲱⲧ ϫⲟⲟⲥ ϩⲛ̅ ⲧⲡⲁ-",
+      "ⲗⲁⲓⲁ ϫⲉ ⲙⲁⲣⲟⲩϣⲱⲡⲉ ⲁⲩⲱ ϣⲱⲡⲉ· ⲁ ⲡϣⲏⲣⲉ ϩⲱⲱϥ",
+      "ϫⲟⲟⲥ ϫⲉ ⲙⲁⲣⲉⲥϣⲱⲡⲉ ⲛⲉ ⲛ̅ ⲑⲉ ⲉⲧⲉ ⲟⲩⲟϣⲥ̅ ⲁⲩⲱ",
+      "ⲁⲥϣⲱⲡⲉ· ⲁ ⲧⲉⲥϣⲉⲉⲣⲉ ⲗⲟ̅ ϫⲓⲛ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲉⲧⲙ̅ⲙⲁⲩ·",
+      "ⲟⲩ ϭⲉ ⲡⲉ ⲁ ⲧⲉ ⲭⲁⲛⲁⲛⲁⲓⲁ ⲛⲉϫ ⲡⲇⲁⲓⲙⲟⲛⲓⲟⲛ ⲉ ⲃⲟⲗ"
+     ]
+    }
+   ],
+   "ours": [
+    "and the honour of her remembrance remains, shining. Even if you have no daughter who is possessed by a demon, yet you have your soul, which sins. The one possessed by a demon is pitied; but the one who sins is hated. The one possessed by a demon is not reckoned with (blamed); but the one who sins has no defence.",
+    "How long did it take the Canaanite woman to cast out the demon? At the hour when Christ said to her, “O woman, great is your faith,” the Son of God cast out the demon. For is he a man, that he should go to the place where it is? Rather, he is God, filling every place. If you wish to go to a ruler once, the one beside him does not answer you; or else he tells you, “He is not at leisure,” or, “He is asleep.” But God is not like this. At the hour when you call on him, he will hear you, at all times. There is no doorkeeper to hinder you, nor a steward. You too say, “Have mercy on me,” like this Canaanite woman, and he will come to you at once.",
+    "Look at this saying, which reveals the Son of God like his Father, making him equal to him. At the time when God made the heaven, he said, “Let there be a heaven,” and it came to be; and, “Let there be an earth,” and it came to be; “Let there be air,” and it came to be; “Let there be the sun and the moon,” and they came to be. O, the goodness of God, informing us that the Son is equal to the Father in goodness in every respect, in the Godhead! The Father said of old, “Let them be,” and they came to be; the Son for his part said, “Let it be to you as you wish,” and it came to be. Her daughter ceased (from her illness) from that very hour. Why, then, did the Canaanite woman cast out the demon"
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Page 11",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϩⲛ̅ ⲧⲉⲥϣⲉⲉⲣⲉ· ⲁⲩⲱ ⲁⲥⲛⲉϫ ⲡⲱⲥ ϩⲱⲱⲥ ⲉ ⲃⲟⲗ· ⲕⲁⲧⲁ",
+      "ⲡⲟⲩⲉϩⲥⲁϩⲛⲉ ⲙ̅ ⲡ|ⲥⲱⲧⲏⲣ ⲛ̅ ⲛⲉⲯⲩⲭⲟⲟⲩⲉ· ϩⲙ̅ ⟦i⟧[Fol. 175a col. 2]⟦/i⟧",
+      "ⲡⲛⲁ̅ ⲙⲛ̅ ⲧⲙⲛⲧ̅ϣⲁⲛⲁϩⲧⲏϥ ⲙ̅ ⲡⲉⲛ ⲛⲟⲩⲧⲉ ⲙⲛ̅ ⲧⲉϥ-",
+      "ⲭⲁⲣⲓⲥ ⲉⲣⲉ ⲛⲟⲩⲛ ϩⲱⲱⲛ ⲧⲁⲗⲥⲟ̅· ⲉϫⲛ̅ ⲛⲁⲓ̈ ⲇⲉ",
+      "ⲧⲏⲣⲟⲩ ⲙⲁⲣⲛ̅ ϣⲡ̅ ϩⲙⲟⲧ̅ ⲛ̅ⲧ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲡⲓⲱⲧ̅ ⲙⲛ̅",
+      "ⲡϣⲏⲣⲉ ⲡⲉ ⲭⲥ̅ ⲓⲥ̅ ⲡⲁⲓ̈ ⲛⲧⲁϥⲧⲥⲁⲃⲟⲛ ϩⲓⲧⲙ̅ ⲡⲉϥⲡⲛⲁ̅",
+      "ⲉⲧ ⲟⲩⲁⲁⲃ ϫⲉ ⲁⲛⲟⲕ ϯ ϩⲙ̅ ⲡⲁ ⲉⲓ̈ⲱⲧ̅ ⲁⲩⲱ ⲡⲁ ⲉⲓⲱⲧ̅",
+      "ⲛ̅ ϩⲏⲧ̅· ⲡⲁⲓ̈ ⲉⲧⲉ ⲡⲱϥ ⲡⲉ ⲡⲉⲟⲟⲩ ϣⲁ ⲉ ⲛⲉⲓ ⲉⲛⲉϩ",
+      "ϩⲁⲙⲏⲛ·",
+      "◈ — ◈ — ◈ — ◈ — ◈ — ◈ — ◈",
+      "ⲉⲩⲥⲉⲃⲓⲟⲥ ⲉⲡⲓⲥⲕⲟⲡⲟⲩ·",
+      "◈ — ◈ — ◈ — ◈ — ◈ — ◈ — ◈"
+     ]
+    }
+   ],
+   "ours": [
+    "from her daughter? And she, for her part, cast it out, according to the command of the Saviour of souls. By the mercy and the compassion of our God, and his grace, may we too be healed. For all these things let us give thanks to God the Father, and to the Son, Iēsous Christ, who taught us through his Holy Spirit, “I am in my Father, and my Father is in me” — to whom be the glory for ever and ever. Amen.",
+    "[Colophon] … of Eusebios, the bishop."
+   ]
+  }
+ ],
+ "prev": {
+  "id": "ch09",
+  "label": "A Discourse concerning the Soul and the Body, attributed to Athanasius"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Coptic text, made for this library and free to read, copy and use. It has been read a second time against the Coptic, word by word, and corrected where the first draft had strayed; the notes point out Coptic words and readings worth noticing. It has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "Source: the Coptic text printed by E. A. Wallis Budge in Coptic Homilies in the Dialect of Upper Egypt (London, 1910), from British Museum MS Oriental 5001; the electronic text is from the Marcion project. Budge’s book is in the public domain.",
+   "The heading names Apa Eusebius as bishop of Caesarea “in Cappadocia”; the famous Eusebius was bishop of Caesarea in Palestine, so the place name may be a confusion. The attribution is not certain in any case.",
+   "The Gospel story is in Matthew 15:21–28 (compare Mark 7:24–30); the call of Matthew is in Matthew 9:9. Paul’s “Beware of the dogs” is Philippians 3:2.",
+   "The list of distant peoples whose churches hear the story — Persians, Goths, Indians and Moors — shows how widely the preacher imagined the Gospel had spread.",
+   "Words or readings we are unsure of are marked “(?)”.",
+   "Second reading, corrections against the Coptic: page 2 sets “yesterday” (ⲥⲁϥ) against “today” (ⲡⲟⲟⲩ) — yesterday Paul, the tent-maker and blasphemer, today Matthew, the tax collector — where the draft had “once… now” and “thief”; page 5 makes clear it is the daughter who does not feel her sickness, which is why the mother says “have mercy on me”; page 6 names “women who bring in the dead (?)” — necromancers — and “diviners (ⲣⲉϥϣⲓⲛⲉ) who honour the demons”; page 8 has the woman say “give (ⲙⲁ) to me as to a dog,” not “love me,” and Christ answers “receive your reward (ⲧⲟⲩⲉⲓⲟ)”; page 9 warns of a heart busy with “interest” (ⲙⲏⲏⲥⲉ, money lent out), and the places of prayer include “the bath-house” (ⲥⲓⲟⲟⲩⲛⲉ).",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Eusebios (Eusebius), Kaisareia (Caesarea), Kappadokia (Cappadocia), Iōb (Job), Paulos (Paul), Mathaios (Matthew), Iēsous (Jesus), Tyros (Tyre), Sidōn (Sidon), Daueid (David), Petros (Peter), Israēl (Israel), Kylikia (Cilicia), Phoinikē (Phoenicia), Ēsaias (Isaiah), Iessai (Jesse), Iouda (Judah), Lazaros (Lazarus), Ierēmias (Jeremiah), Daniēl (Daniel). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

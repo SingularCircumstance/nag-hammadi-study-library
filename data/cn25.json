@@ -1,0 +1,63 @@
+{
+ "id": "cn25",
+ "title": "The Third Letter of John in Coptic",
+ "copt": true,
+ "codex": "Sahidic Coptic New Testament",
+ "rights": "Coptic only; Sahidica, © J Warren Wells, used as its editor allowed for free electronic editions",
+ "intro": [
+  "A note to a man named Gaius about welcoming travelling teachers.",
+  "The text below is in Coptic only. Read it beside any English New Testament: the chapter and verse numbers are the same.",
+  "A personal note from the elder to Gaius, praising his welcome of travelling brothers and complaining of Diotrephes, “who loves to be first”, and who refuses to receive them.",
+  "Our own English translation is printed below, chapter by chapter. Turn on Coptic to see the Coptic beside it."
+ ],
+ "questions": [
+  "Diotrephes throws people out of the church (verse ten). What does this letter show about conflict over authority in the early communities?",
+  "The travellers went out “for the sake of the Name” (verse seven). How is the Name used in the Gospel of Truth?",
+  "Which words in this book do you recognise from the library’s page of words and names? Many Greek words (pneuma, sophia, gnosis, kosmos, aion) are spelled the same in Coptic.",
+  "Pick one verse you know well in English and find it here by chapter and verse. What can you make out?"
+ ],
+ "license": "This appears to be “Sahidica - A New Edition of the New Testament in Sahidic Coptic”, Copyright © 2000-2006 by J Warren Wells. All rights reserved. Its editor allowed it to be used free of charge in free electronic editions of the New Testament so long as the full title and copyright information are included and credited.",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "This is the New Testament in Sahidic, the dialect of Coptic in which the Nag Hammadi books are written, so the same words and spellings appear in both. The text is given without the strokes written above letters in the manuscripts, and sacred names are spelled out in full. A verse given as [--] is not in the Sahidic version; double square brackets mark passages the editor considered later additions. The file reached this library with the texts distributed with Marcion (Milan Konvicka, marcion.sourceforge.net), which names no source for it; the identification with Sahidica rests on its features and has not been confirmed. It has not been checked against a printed edition."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Chapter 1",
+   "title": "",
+   "paras": [
+    "⟦v:1⟧ⲡⲉⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ ⲉϥⲥϩⲁⲓ ⲛⲅⲁⲓⲟⲥ ⲡⲙⲉⲣⲓⲧ ⲡⲁⲓ ⲁⲛⲟⲕ ⲉϯⲙⲉ ⲙⲙⲟϥ ⲏⲛ ⲟⲩⲙⲉ ⟦v:2⟧ⲡⲁⲙⲉⲣⲓⲧ ϯϣⲗⲏⲗ ⲉⲧⲣⲉⲧⲉⲕϩⲓⲏ ⲥⲟⲟⲩⲧⲛ ⲏⲛ ϩⲱⲃ ⲛⲓⲙ ⲁⲩⲱ ⲉⲧⲣⲉⲕⲟⲩϫⲁⲓ ⲕⲁⲧⲁ ⲑⲉ ⲉⲧⲉⲣⲉⲧⲉⲕⲯⲩⲭⲏ ⲥⲟⲩⲧⲱⲛ ⟦v:3⟧ⲁⲓⲣⲁϣⲉ ⲙⲙⲁⲧⲉ ⲛⲧⲉⲣⲟⲩⲉⲓ ⲛϭⲓ ⲛⲛⲉⲥⲛⲏⲩ ⲁⲩⲱ ⲁⲩⲉⲣ ⲙⲛⲧⲣⲉ ϩⲁⲣⲟⲕ ⲏⲛ ⲧⲙⲉ ⲕⲁⲧⲁ ⲑⲉ ⲛⲧⲟⲕ ⲉⲧⲕⲙⲟⲟϣⲉ ⲏⲛ ⲟⲩⲙⲉ ⟦v:4⟧ⲉⲙⲛϯ ⲣⲁϣⲉ ⲙⲙⲁⲩ ⲉⲛⲁⲁⲁϥ ⲡⲁⲓ ϫⲉⲕⲁⲁⲥ ⲉⲓⲉⲥⲱⲧⲙ ϫⲉ ⲛⲁϣⲏⲣⲉ ⲙⲟⲟϣⲉ ⲏⲛ ⲟⲩⲙⲉ ⟦v:5⟧ⲡⲁⲙⲉⲣⲓⲧ ⲟⲩϩⲱⲃ ⲉϥⲟ ⲛϩⲟⲧ ⲡⲉⲧⲉⲕⲉⲓⲣⲉ ⲙⲙⲟϥ ⲡⲉⲧⲉⲕⲛⲁⲁϥ ⲉϩⲟⲩⲛ ⲛⲉⲥⲛⲏⲩ ⲁⲩⲱ ⲡⲁⲓ ⲉϩⲟⲩⲛ ⲛⲛⲉϣⲙⲟ ⟦v:6⟧ⲛⲁⲓ ⲛⲧⲁⲩⲣ ⲙⲛⲧⲣⲉ ⲛⲧⲉⲕⲁⲅⲁⲡⲏ ⲙⲡⲉⲙⲧⲟ ⲉⲃⲟⲗ ⲛⲧⲉⲕⲕⲗⲏⲥⲓⲁ ⲛⲁⲓ ⲕⲁⲗⲱⲥ ⲕⲛⲁⲁⲥ ⲉⲁⲕⲑⲡⲟⲟⲩ ⲉⲃⲟⲗ ϩⲙ ⲡⲉⲙⲡϣⲁ ⲙⲡⲛⲟⲩⲧⲉ ⟦v:7⟧ⲛⲧⲁⲩⲉⲓ ⲅⲁⲣ ⲉⲃⲟⲗ ϩⲁ ⲡⲣⲁⲛ ⲙⲡⲟⲩϫⲓ ⲗⲁⲁⲩ ⲛⲧⲟⲟⲧⲟⲩ ⲛⲛϩⲉⲑⲛⲟⲥ ⟦v:8⟧ⲁⲛⲟⲛ ϭⲉ ϣⲥⲉ ⲉⲣⲟⲛ ⲉϣⲱⲡ ⲉⲣⲟⲛ ⲛⲛⲁⲓ ⲛⲧⲉⲓⲙⲉⲓⲛⲉ ϫⲉⲕⲁⲁⲥ ⲉⲛⲁϣⲱⲡⲉ ⲛϣⲃⲏⲣ ⲉⲣ ϩⲱⲃ ⲛⲧⲙⲉ ⟦v:9⟧ⲁⲕⲥϩⲁⲓ ⲛⲛⲟⲩϩⲱⲃ ⲛⲧⲉⲕⲕⲗⲏⲥⲓⲁ ϫⲉ ⲡⲙⲁⲓⲣ ϣⲟⲣⲡ ⲛϩⲏⲧⲟⲩ ⲇⲓⲟⲧⲣⲟⲫⲏⲥ ⲛϥϣⲱⲡ ⲙⲙⲟⲛ ⲉⲣⲟϥ ⲁⲛ. ⟦v:10⟧ⲉⲧⲃⲉ ⲡⲁⲓ ⲉⲓϣⲁⲛⲉⲓ ϯⲛⲁⲧⲣⲉⲧⲉⲧⲛⲛⲣ ⲡⲙⲉⲉⲩⲉ ⲛⲛⲉϥϩⲉⲃⲏⲩⲉ ⲉⲧⲉϥⲉⲓⲣⲉ ⲙⲙⲁⲩ ⲏⲛ ϩⲉⲛϣⲁϫⲉ ⲉⲩϩⲟⲟⲩ ⲉϥⲟ ⲛϣⲟⲩϣⲟ ⲉϩⲣⲁⲓ ⲉϫⲱⲛ ⲁⲩⲱ ⲉϫⲛ ⲛⲁⲓ ⲙⲡⲉϥϩⲱ ⲉⲣⲟϥ ⲟⲩⲇⲉ ⲛⲧⲟϥ ⲛϥϣⲱⲡ ⲉⲣⲟϥ ⲁⲛ ⲛⲛⲉⲥⲛⲏⲩ ⲁⲩⲱ ϥⲕⲱⲗⲩ ⲛⲛⲉⲧϣⲱⲡ ⲙⲙⲟⲟⲩ ⲉⲣⲟⲟⲩ ⲁⲩⲱ ϥⲛⲟⲩϫ ⲙⲙⲟⲟⲩ ⲉⲃⲟⲗ ϩⲛ ⲧⲉⲕⲕⲗⲏⲥⲓⲁ ⟦v:11⟧ⲡⲁⲙⲉⲣⲓⲧ ⲙⲡⲉⲣⲧⲉⲛⲧⲱⲛⲅ ⲉⲡⲡⲉⲑⲟⲟⲩ ⲁⲗⲗⲁ ⲉⲡⲡⲉⲧⲛⲁⲛⲟⲩϥ ⲡⲉⲧⲉⲓⲣⲉ ⲙⲡⲉⲧⲛⲁⲛⲟⲩϥ ⲟⲩⲉⲃⲟⲗ ⲡⲉ ϩⲙ ⲡⲛⲟⲩⲧⲉ ⲡⲉⲧⲉⲓⲣⲉ ⲙⲡⲡⲉⲑⲟⲟⲩ ⲙⲡⲉϥⲛⲁⲩ ⲉⲡⲛⲟⲩⲧⲉ ⟦v:12⟧ⲁⲩⲣ ⲙⲛⲧⲣⲉ ⲛⲇⲓⲙⲏⲧⲣⲓⲟⲥ ⲉⲃⲟⲗ ϩⲓⲧⲛ ⲟⲩⲟⲛ ⲛⲓⲙ ⲁⲩⲱ ϩⲓⲧⲛ ⲧⲙⲉ ⲁⲩⲱ ⲟⲛ ⲁⲛⲟⲛ ⲇⲉ ⲟⲛ ⲧⲛⲛⲉⲣ ⲙⲛⲧⲣⲉ ⲁⲩⲱ ⲕⲥⲟⲟⲩⲛ ϩⲱⲱⲕ ϫⲉ ⲧⲛⲙⲛⲧⲙⲛⲧⲣⲉ ⲟⲩⲙⲉ ⲧⲉ ⟦v:13⟧ⲟⲩⲛϯ ϩⲁϩ ⲉⲥϩⲁⲓⲥⲟⲩ ⲛⲟⲕ ⲁⲗⲗⲁ ϯⲟⲩⲱϣ ⲁⲛ ⲉⲥϩⲁⲓⲥⲟⲩ ⲛⲁⲕ ϩⲓⲧⲛ ⲟⲩⲙⲉⲗⲁ ⲙⲛ ⲟⲩⲕⲁϣ ⟦v:14⟧ϯϩⲉⲗⲡⲓⲍⲉ ⲇⲉ ⲉⲛⲁⲩ ⲉⲣⲟⲕ ⲏⲛ ⲟⲩϭⲉⲡⲏ ⲛⲧⲉⲛϣⲁϫⲉ ⲙⲛ ⲛⲉⲛⲉⲣⲏⲩ ⲛⲧⲁⲡⲣⲟ ϩⲓ ⲧⲁⲡⲣⲟ ⟦v:15⟧ϯⲣⲏⲛⲏ ⲉⲥⲉϣⲱⲡⲉ ⲛⲁⲕ ⲥⲉϣⲓⲛⲉ ⲉⲣⲟⲕ ⲛϭⲓ ⲛⲛⲉⲛϣⲃⲉⲉⲣ ϣⲓⲛⲉ ⲉⲛⲉϣⲃⲉⲉⲣ ⲕⲁⲧⲁ ⲣⲁⲛ."
+   ],
+   "ours": [
+    "⟦v:1⟧ The elder writes to Gaios (Gaius) the beloved, whom I love in truth.",
+    "⟦v:2⟧ My beloved, I pray that your road may go well in everything and that you may be in health, just as your soul is going well. ⟦v:3⟧ I rejoiced greatly when the brothers came and bore witness to your truth, how you walk in truth. ⟦v:4⟧ I have no greater joy than this, to hear that my children walk in truth.",
+    "⟦v:5⟧ My beloved, you do a faithful work in what you do for the brothers, and for strangers at that. ⟦v:6⟧ They have borne witness to your love before the church. You will do well to send them on their way in a manner worthy of God. ⟦v:7⟧ For they went out for the sake of the Name, accepting nothing from the Gentiles. ⟦v:8⟧ So we ought to receive such people, so that we may become fellow workers for the truth.",
+    "⟦v:9⟧ You wrote something to the church, but Diotrophēs (Diotrephes), who loves to be first among them, does not receive us. ⟦v:10⟧ For this reason, if I come, I will remind you of the works he does, babbling against us with evil words. And not content with that, he himself does not receive the brothers, and he stops those who would receive them and throws them out of the church.",
+    "⟦v:11⟧ My beloved, do not imitate what is evil, but what is good. Whoever does good is from God; whoever does evil has not seen God. ⟦v:12⟧ Witness has been borne to Dēmētrios (Demetrius) by everyone, and by the truth itself; and we too bear witness, and you know that our witness is true.",
+    "⟦v:13⟧ I have many things to write to you, but I do not wish to write them to you with ink and reed. ⟦v:14⟧ I hope to see you soon, and we will speak with one another mouth to mouth. ⟦v:15⟧ Peace be with you. The friends greet you. Greet the friends by name."
+   ]
+  }
+ ],
+ "prev": {
+  "id": "cn24",
+  "label": "The Second Letter of John"
+ },
+ "next": {
+  "id": "cn26",
+  "label": "The Letter of Jude"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Sahidic Coptic text, made for this library and free to read, copy and use. It is a first draft: it has been read against the Coptic verse by verse, but it has not yet been reviewed by a second Coptic reader. It follows the Sahidic wherever the Sahidic differs from the Greek, so a verse may be shorter, longer or worded differently from the English Bible you know.",
+  "notes": [
+   "Source: the Sahidic Coptic text that appears to be Sahidica, edited by J Warren Wells (2000–2006), which its editor allows in free electronic editions with credit; it reached this library with the Marcion project’s texts. The English is our own translation from that Coptic, not from any published English Bible.",
+   "3 John 13: the Coptic says “with ink and reed” (a reed pen).",
+   "3 John 15: “the friends” renders the Coptic ϣⲃⲉⲉⲣ, “friend, companion”.",
+   "A verse given in the Coptic as [--] is not in the Sahidic; our English says so at that point.",
+   "Words or readings we are unsure of are marked “(?)”.",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Gaios (Gaius), Diotrophēs (Diotrephes), Dēmētrios (Demetrius). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

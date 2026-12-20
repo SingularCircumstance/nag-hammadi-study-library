@@ -1,0 +1,2790 @@
+{
+ "id": "who",
+ "title": "Who's who",
+ "lead": [
+  "The main beings and people of these books, how they connect, and where each one appears. Click or tap a name on the map to read about it; on a phone, slide the map sideways to see all of it.",
+  "The books don't all tell the same story. The map mostly follows the Secret Book of John and On the Origin of the World, with the Pistis Sophia's own heavens down the right side. Where the books disagree, the entries say so.",
+  "The passage lists were made by searching the translations for each name, so they find names, not ideas. A common name like John or James also finds people who share it.",
+  "Names in our own explanations are given as the Coptic spells them, with the usual English form in parentheses at the first mention. Quotes, titles and link labels keep the spelling of the translation they come from."
+ ],
+ "map": {
+  "w": 1000,
+  "h": 760,
+  "bands": [
+   [
+    "Above everything",
+    20,
+    280
+   ],
+   [
+    "Wisdom, the fall, the rulers",
+    285,
+    610
+   ],
+   [
+    "The first people",
+    610,
+    750
+   ]
+  ],
+  "nodes": [
+   {
+    "id": "The Invisible Spirit",
+    "x": 500,
+    "y": 50,
+    "k": "who-above-everything-the-invisible-spirit"
+   },
+   {
+    "id": "Barbēlō",
+    "x": 500,
+    "y": 120,
+    "k": "who-above-everything-barbelo"
+   },
+   {
+    "id": "The Self-Generated",
+    "x": 500,
+    "y": 190,
+    "k": "who-above-everything-the-self-generated"
+   },
+   {
+    "id": "The Four Lights",
+    "x": 330,
+    "y": 250,
+    "k": "who-above-everything-the-four-lights"
+   },
+   {
+    "id": "Adamas",
+    "x": 680,
+    "y": 250,
+    "k": "who-above-everything-adamas"
+   },
+   {
+    "id": "The heavenly Sēth",
+    "x": 690,
+    "y": 330,
+    "k": "who-above-everything-the-heavenly-seth"
+   },
+   {
+    "id": "Ēlēlēth",
+    "x": 250,
+    "y": 330,
+    "k": "who-wisdom-and-her-helpers-eleleth"
+   },
+   {
+    "id": "Sophia",
+    "x": 340,
+    "y": 410,
+    "k": "who-wisdom-and-her-helpers-sophia"
+   },
+   {
+    "id": "Zōē",
+    "x": 110,
+    "y": 470,
+    "k": "who-wisdom-and-her-helpers-zoe"
+   },
+   {
+    "id": "Self-willed",
+    "x": 580,
+    "y": 410,
+    "k": "who-the-rulers-below-self-willed"
+   },
+   {
+    "id": "Ialdabaōth",
+    "x": 380,
+    "y": 490,
+    "k": "who-the-rulers-below-yaldabaoth"
+   },
+   {
+    "id": "The rulers",
+    "x": 380,
+    "y": 570,
+    "k": "who-the-rulers-below-the-rulers"
+   },
+   {
+    "id": "Sabaōth",
+    "x": 150,
+    "y": 570,
+    "k": "who-the-rulers-below-sabaoth"
+   },
+   {
+    "id": "Adam of Light",
+    "x": 740,
+    "y": 470,
+    "k": "who-the-first-people-adam-of-light"
+   },
+   {
+    "id": "Adam",
+    "x": 560,
+    "y": 650,
+    "k": "who-the-first-people-adam"
+   },
+   {
+    "id": "Euha",
+    "x": 750,
+    "y": 650,
+    "k": "who-the-first-people-eve"
+   },
+   {
+    "id": "The serpent",
+    "x": 900,
+    "y": 590,
+    "k": "who-the-first-people-the-serpent"
+   },
+   {
+    "id": "Kain and Abel",
+    "x": 640,
+    "y": 725,
+    "k": "who-the-first-people-cain-and-abel"
+   },
+   {
+    "id": "Nōrea",
+    "x": 860,
+    "y": 725,
+    "k": "who-the-first-people-norea"
+   },
+   {
+    "id": "Nōhe",
+    "x": 300,
+    "y": 690,
+    "k": "who-the-first-people-noah"
+   },
+   {
+    "id": "The First Mystery",
+    "x": 900,
+    "y": 60,
+    "k": "who-the-pistis-sophia-s-heavens-the-first-mystery"
+   },
+   {
+    "id": "Iēsous",
+    "x": 900,
+    "y": 160,
+    "k": "who-jesus-and-his-followers-jesus"
+   },
+   {
+    "id": "Gabriēl and Michaēl",
+    "x": 900,
+    "y": 330,
+    "k": "who-the-pistis-sophia-s-heavens-gabriel-and-michael"
+   },
+   {
+    "id": "Ieou",
+    "x": 900,
+    "y": 440,
+    "k": "who-the-pistis-sophia-s-heavens-yew"
+   },
+   {
+    "id": "The Virgin of Light",
+    "x": 900,
+    "y": 500,
+    "k": "who-the-pistis-sophia-s-heavens-the-virgin-of-light"
+   }
+  ],
+  "edges": [
+   [
+    "The Invisible Spirit",
+    "Barbēlō",
+    "parent"
+   ],
+   [
+    "Barbēlō",
+    "The Self-Generated",
+    "parent"
+   ],
+   [
+    "The Invisible Spirit",
+    "The Self-Generated",
+    "parent"
+   ],
+   [
+    "The Self-Generated",
+    "The Four Lights",
+    "parent"
+   ],
+   [
+    "The Four Lights",
+    "Ēlēlēth",
+    "same"
+   ],
+   [
+    "The Self-Generated",
+    "Adamas",
+    "parent"
+   ],
+   [
+    "Adamas",
+    "The heavenly Sēth",
+    "parent"
+   ],
+   [
+    "Ēlēlēth",
+    "Sophia",
+    "home"
+   ],
+   [
+    "Sophia",
+    "Ialdabaōth",
+    "parent"
+   ],
+   [
+    "Sophia",
+    "Zōē",
+    "parent"
+   ],
+   [
+    "Ialdabaōth",
+    "The rulers",
+    "parent"
+   ],
+   [
+    "Ialdabaōth",
+    "Sabaōth",
+    "parent"
+   ],
+   [
+    "Self-willed",
+    "Ialdabaōth",
+    "parent"
+   ],
+   [
+    "Sabaōth",
+    "Ialdabaōth",
+    "fights"
+   ],
+   [
+    "Zōē",
+    "Sabaōth",
+    "helps"
+   ],
+   [
+    "Sophia",
+    "Sabaōth",
+    "helps"
+   ],
+   [
+    "The rulers",
+    "Adam",
+    "made"
+   ],
+   [
+    "Adamas",
+    "Adam",
+    "image"
+   ],
+   [
+    "Adam of Light",
+    "Adam",
+    "image"
+   ],
+   [
+    "Adam",
+    "Euha",
+    "partner"
+   ],
+   [
+    "Euha",
+    "Adam",
+    "helps"
+   ],
+   [
+    "Adam",
+    "Kain and Abel",
+    "parent"
+   ],
+   [
+    "Euha",
+    "Kain and Abel",
+    "parent"
+   ],
+   [
+    "Euha",
+    "Nōrea",
+    "parent"
+   ],
+   [
+    "The serpent",
+    "Euha",
+    "helps"
+   ],
+   [
+    "Self-willed",
+    "Sophia",
+    "fights"
+   ],
+   [
+    "Gabriēl and Michaēl",
+    "Sophia",
+    "helps"
+   ],
+   [
+    "The First Mystery",
+    "Iēsous",
+    "parent"
+   ]
+  ]
+ },
+ "groups": [
+  {
+   "name": "Above everything",
+   "items": [
+    {
+     "t": "The Invisible Spirit",
+     "d": "The first and highest reality in the Sethian books, so far above everything that it can only be described by what it is not. The Secret Book of John spends pages saying what it is not. The Pistis Sophia uses a different name for the top of its world: the First Mystery and the Ineffable. Named in 13 passages of 7 texts.",
+     "rel": [
+      [
+       "who-above-everything-barbelo",
+       "brings forth Barbelo"
+      ],
+      [
+       "who-above-everything-the-self-generated",
+       "brings forth The Self-Generated"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-3",
+       "Secret Book of John (4)"
+      ],
+      [
+       "iii4-2",
+       "Sophia of Jesus Christ (3)"
+      ],
+      [
+       "iii3-6",
+       "Eugnostos the Blessed (2)"
+      ],
+      [
+       "i5-20",
+       "Tripartite Tractate (1)"
+      ],
+      [
+       "vii2-9",
+       "Second Discourse of the Great Seth (1)"
+      ],
+      [
+       "vii5-2",
+       "Three Steles of Seth (1)"
+      ],
+      [
+       "x1-10",
+       "Marsanes (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the Father, the Monad, the One"
+    },
+    {
+     "t": "Barbēlō (Barbelo)",
+     "d": "The Invisible Spirit's first thought, who comes into being when it sees its own image in the light around it. She is the mother of the upper world. Named in 29 passages of 9 texts.",
+     "rel": [
+      [
+       "who-above-everything-the-invisible-spirit",
+       "comes from The Invisible Spirit"
+      ],
+      [
+       "who-above-everything-the-self-generated",
+       "brings forth The Self-Generated"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-4",
+       "Secret Book of John (11)"
+      ],
+      [
+       "viii1-9",
+       "Zostrianos (6)"
+      ],
+      [
+       "xi3-2",
+       "Stranger (5)"
+      ],
+      [
+       "x1-2",
+       "Marsanes (2)"
+      ],
+      [
+       "ct3-2",
+       "Gospel of Judas (1)"
+      ],
+      [
+       "iii2-15",
+       "Sacred Book of the Great Unseen Spirit (1)"
+      ],
+      [
+       "jeu-ii-16",
+       "Books of Jeu: our translation (draft, in progress) (1)"
+      ],
+      [
+       "vii5-2",
+       "Three Steles of Seth (1)"
+      ],
+      [
+       "xiii1-5",
+       "Three Forms of Primal Thought (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the first Thought, Forethought (Pronoia), the Mother-Father",
+     "k": "who-above-everything-barbelo"
+    },
+    {
+     "t": "The Self-Generated",
+     "d": "The child of the Invisible Spirit and Barbēlō, anointed with goodness. Through him the rest of the upper world is set in order. Named in 65 passages of 14 texts.",
+     "rel": [
+      [
+       "who-above-everything-barbelo",
+       "comes from Barbelo"
+      ],
+      [
+       "who-above-everything-the-invisible-spirit",
+       "comes from The Invisible Spirit"
+      ],
+      [
+       "who-above-everything-the-four-lights",
+       "brings forth The Four Lights"
+      ],
+      [
+       "who-above-everything-adamas",
+       "brings forth Adamas"
+      ]
+     ],
+     "see": [
+      [
+       "viii1-3",
+       "Zostrianos (16)"
+      ],
+      [
+       "ii1-ii-6",
+       "Secret Book of John (13)"
+      ],
+      [
+       "iii2-1",
+       "Sacred Book of the Great Unseen Spirit (10)"
+      ],
+      [
+       "iii4-2",
+       "Sophia of Jesus Christ (6)"
+      ],
+      [
+       "xi3-2",
+       "Stranger (5)"
+      ],
+      [
+       "iii3-4",
+       "Eugnostos the Blessed (3)"
+      ],
+      [
+       "x1-2",
+       "Marsanes (3)"
+      ],
+      [
+       "ps1-1",
+       "Pistis Sophia: Book 1 (2)"
+      ],
+      [
+       "vi6-2",
+       "Discourse on the Eighth and Ninth (2)"
+      ],
+      [
+       "ct3-7",
+       "Gospel of Judas (1)"
+      ],
+      [
+       "i5-2",
+       "Tripartite Tractate (1)"
+      ],
+      [
+       "ix2-1",
+       "Thought of Norea (1)"
+      ],
+      [
+       "odes-32",
+       "Odes of Solomon (1)"
+      ],
+      [
+       "vii5-2",
+       "Three Steles of Seth (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the Self-Begotten, the Autogenes, the Christ"
+    },
+    {
+     "t": "The Four Lights",
+     "d": "Four great lights that stand around the Self-Generated, each with three aeons. Ēlēlēth (Eleleth), the fourth, is the angel who teaches Nōrea (Norea) in the Substance of the Archons. Sophia is counted in Ēlēlēth's realm. Named in 25 passages of 7 texts.",
+     "rel": [
+      [
+       "who-above-everything-the-self-generated",
+       "comes from The Self-Generated"
+      ],
+      [
+       "who-wisdom-and-her-helpers-eleleth",
+       "includes Eleleth"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-7",
+       "Secret Book of John (7)"
+      ],
+      [
+       "iii2-6",
+       "Sacred Book of the Great Unseen Spirit (6)"
+      ],
+      [
+       "viii1-6",
+       "Zostrianos (5)"
+      ],
+      [
+       "ii4-9",
+       "Substance of the Archons (2)"
+      ],
+      [
+       "ix1-5",
+       "Melchizedek (2)"
+      ],
+      [
+       "xiii1-7",
+       "Three Forms of Primal Thought (2)"
+      ],
+      [
+       "ct3-7",
+       "Gospel of Judas (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Harmozel, Oroiael, Daveithai, Eleleth"
+    },
+    {
+     "t": "Adamas",
+     "d": "In the Sethian books, the heavenly first human, the pattern that the earthly Adam is modelled on. In the Pistis Sophia the name belongs instead to a tyrant who fights the light. Named in 53 passages of 19 texts.",
+     "rel": [
+      [
+       "who-above-everything-the-self-generated",
+       "comes from The Self-Generated"
+      ],
+      [
+       "who-above-everything-the-heavenly-seth",
+       "brings forth The heavenly Seth"
+      ],
+      [
+       "who-the-first-people-adam",
+       "the pattern for Adam"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-2",
+       "Secret Book of John (8)"
+      ],
+      [
+       "ps2-66",
+       "Pistis Sophia: Book 2 (7)"
+      ],
+      [
+       "iii2-5",
+       "Sacred Book of the Great Unseen Spirit (5)"
+      ],
+      [
+       "viii1-6",
+       "Zostrianos (5)"
+      ],
+      [
+       "philip-the-rulers",
+       "Gospel of Philip (4)"
+      ],
+      [
+       "ps1-15",
+       "Pistis Sophia: Book 1 (3)"
+      ],
+      [
+       "ps6-144",
+       "Pistis Sophia: Book 6 (3)"
+      ],
+      [
+       "ct3-2",
+       "Gospel of Judas (2)"
+      ],
+      [
+       "i5-8",
+       "Tripartite Tractate (2)"
+      ],
+      [
+       "jeu-ii-2",
+       "Books of Jeu: our translation (draft, in progress) (2)"
+      ],
+      [
+       "ps3-112",
+       "Pistis Sophia: Book 3 (2)"
+      ],
+      [
+       "ps5-136",
+       "Pistis Sophia: Book 5 (2)"
+      ],
+      [
+       "ii4-5",
+       "Substance of the Archons (1)"
+      ],
+      [
+       "ix1-5",
+       "Melchizedek (1)"
+      ],
+      [
+       "ix2-1",
+       "Thought of Norea (1)"
+      ],
+      [
+       "mary-conflict-over-authority",
+       "Gospel of Mary (1)"
+      ],
+      [
+       "ps4-131",
+       "Pistis Sophia: Book 4 (1)"
+      ],
+      [
+       "vii5-2",
+       "Three Steles of Seth (1)"
+      ],
+      [
+       "ce04-297",
+       "Life of Bishop Pisentius, by John the Elder (Budge’s English) (2)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Geradamas, Pigeradamas, the Perfect Human"
+    },
+    {
+     "t": "The heavenly Sēth (Seth)",
+     "d": "The son of the heavenly Adamas, and the father of a holy family that will not be moved. Several books in Codices III, V, VII and VIII are told in Sēth's name. Earthly Sēth, Adam's third son, is his likeness below. Named in 29 passages of 9 texts.",
+     "rel": [
+      [
+       "who-above-everything-adamas",
+       "comes from Adamas"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-8",
+       "Secret Book of John (7)"
+      ],
+      [
+       "iii2-6",
+       "Sacred Book of the Great Unseen Spirit (7)"
+      ],
+      [
+       "v5-1",
+       "Apocalypse of Adam (4)"
+      ],
+      [
+       "viii1-6",
+       "Zostrianos (4)"
+      ],
+      [
+       "vii5-1",
+       "Three Steles of Seth (3)"
+      ],
+      [
+       "ct3-7",
+       "Gospel of Judas (1)"
+      ],
+      [
+       "ii4-6",
+       "Substance of the Archons (1)"
+      ],
+      [
+       "ix1-5",
+       "Melchizedek (1)"
+      ],
+      [
+       "vii2-11",
+       "Second Discourse of the Great Seth (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the great Seth, the seed of Seth, the immovable race",
+     "k": "who-above-everything-the-heavenly-seth"
+    }
+   ]
+  },
+  {
+   "name": "Wisdom and her helpers",
+   "items": [
+    {
+     "t": "Sophia",
+     "d": "The youngest power of the upper world. In the Secret Book of John she brings forth a child without her partner, and the child becomes the chief ruler. In On the Origin of the World she comes from Pistis and sets the story going. In the Pistis Sophia she is fooled by a false light, falls into the chaos and sings thirteen songs of repentance until she is rescued. Named in 124 passages of 20 texts.",
+     "rel": [
+      [
+       "who-wisdom-and-her-helpers-eleleth",
+       "lives in the realm of Eleleth"
+      ],
+      [
+       "who-the-rulers-below-yaldabaoth",
+       "brings forth Yaldabaoth"
+      ],
+      [
+       "who-wisdom-and-her-helpers-zoe",
+       "brings forth Zoe"
+      ],
+      [
+       "who-the-rulers-below-sabaoth",
+       "helps Sabaoth"
+      ],
+      [
+       "who-the-rulers-below-self-willed",
+       "opposed by Self-willed"
+      ],
+      [
+       "who-jesus-and-his-followers-jesus",
+       "helped by Jesus"
+      ],
+      [
+       "who-the-pistis-sophia-s-heavens-gabriel-and-michael",
+       "helped by Gabriel and Michael"
+      ]
+     ],
+     "see": [
+      [
+       "ps1-29",
+       "Pistis Sophia: Book 1 (32)"
+      ],
+      [
+       "ps2-63",
+       "Pistis Sophia: Book 2 (20)"
+      ],
+      [
+       "ii1-ii-7",
+       "Secret Book of John (17)"
+      ],
+      [
+       "ii5-2",
+       "On the Origin of the World (11)"
+      ],
+      [
+       "iii4-1",
+       "Sophia of Jesus Christ (8)"
+      ],
+      [
+       "iii3-5",
+       "Eugnostos the Blessed (5)"
+      ],
+      [
+       "v3-v-11",
+       "First Apocalypse of James (4)"
+      ],
+      [
+       "vii2-2",
+       "Second Discourse of the Great Seth (4)"
+      ],
+      [
+       "xi2-6",
+       "A Valentinian Exposition and Liturgical Readings (4)"
+      ],
+      [
+       "ii4-2",
+       "Substance of the Archons (3)"
+      ],
+      [
+       "vii1-23",
+       "Paraphrase of Shem (3)"
+      ],
+      [
+       "iii2-10",
+       "Sacred Book of the Great Unseen Spirit (2)"
+      ],
+      [
+       "vi4-9",
+       "Idea of Our Great Power (2)"
+      ],
+      [
+       "viii1-8",
+       "Zostrianos (2)"
+      ],
+      [
+       "xiii1-9",
+       "Three Forms of Primal Thought (2)"
+      ],
+      [
+       "jeu-app2",
+       "Books of Jeu: our translation (draft, in progress) (1)"
+      ],
+      [
+       "ps5-137",
+       "Pistis Sophia: Book 5 (1)"
+      ],
+      [
+       "x1-2",
+       "Marsanes (1)"
+      ],
+      [
+       "xi1-6",
+       "Interpretation of Knowledge (1)"
+      ],
+      [
+       "xiii2-2",
+       "On the Origin of the World (Codex XIII fragments) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Pistis Sophia (Faith Wisdom), Sophia Zoe, the Mother, Achamoth"
+    },
+    {
+     "t": "Zōē (Zoe)",
+     "d": "Life. In On the Origin of the World she is the daughter of Pistis Sophia. She teaches the ruler's son Sabaōth (Sabaoth), breathes life into Adam, and throws the rulers out of their heavens. The book calls her the female teacher of life, whose mother the Hebrews call Eve of Zoe. Named in 10 passages of 4 texts.",
+     "rel": [
+      [
+       "who-wisdom-and-her-helpers-sophia",
+       "comes from Sophia"
+      ],
+      [
+       "who-the-rulers-below-sabaoth",
+       "helps Sabaoth"
+      ],
+      [
+       "who-the-first-people-adam",
+       "helps Adam"
+      ]
+     ],
+     "see": [
+      [
+       "ii5-7",
+       "On the Origin of the World (6)"
+      ],
+      [
+       "ii4-10",
+       "Substance of the Archons (2)"
+      ],
+      [
+       "ct3-7",
+       "Gospel of Judas (1)"
+      ],
+      [
+       "jeu-ii-16",
+       "Books of Jeu: our translation (draft, in progress) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Life, Eve of Life, Sophia Zoe",
+     "k": "who-wisdom-and-her-helpers-zoe"
+    },
+    {
+     "t": "Ēlēlēth (Eleleth)",
+     "d": "One of the Four Lights. In the Substance of the Archons he comes down to Nōrea when she calls for help, and tells her where the rulers came from. Named in 22 passages of 7 texts.",
+     "rel": [
+      [
+       "who-above-everything-the-four-lights",
+       "one of The Four Lights"
+      ],
+      [
+       "who-wisdom-and-her-helpers-sophia",
+       "is home to Sophia"
+      ],
+      [
+       "who-the-first-people-norea",
+       "helps Norea"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-7",
+       "Secret Book of John (6)"
+      ],
+      [
+       "iii2-6",
+       "Sacred Book of the Great Unseen Spirit (5)"
+      ],
+      [
+       "viii1-6",
+       "Zostrianos (5)"
+      ],
+      [
+       "ii4-9",
+       "Substance of the Archons (2)"
+      ],
+      [
+       "xiii1-7",
+       "Three Forms of Primal Thought (2)"
+      ],
+      [
+       "ct3-7",
+       "Gospel of Judas (1)"
+      ],
+      [
+       "ix1-10",
+       "Melchizedek (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the great angel, Understanding",
+     "k": "who-wisdom-and-her-helpers-eleleth"
+    }
+   ]
+  },
+  {
+   "name": "The rulers below",
+   "items": [
+    {
+     "t": "Ialdabaōth (Yaldabaoth)",
+     "d": "The lion-faced chief ruler, born of Sophia without her partner's agreement. He makes the lower world and its rulers, and boasts that there is no god but him. Every Sethian book answers his boast. The Pistis Sophia also names Ialdabaōth, as a lion-faced ruler in the chaos. Named in 39 passages of 14 texts.",
+     "rel": [
+      [
+       "who-wisdom-and-her-helpers-sophia",
+       "comes from Sophia"
+      ],
+      [
+       "who-the-rulers-below-the-rulers",
+       "brings forth The rulers"
+      ],
+      [
+       "who-the-rulers-below-sabaoth",
+       "brings forth Sabaoth"
+      ],
+      [
+       "who-the-rulers-below-self-willed",
+       "comes from Self-willed"
+      ],
+      [
+       "who-the-rulers-below-sabaoth",
+       "opposed by Sabaoth"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-11",
+       "Secret Book of John (12)"
+      ],
+      [
+       "ii4-2",
+       "Substance of the Archons (4)"
+      ],
+      [
+       "ii5-3",
+       "On the Origin of the World (4)"
+      ],
+      [
+       "ps6-144",
+       "Pistis Sophia: Book 6 (4)"
+      ],
+      [
+       "ct3-7",
+       "Gospel of Judas (3)"
+      ],
+      [
+       "iii2-10",
+       "Sacred Book of the Great Unseen Spirit (2)"
+      ],
+      [
+       "vii2-3",
+       "Second Discourse of the Great Seth (2)"
+      ],
+      [
+       "xiii2-2",
+       "On the Origin of the World (Codex XIII fragments) (2)"
+      ],
+      [
+       "iii4-12",
+       "Sophia of Jesus Christ (1)"
+      ],
+      [
+       "jeu-ii-15",
+       "Books of Jeu: our translation (draft, in progress) (1)"
+      ],
+      [
+       "ps1-31",
+       "Pistis Sophia: Book 1 (1)"
+      ],
+      [
+       "ps3-102",
+       "Pistis Sophia: Book 3 (1)"
+      ],
+      [
+       "v5-7",
+       "Apocalypse of Adam (1)"
+      ],
+      [
+       "xiii1-8",
+       "Three Forms of Primal Thought (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Saklas (the fool), Samael (the blind god), Ariael, Nebro",
+     "k": "who-the-rulers-below-yaldabaoth"
+    },
+    {
+     "t": "The rulers",
+     "d": "The powers that Ialdabaōth brings forth to run the lower world: the seven who rule the heavens and the twelve over the chaos. They make the human body to trap the light, and send the flood. Mead's translations say ruler; the Zinner translations usually say archon. Named in 253 passages of 40 texts.",
+     "rel": [
+      [
+       "who-the-rulers-below-yaldabaoth",
+       "comes from Yaldabaoth"
+      ],
+      [
+       "who-the-first-people-adam",
+       "makes Adam"
+      ],
+      [
+       "who-the-first-people-norea",
+       "opposes Norea"
+      ],
+      [
+       "who-the-first-people-eve",
+       "opposes Eve"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-9",
+       "Secret Book of John (37)"
+      ],
+      [
+       "ps1-1",
+       "Pistis Sophia: Book 1 (29)"
+      ],
+      [
+       "ii5-3",
+       "On the Origin of the World (21)"
+      ],
+      [
+       "ps2-63",
+       "Pistis Sophia: Book 2 (18)"
+      ],
+      [
+       "jeu-3",
+       "Books of Jeu: our translation (draft, in progress) (13)"
+      ],
+      [
+       "v3-v-4",
+       "First Apocalypse of James (12)"
+      ],
+      [
+       "ii4-1",
+       "Substance of the Archons (11)"
+      ],
+      [
+       "ps4-126",
+       "Pistis Sophia: Book 4 (10)"
+      ],
+      [
+       "ps3-102",
+       "Pistis Sophia: Book 3 (9)"
+      ],
+      [
+       "ix3-1",
+       "Testimony of Truth (7)"
+      ],
+      [
+       "ps5-136",
+       "Pistis Sophia: Book 5 (7)"
+      ],
+      [
+       "vii2-2",
+       "Second Discourse of the Great Seth (7)"
+      ],
+      [
+       "iii2-7",
+       "Sacred Book of the Great Unseen Spirit (6)"
+      ],
+      [
+       "ct3-3",
+       "Gospel of Judas (5)"
+      ],
+      [
+       "i5-8",
+       "Tripartite Tractate (5)"
+      ],
+      [
+       "iii5-2",
+       "Dialogue of the Savior (5)"
+      ],
+      [
+       "ps6-144",
+       "Pistis Sophia: Book 6 (5)"
+      ],
+      [
+       "vi4-5",
+       "Idea of Our Great Power (5)"
+      ],
+      [
+       "ix1-3",
+       "Melchizedek (4)"
+      ],
+      [
+       "xiii1-1",
+       "Three Forms of Primal Thought (4)"
+      ],
+      [
+       "xiii2-3",
+       "On the Origin of the World (Codex XIII fragments) (4)"
+      ],
+      [
+       "iii4-2",
+       "Sophia of Jesus Christ (3)"
+      ],
+      [
+       "vii3-5",
+       "Apocalypse of Peter (3)"
+      ],
+      [
+       "viii1-8",
+       "Zostrianos (3)"
+      ],
+      [
+       "viii2-4",
+       "Letter of Peter to Philip (3)"
+      ],
+      [
+       "iii3-3",
+       "Eugnostos the Blessed (2)"
+      ],
+      [
+       "v2-1",
+       "Apocalypse of Paul (2)"
+      ],
+      [
+       "i1-1",
+       "Prayer of Paul, the Apostle (1)"
+      ],
+      [
+       "i2-7",
+       "Secret Book of James (1)"
+      ],
+      [
+       "ii6-2",
+       "Exegesis on the Soul (1)"
+      ],
+      [
+       "philip-the-rulers",
+       "Gospel of Philip (1)"
+      ],
+      [
+       "thomas-78",
+       "Gospel of Thomas (1)"
+      ],
+      [
+       "v4-8",
+       "Second Apocalypse of James (1)"
+      ],
+      [
+       "v5-8",
+       "Apocalypse of Adam (1)"
+      ],
+      [
+       "vi5-1",
+       "Plato, Republic 588a–589b (1)"
+      ],
+      [
+       "vi6-4",
+       "Discourse on the Eighth and Ninth (1)"
+      ],
+      [
+       "vii1-24",
+       "Paraphrase of Shem (1)"
+      ],
+      [
+       "vii4-22",
+       "Teachings of Silvanus (1)"
+      ],
+      [
+       "xi1-9",
+       "Interpretation of Knowledge (1)"
+      ],
+      [
+       "ce03-242",
+       "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "archons, authorities, powers, the seven, the twelve"
+    },
+    {
+     "t": "Sabaōth (Sabaoth)",
+     "d": "A son of Ialdabaōth who hears Pistis Sophia's voice, turns against his father and sings her praises. He is lifted up to rule the seventh heaven, with Zōē beside him, on a throne-chariot with four faces. In the Pistis Sophia a little Sabaōth, the Good, plays a part in giving souls their place. Named in 21 passages of 7 texts.",
+     "rel": [
+      [
+       "who-the-rulers-below-yaldabaoth",
+       "comes from Yaldabaoth"
+      ],
+      [
+       "who-the-rulers-below-yaldabaoth",
+       "opposes Yaldabaoth"
+      ],
+      [
+       "who-wisdom-and-her-helpers-zoe",
+       "helped by Zoe"
+      ],
+      [
+       "who-wisdom-and-her-helpers-sophia",
+       "helped by Sophia"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-10",
+       "Secret Book of John (7)"
+      ],
+      [
+       "ii5-5",
+       "On the Origin of the World (6)"
+      ],
+      [
+       "jeu-ii-2",
+       "Books of Jeu: our translation (draft, in progress) (3)"
+      ],
+      [
+       "xiii2-4",
+       "On the Origin of the World (Codex XIII fragments) (2)"
+      ],
+      [
+       "ii4-11",
+       "Substance of the Archons (1)"
+      ],
+      [
+       "iii2-10",
+       "Sacred Book of the Great Unseen Spirit (1)"
+      ],
+      [
+       "ix3-16",
+       "Testimony of Truth (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Lord of Hosts, the good Sabaoth",
+     "k": "who-the-rulers-below-sabaoth"
+    },
+    {
+     "t": "Self-willed",
+     "d": "In the Pistis Sophia, the great ruler of the thirteenth aeon who hates Sophia. He sends the false light that lures her down, and later the flying arrow and his shape-changing helpers. Book 1 says the lion-faced ruler Ialdabaōth came out of his power. Named in 29 passages of 2 texts.",
+     "rel": [
+      [
+       "who-the-rulers-below-yaldabaoth",
+       "brings forth Yaldabaoth"
+      ],
+      [
+       "who-wisdom-and-her-helpers-sophia",
+       "opposes Sophia"
+      ]
+     ],
+     "see": [
+      [
+       "ps1-29",
+       "Pistis Sophia: Book 1 (17)"
+      ],
+      [
+       "ps2-64",
+       "Pistis Sophia: Book 2 (12)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the Self-willed, Authades, the triple-powered one"
+    }
+   ]
+  },
+  {
+   "name": "The Pistis Sophia's heavens",
+   "items": [
+    {
+     "t": "The First Mystery",
+     "d": "The highest mystery in the Pistis Sophia's world. Iēsous (Jesus) calls it his Father. Above it is the Ineffable, whose mystery the book says is the easiest of all. Named in 81 passages of 11 texts.",
+     "rel": [
+      [
+       "who-jesus-and-his-followers-jesus",
+       "brings forth Jesus"
+      ]
+     ],
+     "see": [
+      [
+       "ps2-63",
+       "Pistis Sophia: Book 2 (30)"
+      ],
+      [
+       "ps1-1",
+       "Pistis Sophia: Book 1 (23)"
+      ],
+      [
+       "ps3-102",
+       "Pistis Sophia: Book 3 (13)"
+      ],
+      [
+       "ps4-128",
+       "Pistis Sophia: Book 4 (6)"
+      ],
+      [
+       "jeu-9",
+       "Books of Jeu: our translation (draft, in progress) (3)"
+      ],
+      [
+       "i5-29",
+       "Tripartite Tractate (1)"
+      ],
+      [
+       "ii5-26",
+       "On the Origin of the World (1)"
+      ],
+      [
+       "iii3-12",
+       "Eugnostos the Blessed (1)"
+      ],
+      [
+       "vii3-13",
+       "Apocalypse of Peter (1)"
+      ],
+      [
+       "xiii1-13",
+       "Three Forms of Primal Thought (1)"
+      ],
+      [
+       "ce02-234",
+       "Repose of Saint John the Evangelist and Apostle (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the Mystery that looketh within, the Ineffable"
+    },
+    {
+     "t": "Ieou (Yew)",
+     "d": "A great being of light in the Pistis Sophia and the Books of Jeu, who sets the rulers in their places and, in Book 4, shows compassion to souls in the outer darkness. Named in 23 passages of 6 texts.",
+     "rel": [],
+     "see": [
+      [
+       "jeu-4",
+       "Books of Jeu: our translation (draft, in progress) (9)"
+      ],
+      [
+       "ps1-15",
+       "Pistis Sophia: Book 1 (4)"
+      ],
+      [
+       "ps5-136",
+       "Pistis Sophia: Book 5 (4)"
+      ],
+      [
+       "ps4-126",
+       "Pistis Sophia: Book 4 (3)"
+      ],
+      [
+       "ps2-86",
+       "Pistis Sophia: Book 2 (2)"
+      ],
+      [
+       "ps3-111",
+       "Pistis Sophia: Book 3 (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Jeu, Ieou, the overseer of the Light",
+     "k": "who-the-pistis-sophia-s-heavens-yew"
+    },
+    {
+     "t": "The Virgin of Light",
+     "d": "In the Pistis Sophia, the judge who weighs souls and chooses the bodies they are born into next. Seven virgins of light serve with her. Named in 21 passages of 6 texts.",
+     "rel": [],
+     "see": [
+      [
+       "ps3-103",
+       "Pistis Sophia: Book 3 (5)"
+      ],
+      [
+       "ps4-128",
+       "Pistis Sophia: Book 4 (5)"
+      ],
+      [
+       "ps6-144",
+       "Pistis Sophia: Book 6 (5)"
+      ],
+      [
+       "ps2-84",
+       "Pistis Sophia: Book 2 (3)"
+      ],
+      [
+       "ps1-7",
+       "Pistis Sophia: Book 1 (2)"
+      ],
+      [
+       "jeu-ii-8",
+       "Books of Jeu: our translation (draft, in progress) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the kind judge"
+    },
+    {
+     "t": "Gabriēl (Gabriel) and Michaēl (Michael)",
+     "d": "The two angels Iēsous sends to carry the stream of light to Sophia in the chaos, and to bear her up in their hands. Named in 34 passages of 9 texts.",
+     "rel": [
+      [
+       "who-wisdom-and-her-helpers-sophia",
+       "helps Sophia"
+      ]
+     ],
+     "see": [
+      [
+       "iii2-7",
+       "Sacred Book of the Great Unseen Spirit (4)"
+      ],
+      [
+       "ps2-64",
+       "Pistis Sophia: Book 2 (4)"
+      ],
+      [
+       "ps1-7",
+       "Pistis Sophia: Book 1 (3)"
+      ],
+      [
+       "ii1-ii-13",
+       "Secret Book of John (2)"
+      ],
+      [
+       "ct3-8",
+       "Gospel of Judas (1)"
+      ],
+      [
+       "ce01-192",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (9)"
+      ],
+      [
+       "ce03-242",
+       "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English) (7)"
+      ],
+      [
+       "ce05-342",
+       "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English) (2)"
+      ],
+      [
+       "ce07-225",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (2)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Gabriēl and Michaēl",
+     "k": "who-the-pistis-sophia-s-heavens-gabriel-and-michael"
+    }
+   ]
+  },
+  {
+   "name": "The first people",
+   "items": [
+    {
+     "t": "Adam of Light",
+     "d": "In On the Origin of the World, the human figure who appears inside the light when the ruler dares it to show itself. He comes before the Adam of the garden. Named in 4 passages of 2 texts.",
+     "rel": [
+      [
+       "who-the-first-people-adam",
+       "the pattern for Adam"
+      ]
+     ],
+     "see": [
+      [
+       "ii5-11",
+       "On the Origin of the World (3)"
+      ],
+      [
+       "iii3-7",
+       "Eugnostos the Blessed (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the light-Adam, the messenger"
+    },
+    {
+     "t": "Adam",
+     "d": "The first earthly man. The rulers shape his body but cannot make it stand until a power from above, or Zōē's breath, enters it. In most of these books the spirit inside him is greater than the rulers who made him. Named in 88 passages of 23 texts.",
+     "rel": [
+      [
+       "who-the-rulers-below-the-rulers",
+       "made by The rulers"
+      ],
+      [
+       "who-wisdom-and-her-helpers-zoe",
+       "helped by Zoe"
+      ],
+      [
+       "who-above-everything-adamas",
+       "modelled on Adamas"
+      ],
+      [
+       "who-the-first-people-adam-of-light",
+       "modelled on Adam of Light"
+      ],
+      [
+       "who-the-first-people-eve",
+       "partner of Eve"
+      ],
+      [
+       "who-the-first-people-eve",
+       "helped by Eve"
+      ],
+      [
+       "who-the-first-people-cain-and-abel",
+       "brings forth Cain and Abel"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-13",
+       "Secret Book of John (17)"
+      ],
+      [
+       "ii5-11",
+       "On the Origin of the World (12)"
+      ],
+      [
+       "ii4-3",
+       "Substance of the Archons (4)"
+      ],
+      [
+       "philip-the-rulers",
+       "Gospel of Philip (4)"
+      ],
+      [
+       "ct3-7",
+       "Gospel of Judas (3)"
+      ],
+      [
+       "ix3-9",
+       "Testimony of Truth (3)"
+      ],
+      [
+       "v5-1",
+       "Apocalypse of Adam (3)"
+      ],
+      [
+       "iii2-11",
+       "Sacred Book of the Great Unseen Spirit (2)"
+      ],
+      [
+       "iii3-7",
+       "Eugnostos the Blessed (2)"
+      ],
+      [
+       "iii4-7",
+       "Sophia of Jesus Christ (2)"
+      ],
+      [
+       "thomas-46",
+       "Gospel of Thomas (2)"
+      ],
+      [
+       "vii2-3",
+       "Second Discourse of the Great Seth (2)"
+      ],
+      [
+       "viii1-12",
+       "Zostrianos (2)"
+      ],
+      [
+       "xiii2-10",
+       "On the Origin of the World (Codex XIII fragments) (2)"
+      ],
+      [
+       "ix1-7",
+       "Melchizedek (1)"
+      ],
+      [
+       "ps2-99",
+       "Pistis Sophia: Book 2 (1)"
+      ],
+      [
+       "ps4-135",
+       "Pistis Sophia: Book 4 (1)"
+      ],
+      [
+       "xi1-7",
+       "Interpretation of Knowledge (1)"
+      ],
+      [
+       "ce01-184",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (10)"
+      ],
+      [
+       "ce03-244",
+       "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English) (7)"
+      ],
+      [
+       "ce07-216",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (5)"
+      ],
+      [
+       "ce05-341",
+       "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English) (1)"
+      ],
+      [
+       "ce06-363",
+       "Instructions of Apa Pachomius the Archimandrite (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the first man"
+    },
+    {
+     "t": "Euha (Eve)",
+     "d": "The first woman. In several of these books she is the spiritual one who wakes Adam: in On the Origin of the World she says, Adam, live! The rulers try to catch her, and she turns into a tree and laughs at them. Named in 29 passages of 13 texts.",
+     "rel": [
+      [
+       "who-the-first-people-adam",
+       "partner of Adam"
+      ],
+      [
+       "who-the-first-people-adam",
+       "helps Adam"
+      ],
+      [
+       "who-the-first-people-cain-and-abel",
+       "brings forth Cain and Abel"
+      ],
+      [
+       "who-the-first-people-norea",
+       "brings forth Norea"
+      ],
+      [
+       "who-the-first-people-the-serpent",
+       "helped by The serpent"
+      ],
+      [
+       "who-the-rulers-below-the-rulers",
+       "opposed by The rulers"
+      ]
+     ],
+     "see": [
+      [
+       "ii5-16",
+       "On the Origin of the World (7)"
+      ],
+      [
+       "ii4-5",
+       "Substance of the Archons (3)"
+      ],
+      [
+       "v5-2",
+       "Apocalypse of Adam (3)"
+      ],
+      [
+       "ii1-ii-17",
+       "Secret Book of John (2)"
+      ],
+      [
+       "ix1-7",
+       "Melchizedek (2)"
+      ],
+      [
+       "ct3-7",
+       "Gospel of Judas (1)"
+      ],
+      [
+       "ix3-9",
+       "Testimony of Truth (1)"
+      ],
+      [
+       "philip-adam-eve-and-the-bridal-chamber",
+       "Gospel of Philip (1)"
+      ],
+      [
+       "ce01-196",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (3)"
+      ],
+      [
+       "ce03-250",
+       "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English) (2)"
+      ],
+      [
+       "ce06-362",
+       "Instructions of Apa Pachomius the Archimandrite (Budge’s English) (2)"
+      ],
+      [
+       "ce04-324",
+       "Life of Bishop Pisentius, by John the Elder (Budge’s English) (1)"
+      ],
+      [
+       "ce07-226",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the woman, the instructor, Eve of Life",
+     "k": "who-the-first-people-eve"
+    },
+    {
+     "t": "The serpent",
+     "d": "The creature at the tree of knowledge. In the Secret Book of John it is the rulers' tool; in On the Origin of the World and the Substance of the Archons the one who urges eating is a teacher, and eating the fruit wakes Adam and Euha up. Named in 19 passages of 12 texts.",
+     "rel": [
+      [
+       "who-the-first-people-eve",
+       "helps Eve"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-15",
+       "Secret Book of John (3)"
+      ],
+      [
+       "ps2-66",
+       "Pistis Sophia: Book 2 (3)"
+      ],
+      [
+       "ix3-9",
+       "Testimony of Truth (2)"
+      ],
+      [
+       "ps4-126",
+       "Pistis Sophia: Book 4 (2)"
+      ],
+      [
+       "i5-21",
+       "Tripartite Tractate (1)"
+      ],
+      [
+       "ii4-5",
+       "Substance of the Archons (1)"
+      ],
+      [
+       "ii5-7",
+       "On the Origin of the World (1)"
+      ],
+      [
+       "philip-humans-and-animals",
+       "Gospel of Philip (1)"
+      ],
+      [
+       "vii1-24",
+       "Paraphrase of Shem (1)"
+      ],
+      [
+       "vii4-8",
+       "Teachings of Silvanus (1)"
+      ],
+      [
+       "ce04-317",
+       "Life of Bishop Pisentius, by John the Elder (Budge’s English) (2)"
+      ],
+      [
+       "ce06-355",
+       "Instructions of Apa Pachomius the Archimandrite (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the instructor, the beast, the teacher"
+    },
+    {
+     "t": "Kain (Cain) and Abel",
+     "d": "Euha's first two sons. In the Secret Book of John the chief ruler fathers them and gives them the names Yave and Eloim. Named in 17 passages of 10 texts.",
+     "rel": [
+      [
+       "who-the-first-people-adam",
+       "comes from Adam"
+      ],
+      [
+       "who-the-first-people-eve",
+       "comes from Eve"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-10",
+       "Secret Book of John (7)"
+      ],
+      [
+       "iii2-10",
+       "Sacred Book of the Great Unseen Spirit (2)"
+      ],
+      [
+       "ii4-6",
+       "Substance of the Archons (1)"
+      ],
+      [
+       "ii5-21",
+       "On the Origin of the World (1)"
+      ],
+      [
+       "ix1-6",
+       "Melchizedek (1)"
+      ],
+      [
+       "philip-humans-and-animals",
+       "Gospel of Philip (1)"
+      ],
+      [
+       "xi2-9",
+       "A Valentinian Exposition and Liturgical Readings (1)"
+      ],
+      [
+       "ce04-292",
+       "Life of Bishop Pisentius, by John the Elder (Budge’s English) (1)"
+      ],
+      [
+       "ce06-379",
+       "Instructions of Apa Pachomius the Archimandrite (Budge’s English) (1)"
+      ],
+      [
+       "ce07-218",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "k": "who-the-first-people-cain-and-abel"
+    },
+    {
+     "t": "Nōrea (Norea)",
+     "d": "Euha's daughter in the Substance of the Archons. She burns Nōhe's (Noah's) ark when she is refused a place on it, stands up to the rulers and calls on God, and the angel Ēlēlēth comes to teach her. Named in 4 passages of 2 texts.",
+     "rel": [
+      [
+       "who-the-first-people-eve",
+       "comes from Eve"
+      ],
+      [
+       "who-wisdom-and-her-helpers-eleleth",
+       "helped by Eleleth"
+      ],
+      [
+       "who-the-rulers-below-the-rulers",
+       "opposed by The rulers"
+      ]
+     ],
+     "see": [
+      [
+       "ii4-6",
+       "Substance of the Archons (3)"
+      ],
+      [
+       "ix2-1",
+       "Thought of Norea (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Orea, Horaia",
+     "k": "who-the-first-people-norea"
+    },
+    {
+     "t": "Nōhe (Noah)",
+     "d": "The man warned before the flood. In the Secret Book of John he is hidden in a cloud of light rather than an ark; in the Substance of the Archons the ruler tells him to build the ark. Named in 16 passages of 8 texts.",
+     "rel": [],
+     "see": [
+      [
+       "v5-4",
+       "Apocalypse of Adam (5)"
+      ],
+      [
+       "ii1-ii-19",
+       "Secret Book of John (3)"
+      ],
+      [
+       "vi4-3",
+       "Idea of Our Great Power (2)"
+      ],
+      [
+       "ii4-7",
+       "Substance of the Archons (1)"
+      ],
+      [
+       "ce04-278",
+       "Life of Bishop Pisentius, by John the Elder (Budge’s English) (2)"
+      ],
+      [
+       "ce01-200",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (1)"
+      ],
+      [
+       "ce03-253",
+       "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English) (1)"
+      ],
+      [
+       "ce05-341",
+       "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "k": "who-the-first-people-noah"
+    }
+   ]
+  },
+  {
+   "name": "Iēsous and his followers",
+   "items": [
+    {
+     "t": "Iēsous (Jesus)",
+     "d": "The teacher of almost every book in this library: the living Jesus of Thomas, the risen Savior of the Secret Book of John and the Gospel of Mary, Iēsous who stays eleven years after Easter in the Pistis Sophia. Many books also identify him with the heavenly Christ who comes down from the light. Named in 442 passages of 46 texts.",
+     "rel": [
+      [
+       "who-wisdom-and-her-helpers-sophia",
+       "helps Sophia"
+      ],
+      [
+       "who-the-pistis-sophia-s-heavens-the-first-mystery",
+       "comes from The First Mystery"
+      ],
+      [
+       "who-jesus-and-his-followers-mary-magdalene",
+       "teaches Mary Magdalene"
+      ],
+      [
+       "who-jesus-and-his-followers-peter",
+       "teaches Peter"
+      ],
+      [
+       "who-jesus-and-his-followers-thomas",
+       "teaches Thomas"
+      ],
+      [
+       "who-jesus-and-his-followers-john",
+       "teaches John"
+      ],
+      [
+       "who-jesus-and-his-followers-judas",
+       "teaches Judas"
+      ]
+     ],
+     "see": [
+      [
+       "thomas-0",
+       "Gospel of Thomas (99)"
+      ],
+      [
+       "ps1-1",
+       "Pistis Sophia: Book 1 (52)"
+      ],
+      [
+       "ps2-63",
+       "Pistis Sophia: Book 2 (23)"
+      ],
+      [
+       "ps3-103",
+       "Pistis Sophia: Book 3 (23)"
+      ],
+      [
+       "jeu-1",
+       "Books of Jeu: our translation (draft, in progress) (16)"
+      ],
+      [
+       "iii4-1",
+       "Sophia of Jesus Christ (12)"
+      ],
+      [
+       "ps4-126",
+       "Pistis Sophia: Book 4 (10)"
+      ],
+      [
+       "ct3-1",
+       "Gospel of Judas (9)"
+      ],
+      [
+       "philip-jesus-christ-messiah-nazarene",
+       "Gospel of Philip (8)"
+      ],
+      [
+       "i5-14",
+       "Tripartite Tractate (7)"
+      ],
+      [
+       "ps5-136",
+       "Pistis Sophia: Book 5 (7)"
+      ],
+      [
+       "xi2-6",
+       "A Valentinian Exposition and Liturgical Readings (7)"
+      ],
+      [
+       "ii7-1",
+       "Book of Thomas the Contender (6)"
+      ],
+      [
+       "vii3-2",
+       "Apocalypse of Peter (6)"
+      ],
+      [
+       "viii2-1",
+       "Letter of Peter to Philip (6)"
+      ],
+      [
+       "ix1-2",
+       "Melchizedek (5)"
+      ],
+      [
+       "ps6-144",
+       "Pistis Sophia: Book 6 (5)"
+      ],
+      [
+       "i2-2",
+       "Secret Book of James (4)"
+      ],
+      [
+       "i4-1",
+       "Treatise on the Resurrection (4)"
+      ],
+      [
+       "iii3-8",
+       "Eugnostos the Blessed (4)"
+      ],
+      [
+       "iii5-1",
+       "Dialogue of the Savior (4)"
+      ],
+      [
+       "mary-an-eternal-perspective",
+       "Gospel of Mary (4)"
+      ],
+      [
+       "v3-ct-4",
+       "First Apocalypse of James (4)"
+      ],
+      [
+       "bg4-2",
+       "Act of Peter (3)"
+      ],
+      [
+       "ii6-2",
+       "Exegesis on the Soul (3)"
+      ],
+      [
+       "iii2-12",
+       "Sacred Book of the Great Unseen Spirit (3)"
+      ],
+      [
+       "ix3-2",
+       "Testimony of Truth (3)"
+      ],
+      [
+       "truth-0",
+       "Gospel of Truth (3)"
+      ],
+      [
+       "viii1-9",
+       "Zostrianos (3)"
+      ],
+      [
+       "xi1-3",
+       "Interpretation of Knowledge (3)"
+      ],
+      [
+       "odes-3",
+       "Odes of Solomon (2)"
+      ],
+      [
+       "vi1-3",
+       "Acts of Peter and the Twelve Apostles (2)"
+      ],
+      [
+       "vii2-9",
+       "Second Discourse of the Great Seth (2)"
+      ],
+      [
+       "vii4-6",
+       "Teachings of Silvanus (2)"
+      ],
+      [
+       "i1-1",
+       "Prayer of Paul, the Apostle (1)"
+      ],
+      [
+       "ii1-ii-21",
+       "Secret Book of John (1)"
+      ],
+      [
+       "ii5-8",
+       "On the Origin of the World (1)"
+      ],
+      [
+       "xiii1-16",
+       "Three Forms of Primal Thought (1)"
+      ],
+      [
+       "ce01-179",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (35)"
+      ],
+      [
+       "ce05-337",
+       "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English) (14)"
+      ],
+      [
+       "ce07-216",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (13)"
+      ],
+      [
+       "ce06-359",
+       "Instructions of Apa Pachomius the Archimandrite (Budge’s English) (7)"
+      ],
+      [
+       "ce02-233",
+       "Repose of Saint John the Evangelist and Apostle (Budge’s English) (5)"
+      ],
+      [
+       "ce04-270",
+       "Life of Bishop Pisentius, by John the Elder (Budge’s English) (5)"
+      ],
+      [
+       "ce03-241",
+       "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English) (3)"
+      ],
+      [
+       "ce08-231",
+       "Life of Saint Bartholomew, from the Ethiopic church calendar (Budge’s English) (2)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the Savior, the Lord, the Living One, the Son, Christ",
+     "k": "who-jesus-and-his-followers-jesus"
+    },
+    {
+     "t": "Mariham Magdalēnē (Mary Magdalene)",
+     "d": "The disciple who speaks most in the Pistis Sophia and teaches the others in the Gospel of Mary. The Gospel of Philip calls her his companion. Petros (Peter) clashes with her in several books. Named in 113 passages of 17 texts.",
+     "rel": [
+      [
+       "who-jesus-and-his-followers-jesus",
+       "taught by Jesus"
+      ],
+      [
+       "who-jesus-and-his-followers-peter",
+       "opposed by Peter"
+      ]
+     ],
+     "see": [
+      [
+       "ps1-8",
+       "Pistis Sophia: Book 1 (20)"
+      ],
+      [
+       "ps3-103",
+       "Pistis Sophia: Book 3 (18)"
+      ],
+      [
+       "ps2-72",
+       "Pistis Sophia: Book 2 (17)"
+      ],
+      [
+       "ps4-126",
+       "Pistis Sophia: Book 4 (10)"
+      ],
+      [
+       "iii5-6",
+       "Dialogue of the Savior (7)"
+      ],
+      [
+       "mary-mary-and-jesus",
+       "Gospel of Mary (4)"
+      ],
+      [
+       "ps6-144",
+       "Pistis Sophia: Book 6 (4)"
+      ],
+      [
+       "iii4-5",
+       "Sophia of Jesus Christ (3)"
+      ],
+      [
+       "philip-the-virgin-birth",
+       "Gospel of Philip (3)"
+      ],
+      [
+       "ps5-138",
+       "Pistis Sophia: Book 5 (2)"
+      ],
+      [
+       "thomas-21",
+       "Gospel of Thomas (2)"
+      ],
+      [
+       "v3-v-13",
+       "First Apocalypse of James (1)"
+      ],
+      [
+       "v4-3",
+       "Second Apocalypse of James (1)"
+      ],
+      [
+       "ce01-187",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (11)"
+      ],
+      [
+       "ce07-219",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (8)"
+      ],
+      [
+       "ce05-339",
+       "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English) (1)"
+      ],
+      [
+       "ce06-362",
+       "Instructions of Apa Pachomius the Archimandrite (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Mary, Mariam, Mariamne, Mariham",
+     "k": "who-jesus-and-his-followers-mary-magdalene"
+    },
+    {
+     "t": "Petros (Peter)",
+     "d": "A leading disciple who, in Thomas, the Gospel of Mary and the Pistis Sophia, objects to Mariham (Mary) speaking. In Pistis Sophia Book 3 Iēsous tests his mercy, and he passes. Several books in Codices VI and VIII are told about him. Named in 56 passages of 18 texts.",
+     "rel": [
+      [
+       "who-jesus-and-his-followers-jesus",
+       "taught by Jesus"
+      ],
+      [
+       "who-jesus-and-his-followers-mary-magdalene",
+       "opposes Mary Magdalene"
+      ]
+     ],
+     "see": [
+      [
+       "vii3-1",
+       "Apocalypse of Peter (6)"
+      ],
+      [
+       "bg4-1",
+       "Act of Peter (5)"
+      ],
+      [
+       "i2-2",
+       "Secret Book of James (5)"
+      ],
+      [
+       "viii2-1",
+       "Letter of Peter to Philip (5)"
+      ],
+      [
+       "vi1-1",
+       "Acts of Peter and the Twelve Apostles (4)"
+      ],
+      [
+       "mary-an-eternal-perspective",
+       "Gospel of Mary (3)"
+      ],
+      [
+       "ps1-36",
+       "Pistis Sophia: Book 1 (3)"
+      ],
+      [
+       "ps2-65",
+       "Pistis Sophia: Book 2 (2)"
+      ],
+      [
+       "thomas-13",
+       "Gospel of Thomas (2)"
+      ],
+      [
+       "ps3-122",
+       "Pistis Sophia: Book 3 (1)"
+      ],
+      [
+       "ps6-146",
+       "Pistis Sophia: Book 6 (1)"
+      ],
+      [
+       "ce01-189",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (9)"
+      ],
+      [
+       "ce05-345",
+       "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English) (3)"
+      ],
+      [
+       "ce04-276",
+       "Life of Bishop Pisentius, by John the Elder (Budge’s English) (2)"
+      ],
+      [
+       "ce07-223",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (2)"
+      ],
+      [
+       "ce02-240",
+       "Repose of Saint John the Evangelist and Apostle (Budge’s English) (1)"
+      ],
+      [
+       "ce06-361",
+       "Instructions of Apa Pachomius the Archimandrite (Budge’s English) (1)"
+      ],
+      [
+       "ce08-231",
+       "Life of Saint Bartholomew, from the Ethiopic church calendar (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Simon Peter",
+     "k": "who-jesus-and-his-followers-peter"
+    },
+    {
+     "t": "Thōmas (Thomas)",
+     "d": "The disciple who wrote down the secret sayings in the Gospel of Thomas, and the questioner in the Book of Thomas the Contender. In the Pistis Sophia he is one of the three scribes. Named in 29 passages of 10 texts.",
+     "rel": [
+      [
+       "who-jesus-and-his-followers-jesus",
+       "taught by Jesus"
+      ]
+     ],
+     "see": [
+      [
+       "ii7-1",
+       "Book of Thomas the Contender (6)"
+      ],
+      [
+       "iii4-4",
+       "Sophia of Jesus Christ (3)"
+      ],
+      [
+       "ps1-42",
+       "Pistis Sophia: Book 1 (3)"
+      ],
+      [
+       "thomas-0",
+       "Gospel of Thomas (3)"
+      ],
+      [
+       "ps2-69",
+       "Pistis Sophia: Book 2 (2)"
+      ],
+      [
+       "ps6-146",
+       "Pistis Sophia: Book 6 (2)"
+      ],
+      [
+       "ps5-136",
+       "Pistis Sophia: Book 5 (1)"
+      ],
+      [
+       "ce01-203",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (7)"
+      ],
+      [
+       "ce05-348",
+       "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English) (1)"
+      ],
+      [
+       "ce07-224",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Judas Thomas, Didymus, the twin",
+     "k": "who-jesus-and-his-followers-thomas"
+    },
+    {
+     "t": "Philippos (Philip)",
+     "d": "The disciple named in the title of the Gospel of Philip and the Letter of Peter to Philip. In the Pistis Sophia he is the scribe who writes everything down. Named in 18 passages of 9 texts.",
+     "rel": [],
+     "see": [
+      [
+       "ps1-22",
+       "Pistis Sophia: Book 1 (5)"
+      ],
+      [
+       "iii4-2",
+       "Sophia of Jesus Christ (3)"
+      ],
+      [
+       "philip-baptism-chrism-eucharist-bridal-chamber",
+       "Gospel of Philip (2)"
+      ],
+      [
+       "viii2-1",
+       "Letter of Peter to Philip (2)"
+      ],
+      [
+       "jeu-2",
+       "Books of Jeu: our translation (draft, in progress) (1)"
+      ],
+      [
+       "ps2-82",
+       "Pistis Sophia: Book 2 (1)"
+      ],
+      [
+       "ps5-136",
+       "Pistis Sophia: Book 5 (1)"
+      ],
+      [
+       "ce07-224",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (2)"
+      ],
+      [
+       "ce01-203",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "k": "who-jesus-and-his-followers-philip"
+    },
+    {
+     "t": "Iakōbos (James)",
+     "d": "Iēsous' brother, the leader in Ierousalēm (Jerusalem). The Secret Book of James and the two Apocalypses of James in Codex V are told about him. Named in 65 passages of 18 texts.",
+     "rel": [],
+     "see": [
+      [
+       "v3-v-1",
+       "First Apocalypse of James (22)"
+      ],
+      [
+       "i2-1",
+       "Secret Book of James (5)"
+      ],
+      [
+       "ii1-ii-1",
+       "Secret Book of John (3)"
+      ],
+      [
+       "ps2-67",
+       "Pistis Sophia: Book 2 (3)"
+      ],
+      [
+       "v4-1",
+       "Second Apocalypse of James (3)"
+      ],
+      [
+       "iii2-12",
+       "Sacred Book of the Great Unseen Spirit (2)"
+      ],
+      [
+       "ps1-51",
+       "Pistis Sophia: Book 1 (2)"
+      ],
+      [
+       "jeu-2",
+       "Books of Jeu: our translation (draft, in progress) (1)"
+      ],
+      [
+       "ps4-135",
+       "Pistis Sophia: Book 4 (1)"
+      ],
+      [
+       "ps5-136",
+       "Pistis Sophia: Book 5 (1)"
+      ],
+      [
+       "ps6-147",
+       "Pistis Sophia: Book 6 (1)"
+      ],
+      [
+       "thomas-12",
+       "Gospel of Thomas (1)"
+      ],
+      [
+       "vii2-8",
+       "Second Discourse of the Great Seth (1)"
+      ],
+      [
+       "ce04-259",
+       "Life of Bishop Pisentius, by John the Elder (Budge’s English) (7)"
+      ],
+      [
+       "ce07-219",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (5)"
+      ],
+      [
+       "ce01-187",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (3)"
+      ],
+      [
+       "ce06-353",
+       "Instructions of Apa Pachomius the Archimandrite (Budge’s English) (3)"
+      ],
+      [
+       "ce05-338",
+       "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "James the Just, the brother of the Lord",
+     "k": "who-jesus-and-his-followers-james"
+    },
+    {
+     "t": "Iōhannēs (John)",
+     "d": "The disciple to whom the risen Savior reveals the Secret Book of John. In the Pistis Sophia he asks how many times to forgive. Named in 83 passages of 22 texts.",
+     "rel": [
+      [
+       "who-jesus-and-his-followers-jesus",
+       "taught by Jesus"
+      ]
+     ],
+     "see": [
+      [
+       "ii1-ii-1",
+       "Secret Book of John (8)"
+      ],
+      [
+       "ps1-7",
+       "Pistis Sophia: Book 1 (4)"
+      ],
+      [
+       "ps2-63",
+       "Pistis Sophia: Book 2 (4)"
+      ],
+      [
+       "ps3-104",
+       "Pistis Sophia: Book 3 (4)"
+      ],
+      [
+       "ix3-2",
+       "Testimony of Truth (3)"
+      ],
+      [
+       "ii6-4",
+       "Exegesis on the Soul (2)"
+      ],
+      [
+       "ps4-133",
+       "Pistis Sophia: Book 4 (2)"
+      ],
+      [
+       "ps6-147",
+       "Pistis Sophia: Book 6 (2)"
+      ],
+      [
+       "i2-6",
+       "Secret Book of James (1)"
+      ],
+      [
+       "jeu-2",
+       "Books of Jeu: our translation (draft, in progress) (1)"
+      ],
+      [
+       "thomas-46",
+       "Gospel of Thomas (1)"
+      ],
+      [
+       "vi1-6",
+       "Acts of Peter and the Twelve Apostles (1)"
+      ],
+      [
+       "vii2-8",
+       "Second Discourse of the Great Seth (1)"
+      ],
+      [
+       "xi2-12",
+       "A Valentinian Exposition and Liturgical Readings (1)"
+      ],
+      [
+       "ce05-335",
+       "An Encomium on Saint John the Baptist, attributed to John Chrysostom (Budge’s English) (16)"
+      ],
+      [
+       "ce04-258",
+       "Life of Bishop Pisentius, by John the Elder (Budge’s English) (15)"
+      ],
+      [
+       "ce02-233",
+       "Repose of Saint John the Evangelist and Apostle (Budge’s English) (6)"
+      ],
+      [
+       "ce03-241",
+       "Mysteries of Saint John the Apostle and Holy Virgin (Budge’s English) (6)"
+      ],
+      [
+       "ce07-224",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (2)"
+      ],
+      [
+       "ce01-203",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (1)"
+      ],
+      [
+       "ce06-361",
+       "Instructions of Apa Pachomius the Archimandrite (Budge’s English) (1)"
+      ],
+      [
+       "ce09-334",
+       "Life of Pisentius, from the Ethiopic church calendar (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "John son of Zebedee",
+     "k": "who-jesus-and-his-followers-john"
+    },
+    {
+     "t": "Ioudas (Judas)",
+     "d": "The disciple at the center of the Gospel of Judas, who knows where Iēsous came from. Scholars disagree whether that book makes him a hero or a tragic figure. Named in 21 passages of 6 texts.",
+     "rel": [
+      [
+       "who-jesus-and-his-followers-jesus",
+       "taught by Jesus"
+      ]
+     ],
+     "see": [
+      [
+       "iii5-5",
+       "Dialogue of the Savior (8)"
+      ],
+      [
+       "ct3-1",
+       "Gospel of Judas (6)"
+      ],
+      [
+       "ii7-5",
+       "Book of Thomas the Contender (1)"
+      ],
+      [
+       "ce07-216",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (3)"
+      ],
+      [
+       "ce01-185",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (2)"
+      ],
+      [
+       "ce06-363",
+       "Instructions of Apa Pachomius the Archimandrite (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Judas Iscariot",
+     "k": "who-jesus-and-his-followers-judas"
+    },
+    {
+     "t": "Salōmē (Salome)",
+     "d": "A woman disciple. She shares a couch with Iēsous in Thomas saying 61, and asks about the Law of Moses in Pistis Sophia Book 4. Named in 9 passages of 7 texts.",
+     "rel": [],
+     "see": [
+      [
+       "ps1-54",
+       "Pistis Sophia: Book 1 (2)"
+      ],
+      [
+       "v3-v-13",
+       "First Apocalypse of James (2)"
+      ],
+      [
+       "ps4-132",
+       "Pistis Sophia: Book 4 (1)"
+      ],
+      [
+       "ps6-145",
+       "Pistis Sophia: Book 6 (1)"
+      ],
+      [
+       "thomas-61",
+       "Gospel of Thomas (1)"
+      ],
+      [
+       "ce01-187",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (1)"
+      ],
+      [
+       "ce07-219",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "k": "who-jesus-and-his-followers-salome"
+    },
+    {
+     "t": "Martha",
+     "d": "A woman disciple who, in the Pistis Sophia, asks in tears to explain one of Sophia's songs. Named in 7 passages of 4 texts.",
+     "rel": [],
+     "see": [
+      [
+       "ps1-38",
+       "Pistis Sophia: Book 1 (3)"
+      ],
+      [
+       "ps2-73",
+       "Pistis Sophia: Book 2 (2)"
+      ],
+      [
+       "ce01-187",
+       "Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle (Budge’s English) (1)"
+      ],
+      [
+       "ce07-219",
+       "Book of the Resurrection: the Paris fragments (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "k": "who-jesus-and-his-followers-martha"
+    }
+   ]
+  },
+  {
+   "name": "Other teachers and seers",
+   "items": [
+    {
+     "t": "Melchizedek",
+     "d": "The priest-king of Genesis, who in the book named after him in Codex IX receives revelations about the Savior. Named in 17 passages of 9 texts.",
+     "rel": [],
+     "see": [
+      [
+       "ix1-1",
+       "Melchizedek (5)"
+      ],
+      [
+       "ps4-128",
+       "Pistis Sophia: Book 4 (3)"
+      ],
+      [
+       "ps1-25",
+       "Pistis Sophia: Book 1 (2)"
+      ],
+      [
+       "ps5-139",
+       "Pistis Sophia: Book 5 (2)"
+      ],
+      [
+       "ii1-ii-10",
+       "Secret Book of John (1)"
+      ],
+      [
+       "jeu-ii-8",
+       "Books of Jeu: our translation (draft, in progress) (1)"
+      ],
+      [
+       "ps2-86",
+       "Pistis Sophia: Book 2 (1)"
+      ],
+      [
+       "ps3-112",
+       "Pistis Sophia: Book 3 (1)"
+      ],
+      [
+       "ce04-283",
+       "Life of Bishop Pisentius, by John the Elder (Budge’s English) (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)"
+    },
+    {
+     "t": "Zostrianos",
+     "d": "A seer who climbs through the heavens in the longest book of Codex VIII. Named in 4 passages of 1 text.",
+     "rel": [],
+     "see": [
+      [
+       "viii1-4",
+       "Zostrianos (4)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)"
+    },
+    {
+     "t": "Allogenes",
+     "d": "The Stranger, a seer of the hidden God, in the Book of Allogenes (Codex Tchacos) and the Stranger (Codex XI). Named in 8 passages of 3 texts.",
+     "rel": [],
+     "see": [
+      [
+       "xi3-4",
+       "Stranger (4)"
+      ],
+      [
+       "ct4-2",
+       "Book of Allogenes (the Stranger) (3)"
+      ],
+      [
+       "viii1-26",
+       "Zostrianos (1)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "the Stranger"
+    },
+    {
+     "t": "Hermes Trismegistus",
+     "d": "The teacher in the Discourse on the Eighth and Ninth and the other Hermetic writings of Codex VI. Named in 7 passages of 2 texts.",
+     "rel": [],
+     "see": [
+      [
+       "vi8-3",
+       "Excerpt from the Perfect Discourse (5)"
+      ],
+      [
+       "vi6-3",
+       "Discourse on the Eighth and Ninth (2)"
+      ]
+     ],
+     "see_label": "Appears in (first passage; number of passages)",
+     "alt": "Thrice-Great Hermes"
+    }
+   ]
+  }
+ ]
+}

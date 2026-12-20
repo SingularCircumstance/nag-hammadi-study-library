@@ -1,0 +1,1073 @@
+{
+ "id": "cm08",
+ "title": "The Life of John the Monk",
+ "copt": true,
+ "codex": "British Museum MS Oriental 6783",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Martyrdoms (1914), public domain",
+ "intro": [
+  "The life of a monk named John, one of the many short lives of holy men that Egyptian monasteries copied and read aloud.",
+  "John, the youngest son of a rich official, slips away to a monastery with a Gospel book bound in gold. Years later he comes home as an unrecognised beggar and lives in a hut at his parents’ gate until, on the day he dies, he shows them the golden Gospel.",
+  "Our own English translation is printed below, section by section. Turn on Coptic to see the Coptic beside it. The last two pages are the scribe’s note at the end of the whole manuscript."
+ ],
+ "questions": [
+  "The golden Gospel appears at the start of the story and again at the end (pages 3–4 and 17–18). What does it stand for, for John and for his parents?",
+  "John lives for years at his parents’ gate without telling them who he is. Is this cruelty, holiness, or both? How does the story want you to judge it?",
+  "The scribe’s note on pages 20–21 asks the saints to remember the man who paid for the book. What does it tell you about how such books were made and used?",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic.",
+  "This work comes from the same Egypt, and the same language, as the Nag Hammadi books, but from the church that rejected them. What would its writer and the writer of the Gospel of Truth agree on, and where would they part?"
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Martyrdoms etc. in the Dialect of Upper Egypt (London: British Museum, 1914), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s volume also has an English translation; the English here is our own. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲠⲀⲒ ⲠⲈ ⲠⲂⲒⲞⲤ Ⲙ̅ ⲠⲘⲀⲔⲀⲢⲒⲞⲤ ⲒⲰϨⲀⲚ-",
+      "ⲚⲎⲤ ⲠⲘⲞⲚⲞⲬⲞⲤ Ⲛ̅ ⲦⲈⲖⲒⲞⲚ ⲠⲀⲒ ⲚⲦⲀ",
+      "ⲚϤ̅ⲈⲒⲞⲞⲦⲈ ⲤⲘⲒⲚⲈ ⲚⲀϤ Ⲙ̅ ⲠⲈⲨⲀⲄⲄⲈⲖⲒⲞⲚ",
+      "Ⲛ̅ⲚⲞⲨⲂ· Ⲉ ⲀϤϪⲰⲔ Ⲉ ⲂⲞⲖ Ⲙ̅ ⲠϤ̅ⲂⲒⲞⲤ ⲈⲦ",
+      "ⲚⲀⲚⲞⲨϤ ϨⲚ̅ ⲞⲨⲘⲚ̅Ⲧ ⲦⲈⲖⲒⲞⲤ ⲘⲚ ⲞⲨϨⲨ-",
+      "ⲠⲞⲘⲞⲚⲎ ⲈⲚⲀⲚⲞⲨⲤ· Ⲛ̅ ⲤⲞⲨ ϤⲦⲞⲞⲨ Ⲙ̅",
+      "ⲠⲈⲂⲞⲦ· ⲘⲈⲬⲒⲢ ϨⲚ̅ ⲞⲨⲈⲒⲢⲎⲚⲎ Ⲛ̅ⲦⲈ",
+      "ⲠⲚⲞⲨⲦⲈ ⲤⲘⲞⲨ Ⲉ ⲢⲞⲚ ⲦⲎⲢⲚ̅ ϨⲀⲘⲎⲚ ⁛—",
+      "—",
+      "Ⲡⲉⲓ ⲃⲓⲟⲥ ⲅⲁⲣ ⲧⲉⲛⲟⲩ ⲉ ϯⲛⲁϣⲁϫⲉ ⲛⲙ̅ⲙⲏⲧⲛ̅ ⲉ",
+      "ⲧⲃⲏⲏⲧϥ̅· ⲡⲁⲣⲁ ⲟⲩⲣⲱⲙⲉ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ ⲡⲉ ⲁⲩⲱ",
+      "⟦i⟧[Fol. 68a ⲣ̅ⲗ̅ⲉ̅]⟦/i⟧ ⲛ̅ | ϣⲟⲩⲣ̅ ϣⲡⲏⲣⲉ ⲙ̅ⲙⲟϥ ⲛ̅ⲧⲁϥϣⲱⲡⲉ ϩⲙ̅ ⲡⲉⲛ-",
+      "ⲟⲩⲟⲉⲓϣ· ⲡⲁⲓ ⲧⲉⲛⲟⲩ ⲛⲉⲩⲛ̅ ⲟⲩⲣⲱⲙⲉ ϣⲟⲟⲡ ϩⲛ̅",
+      "ⲧⲡⲟⲗⲓⲥ ϩⲣⲱⲙⲏ ⲟⲩⲣⲙ̅ⲙⲁⲟ ⲉⲙⲁⲧⲉ ⲡⲉ· ⲛ̅ⲧⲟϥ ⲡⲉ",
+      "ⲡⲁⲣⲭⲱⲛ ⲛ̅ ⲧⲡⲟⲗⲓⲥ· ⲡϥ̅ⲣⲁⲛ ⲡⲉ ⲉⲩⲧⲣⲟⲡⲓⲟⲥ·",
+      "ⲡⲣⲁⲛ ⲛ̅ⲧϥ̅ⲥϩⲓⲙⲉ ⲡⲉ ⲑⲉⲟⲇⲱⲣⲁ· ⲁⲩⲱ ⲛⲉⲩⲟ ⲛ̅ⲣϥ̅-",
+      "ϣⲙ̅ϣⲉ ⲛⲟⲩⲧⲉ ⲙ̅ⲡⲉⲥⲛⲁⲩ ϫⲓⲛ ⲧⲉⲩⲙⲛ̅ⲧ̅ⲕⲟⲩⲓ ⁛—",
+      "Ⲛⲁⲓ ⲇⲉ ⲛⲉⲣⲉ ϣⲟⲙⲛ̅ⲧ ⲛ̅ϣⲏⲣⲉ ϣⲟⲟⲡ ⲛⲁⲩ· ⲡⲉⲥⲛⲁⲩ",
+      "ⲙⲉⲛ ⲁⲩϯ ⲛⲁⲩ ⲛ̅ ⲟⲩⲛⲟϭ ⟦i⟧[three-quarters of a line⟦/i⟧",
+      "⟦i⟧erased]⟦/i⟧ ⲛ̅ ⲧⲁⲝⲓⲥ· ϩⲙ̅ ⲡⲡⲁⲗⲗⲁϯⲟⲛ ⲛ̅ⲛ̅ⲣ̅ⲣ̅ⲱⲩ·",
+      "ⲡⲕⲟⲩⲓ ϩⲱⲱϥ ⲁⲩⲧⲁⲁϥ ⲉ ⲧⲣⲉϥ̅ϫⲓ ⲥⲃⲱ ⲉⲛⲉϩⲃⲏⲩⲉ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲇⲉ ⲁϥⲉⲓⲙⲉ ⲉⲛⲱϣ",
+      "ⲛ̅ⲛⲉⲥⲭⲟⲗⲁⲥϯⲕⲟⲥ· ⲁⲩⲱ ⲛϥ̅ϩⲛ̅ ⲧⲉⲩⲙⲏⲏⲧⲉ ⲡⲉ·",
+      "ⲡⲁⲗⲓⲛ ⲟⲛ· ⲁϥⲧⲥⲁⲃⲟ ⲛ̅ⲛⲉϩⲃⲏⲩⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲁⲩⲱ",
+      "ⲛϥ̅ⲙⲏⲣ ⲉ ⲧⲕ̅ⲕⲗⲏⲥⲓⲁ ⲉϥϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡⲛⲟⲩⲧⲉ· ⲙ̅",
+      "ⲡⲉϩⲟⲟⲩ ⲙⲛ̅ ⲧⲉⲩϣⲏ·"
+     ]
+    }
+   ],
+   "ours": [
+    "This is the life of the blessed Iōhannēs (John), the perfect monk, for whom his parents made the Gospel of gold. He completed his good life in perfection and good endurance on the fourth day of the month Mechir, in the peace of God. Bless us all. Amen.",
+    "The life I am now going to tell you about is that of a man of God, a man to be marvelled at, who lived in our own time.",
+    "There was a man in the city of Hrōmē (Rome) who was very rich. He was the archon of the city; his name was Eutropios (Eutropius), and his wife’s name was Theodōra (Theodora). Both of them had feared God from their youth. They had three sons. To the two elder they gave great rank in the palace of the emperors. The youngest they gave to be taught the works of God. After this he came to know the books of the schools, and he was among the students; again, he learned the works of God, and he was attached to the church, seeking God day and night."
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲟⲩϩⲟⲟⲩ ⲇⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩϩⲟⲟⲩ ⲁϥⲡⲁⲣⲁⲅⲉ ⲙ̅ⲙⲟϥ",
+      "ⲛ̅ϭⲓ ⲟⲩⲥⲟⲛ ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ ⲛ̅ⲧⲉ ⲧⲙⲟⲩⲛⲏ ⲉⲧ ⲥⲁ ϩⲟⲩⲛ·",
+      "ⲧⲁⲓ ⲉⲧ ⲟⲩⲙⲟⲩⲧⲉ ⲉ ⲣⲟⲥ ϫⲉ ⲛⲉⲧⲉ ⲙⲉⲩⲛ̅ⲕⲟⲧⲕ̅ ⲉϥ-",
+      "ⲟⲩⲱϣ ⲉ ⲃⲱⲕ ⲉ ⲑⲓⲉⲗⲏ̅ⲙ̅· ⲉ ϣⲗⲏⲗ ϩⲛ̅ ⲙ̅ⲙⲁ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ⲡⲁⲓ",
+      "Ⲇⲉ ⲁϥϣⲁϫⲉ ⲙⲛ̅ ⲓ̅ⲱ̅ⲥ̅ ϩⲁϩⲧⲛ̅ ⲡⲉϥⲏⲓ· ϩⲙ̅ ⲡϣⲁϫⲉ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ· ⲁϥⲣ ϣⲡⲏⲣⲉ | ⲛ̅ϭⲓ ⲓⲱϩⲁⲛⲛⲏⲥ ⲉ ⲡⲉϩⲟⲩⲟ· ⟦i⟧[Fol. 68b ⲣ̅ⲗ̅ⲋ̅]⟦/i⟧",
+      "ⲉϥⲛⲁⲩ ⲉ ⲡⲥⲟⲛ ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ ⲙⲛ̅ ⲡϥ̅ⲥⲭⲏⲙⲁ· ⲙⲛ̅",
+      "ⲧⲉϥϭⲓⲛϣⲁϫⲉ ⲉⲧ ϩⲟⲗϭ̅ ⲙⲛ̅ ⲛϥ̅ⲙⲉⲉⲩⲉ· ⲉ ϩⲟⲩⲛ ⲉ",
+      "ⲡⲛⲟⲩⲧⲉ ⲛⲑ̅ⲉ ⲛ̅ ⲟⲩⲕⲱϩⲧ̅ ⁛",
+      "Ⲡⲉϫⲉ ⲓⲱϩⲁⲛⲛⲏⲥ· ϫⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲛ̅ ⲉⲓ̈ⲱⲧ ⲛ̅ⲧⲟⲕ ⲡⲁ",
+      "ⲧⲱⲛ· ⲏ ⲉⲣⲉ ⲡⲉⲕⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ· ⲏ ⲉⲣⲉ ⲡⲉⲕⲙⲟ-",
+      "ⲛⲁⲥⲧⲏⲣⲓⲟⲛ ⲧⲱⲛ·",
+      "Ⲡⲉϫⲉ ⲡⲥⲟⲛ ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ ⲛⲁϥ ϫⲉ ⲁⲛⲟⲕ ⲉⲓϣⲟⲟⲡ ϩⲛ̅",
+      "ⲧⲙⲟⲛⲏ ⲛ̅ⲛⲉⲧⲉ ⲙⲉⲩⲛ̅ⲕⲟⲧⲕ̅· ⲁⲩⲱ ⲣ̅ϣⲁⲛ ⲡⲛⲟⲩⲧⲉ",
+      "ⲣ̅ϩⲛⲁϥ ⲉⲓⲟⲩⲱϣ ⲉ ⲃⲱⲕ ⲉ ⲑⲓⲉⲗⲏ̅ⲙ̅ ⲛ̅ⲧⲁϣⲗⲏⲗ ⲙ̅-",
+      "ⲙⲁⲩ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲩⲱ ϩⲙ̅ ⲡⲟⲩⲱϣ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ϯⲛⲁⲕⲧⲟⲓ ⲉ ⲡⲁ ⲙⲁ ⲛ̅ⲕⲉ ⲥⲟⲡ· ⲁⲩⲱ",
+      "ⲁ ⲡⲙⲟⲛⲟⲭⲟⲥ ⲧⲁⲙⲟϥ ⲉ ⲧⲃⲉ ϩⲱⲃ ⲛⲓⲙ ⲛ̅ⲧⲁ ⲓⲱϩⲁⲛ-",
+      "ⲛⲏⲥ ⲧⲁⲙⲟϥ ⲉ ⲧⲃⲏⲏⲧϥ̅· ⲛ̅ ⲧⲉⲣ ⲉϥ",
+      "Ⲥⲱⲧⲙ̅ ⲇⲉ ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅ ⲉ ⲛⲉⲓ ϣⲁϫⲉ ⲁϥⲁⲙⲁϩⲧⲉ ⲛ̅ ⲧϭⲓϫ",
+      "ⲙ̅ ⲡⲥⲟⲛ ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ ⲁϥϫⲓⲧϥ̅ ⲉⲩⲙⲁ ⲉϥⲉⲥⲩⲭⲁⲍⲉ",
+      "ⲁⲩⲱ ⲁϥⲧⲁⲣⲕⲟϥ ⲛ̅ ϩⲉⲛⲛⲟϭ ⲛ̅ⲁⲛⲁϣ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ",
+      "ⲛⲁϥ ϫⲉ ⲉⲕϣⲁⲛⲃⲱⲕ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ⲥⲟⲛ ⲉ ⲑⲓⲉⲗⲏ̅ⲙ̅",
+      "ⲛⲅ̅ ⲕⲟⲧⲕ̅ ϩⲛ̅ ⲟⲩⲉⲓⲣⲏⲛⲏ ⲙ̅ⲡⲣ̅ ϩⲟⲡⲕ̅ ⲉ ⲣⲟⲓ· ⲟⲩⲇⲉ",
+      "ⲙ̅ⲡⲣ̅ ⲃⲱⲕ ⲉ ⲧⲕ̅ⲙⲟⲛⲏ ⲛⲅ̅ ⲕⲁⲁⲧ ⲛ̅ⲥⲱⲕ ⲉ ⲃⲟⲗ ϫⲉ ⲛ̅",
+      "ϯϩⲡ̅ ⲗⲁⲁⲩ ⲁⲛ ⲉ ⲣⲟⲕ ϩⲙ̅ ⲡⲁ ⲃⲓⲟⲥ ⲧⲏⲣϥ̅· ⲉⲡⲉⲓ ⲇⲏ",
+      "ⲛⲁⲉⲓⲟⲟⲧⲉ ⲙⲉ ⲙ̅ⲙⲟⲓ ⲉⲙⲁⲧⲉ ⲡⲁⲣⲁ ⲛⲁⲥⲛⲏⲩ·",
+      "Ⲕⲁⲓ ⲅⲁⲣ ⲁⲩⲧⲁⲁⲧ ⲉ ⲧⲟⲟⲧⲟⲩ ⲛ̅ ϩⲉⲛⲥⲭⲟ|ⲗⲁⲥϯⲕⲟⲥ· ⟦i⟧[Fol. 69a ⲣ̅ⲗ̅ⲍ̅]⟦/i⟧",
+      "ⲁⲩⲱ ⲉⲣⲉ ⲡⲁ ⲉⲓⲱⲧ ϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ϯⲛⲁϯ ⲛⲁⲕ ⲛ̅",
+      "ϩⲉⲛⲛⲟϭ ⲛ̅ⲧⲁⲝⲓⲥ·",
+      "Ⲗⲟⲓⲡⲟⲛ ⲕⲁⲧⲁ ⲛⲉⲧ ϩⲙ̅ ⲡⲉϥϩⲏⲧ ⲉϥⲟⲩⲱϣ ⲉ ϯ ⲛⲁⲓ",
+      "ⲛ̅ⲕⲉ ⲥⲁϣϥ̅ ⲉⲛⲧⲁⲝⲓⲥ ⲉⲩϫⲟⲥⲉ ⲡⲁⲣⲁ ⲧⲱϥ· ⲁⲩⲱ",
+      "ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲉϥⲟⲩⲱϣ ⲉⲛⲣ̅ ϣⲉⲗⲉⲉⲧ ⲉ ⲣⲟⲓ· ⲁⲛⲟⲕ"
+     ]
+    }
+   ],
+   "ours": [
+    "One day a brother, a monk of the monastery further inside, the one they call “Those Who Do Not Sleep,” passed by on his way to Ierousalēm (Jerusalem) to pray in the holy places. He talked with Iōhannēs near his house about the word of God. Iōhannēs marvelled greatly as he looked at the monk and his habit, his sweet speech, and his thoughts toward God, which were like a fire.",
+    "Iōhannēs said, “My lord father, where are you from? Where is your monastery?” The monk said to him, “I live in the monastery of the Sleepless. If it pleases God, I mean to go to Ierousalēm and pray there in the holy place; and by the will of God I will come back to my place again.” And the monk told him about everything Iōhannēs asked him.",
+    "When Iōhannēs heard these words, he took the monk by the hand and led him to a quiet place, and made him swear great oaths, saying to him, “When you go to Ierousalēm, my beloved brother, and come back in peace, do not hide from me, and do not go to your monastery and leave me behind; for I will hide nothing of my whole life from you. My parents love me far more than my brothers. They have put me in the hands of teachers, and my father says, ‘I will give you great ranks.’ In fact, from what is in his heart, he means to give me ranks even higher than his own, and after that he means to find me a bride. But I"
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲇⲉ ϩⲱⲱⲧ ⲟⲛ ⲁⲓⲃⲱⲕ ⲉ ⲧⲕ̅ⲕⲗⲏⲥⲓⲁ· ⲁⲓⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲟⲩ",
+      "ⲉⲩⲱϣ ϩⲛ̅ ⲟⲩⲙⲁ ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲡⲉⲟⲟⲩ ⲧⲏⲣϥ̅",
+      "ⲙ̅ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ ⲟⲩϩⲱⲃ ⲛ̅ⲥⲱⲃⲉ ⲡⲉ· ⲁⲩⲱ ϫⲉ ⲡⲉⲧ",
+      "ⲛⲁⲕⲁⲧⲁⲫⲣⲟⲛⲉⲓ ⲙ̅ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ ⲛϥ̅ⲟⲩⲁϩϥ̅ ⲛ̅ⲥⲁ",
+      "ⲡⲉⲭⲥ̅ ϩⲛ̅ ⲟⲩϩⲏⲧ ⲉϥⲥⲟⲩⲧⲱⲛ· ⲙⲟⲅⲓⲥ ⲛϥ̅ⲛⲟⲩϩⲙ̅·",
+      "ⲕⲉ ⲙⲁⲗⲓⲥⲧⲁ ⲡⲁ ⲥⲟⲛ ⲡⲣⲱⲙⲉ ⲛ̅ ⲣϥ̅ⲣ̅ⲛⲟⲃⲉ ⲛ̅",
+      "ⲧⲁⲙⲓⲛⲉ· ⲉ ⲧⲃⲉ ⲡⲁⲓ ϯⲥⲟⲡⲥⲡ̅ ⲙ̅ⲙⲟⲕ ⲡⲁ ⲉⲓⲱⲧ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ⲉ ⲧⲣⲉ ⲕϫⲓⲧ ⲛⲙ̅ⲙⲁⲕ ⲉ ⲧⲕ̅ⲙⲟⲩⲛⲏ· ⲛ̅ⲧⲉϥ-",
+      "ⲥⲱⲧⲙ̅ ⲇⲉ",
+      "Ⲉ ⲛⲁⲓ ⲛ̅ϭⲓ ⲡⲥⲟⲛ ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ· ⲁϥⲱⲣⲕ̅ ⲛ ⲟⲩⲁⲛⲁϣ",
+      "ϫⲉ ⲉⲓϣⲁⲛⲕⲧⲟⲓ ϯⲛⲁϫⲓⲧⲕ̅ ⲛⲙ̅ⲙⲁⲓ ⲉ ⲧⲁⲙⲟⲛⲏ·",
+      "ⲛ̅ⲧⲉⲩⲛⲟⲩ",
+      "Ⲇⲉ ⲁⲩⲧⲁϫⲣⲉ ⲡϣⲁϫⲉ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ ϩⲓ ⲟⲩⲥⲟⲡ· ⲁ",
+      "ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲙ̅ⲙⲟⲟⲩ ⲙⲟⲟϣⲉ ⲉ ⲧϥ̅ⲙⲟⲩⲛⲏ ϩⲛ̅",
+      "ⲟⲩⲉⲓⲣⲏⲛⲏ",
+      "Ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲇⲉ ⲁϥϫⲓ ϣⲟϫⲛⲉ ϩⲙ̅ ⲡϥ̅ϩⲏⲧ ⲛ̅ϭⲓ ⲡⲙⲁ-",
+      "ⲕⲁⲣⲓⲟⲥ ⲓ̅ⲱ̅ⲥ̅ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲡⲣⲱⲧⲱⲛ ⲙⲉⲛ ⲕⲁⲁⲧ |",
+      "⟦i⟧[Fol. 69b ⲣ̅ⲗ̅ⲏ̅]⟦/i⟧ ⲛ̅ⲧⲁⲃⲱⲕ ϣⲁ ⲛⲁⲉⲓⲟⲟⲧⲉ ⲛⲧⲁⲧⲣⲉ ⲩⲥⲙⲓⲛⲉ ⲛⲁⲓ ⲛ̅",
+      "ⲟⲩⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̅ⲧⲁⲱϣ ϩⲓⲱⲱϥ· ϫⲉ ⲛ̅ ϯⲥⲟⲟⲩⲛ ⲁⲛ",
+      "ⲛ̅ ⲛⲉⲛⲧⲟⲗⲏ ⲙ̅ ⲡⲉⲭⲥ̅· ⲁⲩⲱ ⲟⲛ ϯⲛⲁϭⲛ̅ⲧϥ̅ ϩⲙ̅ ⲡⲙⲁ",
+      "ⲉ ⲧⲓⲛⲁⲃⲱⲕ ⲉ ⲣⲟϥ· ⲁϥⲉⲓ ⲇⲉ",
+      "Ⲉ ⲡⲏⲓ ⲛ̅ ⲛϥ̅ⲉⲓⲟⲟⲧⲉ· ⲁϥϫⲱ ⲉ ⲣⲟⲟⲩ ⲛ̅ ⲟⲩⲗⲟⲓϭⲉ ⲛ̅",
+      "ϯⲙⲉⲓⲛⲉ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲁⲛⲁⲩ ⲱ̅ ⲛⲁⲉⲓⲟⲟⲧⲉ· ϫⲉ",
+      "ⲁⲛⲟⲕ ϯϣⲟⲟⲡ ϩⲛ̅ ⲟⲩϣⲓⲛⲉ ⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ̅ ⲛⲁϣⲃⲏⲣ",
+      "ⲥⲭⲟⲗⲁⲥϯⲕⲟⲥ ϫⲉ ⲥⲉϣⲟⲟⲡ ⲧⲏⲣⲟⲩ ϩⲛ̅ ⲧⲉⲥⲭⲟⲗⲏ",
+      "ⲉⲣⲉ ⲟⲩⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̅ ⲛⲟⲩⲃ ⲛ̅ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲟⲩⲁ",
+      "ⲡⲟⲩⲁ ⲛ̅ⲧⲁ ⲛⲉⲩⲉⲓⲟⲟⲧⲉ ⲥⲙⲛ̅ⲧϥ̅ ⲛⲁⲩ ⲉⲩⲱϣ ϩⲓⲱⲱϥ·",
+      "ⲁⲛⲟⲕ ⲇⲉ ϩⲱ ⲉⲓⲟ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩϩⲏⲕⲉ ϩⲛ̅ ⲧⲉⲩⲙⲏⲏⲧⲉ",
+      "ⲉⲙⲛ̅ⲧϥ̅ ⲉⲓⲱⲧ ⲙ̅ⲙⲁⲩ ⲏ ⲙⲁⲁⲩ· ⲁϥⲡⲁϩⲧϥ̅",
+      "Ⲇⲉ ⲉϫⲙ̅ ⲡϥ̅ϩⲟ ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅ ϩⲁ ⲣⲁⲧⲟⲩ ⲛ̅ ⲛϥ̅ⲉⲓⲟⲟⲧⲉ ⲉϥ-",
+      "ϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ϯⲥⲟⲡⲥⲡ̅ ⲙ̅ⲙⲱⲧⲛ̅ ⲛⲁⲉⲓⲟⲟⲧⲉ ⲉϣⲱⲧ",
+      "ⲉⲙⲁⲧⲉ ⲧⲛ̅ⲥⲙⲓⲛⲉ ⲛⲁⲓ ⲛ̅ ⲟⲩⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ϩⲱ ϫⲉ ⲕⲁⲥ",
+      "ⲉⲓⲛⲁϩⲉ ⲉ ⲣⲟϥ ϩⲛ̅ ⲛⲁϭⲓϫ ⲛ̅ⲧⲁϫⲓ ⲥⲃⲱ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ϩⲏⲧϥ̅·"
+     ]
+    }
+   ],
+   "ours": [
+    "went to the church, and I heard them reading in one place, ‘All the glory of this world is a laughing matter,’ and, ‘He who despises this world and follows Christ with an upright heart will hardly be saved’ — how much more, my brother, a sinful man like me! For this reason I beseech you, my holy father, to take me with you to your monastery.”",
+    "When the monk heard this, he swore an oath: “When I come back, I will take you with me to my monastery.” At once they settled the matter between them, and each of them went on his way in peace.",
+    "After this the blessed Iōhannēs took counsel in his heart, saying, “First let me go to my parents and have them make me a Gospel to read. For I do not know the commandments of Christ; and I will take it with me to the place where I am going.” He came to his parents’ house and gave them a pretext of this kind: “See, my parents, I am put to shame among my fellow students. They are all at the school, and each of them has a Gospel of gold that his parents made for him, and he reads in it. But I am like a poor boy among them, with no father or mother.” And Iōhannēs threw himself on his face at his parents’ feet, saying, “I beg you, my parents, make me a Gospel too, so that I may have it in my hands and learn from it.”"
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲛ̅ ⲧⲉⲣ ⲉⲥⲥⲱⲧⲙ̅ ⲇⲉ ⲛ̅ϭⲓ ⲧϥ̅ⲙⲁⲁⲩ ⲁⲥⲣⲁϣⲉ ⲉⲙⲁⲧⲉ",
+      "ϫⲉ ⲛⲉⲥⲟⲩⲱϣ ⲡⲉ ⲉ ⲧⲣϥ̅ ⲧⲥⲁⲃⲟ ⲕⲁⲗⲱⲥ· ⲉⲧⲉⲓ ⲇⲉ",
+      "ⲉⲥ|ⲉⲓⲣⲉ ϩⲓ ⲛⲁⲓ ⲁⲥϣⲁϫⲉ ⲙⲛ̅ ⲡⲉⲥϩⲁⲓ ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ⟦i⟧[Fol. 70a ⲣ̅ⲗ̅ⲑ̅]⟦/i⟧",
+      "ⲡⲁ ϫⲥ̅ ⲛ̅ ⲥⲟⲛ ⲧⲁⲙⲓⲟ ⲛ̅ ⲟⲩⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̅ ⲛⲟⲩⲃ",
+      "ⲙ̅ ⲡⲉⲛϣⲏⲣⲉ ⲓ̅ⲱ̅ⲥ̅· ⲟⲩ ⲙⲟⲛⲟⲛ ϫⲉ ⲥϩⲁⲓϥ ⲙ̅ⲙⲁⲧⲉ",
+      "ⲁⲗⲗⲁ ⲕⲟⲥⲙⲉⲓ ⲙ̅ⲙⲟϥ ⲕⲁⲗⲱⲥ ϩⲛ̅ ϩⲉⲛⲱⲛⲉ ⲙ̅ ⲙⲉ·",
+      "ⲉⲛⲁϣⲉ ⲥⲟⲩⲛ̅ⲧⲟⲩ·",
+      "Ϩⲛ̅ ⲧⲉⲩ ⲛⲟⲩ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛ̅ϭⲓ ⲡϥ̅ⲉⲓⲱⲧ·",
+      "ⲁϥⲉⲓⲛⲉ ⲛⲁϥ ⲛ̅ϯⲟⲩ ⲛ̅ϣⲉ ⲛ̅ϩⲟⲗⲟⲕⲟⲧϯⲛⲟⲥ ⲙⲛ̅ ϩⲉⲛⲱⲛⲉ",
+      "ⲙ̅ ⲙⲉ· ⲉⲩⲧⲁⲓⲏⲩ ⲁϥⲧⲁⲁⲩ ⲛ̅ⲟⲩⲥⲁϩ· ⲛ̅ϩⲁⲩⲛⲟⲩⲃ·",
+      "ⲁϥⲧⲁⲙⲓⲟ ⲛⲁϥ ⲛ̅ ⲧⲕⲟⲥⲙⲏⲥⲓⲥ ⲛ̅ ⲟⲩⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ",
+      "ⲛ̅ⲧ ⲁⲩⲥⲁϩϥ̅· ⲁⲩⲱ ⲁ ⲡⲉϥⲉⲓⲱⲧ ϫⲓⲧϥ̅ ⲁϥⲧⲁⲁϥ ⲛ̅",
+      "ⲓ̅ⲱ̅ⲥ̅ ⲡⲉϥϣⲏⲣⲉ· ⲁϥϫⲓⲧϥ̅ ϫⲉ",
+      "Ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅ ⲁϥⲣⲁϣⲉ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱϥ· ⲁⲩⲱ ⲛϥ̅ϫⲓ ⲥⲃⲱ",
+      "ϩⲣⲁⲓ ⲛ̅ ϩⲏⲧϥ̅ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲙ̅ⲕⲁϩ ⲛ̅ ϩⲏⲧ· ⲁⲩⲱ ⲛϥ̅-",
+      "ϭⲱϣⲧ̅ ⲉ ⲃⲟⲗ ϩⲏⲧϥ̅ ⲙ̅ ⲡⲥⲟⲛ ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ ϣⲁⲛⲧ",
+      "ϥ̅ⲉⲓ ⲛϥ̅ⲃⲱⲕ ⲛⲙ̅ⲙⲁϥ ⁛—",
+      "Ⲙⲛ̅ⲛ̅ⲥⲁ ϩⲉⲛⲕⲟⲩⲓ ⲇⲉ ⲛ̅ϩⲟⲟⲩ ⲁϥⲉⲓ ⲛ̅ϭⲓ ⲡⲥⲟⲛ ⲙ̅ ⲙⲟⲛⲟ-",
+      "ⲭⲟⲥ ⲉ ⲧⲃⲉ ⲡⲉ ⲛⲧⲁⲩⲥⲙⲛ̅ⲧϥ̅ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ ⁛—",
+      "Ⲛ̅ ⲧⲉⲣ ϥ̅ⲛⲁⲩ ⲇⲉ ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅ ⲉ ⲡⲥⲟⲛ ⲡⲙⲟⲛⲟⲭⲟⲥ ⲁϥ-",
+      "ⲣⲁϣⲉ ⲉⲙⲁⲧⲉ ⲁⲩⲱ ⲁϥⲧⲉⲗⲏⲗ | ⲁϥⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟϥ· ⟦i⟧[Fol. 70b ⲣ̅ⲙ̅]⟦/i⟧",
+      "ⲉϥϣⲟⲟⲡ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ⲣⲁϣⲉ· ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲡⲁ",
+      "ϫⲥ̅ ⲛ̅ⲉⲓⲱⲧ ϯⲥⲟⲟⲩⲛ ⲉ ⲡⲟⲩⲱϣ ⲛ̅ ⲛⲁⲉⲓⲟⲟⲧⲉ· ⲙⲛ̅",
+      "ⲡⲉⲩⲙⲉ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲓ· ⲙⲁⲗⲓⲥⲧⲁ ⲧⲁⲙⲁⲁⲩ ⲛ̅ϩⲟⲩⲟ",
+      "Ⲉϣⲱⲡⲉ ⲉⲥϣⲁⲛⲥⲱⲧⲙ̅ ⲉ ϩⲱⲃ ⲛ̅ ϯⲙⲉⲓⲛⲉ ⲉ ϩⲟⲩⲛ ⲉ",
+      "ⲣⲟⲓ· ϣⲁⲣⲉ ⲛⲉⲥⲣⲙ̅ⲉⲓⲟⲟⲧⲉ ϯϩⲓⲥⲉ ⲛⲁⲓ ⲉ ⲡⲉϩⲟⲩⲟ·",
+      "ⲁⲗⲗⲁ ϯⲥⲟⲡⲥⲡ̅ ⲙ̅ⲙⲟⲕ ⲙⲁⲣⲛ̅ϩⲉ ⲉⲑⲉ ⲛ̅ⲧⲛ̅ⲃⲱⲕ ⲛⲁⲛ",
+      "ⲛ̅ϫⲓⲟⲩⲉ· ⲁⲩⲱ ⲙ̅ⲡⲣ̅ ⲧⲣⲉ ⲗⲁⲁⲩ ⲉⲓⲙⲉ· ⲉ ⲡⲉⲛϫⲱⲕ ·",
+      "ⲡⲉϫⲉ ⲡⲙⲟⲛⲟⲭⲟⲥ ⲛⲁϥ ϫⲉ ⲛ̅ⲑⲉ ⲉⲧⲣⲁⲛⲁⲕ ϯⲛⲁⲁⲥ",
+      "ⲛⲙ̅ⲙⲁⲕ·",
+      "Ⲁⲩⲱ ⲡⲉ ⲛⲧⲁⲕⲉⲡⲉⲓⲑⲩⲙⲓ ⲉ ⲣⲟϥ ⲡϫⲟⲉⲓⲥ ⲛⲁϫⲟⲕϥ̅ ⲛⲁⲕ",
+      "ⲉ ⲃⲟⲗ· ⲁϥⲧⲱⲟⲩⲛ ⲇⲉ",
+      "Ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅ ⲙⲛ̅ ⲡⲙⲟⲛⲟⲭⲟⲥ· ⲁⲩⲃⲱⲕ ⲛⲁⲩ ⲛ̅ϫⲓⲟⲩⲉ·",
+      "ⲁⲩⲉⲓ ⲇⲉ ⲉϫⲛ̅ ⲑⲁⲗⲗⲁⲥⲁ· ⲉⲩϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲟⲩϫⲁⲓ ⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "When his mother heard this, she rejoiced greatly, for she wanted him to learn well. While this was going on, she spoke with her husband, saying, “My lord brother, make a Gospel of gold for our son Iōhannēs. Not only have it written, but adorn it well with precious stones of great value.” That very hour his father gave orders. They brought him five hundred gold coins and precious stones, and he gave them to a goldsmith, who made the adornment for a Gospel they had had written. His father took it and gave it to his son Iōhannēs. Iōhannēs took it and rejoiced over it, and he studied in it with great earnestness of heart; and he kept watching for the monk, until he should come and go away with him.",
+    "After a few days the monk came, because of what they had agreed with each other. When Iōhannēs saw the monk, he rejoiced greatly and exulted, and greeted him with great joy. He said to him, “My lord father, I know the will of my parents and their love for me, my mother’s above all. If she hears anything of this kind about me, her tears will trouble me all the more. So I beseech you, let us find a way to go secretly, and do not let anyone know of our plan.” The monk said to him, “I will do it with you as you wish; and what you have longed for, the Lord will fulfil for you.”",
+    "Iōhannēs and the monk rose up and went away secretly. They came to the sea, looking for a ship to"
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲣⲉⲩⲁⲗⲉ ⲉ ⲣⲟϥ· ⲁⲩⲱ Ⲓⲱϩⲁⲛⲛⲏⲥ ⲁϥϣⲁϫⲉ ⲙⲛ̅",
+      "ⲡⲛⲉⲉϥ ⲙ̅ ⲡϫⲟⲓ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ϯⲡⲁⲣⲁⲕⲁⲗⲉⲓ",
+      "ⲙ̅ⲙⲟⲕ ⲡⲁ ⲥⲟⲛ ⲉ ⲧⲣⲕ̅ⲡⲉⲗⲕ̅ ⲧϩⲉⲙⲉ ⲛⲙ̅ⲙⲁⲛ· ϫⲉ",
+      "ⲕⲁⲥ ⲉⲕⲉϫⲓ ⲙ̅ⲙⲟⲛ ⲙ̅ ⲡⲉⲥⲛⲁⲩ ⲉ ⲧⲙⲟⲛⲏ ⲛ̅ ⲛⲉⲧ",
+      "ⲉⲙⲉⲩⲛ̅ⲕⲟⲧⲕ̅· ⲡⲛⲉⲉϥ ⲇⲉ ⲙ̅ ⲡϫⲟⲓ ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉ",
+      "ϩⲙⲟⲟⲥ ⲛⲏⲧⲛ̅ ϣⲁⲛⲧ ⲁⲟⲩⲧⲛ̅ ⲙ̅ ⲡⲁ ϫⲟⲓ̈ ⲛ̅ⲥⲕⲉⲩⲉ·",
+      "ⲁⲩⲱ ⲧⲛ̅ⲛⲁⲥϭⲏⲣ ϩⲙ̅ ⲡⲟⲩⲱϣ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲡⲉϫⲉ",
+      "Ⲓⲱϩⲁⲛⲛⲏⲥ ⲙ̅ ⲡⲛⲉⲉϥ ϫⲉ ⲙⲁⲧⲁⲙⲟⲓ ϫⲉ ⲟⲩⲏⲣ ⲧⲉ",
+      "⟦i⟧[Fol. 71a ⲣ̅ⲙ̅ⲁ̅]⟦/i⟧ ⲧⲉⲕϩⲙ̅ⲙⲉ· ⲡⲉϫⲉ ⲡⲛⲉⲉϥ | ⲛⲁϥ ϫⲉ ϣⲉ ⲛ̅ϩⲟⲗⲟⲕⲟⲧ-",
+      "ϯⲛⲟⲥ· ⲧⲉ ⲧϩⲙ̅ⲙⲉ ⲙ̅ ⲡⲁϫⲟⲓ ⁛—",
+      "Ⲧⲟⲧⲉ ⲡⲉϫⲉ ⲓ̅ⲱ̅ⲥ̅ ⲛⲁϥ ϫⲉ ϯⲛⲁⲧⲁⲁⲩ ⲛⲁⲕ· ⲛ̅ ⲧⲉⲣⲉ",
+      "ⲓ̅ⲱ̅ⲥ̅ ⲇⲉ ⲧⲁⲩⲉ ⲛⲁⲓ ⲉ ⲡⲛⲉⲉϥ· ⲁϥⲉⲓ ⲉ ⲡⲙⲁ ⲉⲧ ⲉⲣⲉ",
+      "ⲡⲥⲟⲛ ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ ϩⲓⲱⲱϥ· ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲡⲁ",
+      "ⲉⲓⲱⲧ ⲑⲉⲙⲉ ⲙ̅ ⲡϫⲟⲓ ⲟⲩⲛⲟϭ ⲧⲉ ⲁⲩⲱ ⲡⲉⲧ ϣ̅ϣⲉ",
+      "ⲉ ⲣⲟⲕ ⲡⲉ ⲉ ⲧⲣ ⲛ̅ⲃⲱⲕ ⲛⲁⲛ ⲧⲁⲭⲏ· ⲙⲏⲡⲟⲧⲉ ⲛ̅ⲥⲉ",
+      "ⲉⲓ ⲉϫⲱ ⲛ̅ⲥⲉⲥⲟⲩⲛⲉⲛ ⲛ̅ⲥⲉϭⲟⲡⲛ̅ ⲛ̅ⲧⲉ ⲟⲩϣⲓⲡⲉ ϣⲱⲡⲉ",
+      "ⲛⲁⲛ· ϫⲉ ⲁⲛⲡⲱⲧ ⲛ̅ϫⲓⲟⲩⲉ· ⲧⲟⲧⲉ ⲁϥⲃⲱⲕ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲡϥ̅ⲏⲓ ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅ ϣⲁ ⲧϥ̅ⲙⲁⲁⲩ· ⲡⲉϫⲁϥ ⲛⲁⲥ ϫⲉ",
+      "ϯⲥⲟⲡⲥⲡ̅ ⲙ̅ⲙⲟ ⲱ̅ ⲧⲁ ⲙⲉⲣⲓⲧ ⲙ̅ⲙⲁⲁⲩ· ϯⲥⲟⲟⲩⲛ",
+      "ϫⲉ ⲁⲣϫⲱⲕ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲁⲟⲩⲱϣ ⲧⲏⲣⲟⲩ· ⲕⲉ ⲟⲩⲁ",
+      "ⲛ̅ⲟⲩⲱⲧ ⲡⲉ ϯϣⲁⲁⲧ ⲙ̅ⲙⲟϥ· ⲉⲩϣⲟⲩϣⲟⲩ ⲛⲁⲛ ⲡⲉ",
+      "ϩⲓ ⲟⲩⲥⲟⲡ· ⲛ̅ⲧⲟⲥ ⲇⲉ ⲡⲉϫⲁⲥ ⲛⲁϥ ϫⲉ ϩⲱⲃ ⲛⲓⲙ ⲉⲧ",
+      "ⲕ̅ⲟⲩⲁϣϥ̅ ⲡⲁ ϣⲏⲣⲉ ⲁⲓⲧⲉⲓ ⲙ̅ⲙⲟϥ ⲛⲁⲕ ⲛ̅ⲧⲟⲟⲧ·",
+      "ⲁⲩⲱ ⲁⲛⲟⲕ ϯⲛⲁϫⲟⲕϥ̅ ⲛⲁⲕ ⲉⲃⲟⲗ· ⲡⲉϫⲉ ⲓ̅ⲱ̅ⲥ̅ ⲛ",
+      "ⲧϥ̅ⲙⲁⲁⲩ ϫⲉ ⲧⲣ̅ⲥⲟⲟⲩⲛ ϫⲉ ⲛ̅ϣⲏⲣⲉ ϣⲏⲙ ⲧⲏⲣⲟⲩ ⲉⲧ",
+      "ⲛⲙ̅ⲙⲁⲓ ϩⲛ̅ ⲧⲉⲥⲭⲟⲗⲏ ⲛ ⲟⲩⲥⲟⲡ ⲛ̅ ⲟⲩⲱⲧ ⲁⲛ ⲡⲉ·",
+      "ⲟⲩⲇⲉ ⲛ̅ ⲥⲛⲁⲩ ⲁⲛ ⲛⲉ· ⲛ̅ⲧⲁⲩⲁⲣⲓⲥⲧⲁ ⲙ̅ⲙⲟⲓ ϩⲙ̅",
+      "ⲡⲉⲧⲛ̅ⲧⲁⲁⲩ· ⲉⲓⲟⲩⲱⲙ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉⲩⲛ̅ⲕⲁ ⁛— ⲁⲛⲟⲕ",
+      "ϩⲱⲱⲧ ⲛⲉ ⲙⲛ̅ ⲗⲁⲁⲩ ϣⲟⲟⲡ ⲛⲁⲓ ⲉ ⲧⲣⲁ ⲉⲓⲣⲉ ⲛⲙ̅ⲙⲁⲩ",
+      "⟦i⟧[Fol. 71b ⲣ̅ⲙ̅ⲃ̅]⟦/i⟧ ⲛ̅ ⲧϣⲃ̅ⲃⲓⲱ ⲛ̅ ⲛⲉ ⲛ|ⲧⲁⲩⲁⲁⲩ ⲛⲁⲓ· ⲁⲩⲱ ⲙ̅ ⲡϣⲓⲡⲉ",
+      "ⲕⲱ ⲙ̅ⲙⲟⲓ̅ ⲁⲛ ⲛ̅ⲕⲉ ⲥⲟⲡ ⲉ ⲧⲣⲁ ⲃⲱⲕ ⲉ ⲧⲉⲥⲭⲟⲗⲁⲥ-",
+      "ϯⲕⲏ ⲉ ⲧⲃⲉ ⲡⲉⲓ ϩⲱⲃ· ⲡⲉϫⲉ ⲧϥ̅ⲙⲁⲁⲩ ⲛⲁϥ· ϫⲉ",
+      "ⲡⲉⲧⲉ ⲕⲟⲩⲁϣϥ̅ ϯⲛⲁⲁⲁϥ ⲛⲙ̅ⲙⲁⲕ· ⲣ̅ϣⲁⲛ ⲡⲉⲕⲉⲓⲱⲧ",
+      "ⲉⲓ ⲉ ϩⲟⲩⲛ ⲙ̅ ⲡⲛⲁⲩ ⲙ̅ ⲙⲉⲉⲣⲉ ϯⲛⲁ ⲧⲣⲉ ϥⲧⲁⲁϥ"
+     ]
+    }
+   ],
+   "ours": [
+    "take them on board. Iōhannēs spoke with the ship’s captain, saying, “I beg you, my brother, to take us on the ship with you, so that you may carry the two of us to the monastery of the Sleepless.” The captain said to them, “Wait until I unload my ship’s cargo, and we will set sail by the will of God.” Iōhannēs said to the captain, “Tell me what your fare is.” The captain said to him, “The fare of my ship is a hundred gold coins.” Then Iōhannēs said to him, “I will give them to you.”",
+    "When Iōhannēs had said this to the captain, he came to the place where the monk was and said to him, “My father, the fare of the ship is large; and what you must do is see that we go quickly, lest they come upon us, recognise us and seize us, and shame befall us because we have run away in secret.”",
+    "Then Iōhannēs went into his house to his mother. He said to her, “I beg you, my beloved mother — I know that you have granted all my wishes — there is just one more thing I lack, and they all boast of it to us (?).” She said to him, “Whatever you want, my son, ask me for it, and I will do it for you.” Iōhannēs said to his mother, “You know that all the boys who are with me at the school have, not once or twice but many times, given me a meal from what they have, and I eat of their food. But I have nothing to repay them with for what they have done for me, and shame will not let me go back to the school because of it.” His mother said to him, “What you wish I will do for you. When your father comes in at noon, I will have him give it"
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲁⲕ ϫⲉ ⲕⲁⲥ ⲉⲕⲛⲁⲉⲓⲣⲉ ⲙ̅ ⲡⲉⲕⲟⲩⲱϣ ⲛ̅ ϩⲏⲧϥ̅ ⲙⲛ̅",
+      "ⲛⲉⲕϣⲃⲏⲣ· ⲧⲟⲧⲉ ⲛ ⲧⲉⲣⲉ ⲡⲉϥⲉⲓⲱⲧ ⲉⲓ ⲉ ϩⲟⲩⲛ ⲙ̅",
+      "ⲡⲛⲁⲩ ⲙ̅ ⲙⲉⲉⲣⲉ· ⲁⲥϫⲱ ⲉ ⲣⲟϥ ⲛ̅ ϩⲱⲃ ⲛⲓⲙ ⲛ̅ⲧⲁ",
+      "ⲓ̅ⲱ̅ⲥ̅ ϫⲟⲟⲩ ⲛⲁⲥ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲁϥⲟⲩⲱϣⲃ̅·",
+      "Ⲡⲉϫⲁϥ ϫⲉ ⲡⲉⲧϥ̅ⲟⲩⲁϣϥ̅ ⲧⲏⲣϥ̅ ϯⲛⲁⲧⲁⲁϥ ⲛⲁϥ· ⲁⲗⲗⲁ",
+      "ⲙⲁⲣⲛ̅ⲧϣ̅ ⲟⲩϩⲙ̅ϩⲁⲗ ⲉ ⲣⲟϥ ⲛϥ̅ⲣⲟⲉⲓⲥ ⲉ ⲣⲟϥ ϫⲉ",
+      "ⲟⲩϣⲏⲣⲉ ϣⲏⲙ ⲡⲉ· ⲙⲏⲡⲟⲧⲉ ⲛϥ̅ⲧⲁⲕⲟⲟⲩ· ϩⲛ̅ ϩⲉⲛ-",
+      "ϩⲃⲏⲩⲉ ⲉⲩϩⲟⲟⲩ· ⲁϥⲣ̅ⲁⲛⲁⲩ ⲇⲉ ⲛ̅ϭⲓ ⲡϣⲁϫⲉ ⲁⲩ-",
+      "ⲙⲟⲩⲧⲉ ⲉ ⲡⲉⲩϣⲏⲣⲉ ⲓ̅ⲱ̅ⲥ̅ ⲁⲩϯ ⲛⲁϥ ⲛ̅ ⲛ̅ⲛⲟⲩⲃ·",
+      "Ⲁⲩⲱ ⲁⲩⲧⲉϣ ⲡϩⲙ̅ϩⲁⲗ ⲉ ⲣⲟϥ· ⲛ̅ ⲧⲉⲣ ϥ̅ϫⲓ ⲛ̅ ⲛ̅ⲛⲟⲩⲃ",
+      "ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅ ⲁϥⲉⲓ ⲉ ⲡⲙⲁ ⲉⲧ ⲉⲣⲉ ⲡⲙⲟⲛⲟⲭⲟⲥ ⲛ̅ ϩⲏⲧϥ̅·",
+      "ⲛ̅ⲧⲟϥ ⲙⲛ̅ ⲡϩⲙ̅ϩⲁⲗ ⲉⲧ ⲙⲟⲟϣⲉ ⲛⲙ̅ⲙⲁϥ ⲡⲉϫⲁϥ",
+      "ⲛⲁϥ ϫⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲛ̅ⲥⲟⲛ ⲡⲉⲓ ϩⲙ̅ϩⲁⲗ ⲉⲧ ⲕ̅ⲛⲁⲩ ⲉ",
+      "ⲣⲟϥ ⲡⲱⲓ | ⲡⲉ· ⲁⲣⲓ ⲧⲁⲅⲁⲡⲏ ⲛⲅ̅ ⲕⲁⲁϥ ϩⲁϩⲧⲏⲕ ⟦i⟧[Fol. 72a ⲣ̅ⲙ̅ⲅ̅]⟦/i⟧",
+      "ⲛⲧⲁⲃⲱⲕ ⲉ ⲡⲙⲁ ⲛ̅ ⲛⲁϣⲃⲏⲣ ⲧⲁϣⲓⲛⲉ ⲉ ⲃⲟⲗ ϩⲓ",
+      "ⲧⲟⲟⲧϥ̅ⲩ ϫⲉ ⲉⲩⲛⲏⲩ ϣⲁ ⲣⲟⲓ ⲧⲛⲁⲩ· ⲧⲟⲧⲉ ⲁϥⲉⲓⲙⲉ",
+      "ⲛ̅ϭⲓ ⲡϩⲗ̅ⲗⲟ ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ ϫⲉ ⲉϥϣⲁϫⲉ ⲛⲙ̅ⲙⲁϥ ⲉ",
+      "ⲧⲃⲉ ⲡⲛⲉⲉϥ ⲙ̅ ⲡϫⲟⲓ· ⲁⲗⲗⲁ ⲛ̅ⲧⲁϥⲟⲩⲱϣ ⲉⲡⲟⲟⲛϥ̅ ⟦i⟧(?)⟦/i⟧",
+      "ⲉ ⲧⲃⲉ ⲡϩⲙ̅ϩⲁⲗ ⲉⲧ ⲙⲟⲟϣⲉ ⲛⲙ̅ⲙⲁϥ· ⲓ̅ⲱ̅ⲥ̅ ⲇⲉ ⲁϥϫⲓ",
+      "ⲙ̅ ⲡϣⲉ ⲛ̅ϩⲟⲗⲟⲕⲟⲧϯⲛⲟⲥ ⲁϥⲉⲓ ⲉ ⲡⲙⲁ ⲙ̅ ⲡⲛⲟϭ ⲛ̅",
+      "ⲛⲉⲉϥ ⲙ̅ ⲡϫⲟⲓ· ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ϯⲥⲟⲡⲥⲡ̅ ⲙ̅ⲙⲟⲕ",
+      "ⲡⲁ ϫⲥ̅ ⲛ̅ⲥⲟⲛ ϫⲉ ⲕⲁⲥ ⲉⲕⲉⲥⲃ̅ⲧⲉ ⲡϫⲟⲓ ⲉ ⲃⲟⲗ·",
+      "ⲛ̅ⲧⲛ̅ⲃⲱⲕ ⲛⲁⲛ ϩⲛ̅ ⲟⲩϭⲉⲡⲏ· ⲁⲛⲟⲕ ⲙⲛ̅ ⲡⲁ ⲥⲟⲛ·",
+      "ⲡⲛⲉⲉϥ ⲇⲉ",
+      "Ⲛ̅ ⲧⲉⲣ ϥ̅ⲥⲱⲧⲙ̅ ⲉ ⲛⲁⲓ ϫⲉ ⲉϥⲟⲩⲱϣ ⲉ ⲃⲱⲕ ⲛⲁϥ",
+      "ⲛ̅ϫⲓⲟⲩⲉ· ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̅ϭⲓ ⲡⲛⲉⲉϥ ϫⲉ ⲁⲓⲟⲩⲱ",
+      "ⲉⲓⲥⲟⲃⲧⲉ ⲙ̅ ⲡⲁϫⲟⲓ· ⲁⲩⲱ ⲁⲓⲟⲩⲱ ⲉⲓϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲕ",
+      "ⲛ̅ⲕⲉ ⲥⲟⲡ ϫⲉ ⲧϩⲉⲙⲉ ⲙ̅ ⲡⲁ ϫⲟⲓ ⲟⲩⲛⲟϭ ⲧⲉ· ⲁⲗⲗⲁ",
+      "ⲉϣⲱⲡⲉ ϣⲁⲕϭⲱ ⲙ̅ ⲡⲉⲓ ⲙⲁ· ϣⲁⲛⲧⲁⲧⲁⲗⲉ ⲡⲁⲩⲉⲓⲛ",
+      "ⲉ ⲡϫⲟⲓ ϣⲁⲓⲧⲁⲗⲱⲧⲛ̅·",
+      "Ⲡⲉϫⲉ ⲓ̅ⲱ̅ⲥ̅ ϫⲉ ⲁⲓⲟⲩⲱ ⲉⲓϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲕ ϫⲉ ϣⲁⲓϯ",
+      "ⲧϩⲏⲙⲉ ⲛⲁⲕ ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧⲁⲕϫⲟⲟⲥ· ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲇⲉ",
+      "ⲁϥⲉⲓⲛⲉ ⲉ ⲃⲟⲗ ⲙ̅ ⲡϣⲉ ⲛ̅ϩⲟⲗⲟⲕⲟⲧϯⲛⲟⲥ ⲛ̅ⲧⲟⲟⲧϥ̅",
+      "ⲉϥⲣⲁϣⲉ ⲉⲙⲁⲧⲉ· ⲁϥⲧⲁⲁϥ ⲛⲁϥ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "to you, so that you can do what you wish with your friends.”",
+    "So when his father came in at noon, she told him everything Iōhannēs had said to her. He answered, “Whatever he wants, I will give him. But let us assign a servant to keep an eye on him, for he is a young boy, lest he waste it on bad things.” They agreed; they called their son Iōhannēs and gave him the gold, and assigned the servant to him.",
+    "When Iōhannēs had received the gold, he came to the place where the monk was, with the servant walking beside him. He said to him, “My lord brother, this servant you see is mine. Do me the kindness of keeping him with you, while I go to my friends and ask them when they will come to me.” The old monk understood that he was talking to him about the ship’s captain, and that he wanted to get away (?) from the servant who was walking with him.",
+    "Iōhannēs took the hundred gold coins and came to the master of the ship. He said to him, “I beg you, my lord brother, get the ship ready, so that we may leave secretly, my brother and I.” When the captain heard that he wanted to leave secretly, he said to him, “I have my ship ready already; and I told you before that the fare of my ship is large. But if you will wait here until I have loaded the cargo, I will take you on board.” Iōhannēs said, “I have told you already that I will give you the fare you asked.” At once he brought out the hundred gold coins, rejoicing greatly, and gave them to him, saying,"
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 72b ⲣ̅ⲙ̅ⲇ̅]⟦/i⟧ ⲛⲉ ⲛⲧⲁⲕⲧⲁⲙⲟⲓ | ⲉ ϩⲟⲩⲟ ⲉ ⲛⲁⲓ ϣⲁⲓⲧⲁⲁⲩ ⲛⲁⲕ·",
+      "ⲁⲛⲁⲩ ϭⲉ",
+      "Ⲧⲉⲛⲟⲩ ⲉϣⲱⲡⲉ ⲡⲁⲏⲣ ⲕⲉⲣⲁ ⲕⲁⲧⲁ ⲣⲟⲕ ⲁⲣⲓⲥ ⲛⲙ̅ⲙⲁⲛ",
+      "ⲉ ⲧⲃⲉ ⲡⲛⲟⲩⲧⲉ· ⲛⲅ̅ ⲥⲉⲧ ⲡϫⲟⲓ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩϭⲉⲡⲏ",
+      "ⲛ̅ⲧⲛ̅ⲃⲱⲕ ⲛⲁⲛ ⲛ̅ϫⲓⲟⲩⲉ· ⲡⲛⲉⲉϥ ⲇⲉ ⲙ̅ ⲡϫⲟⲓ ⲛ̅ ⲧⲉⲣ ϥ̅",
+      "Ⲥⲱⲧⲙ̅ ⲉ ⲛⲁⲓ· ⲁϥϫⲓ ⲙ̅ ⲡϣⲉ ⲛ̅ϩⲟⲗⲟⲕⲟⲧϯⲛⲟⲥ ⲛ̅ ⲧⲟⲧϥ̅",
+      "ⲉϥⲣⲁϣⲉ ⲉⲙⲁⲧⲉ· ⲡⲉϫⲁϥ ⲛ̅ ⲓ̅ⲱ̅ⲥ̅· ϫⲉ ⲃⲱⲕ ⲁⲛⲓ",
+      "ⲡⲉⲕϣⲃⲏⲣ ⲛⲅ̅ⲉⲓ· ⲉϣⲱⲡⲉ ⲡⲟⲩⲱϣ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲡⲉ",
+      "ϯⲛⲁϥⲓ ⲙ̅ ⲡⲉⲧⲛ̅ⲣⲟⲟⲩϣ ⲕⲁⲗⲱⲥ· ⲁϥⲕⲟⲧϥ̅",
+      "Ⲛ̅ϭⲓ ⲓⲱϩⲁⲛⲛⲏⲥ· ⲁϥⲧⲁⲙⲉ ⲡⲥⲟⲛ ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ ⲉ ϩⲱⲃ",
+      "ⲛⲓⲙ ⲛ̅ⲧⲁϥϣⲱⲡⲉ ⲙ̅ⲙⲟϥ·",
+      "Ⲙⲛ̅ⲛ̅ⲥⲁ ⲕⲉ ϩⲟⲟⲩ ⲇⲉ ⲥⲛⲁⲩ ⲡⲉϫⲉ ⲓ̅ⲱ̅ⲥ̅ ⲙ̅ ⲡⲙⲟⲛⲟⲭⲟⲥ·",
+      "ϫⲉ ⲧⲱⲟⲩⲛ ⲛ̅ⲧⲛ̅ⲃⲱⲕ ⲉϫⲛ̅ ⲑⲁⲗⲗⲁⲥⲁ· ⲉⲡⲉⲓ ⲇⲏ ⲡⲁⲓ",
+      "ⲡⲉ ⲡⲉϩⲟⲟⲩ ⲉ ϯⲛⲁⲥⲃ̅ⲧⲉ ⲡⲁⲣⲓⲥⲧⲟⲛ ⲉ ⲛⲁϣⲃⲏⲣ·",
+      "ⲉⲓⲟⲩⲱϣ ⲅⲁⲣ ⲉ ⲕⲱⲧⲉ ⲛ̅ⲥⲁ ⲟⲩϣⲏⲙ ⲛ̅ⲧⲃ̅ⲧ̅ ⲛⲁⲩ·",
+      "ⲁⲩⲉⲓ ⲇⲉ ⲉϫⲛ̅ ⲑⲁⲗⲗⲁⲥⲁ ϩⲙ̅ ⲡⲟⲩⲱϣ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲁϥⲉⲓ ⲛ̅ϭⲓ ⲟⲩⲧⲏⲩ ⲉⲛⲁⲛⲟⲩϥ· ⲁϥⲃⲱⲕ ⲛ̅ϭⲓ ⲡⲛⲉⲉϥ",
+      "ⲙ̅ⲡϫⲟⲓ ⲁϥⲁϩⲉ ⲣⲁⲧϥ̅ ⲛ̅ⲥⲁ ⲡⲉⲓ ⲥⲁ ⲙ̅ ⲡϫⲟⲓ ⲛ̅ ⲟⲩ-",
+      "ⲕⲟⲩⲓ· ⲁϥϩⲙⲟⲟⲥ ⲁϥϫⲱⲣⲙ̅ ⲟⲩⲃⲉ ⲓⲱⲁⲛⲛⲏⲥ ⲙⲛ̅",
+      "ⲡⲕⲉ ⲙⲟⲛⲟⲭⲟⲥ ϫⲉ ⲧⲱⲟⲩⲛ ⲁⲙⲏⲓⲧⲛ̅ ⲁⲗⲱⲧⲛ̅· ⲉⲛⲉⲩ",
+      "ϣⲧⲣ̅ⲧⲱⲣ ⲅⲁⲣ ⲉⲩⲟⲩⲱϣ ⲙ̅ ⲡⲱⲣϫ̅ ⲉ ⲡϩⲙ̅ϩⲁⲗ ⲛ̅ⲥⲉ-",
+      "⟦i⟧[Fol. 73a ⲣ̅ⲙ̅ⲉ̅]⟦/i⟧ ⲕⲁⲁϥ ⲛ̅ⲥⲱⲟⲩ ⲙ̅ⲡ ⲟⲩ|ϭⲛ̅ ⲑⲉ· ⲓ̅ⲱ̅ⲥ̅ ⲇⲉ ⲡⲉϫⲁϥ ⲙ̅",
+      "ⲡϩⲙ̅ϩⲁⲗ ⲉⲧ ⲙⲟⲟϣⲉ ⲛⲙ̅ⲙⲁϥ ϫⲉ ⲧⲱⲟⲩⲛ ⲛⲅ̅ ⲃⲱⲕ",
+      "ⲉ ⲡⲡⲁⲗⲗⲁϯⲟⲛ ϩⲁϩⲧⲛ̅ ⲛⲉⲥⲭⲟⲗⲁⲥϯⲕⲟⲥ ⲛⲅ̅ ⲛⲁⲩ",
+      "ϫⲉ ⲁⲩⲥⲱⲟⲩϩ ⲧⲏⲣⲟⲩ ⲛⲅ̅ ⲉⲓ ⲛⲅ̅ ⲧⲁⲙⲟⲓ ϩⲛ̅ ⲟⲩⲥⲉⲡⲏ",
+      "ⲉⲓⲥ ϩⲏⲏⲧⲉ ϯϭⲱϣⲧ̅ ⲉ ⲃⲟⲗ ϩⲏⲧⲕ̅· ⲁϥⲃⲱⲕ ⲇⲉ ⲛ̅ϭⲓ",
+      "ⲡϩⲙ̅ϩⲁⲗ·",
+      "Ⲛ̅ⲧⲟⲟⲩ ⲇⲉ ϩⲱⲟⲩ ⲁⲩⲧⲁⲗⲟⲟⲩ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁⲩϭⲉⲩ ⲡϫⲟⲓ",
+      "ⲉ ⲃⲟⲗ ⲁⲩⲉⲓ ⲉ ⲧⲙⲟⲛⲏ ϩⲙ̅ ⲡⲟⲩⲱϣ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲁϥⲕⲧⲟϥ ⲇⲉ",
+      "Ⲛ̅ϭⲓ ⲡϩⲙ̅ϩⲁⲗ ⲉϫⲛ̅ ⲑⲁⲗⲗⲁⲥⲁ ⲙ̅ⲡ ⲉϥϩⲉ ⲉ ⲣⲟⲟⲩ ⲁϥ-",
+      "ϣⲧⲟⲣⲧⲣ̅ ⲉⲙⲁⲧⲉ ϩⲙ̅ ⲡϥ̅ϩⲏⲧ ϫⲉ ⲁⲣⲁ ⲧⲁⲡⲱⲧ ⲛ̅ⲧⲁ",
+      "ⲧⲙ̅ ⲧⲁⲙⲉ ⲡⲁ ϫⲥ̅",
+      "Ⲉⲓⲧⲁ ⲡⲉϫⲁϥ ⲟⲛ ϫⲉ ⲉⲓⲣ̅ ϩⲟⲧⲉ ⲙⲏⲡⲟⲧⲉ ⲛ̅ⲥⲉⲕⲱⲧⲉ ⲛ̅ⲥⲱⲓ"
+     ]
+    }
+   ],
+   "ours": [
+    "“More than what you asked of me I will give you. See now, if the wind is with you, do this for us for God’s sake: put out the ship secretly, and let us go.” When the captain heard this, he took the hundred gold coins from him, rejoicing greatly, and said to Iōhannēs, “Go, bring your friend and come. If it is God’s will, I will take good care of you.” Iōhannēs went back and told the monk everything that had happened.",
+    "Two days later Iōhannēs said to the monk, “Get up, let us go down to the sea; for today is the day I am to give my friends their meal, and I want to look for some fish for them.” By the will of God they came to the sea. A good wind came up. The captain went and stood a little way off on this side of the ship; he sat down and beckoned to Iōhannēs and the other monk, “Get up, come on board!” For they were anxious, wanting to get away from the servant and leave him behind, and had found no way to do it.",
+    "But Iōhannēs said to the servant who was walking with him, “Get up and go to the palace, near the students, and see whether they have all gathered; then come and tell me quickly. Look, I will wait for you here.” The servant went off. At once they went on board, cast off the ship, and by the will of God came to the monastery.",
+    "The servant came back to the sea and did not find them, and he was greatly troubled in his heart: “Shall I run away without telling my master?” Then he said again, “I am afraid they will search for me"
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ⲥⲉϩⲉ ⲉ ⲣⲟⲓ ⲛ̅ⲥⲉⲉⲓⲣⲉ ⲛⲁⲓ ⲛ̅ϩⲉⲛⲛⲟϭ ⲙ̅ ⲡⲉⲑⲟⲟⲩ·",
+      "ⲁⲗⲗⲁ ϯⲛⲁⲃⲱⲕ ⲧⲁⲧⲁⲙⲉ ⲛⲁϫⲓⲥⲟⲟⲩⲉ ⲁⲣⲏⲩ ⲥⲉⲛⲁ-",
+      "ⲕⲱⲧⲉ ⲛ̅ⲥⲱϥ ⲛ̅ⲧⲟⲟⲧ· ⲁⲛⲟⲕ ⲇⲉ ⲛ̅ⲧⲁϣⲱⲡⲉ ⲛ̅ ⲁⲧ",
+      "ⲣⲟⲟⲩϣ ⲁⲩⲱ ⲛ̅ⲣⲙ̅ϩⲉ",
+      "Ⲛ̅ ⲧⲉⲣⲉ ⲥⲥⲱⲧⲙ̅ ⲇⲉ ⲉ ⲛⲁⲓ ⲛ̅ϭⲓ ⲧϥ̅ⲙⲁⲁⲩ ⲁⲥⲡⲱϩ ⲛ̅",
+      "ⲛⲉⲥϩⲟⲓⲧⲉ· ⲁⲩⲱ ⲁⲥⲧⲁⲗⲉ ⲉⲓⲁⲧⲛ̅ ⲉϫⲛ̅ ⲧⲉⲥⲁⲡⲉ· ⲁⲥ-",
+      "ⲣⲓⲙⲉ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲣⲓⲙⲉ· ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲟⲩⲟⲓ",
+      "ⲛⲁⲓ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ϣⲏⲣⲉ ⲓⲱϩⲁⲛⲛⲏⲥ· ⲟⲩ ⲡⲉ ⲛⲧⲁϥ-",
+      "ϣⲱⲡⲉ ⲙ̅ⲙⲟⲕ ⲡⲁ ϣⲏⲣⲉ ⲧϩⲟⲗϭ̅ ⲟⲩⲟⲓ ⲛⲁⲓ ⲡⲁ ϣⲏⲣⲉ",
+      "ϫⲉ ⲁⲩϣⲟⲛ̅ⲧ̅ ⲉ ⲡⲉⲕϩⲟ ⲱ̅ ⲓ̅ⲱ̅ⲥ̅ ⲡⲁ ϣⲏⲣⲉ | ⲙ̅ ⲙⲉⲣⲓⲧ· ⟦i⟧[Fol. 73b ⲣ̅ⲙ̅ⲋ̅]⟦/i⟧",
+      "ⲟⲩⲟⲓ ⲛⲁⲓ ⲛⲓⲙ ⲡⲉ ⲛⲧⲁϥϥⲓ ⲙ̅ ⲡⲁ ϩⲏⲃⲥ̅ ⲛ̅ ϩⲏⲧ· ⲛ̅",
+      "ϯⲥⲟⲟⲩⲛ ⲁⲛ·",
+      "Ⲟⲩⲟⲓ ⲛⲁⲓ ⲛⲓⲙ ⲡⲉ ⲛⲧⲁϥϥⲓ ⲙ̅ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ϣⲏⲣⲉ",
+      "ⲡⲙⲉⲣⲓⲧ ⲛ̅ⲧⲁ ⲯⲩⲭⲏ ⁛— ⲱ̅ ⲓ̅ⲱ̅ⲥ̅",
+      "Ⲡⲁ ϣⲏⲣⲉ ⲙ̅ ⲙⲉⲣⲓⲧ· ⲱ̅ ⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ ⲛⲁⲃⲁⲗ· ⲁⲓϫⲟⲟⲩⲕ",
+      "ⲉ ⲧⲃⲉ ⲟⲩ ⲥⲟⲫⲓⲁ· ⲙ̅ ⲡⲉⲓ ϩⲉ ⲉ ⲡⲧⲱϣ ⲛ̅ⲧⲁϥϣⲱⲡⲉ",
+      "ⲙ̅ⲙⲟⲕ",
+      "Ⲟⲩⲟⲓ ⲛⲁⲓ ⲡⲁ ϣⲏⲣⲉ ⲉⲧ ϩⲟⲗϭ̅ ⲛ̅ⲛⲁϩⲣⲛ̅ ⲟⲩⲟⲛ ⲛⲓⲙ·",
+      "ⲟⲩⲟⲓ ⲛⲁⲓ ⲡⲁ ϣⲏⲣⲉ ⲉⲧϩⲟⲗϭ̅ ⲡⲁ ⲡⲉⲓ ϩⲟ ⲉⲧ ⲙⲉϩ ⲛ̅",
+      "ⲣⲁϣⲉ ⲛⲓⲙ·",
+      "Ⲟⲩⲟⲓ ⲛⲁⲓ ⲡⲁⲧⲑⲓⲕⲱⲛ ⲛ̅ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ· ⲟⲩⲟⲓ ⲛⲁⲓ ⲱ̅ ⲡⲉ",
+      "ϯⲛⲁⲁϥ ϫⲓⲛ ⲙ̅ⲡⲟⲟⲩ ⲉ ⲃⲟⲗ· ⲛ̅ ⲧⲉⲓ ϩⲉ ⲇⲉ ⲟⲛ ⲡⲉϥⲕⲉ",
+      "ⲉⲓⲱⲧ ⲁϥⲣⲓⲙⲉ· ϩⲛ̅ ⲟⲩⲁϣⲁϩⲟⲙ· ⲙⲛ̅ ⲟⲩⲕⲙ̅ⲕⲁϩ",
+      "ⲛ̅ ϩⲏⲧ· ⲉϥϫⲓϣⲕⲁⲕ ⲉ ⲃⲟⲗ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲟⲩ",
+      "ⲡⲉ ⲛⲧⲁϥϣⲱⲡⲉ ⲙ̅ⲙⲟⲕ ⲱ̅ ⲡⲁ ⲙⲉⲣⲓⲧ ⲛ̅ ϣⲏⲣⲉ ⲛ̅",
+      "ϯⲥⲟⲟⲩⲛ ⲁⲛ ⲉ ⲡⲉ ⲛⲧⲁϥϣⲱⲡⲉ ⲙ̅ⲙⲟⲕ ϩⲛ̅ ⲟⲩϭⲉⲡⲏ·",
+      "ⲛ̅ ⲧⲉⲣ ⲟⲩϫⲱⲕ ⲉ ⲃⲟⲗ ⲛ̅ϭⲓ ⲡⲥⲁϣϥ̅ ⲛ̅ϩⲟⲟⲩ ⲛ̅ϩⲏⲃⲉ·",
+      "ⲉⲣⲉ ⲧⲡⲟⲗⲓⲥ ⲧⲏⲣⲥ̅ ⲣ̅ ϩⲏⲃⲉ ⲛⲙ̅ⲙⲁⲩ· ⲧⲟⲧⲉ ⲡⲉϥⲉⲓⲱⲧ",
+      "ⲁϥⲧⲱⲟⲩⲛ ⲁϥⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲡⲁⲗⲗⲁϯⲟⲛ ⲁϥⲧⲁⲙⲉ",
+      "ⲡⲣ̅ⲣⲟ ⲉ ϩⲱⲃ ⲛⲓⲙ ⲛ̅ⲧⲁⲩϣⲱⲡⲉ· ⲁⲩⲱ ⲁϥⲡⲁⲣⲁⲕⲁⲗⲉⲓ",
+      "ⲙ̅ⲙⲟϥ ⲉ ⲧⲣ ϥ̅ⲧⲛ̅ⲛⲟⲟⲩ ⲛ̅ ⲟⲩⲕⲉⲗⲉⲩⲥⲓⲥ ⲉ ⲃⲟⲗ ϩⲙ̅",
+      "ⲙⲁ ⲛⲓⲙ ⲛ̅ⲧⲉ ⲧⲉϥ|ⲙⲛ̅ⲧⲉⲣⲟ ϫⲉ ⲕⲁⲥ ⲉⲩⲉϣⲓⲛⲉ ⲉ ⟦i⟧[Fol. 74a ⲣ̅ⲙ̅ⲍ̅]⟦/i⟧",
+      "ⲧⲃⲏⲏⲧϥ̅ ⲙⲉϣⲁⲕ ⲛ̅ⲥⲉϩⲉ ⲉ ⲣⲟϥ· ⲛ̅ ⲧⲉⲣⲉ ⲡⲣ̅ⲣⲟ ⲇⲉ",
+      "Ⲥⲱⲧⲙ̅ ⲉ ⲛⲁⲓ ⲁϥⲗⲩⲡⲏ ⲉⲙⲁⲧⲉ ϩⲛ̅ ⲟⲩ ⲙ̅ⲕⲁϩ ⲛ̅ϩⲏⲧ ϫⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "and find me and do me great harm. No, I will go and tell my masters. They will ask me what happened to him; and I will be free of worry and free indeed.”",
+    "When his mother heard these things, she tore her garments and put dust on her head, and wept with a great weeping, saying, “Woe is me, my beloved son Iōhannēs! What has happened to you, my sweet son? Woe is me, my son, for they have taken your face from me (?), O Iōhannēs, my beloved son! Woe is me, who has taken the lamp of my heart? I do not know. Woe is me, who has taken my beloved son, the beloved of my soul? O Iōhannēs, my beloved son, O light of my eyes, I sent you to learn a little wisdom, not for the fate that has befallen you. Woe is me, my son, sweeter than anyone; woe is me, my sweet son, whose face was full of every joy. Woe is me, image of the angels; woe is me, what shall I do from this day on?”",
+    "In the same way his father too wept, with sighing and grief of heart, crying aloud, “What has happened to you, my beloved son? I do not know what has happened to you so suddenly.” When the seven days of mourning were over — and the whole city mourned with them — his father rose and went into the palace and told the emperor everything that had happened. He begged him to send out an order to every place in his empire, so that they might search for him, in case they might find him. When the emperor heard these things, he was deeply grieved at heart, for"
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛϥ̅ⲙⲉ ⲙ̅ⲙⲟϥ ⲉⲙⲁⲧⲉ ⲉ ⲧⲃⲉ ⲧϥ̅ⲙⲛ̅ⲧⲥⲁⲓⲉ· ⲙⲛ̅ ⲧϥ̅-",
+      "ⲉⲡⲓⲥⲧⲏⲙⲉⲓ· ⲁⲩⲱ ϫⲉ ⲛϥ̅ⲟⲩⲱⲙ ⲛⲙ̅ⲙⲁϥ ϩⲓϫⲛ̅",
+      "ⲛ̅ⲧⲉϥⲧⲣⲁⲡⲉⲍⲁ· ⲉ ⲧⲃⲉ ⲡϥ̅ⲛⲟϭ ⲛ̅ⲟⲩⲱϣ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲣⲟϥ· ⲧⲟⲧⲉ ⲡⲣ̅ⲣⲟ",
+      "Ⲁϥⲧⲛ̅ⲛⲟⲟⲩ ⲛ̅ ⲟⲩⲕⲉⲗⲉⲩⲥⲓⲥ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲙⲁ ⲛⲓⲙ ⲛ̅",
+      "ϩⲉⲛⲙⲁⲧⲟⲓ ⲉ ⲧⲣⲉ ⲩϣⲓⲛⲉ ⲛ̅ⲥⲱϥ ⲁⲩⲱ ⲁⲩⲕⲱⲧⲉ",
+      "ϩⲙ̅ ⲙⲁ ⲛⲓⲙ ⲙ̅ⲡ ⲟⲩϩⲉ ⲉ ⲣⲟϥ ⲁⲩⲕⲟⲧⲟⲩ ⲉ ⲡⲡⲁⲗ-",
+      "ⲗⲁϯⲟⲛ ⁛—",
+      "Ⲛⲉϥⲉⲓⲟⲟⲧⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣ ⲟⲩϩⲓⲥⲉ ⲉⲩⲕⲱⲧⲉ ⲛ̅ⲥⲱϥ ⲙ̅ⲡ",
+      "ⲟⲩϩⲉ ⲉ ⲣⲟϥ ⲁⲩϯ ⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲓ̅ⲱ̅ⲥ̅ ⲇⲉ ⲁϥⲉⲓ",
+      "ⲡⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ ⲛ̅ⲧⲟϥ ⲙⲛ̅ ⲡⲕⲉ ⲙⲟⲛⲟⲭⲟⲥ ⲉⲧ",
+      "ⲙⲟⲟϣⲉ ⲛⲙ̅ⲙⲁϥ· ⲁϥϥⲓ ⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̅ ⲛⲟⲩⲃ",
+      "ⲛⲙ̅ⲙⲁϥ ⲡⲁⲓ ⲛ̅ⲧⲁ ⲛϥ̅ⲉⲓⲟⲟⲧⲉ ⲥⲙⲛ̅ⲧϥ̅ ⲛⲁϥ· ⲁϥ-",
+      "ⲧⲁⲙⲉ ⲡⲣⲟⲉⲓⲥⲧⲟⲥ ⲉ ϩⲱⲃ ⲛⲓⲙ· ⲛ̅ⲧⲁϥϣⲱⲡⲉ ⲙ̅",
+      "ⲡϣⲏⲣⲉ ϣⲏⲙ ⲓ̅ⲱ̅ⲥ̅· ⲙⲛ̅ ⲧϥ̅ⲛⲟϭ ⲙ̅ ⲡⲓⲥⲧⲓⲥ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲡⲛⲟⲩⲧⲉ· ⲡⲁⲣⲭⲏⲙⲁⲛⲇⲣⲓⲧⲏⲥ ⲇⲉ ⲡⲉϫⲁϥ ⲙ̅",
+      "ⲡϣⲏⲣⲉ ϣⲏⲙ ϫⲉ ⲡⲁ ϣⲏⲣⲉ ⲉⲓⲥ ϩⲏⲏⲧⲉ ϯⲛⲁⲩ ⲉ",
+      "⟦i⟧[Fol. 74b ⲣ̅ⲙ̅ⲏ̅]⟦/i⟧ ⲣⲟⲕ ϫⲉ ⲛ̅ⲧⲕ̅ ⲟⲩⲕⲟⲩⲓ ϩⲛ̅ ⲧⲉⲕϭⲟⲧ | ⲁⲩⲱ ⲛ̅ⲥⲁⲓⲉ",
+      "ⲉⲙⲁⲧⲉ ϩⲛ̅ ⲛⲉⲕϩⲃⲏⲩⲉ :—",
+      "Ⲗⲟⲓⲡⲟⲛ ⲡⲁ ϣⲏⲣⲉ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧ ⲟⲩⲱϣ ⲉ ⲁⲡⲟⲧⲁⲥⲥⲉ",
+      "ⲙ̅ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ ⲉⲩⲟ ⲛ̅ⲧⲕ̅ϭⲟⲧ ϣⲁⲩⲣ̅ ϩⲙ̅ⲉ ⲛ̅ϩⲟⲟⲩ·",
+      "ⲉⲩϩⲩⲡⲟⲙⲉⲓⲛⲉ ⲙⲛ̅ⲛ̅ⲥⲱⲥ ϣⲁⲩϣⲃ̅ ⲡϥⲱ ⲛ̅ ⲧⲉⲩⲁⲡⲉ·",
+      "ⲛ̅ⲥⲉϯ ⲥⲭⲏⲙⲁ ⲉ ϫⲱⲟⲩ· ⲡⲉϫⲉ ⲓ̅ⲱ̅ⲥ̅ ⲛⲁϥ ϫⲉ",
+      "ϯⲧⲁⲣⲕⲟ ⲙ̅ⲙⲟⲕ ⲡⲁ ⲉⲓⲱⲧ ⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅ⲧⲉ ⲧⲣⲓⲁⲥ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲛ̅ ϩⲟⲙⲟⲟⲩⲥⲓⲟⲛ ⲙⲛ̅ ⲛⲉϣⲗⲏⲗ ⲙ̅ ⲡⲙⲟⲛⲁⲥ-",
+      "ⲧⲏⲣⲓⲟⲛ ⲉⲕⲉϣⲃ̅ ϫⲱⲓ ⲙ̅ⲡⲟⲟⲩ· ⲉⲡⲉⲓ ⲇⲏ ⲡⲛⲟⲩⲧⲉ",
+      "ⲡⲉⲧ ⲥⲟⲟⲩⲛ ϫⲉ ⲡⲁ ϩⲏⲧ ⲙⲟⲕϩ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲧⲙⲛ̅ⲧ̅",
+      "ⲙⲟⲛⲟⲭⲟⲥ ⲙⲛ̅ ⲡⲉⲥⲭⲏⲙⲁ ⲛ̅ ⲁⲅⲅⲉⲗⲓⲕⲟⲛ· ⲡⲁⲣ-",
+      "ⲭⲏⲙⲁⲛⲇⲣⲓⲧⲏⲥ ⲇⲉ ⲁϥⲡⲉⲓⲑⲉ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲉ ⲧⲣ",
+      "ϥ̅ϣⲗⲏⲗ ⲉ ϫⲱϥ ⲁⲩⲱ ⲁϥϯ ⲉ ϫⲱϥ ⲙ̅ ⲡⲉⲥⲭⲏⲙⲁ",
+      "ⲛ̅ ⲁⲅⲅⲉⲗⲓⲕⲟⲛ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲁ ⲡⲉϥϩⲏⲧ ⲟⲩⲛⲟϥ ⲉ ⲣⲟϥ",
+      "ⲉⲙⲁⲁⲧⲉ· ⲁⲩⲱ ⲛϥ̅ⲧⲱⲃϩ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙ̅ ⲡⲉϩⲟⲟⲩ",
+      "ⲙⲛ̅ ⲧⲉⲩϣⲏ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ϫⲱⲗⲕ̅ ⲉ ⲃⲟⲗ ϩⲱⲥⲧⲉ",
+      "ⲛϥ̅ϣⲗⲏⲗ ⲙⲛ̅ ⲛϥ̅ⲡⲟⲗⲩϯⲁ· ⲙⲛ̅ ⲛϥ̅ⲁⲥⲕⲏⲥⲓⲥ· ⲛ̅ⲥⲉⲣ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "he loved him dearly for his beauty and his good manners, and he used to eat with him at his table because of his great love for him. Then the emperor sent out an order with soldiers to every place to search for him. They searched everywhere and did not find him, and came back to the palace. His parents, when they had worn themselves out searching and had not found him, gave glory to God.",
+    "Iōhannēs came to the monastery, with the other monk who had travelled with him, and he brought with him the Gospel of gold that his parents had made for him. The monk told the superior everything that had happened to the young boy Iōhannēs, and about his great faith in God. The archimandrite said to the boy, “My son, I see that you are small in stature and very fair in your deeds. Now, my son, all who wish to renounce this world, when they are of your stature, spend forty days proving their endurance; after that they shave the hair of their head and put the habit on them.”",
+    "Iōhannēs said to him, “I adjure you, my holy father, by the holy and consubstantial Trinity and by the prayers of the monastery, shave me today; for God knows that my heart longs for the monastic life and the angelic habit.” The archimandrite was persuaded at once to pray over him and to put the angelic habit on him. His heart rejoiced greatly, and he prayed to God day and night in great perfection, so that his prayer, his way of life and his ascetic practice"
+   ]
+  },
+  {
+   "n": "10",
+   "label": "Page 10",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲟϭ ⲉⲙⲁⲧⲉ ⲡⲁⲣⲁ ϩⲁϩ ⲛ̅ ⲛⲉⲧ ϩⲓⲧⲟⲩⲱϥ ⲉⲛⲉ ⲁϥⲣ̅ⲥⲟ",
+      "ⲅⲁⲣ ⲛ̅ⲣⲟⲙⲡⲉ ϩⲛ̅ ϯϩⲩⲡⲟⲙⲟⲛⲏ ⲛ̅ ϯⲙⲉⲓⲛⲉ ⲙⲛ̅ ⲑⲟⲧⲉ",
+      "ⲙ̅ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲕⲁⲓ ⲅⲁⲣ ⲁϥⲣ̅ ϩⲉⲛⲛⲟϭ ⲙ̅ ⲡⲟⲗⲩϯⲁ ⲙⲛ̅ ϩⲉⲛⲁⲥⲕⲏⲥⲓⲥ",
+      "ⲉⲛⲁϣⲱⲟⲩ· ⲁϥⲛⲁⲩ ⲇⲉ ⲉ ⲣⲟϥ ⲛ̅ϭⲓ ⲡⲁⲣⲭⲏⲙⲁⲛ-",
+      "ⲧⲣⲓⲧⲏⲥ ⲁϥⲣ̅ ϣⲡⲏⲣⲉ ⲉⲙⲁⲧⲉ· ⲡⲉϫⲉ ⲡⲁⲣⲭⲏ-",
+      "ⲙⲁⲛ|ⲇⲣⲓⲧⲏⲥ ⲛⲁϥ ϫⲉ ⲡⲁ ϣⲏⲣⲉ ⲛ̅ⲧⲕ̅ ⲟⲩϣⲏⲣⲉ ⟦i⟧[Fol. 75a ⲣ̅ⲙ̅ⲑ̅]⟦/i⟧",
+      "ϣⲏⲙ· ⲁⲩⲱ ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲧⲓⲛⲁⲩ ⲉ ⲣⲟⲕ ⲉⲕⲉⲓⲣⲉ ⲛ̅ϩⲉⲛ-",
+      "ⲛⲟϭ ⲛ̅ⲁⲥⲕⲏⲥⲓⲥ ⲉⲛⲁϣⲱⲟⲩ ⲉⲕⲙⲟⲩⲟⲩⲧ ⲙ̅ ⲡⲉⲕ-",
+      "ⲥⲱⲙⲁ ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟⲕ ϩⲱⲥ ⲧⲉ ⲛⲅ̅ ⲧⲙ̅ ⲉϣⲁⲁϩⲉ ⲣⲁⲧⲕ̅",
+      "ⲉ ⲡⲉϣⲗⲏⲗ· ⲙⲛ̅ ⲧⲛⲏⲥϯⲁ· ⲕⲁⲓ ⲅⲁⲣ ⲡⲣⲱϣⲉ",
+      "ⲛ̅ⲉⲅⲕⲣⲁϯⲁ ϣⲁⲩⲣ̅ ⲡⲣⲱⲙⲉ ⲛ̅ϭⲱⲃ ⲉⲡⲉϩⲟⲩⲟ· ⲛ̅ⲧⲟϥ",
+      "ⲇⲉ ⲓ̅ⲱ̅ⲥ̅ ⲙ̅ⲡ ⲉϥⲕⲁ ⲧⲟⲟⲧϥ̅ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲙ̅ ⲡⲟⲗⲩϯⲁ·",
+      "ⲉⲛϥ̅ⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ",
+      "Ⲛ̅ ⲧⲉⲣ ϥ̅ⲛⲁⲩ ⲇⲉ ⲉ ⲣⲟϥ ⲛ̅ϭⲓ ⲡⲙⲁⲥⲧ̅ ⲡⲉⲧ ⲛⲁⲛⲟⲩϥ",
+      "ⲡⲇⲓⲁⲃⲟⲩⲗⲟⲥ ⲁϥϭⲱⲛⲧ̅ ⲉⲙⲁⲧⲉ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ϭⲱⲛⲧ̅",
+      "ⲙ̅ⲡ ⲉϥⲉϣϥⲓ ⲉ ⲣⲟϥ· ⲉϥⲛⲁⲩ ⲛ̅ⲛⲟϭ ⲙ̅ⲡⲟⲗⲩϯⲁ",
+      "ⲙⲛ̅ ⲛ̅ⲁⲥⲕⲏⲥⲓⲥ· ⲙⲛ̅ ⲡⲛⲟϭ ⲛ̅ⲧⲁⲓⲟ· ⲁⲗⲗⲁ ⲁϥⲉⲓⲛⲉ",
+      "ⲙ̅ ⲡⲣ̅ⲡⲙⲉⲉⲩⲉ ⲛ̅ ⲛⲉϥⲉⲓⲟⲟⲧⲉ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟϥ· ⲗⲟⲓ-",
+      "ⲡⲟⲛ ⲁϥϭⲱ ⲉϥⲉⲛⲱⲭⲗⲉⲓ ⲛⲁϥ ⲉ ⲧⲃⲉ ⲡⲉⲓ ϩⲱⲃ· ⲙⲛ̅",
+      "ⲛⲉϥⲛⲏⲥϯⲁ ⲉⲧ ⲟϣ ⲙⲛ̅ ⲛϥ̅ⲟⲩϣⲏ ⲛ̅ⲣⲟⲉⲓⲥ ⲉⲧ ϥ̅ⲉⲓⲣⲉ",
+      "ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ ⲟⲩⲙⲟⲩⲛ ⲉ ⲃⲟⲗ· ⲁ ⲡⲉϥⲥⲱⲙⲁ ⲣ̅ ϭⲱⲃ·",
+      "ⲁⲩⲱ ⲁϥϣⲟⲟⲩⲉ· ⲛ̅ ⲧⲉⲣ ϥ̅ⲛⲁⲩ ⲇⲉ ⲉ ⲣⲟϥ ⲛ̅ϭⲓ ⲡⲁⲣ-",
+      "ⲭⲏⲙⲁⲛⲇⲣⲓⲧⲏⲥ ⲁϥⲣ̅ϣⲡⲏⲣⲉ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ϭⲱⲃ ⲛ̅ⲧⲁⲥⲉⲓ",
+      "ⲉ ϩⲣⲁⲓ ⲉ ϫⲱϥ ϩⲱⲥ ⲧⲉ ⲛϥ̅ϩⲱⲛ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲙⲟⲩ·",
+      "ⲡⲉϫⲉ ⲡⲁⲣⲭⲏⲙⲁⲛⲧⲣⲓⲧⲏⲥ",
+      "Ⲛⲁϥ ϫⲉ ⲙⲏ ⲙ̅ⲡ ⲉⲓϫⲟⲟⲥ ⲛⲁⲕ ϫⲓⲛ ⲛ̅ϣⲟⲣⲡ̅ ϫⲉ ⲙⲉⲣⲉ",
+      "ⲡⲛⲟⲩⲧⲉ ϫⲛⲟⲩⲛ ⲉ ⲗⲁⲁⲩ ⲡⲁⲣⲁ ⲧⲛ̅ϭⲟⲙ· ⲛ̅ⲧⲟⲕ ⲇⲉ",
+      "ⲁⲕⲣ̅ϭⲱⲃ | ϩⲙ̅ ⲡⲉⲓ ⲛⲟϭ ⲛ̅ ϫⲱⲗⲕ̅ ⲉ ⲃⲟⲗ· ⲓ̅ⲱ̅ⲥ̅ ⲇⲉ ⲡⲉ- ⟦i⟧[Fol. 75b ⲣ̅ⲛ̅]⟦/i⟧",
+      "ϫⲁϥ ⲛⲁϥ ϫⲉ ⲕⲱ ⲛⲁⲓ ⲉ ⲃⲟⲗ ⲡⲁ ϫⲥ̅ ⲛ̅ⲉⲓⲱⲧ ⲛ̅ⲧⲁⲥ-",
+      "ⲕⲏⲥⲓⲥ ⲁⲛ ⲧⲛ̅ⲧ ⲁⲥⲁⲁⲧ ⲛ̅ϭⲱⲃ· ⲁⲗⲗⲁ ⲡⲣ̅ ⲡⲙⲉⲉⲩⲉ",
+      "ⲛ̅ⲛⲁⲉⲓⲟⲟⲧⲉ ⲡⲉ ⲛⲧⲁ ⲡⲥⲁⲧⲁⲛⲁⲥ ⲛⲟϫϥ̅ ⲉ ⲡⲁ ϩⲏⲧ· ⲙⲛ̅",
+      "ⲡⲃⲱⲱⲗⲉ ⲉⲧ ϩⲙ̅ ⲡⲁ ⲏⲓ· ⲁⲩⲱ ⲟⲛ ⲡⲉⲓ ⲕⲉ ϩⲱⲃ ⲉⲛⲅ̅",
+      "ⲥⲟⲟⲩⲛ ⲙ̅ⲙⲟϥ ⲁⲛ ⲉϥϣⲁⲛϭⲱ ⲉϥⲉⲛⲱⲭⲗⲉⲓ ⲛⲁⲓ"
+     ]
+    }
+   ],
+   "ours": [
+    "were far greater than those of many of his fellows; for he spent six years in endurance of this kind and in the fear of God, and he practised great ways of life and ascetic exercises of great worth. The archimandrite saw him and marvelled greatly. He said to him, “My son, you are a young boy, and I see you doing great and heavy ascetic exercises, mortifying your body by your own choice, so that you can no longer stand up to prayer and fasting. For self-control, even in its proper measure, wears a man down greatly (?).” But Iōhannēs did not give up the ways of life he was practising.",
+    "When the hater of good, the devil, saw him, he was very angry, with a great anger, and could not bear to see his great ways of life and ascetic exercises and his great honour. So he brought the memory of Iōhannēs’s parents into his mind, and from then on he kept troubling him with this thing. And with his many fasts and the vigils he kept without letting up, his body grew weak and wasted away. When the archimandrite saw him, he was astonished at the weakness that had come upon him, so that he was close to death. The archimandrite said to him, “Did I not tell you from the first that God does not ask of anyone more than his strength? But you have grown weak through this great perfection.”",
+    "Iōhannēs said to him, “Forgive me, my lord father. It is not the ascetic exercises that have made me weak, but the memory of my parents, which Satanas (Satan) has thrown into my heart, and the wealth in my house. And there is another thing that you do not know: if he keeps on troubling me,"
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Page 11",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϯⲛⲁⲃⲱⲕ ϣⲁ ⲣⲟⲟⲩ· ⲁⲩⲱ ⲧⲓⲡⲓⲥⲧⲉⲩⲉ ⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲙⲛ̅ ⲛⲉⲕϣⲗⲏⲗ ⲉⲧ ⲟⲩⲁⲁⲃ ϫⲉ ϯⲛⲁϩⲱⲙ ⲉϫⲛ̅ ⲧϥ̅ϭⲟⲙ",
+      "ⲧⲏⲣⲥ̅ ⲛ̅ⲧⲁ ⲧⲙ̅ ⲡⲁⲣⲁⲃⲁ ⲙ̅ ⲡⲉⲧ ϩⲛ̅ ⲧⲁⲙⲏⲏⲧⲉ ⲙⲛ̅",
+      "ⲡⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲟⲛ ϯⲥⲟⲟⲩⲛ ϫⲉ ⲡⲛⲟⲩⲧⲉ ⲛⲁⲧⲓϣⲓⲡⲉ",
+      "ⲛⲁϥ· ⲡⲉϫⲉ ⲡⲁⲣⲭⲏⲙⲁⲛⲇⲣⲓⲧⲏⲥ ⲛⲁϥ ϫⲉ ⲙⲏ ⲙ̅ⲡ",
+      "ⲉⲓϫⲟⲟⲥ ⲛⲁⲕ ϫⲉ ⲟⲩⲛ̅ⲧⲉ ⲡⲇⲓⲁⲃⲟⲩⲗⲟⲥ ϩⲁϩ ⲛ̅ ⲕⲟⲧⲥ̅",
+      "ⲙ̅ⲙⲁⲩ· ⲁⲗⲗⲁ ⲟⲩⲛⲟϭ ⲡⲉ ⲡⲉⲕⲗⲟⲙ ⲛ̅ ⲑⲩⲡⲟⲙ[ⲟⲛ]ⲏ·",
+      "ⲧⲟⲧⲉ ⲁϥⲣⲓⲙⲉ ⲛ̅ϭⲓ ⲡϩⲗ̅ⲗⲟ ⲛ̅ ⲁⲣⲭⲏⲙⲁⲛⲇⲣⲓⲧⲏⲥ",
+      "ⲉ ⲧⲃⲉ",
+      "Ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲓ̅ⲱ̅ⲥ̅ ϫⲉ ⲁⲣⲏⲩ ϥⲛⲁⲕⲧⲟϥ ⲉ ⲃⲟⲗ ⲛ̅ ⲑⲩⲡⲟ-",
+      "ⲙⲟⲛⲏ· ⲙ̅ ⲡⲉϥⲣⲁⲥⲧⲉ ⲇⲉ",
+      "Ⲁϥⲧⲱⲟⲩⲛ ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅ ⲁϥⲉⲓ ϣⲁ ⲡⲁⲣⲭⲏⲙⲁⲛⲇⲣⲓⲧⲏⲥ",
+      "ⲁϥⲡⲁϩⲧϥ̅ ϩⲁ ⲛⲉϥⲟⲩⲣⲏⲏⲧⲉ ⲁϥⲣⲓⲙⲉ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ",
+      "ϫⲉ ⲡⲁ ϫⲥ̅ ⲛ̅ ⲉⲓⲱⲧ· ϯⲟⲩⲱϣ ⲉ ⲛⲁⲩ ⲉ ⲛⲁⲉⲓ̈ⲟⲟⲧⲉ·",
+      "ⲁⲗⲗⲁ ϯⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲕ ⲉϣⲱⲡⲉ ⲙⲉⲕϭⲱ ϩⲛ̅",
+      "⟦i⟧[Fol. 76a ⲣ̅ⲛ̅ⲁ̅]⟦/i⟧ ⲟⲩⲙⲟⲩⲛ ⲉ ⲃⲟⲗ· ⲉⲕ|ϣⲗⲏⲗ ϩⲁ ⲧⲁⲙⲛ̅ⲧ̅ⲉⲃⲓⲏⲛ· ⲧⲁⲣⲉ",
+      "ⲡⲛⲟⲩⲧⲉ ϫⲟⲕⲧ̅ ⲉ ⲃⲟⲗ ⲕⲁⲗⲱⲥ ϩⲛ̅ ⲑⲩⲡⲟⲙⲟⲛⲏ ϣⲁⲛⲧ",
+      "ⲉⲓϩⲱⲙ ⲉϫⲛ̅ ⲧϭⲟⲙ ⲧⲏⲣⲥ̅ ⲙ̅ ⲡϫⲁϫⲉ· ⲗⲟⲓⲡⲟⲛ ⲟⲩ-",
+      "ⲉϩⲥⲁϩⲛⲉ ⲛⲁⲓ ⲉ ⲧⲣⲁ ⲃⲱⲕ· ⲡⲁⲣⲭⲏⲙⲁⲛⲇⲣⲓⲧⲏⲥ ⲇⲉ",
+      "ⲁϥⲧⲣⲉ ⲛⲉⲥⲛⲏⲩ ⲧⲏⲣⲟⲩ ⲥⲱⲟⲩϩ ⲉ ϩⲟⲩⲛ· ⲉ ⲧⲣⲉ ⲩⲉⲓⲣⲉ",
+      "ⲛ̅ ϩⲉⲛⲛⲟϭ ⲛ̅ϣⲗⲏⲗ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱϥ ⲙⲛ̅ ϩⲉⲛⲣⲙ̅-",
+      "ⲉⲓⲟⲟⲩⲉ ⲉⲛⲁϣⲱⲟⲩ· ⲧⲟⲧⲉ ⲁϥⲧⲛ̅ⲛⲟⲟⲩϥ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ",
+      "ⲛⲁϥ ϫⲉ ⲡⲁ ϣⲏⲣⲉ ⲙⲟⲟϣⲉ ϩⲙ̅ ⲡⲣⲁⲛ ⲙ̅ ⲡⲉⲓⲱⲧ ⲙⲛ̅",
+      "ⲡϣⲏⲣⲉ ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲛ̅ⲧⲟϥ ⲅⲁⲣ ⲡⲉⲧ",
+      "ⲛⲁⲙⲟⲟϣⲉ ⲛⲙ̅ⲙⲁⲕ· ⲁⲩⲱ ⲛ̅ⲧⲟϥ ⲡⲉⲧ ⲛⲁϫⲓ ⲙⲟⲉⲓⲧ",
+      "ⲛⲁⲕ· ⲁϥⲧⲱⲟⲩⲛ ⲇⲉ",
+      "Ⲛ̅ϭⲓ ⲓⲱϩⲁⲛⲛⲏⲥ ⲁϥϥⲓ ⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̅ ⲛⲟⲩⲃ· ⲡⲁⲓ",
+      "ⲛ̅ⲧⲁ ⲛϥ̅ⲉⲓⲟⲟⲧⲉ ⲥⲙⲛ̅ⲧϥ̅ ⲛⲁϥ· ⲁϥⲥⲡ̅ⲥⲡ̅ ⲡⲥⲉⲉⲡⲉ ⲛ̅",
+      "ⲛ̅ϩⲗ̅ⲗⲟ ⲉ ⲧⲣⲉ ⲩϣⲗⲏⲗ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱϥ· ⲛ̅ⲧⲟⲟⲩ",
+      "Ⲇⲉ ⲧⲏⲣⲟⲩ ϩⲓ ⲟⲩⲥⲟⲡ ⲁⲩⲡⲱⲣϣ̅ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉⲩϭⲓϫ",
+      "ϩⲓϫⲛ̅ ⲧⲁⲡⲉ ⲛ̅ ⲓ̅ⲱ̅ⲥ̅ ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲉⲣⲉ ⲛⲉϣⲗⲏⲗ ⲛ̅",
+      "ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲛⲁⲙⲟⲟϣⲉ ⲛⲙ̅ⲙⲁⲕ· ⲉ ⲧⲣⲉ ⲕϩⲱⲙ ⲉϫⲛ̅",
+      "ⲧϭⲟⲙ ⲧⲏⲣⲥ̅ ⲙ̅ ⲡϫⲁϫⲉ ⁛—",
+      "Ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲇⲉ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲁϥⲧⲱⲟⲩⲛ ⲛ̅ϭⲓ ⲓⲱϩⲁⲛⲛⲏⲥ·"
+     ]
+    }
+   ],
+   "ours": [
+    "I will go to them. I trust in God and in your holy prayers that I will tread on all his power, and not break what is between me and God. And I know that God will put him to shame.” The archimandrite said to him, “Did I not tell you that the devil has many tricks? But great is your crown of endurance.” Then the old archimandrite wept for the blessed Iōhannēs, fearing that he might turn away from endurance.",
+    "The next day Iōhannēs rose, came to the archimandrite, threw himself at his feet and wept, saying, “My lord father, I wish to see my parents. But I beg you, if you keep on praying for my poverty, God will bring me well to the end in endurance, until I tread on all the power of the enemy. Now give me leave to go.” The archimandrite had all the brothers gather, to make great prayers over him with many tears. Then he sent him off, saying to him, “My son, go in the name of the Father and the Son and the Holy Spirit; for he is the one who will walk with you and guide you.”",
+    "Iōhannēs rose and took the Gospel of gold that his parents had made for him, and begged the other old men to pray over him. All together they spread out their hands over Iōhannēs’s head, saying, “The prayers of the saints will walk with you, so that you may tread on all the power of the enemy.” That same hour Iōhannēs rose"
+   ]
+  },
+  {
+   "n": "12",
+   "label": "Page 12",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁϥⲁⲥⲡⲁⲍⲉ ⲛ̅ ⲛⲉⲥⲛⲏⲩ ⲧⲏⲣⲟⲩ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ",
+      "ϣⲗⲏⲗ ⲉ ϫⲱⲓ ⲛⲁ ⲉⲓⲟⲟⲧⲉ ⲙⲛ̅ ⲥⲛⲏⲩ ⁛— | ϯϣⲓⲛⲉ ⟦i⟧[Fol. 76b ⲣ̅ⲛ̅ⲃ̅]⟦/i⟧",
+      "ⲉ ⲣⲱⲧⲛ̅ ⲧⲏⲣⲧⲛ̅ ⲡⲗⲁⲟⲥ· ⲉⲧ ⲥⲙⲁⲙⲁⲁⲧ ⲛⲁⲓ ⲛ̅ⲧⲁⲩ-",
+      "ϣⲟⲡⲧ̅ ⲉ ⲣⲟⲟⲩ· ⲁⲩⲱ ⲁⲩⲥⲁⲛⲟⲩϣⲧ̅ ϩⲛ̅ ⲛⲉⲩⲥⲃⲟⲟⲩⲉ",
+      "ⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲛⲟⲕ ⲁⲛⲅ̅ ⲟⲩⲁⲧ ⲙ̅ⲡϣⲁ ⲙ̅ⲙⲱⲧⲛ̅·",
+      "Ⲛ̅ⲧⲉⲣ ϥ̅ϫⲓ ⲇⲉ ⲙ̅ ⲡⲁⲥⲡⲁⲥⲙⲟⲥ ⲛ̅ ⲧⲟⲟⲧⲟⲩ ⲛ̅ ⲛⲉⲥⲛⲏⲩ·",
+      "ⲁϥⲉⲓ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ ⲁϥⲃⲱⲕ· ⲛ̅ ⲧⲉⲣ",
+      "ϥⲣ̅ ⲥⲁ ⲃⲟⲗ ⲇⲉ ⲙ̅ ⲡⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ ⲛ̅ ⲟⲩⲕⲟⲩⲓ ⲁϥⲕⲧⲉ",
+      "ⲡⲉϥϩⲟ ⲉ ⲡⲁϩⲟⲩ· ⲁϥⲛⲁⲩ ⲉ ⲡⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ· ⲁϥ-",
+      "ⲣⲓⲙⲉ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ⲣⲓⲙⲉ ⲉⲛⲁϣⲱϥ· ⲧⲟⲧⲉ",
+      "Ⲙⲛ̅ⲛ̅ⲥⲁ ⲡⲣⲓⲙⲉ ⲁϥⲙⲟⲟϣⲉ ⲉ ⲑⲏ ϣⲁⲛⲧ ϥ̅ϩⲱⲱⲛ ⲉ",
+      "ϩⲟⲩⲛ ⲉ ⲧⲡⲟⲗⲓⲥ· ⲉⲧⲉⲓ ⲇⲉ ⲉϥⲙⲟⲟϣⲉ ⲁϥⲁⲡⲁⲛⲧⲁ",
+      "ⲉⲩⲣⲱⲙⲉ ⲛ̅ϭⲱⲃ· ⲉⲣⲉ ϩⲉⲛϩⲟⲓⲧⲉ ⲙⲛ̅ ⲡⲗ̅ϭⲟ ⲧⲟ",
+      "ϩⲓⲱⲱϥ ⲙⲛ̅ ⲟⲩϩⲱⲧ ⲛ̅ⲧⲁϥⲣ̅ ϩⲣⲏⲥⲥⲉ· ⲡⲉϫⲁϥ",
+      "ⲛⲁϥ ϫⲉ",
+      "Ⲭⲁⲓⲣⲉ ⲡⲁ ⲥⲟⲛ ⲁⲙⲟⲩ ⲛⲅ̅ ⲙⲟⲟϣⲉ ⲛⲙ̅ⲙⲁⲓ̈· ⲡⲉϫⲉ",
+      "ⲡⲥⲟⲛ ⲛⲁϥ ϫⲉ ⲕⲩⲣⲓ ⲭⲁⲓⲣⲉ ⲡⲁ ⲥⲟⲛ· ⲁⲛⲟⲕ ϩⲱ",
+      "ⲁⲓⲣⲁϣⲉ· ⲛ̅ ⲧⲉⲣ ⲉⲓⲛⲁⲩ ⲉ ⲣⲟⲕ· ⲧⲁⲣⲛ̅ ⲙⲟⲟϣⲉ",
+      "ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· ⲡⲉϫⲉ ⲓ̅ⲱ̅ⲥ̅",
+      "Ⲛⲁϥ ϫⲉ ⲡⲁ ⲥⲟⲛ ϯⲛⲁⲩ ⲉ ⲣⲟⲕ ⲉⲕϩⲟⲥⲉ· ⲉⲙⲁⲧⲉ ⲙⲛ̅",
+      "ⲛⲉⲓ ϩⲟⲓⲧⲉ· ⲙⲛ̅ ⲡⲗ̅ϭⲉ ⲉⲧ ⲧⲟ ϩⲓⲱⲱⲕ· ⲗⲟⲓⲡⲟⲛ ϯⲡⲁⲣⲁ-",
+      "ⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲕ· ⲉ ⲧⲣⲉ ⲕⲧⲁⲁⲩ ⲛⲁⲓ ⲧⲁϯ ⲛⲁⲕ ⲛ̅ ⲛⲉⲧ",
+      "ϩⲓ ϫⲱⲓ· ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲇⲉ ⲁ ⲓ̅ⲱ̅ⲥ̅ ⲕⲁⲁϥ ⲕⲁ ϩⲏⲩ ⲛ̅",
+      "ⲛⲉϥϩⲟⲓⲧⲉ· ⲉⲧ ⲧⲟ ϩⲓ̅ⲱ̅ⲱϥ· ⲁϥⲧⲁⲁⲩ ⲙ̅ ⲡⲣⲱⲙⲉ",
+      "ⲛ̅ϭⲱⲃ· ⲁⲩⲱ",
+      "Ⲁ ⲡⲣⲱⲙⲉ ⲛ̅ϭⲱⲃ ⲥⲙⲟⲩ ⲉⲓⲱϩⲁⲛⲛⲏⲥ· | ⲉⲓⲱϩⲁⲛⲛⲏⲥ· ⟦i⟧[Fol. 77a ⲣ̅ⲛ̅ⲅ̅]⟦/i⟧",
+      "ⲁⲩⲱ ⲁⲩⲱ ⲁⲩⲙⲟⲟϣⲉ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ ϣⲁⲛⲧ ⲟⲩⲡⲱϩ",
+      "ⲉ ⲧⲡⲟⲗⲓⲥ ⲉⲣⲉ ⲡⲣⲱⲙⲉ ⲛ̅ϭⲱⲃ ⲃⲏⲕ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲥ·",
+      "ⲛ̅ⲧⲉⲩⲛⲟⲩ",
+      "Ⲁⲩⲁⲥⲡⲁⲍⲉ ⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ ⲁ ⲡⲟⲩⲁ ⲁ ⲡⲟⲩⲁ ⲙⲟⲟϣⲉ ⲉ",
+      "ⲧϥ̅ϩⲓⲏ· ⲓ̅ⲱ̅ⲥ̅ ⲇⲉ ⲁϥⲡⲱϩ ⲉ ⲧⲡⲟⲗⲓⲥ ⲛ̅ ⲛϥ̅ⲉⲓⲟⲟⲧⲉ·",
+      "ⲁϥⲡⲁϩⲧϥ̅ ⲉ ϩⲣⲁⲓ ⲉϫⲙ̅ ⲡⲉϥϩⲟ ⲁϥⲣⲓⲙⲉ· ⲁϥⲟⲩⲱϣⲧ̅",
+      "ⲙ̅ ⲡϫⲥ̅ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡⲁ ϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅ ⲙ̅ⲡⲣ̅",
+      "ⲕⲁⲁⲧ ⲛ̅ⲥⲱⲕ· ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲇⲉ ⲁϥⲉⲓ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲡⲩ-"
+     ]
+    }
+   ],
+   "ours": [
+    "and greeted all the brothers, saying, “Pray for me, my fathers and brothers. I greet all of you, blessed people, who received me and nourished me with your holy teachings; I am not worthy of you.” When he had received the farewell of the brothers, he left the monastery and went. When he was a little way outside the monastery, he turned his face back, looked at the monastery, and wept with a great and bitter weeping. Then, after weeping, he walked on until he came near the city.",
+    "While he was still on the road, he met a poor man wearing rags and tatters and a torn cloak. He said to him, “Greetings, my brother; come and walk with me.” The brother said to him, “Greetings to you, sir, my brother. I too was glad when I saw you; let us walk together.” Iōhannēs said to him, “My brother, I see you are much distressed in these rags and the tatters you are wearing. So I beg you, give them to me, and I will give you what I am wearing.” At once Iōhannēs took off the clothes he was wearing and gave them to the poor man; and the poor man blessed Iōhannēs. They walked together until they reached the city, which the poor man was entering. At once they said goodbye to each other, and each went his own way.",
+    "Iōhannēs reached the city of his parents. He threw himself on his face and wept, and worshipped the Lord, saying, “My Lord Iēsous (Jesus) Christ, do not forsake me.” At once he came to the gate"
+   ]
+  },
+  {
+   "n": "13",
+   "label": "Page 13",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲗⲱⲛ ⲛ̅ ⲛϥ̅ⲉⲓⲟⲟⲧⲉ· ϩⲓⲣⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲏⲓ ⲁϥⲡⲁϩⲧϥ̅·",
+      "ⲁϥⲟⲩⲱϣⲧ̅ ⲙ̅ ⲡϫⲥ̅ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅",
+      "ⲉⲓⲥ ⲡⲏⲓ ⲛ̅ ⲛⲁⲉⲓⲟⲟⲧⲉ ⲁⲓⲛⲁⲩ ⲉ ⲣⲟϥ ⲉⲕⲉϯ ϭⲟⲙ ⲛⲁⲓ",
+      "ϣⲁⲛ ϯϩⲱⲙ ⲉϫⲛ̅ ⲧϭⲟⲙ ⲧⲏⲣⲥ̅ ⲙ̅ ⲡϫⲁϫⲉ· ⲛ̅ⲧⲉⲩⲛⲟⲩ",
+      "ⲁϥϩⲙⲟⲟⲥ",
+      "Ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅ ϩⲓⲣⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲡⲩⲗⲱⲛ ⲙ̅ ⲡⲏⲓ ⲛ̅ ⲛϥ̅ⲉⲓⲟⲟⲧⲉ·",
+      "ⲁϥⲛ̅ⲕⲟⲟⲧⲕ̅ ϣⲁ ϩⲧⲟⲟⲩⲉ",
+      "Ⲙ̅ⲡⲉϥⲣⲁⲥⲧⲉ ⲇⲉ ⲁ ⲡⲉⲙⲛⲟⲩⲧ ⲟⲩⲱⲛ ⲙ̅ ⲡⲣⲟ ⲙ̅ ⲡⲩⲗⲱⲛ",
+      "ⲕⲁⲧⲁ ⲥⲩⲛⲏⲑⲓⲁ· ⲁϥⲛⲁⲩ ⲉ ⲓ̅ⲱ̅ⲥ̅ ⲉϥϩⲙⲟⲟⲥ ϩⲓⲣⲙ̅ ⲡⲣⲟ·",
+      "ⲉⲣⲉ ⲙ̅ ⲡⲗ̅ϭⲉ ⲛ̅ϩⲟⲓⲧⲉ ⲧⲟ ϩⲓⲱⲱϥ· ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ",
+      "ⲟⲩ ⲡⲉⲧ ϣⲟⲟⲡ ⲙ̅ⲙⲟⲕ· ⲱ̅ ⲡⲣⲱⲙⲉ· ⲁⲕⲧⲟⲗⲙⲁ ⲁⲕⲉⲓ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲡⲉⲓ ⲙⲁ· ⲁⲕϩⲙⲟⲟⲥ· ⲉⲣⲉ ⲧⲉⲓ ϩⲃ̅ⲥⲱ ⲉⲧ",
+      "ϭⲟϫⲃ̅ ⲧⲟ ϩⲓⲱⲱⲕ· ⲧⲱⲟⲩⲛ ⲉ ⲡⲉⲓ ⲥⲁ ⲛⲅ̅ ϩⲙⲟⲟⲥ",
+      "ⲧⲁⲧⲥⲁⲛⲟ ⲙ̅ ⲡⲁⲙⲁ ⲙ̅ⲡⲁⲧⲉ ⲡⲁ ϫⲥ̅ ⲉⲓ ⲡⲉⲥⲏⲧ· ⲙ̅-",
+      "⟦i⟧[Fol. 77b ⲣ̅ⲛ̅ⲇ̅]⟦/i⟧ ⲙⲟⲛ ⲉϥϣⲁⲛ|ⲛⲁⲩ ⲉ ⲣⲟⲕ· ϥⲛⲁⲙⲓϣⲉ ⲛⲙ̅ⲙⲁⲓ·",
+      "ⲡⲉϫⲉ ⲓ̅ⲱ̅ⲥ̅ ⲛⲁϥ· ϫⲉ ϯⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲕ ⲡⲁ ⲥⲟⲛ",
+      "ⲙ̅ⲡⲣ̅ ⲛⲟϫⲧ̅ ⲉ ⲃⲟⲗ ϫⲉ ⲁⲛⲅ̅ ⲟⲩⲣⲱⲙⲉ ⲛ̅ϭⲱⲃ· ⲁⲩⲱ",
+      "ⲛ̅ ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ",
+      "Ⲡⲉⲙⲛⲟⲩⲧ ⲇⲉ ⲁϥⲣ̅ ⲡⲛⲁ ⲛⲙ̅ⲙⲁϥ ⲁϥⲕⲁⲁϥ ⲉ ⲧⲣ",
+      "ϥ̅ϩⲙⲟⲟⲥ ⲛ̅ ϩⲟⲩⲛ ⲙ̅ ⲡⲡⲩⲗⲟⲛ ⲛ̅ ⲛϥ̅ⲉⲓⲟⲟⲧⲉ· ⲛϥ̅-",
+      "ⲉⲓⲟⲟⲧⲉ ⲇⲉ",
+      "Ⲁⲩⲉⲓ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ ϩⲧⲟⲟⲩⲉ· ⲁⲩⲱ ⲁϥⲛⲁⲩ ⲉ ⲣⲟⲟⲩ",
+      "ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅· ⲁϥⲣⲓⲙⲉ ⲉⲙⲁⲧⲉ ϣⲁⲛⲧⲉ ⲡϥ̅ⲥⲱⲙⲁ ϩⲱⲣⲡ̅",
+      "ϩⲛ̅ ⲛϥ̅ⲣⲙ̅ⲉⲓⲟⲟⲩⲉ· ⲓ̅ⲱ̅ⲥ̅ ⲇⲉ ⲁϥⲣⲁϣⲉ ⲙⲛ̅ ⲛϥ̅ⲙⲉⲉⲩⲉ",
+      "ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟϥ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲉⲓⲥ ⲛⲁⲉⲓⲟⲟⲧⲉ",
+      "ⲁⲕⲧⲣⲁⲛⲁⲩ ⲉ ⲣⲟⲟⲩ ⁛—",
+      "Ⲧⲉⲛⲟⲩ ⲇⲉ ⲟⲛ ϯⲡⲓⲥⲧⲉⲩⲉ ϫⲉ ⲉⲕⲛⲁⲧⲣⲁϩⲱⲙ ⲉϫⲛ̅",
+      "ⲧϭⲟⲙ ⲧⲏⲣⲥ̅· ⲙ̅ ⲡϫⲁϫⲉ",
+      "Ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲇⲉ ⲁϥⲣⲓⲙⲉ ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅ ϩⲛ̅ ϩⲉⲛ ⲕⲉ ⲣⲙ̅ⲉⲓⲟⲟⲩⲉ·",
+      "ⲉⲩⲟϣ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ",
+      "Ⲡⲁ ϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅ ⲙ̅ⲡⲣ̅ ⲕⲁⲁⲧ ⲛ̅ⲥⲱⲕ· ⲁϥϩⲙⲟⲟⲥ ⲇⲉ",
+      "ϩⲙ̅ ⲡⲩⲗⲱⲛ ⲛ̅ ⲛⲉϥⲉⲓⲟⲟⲧⲉ ⲛ̅ ⲟⲩⲣⲟⲙⲡⲉ ⲉⲥϫⲏⲕ ⲉ",
+      "ⲃⲟⲗ· ⲁⲩⲱ",
+      "Ⲛⲉⲣⲉ ⲡⲉϥⲉⲓⲱⲧ ⲧⲛ̅ⲛⲟⲟⲩ ⲛⲁϥ ⲛ̅ⲧϥ̅ϩⲣⲉ ⲙ̅ ⲙⲏⲏⲛⲉ ϩⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "of his parents’ house. He bowed down at the door of the house and worshipped the Lord, saying, “Lord Iēsous Christ, see, this is the house of my parents; I have seen it. Give me strength until I tread on all the power of the enemy.” At once Iōhannēs sat down at the door of the gate of his parents’ house, and slept until morning.",
+    "In the morning the gatekeeper opened the door of the gate, as he always did. He saw Iōhannēs sitting at the door with rags of clothing on him, and said to him, “What is the matter with you, man? You have dared to come into this place and sit here, in this wretched garment! Get up and sit over on this side, so that I can get my place ready before my master comes down. If he sees you, he will beat me.” Iōhannēs said to him, “I beg you, my brother, do not throw me out, for I am a poor and wretched man.” The gatekeeper took pity on him and let him sit inside the gate of his parents’ house.",
+    "His parents came out in the morning, and Iōhannēs saw them. He wept greatly, so that his body was wet with his tears. And Iōhannēs rejoiced in his own thoughts, saying, “See, my parents — you have let me see them. Now I trust again that you will make me tread on all the power of the enemy.” At once Iōhannēs wept with many more tears, saying, “My Lord Iēsous Christ, do not forsake me.” He sat in the gate of his parents’ house for a full year. His father used to send him his food every day from"
+   ]
+  },
+  {
+   "n": "14",
+   "label": "Page 14",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧϥ̅ⲧⲣⲁⲡⲉⲍⲁ· ⲁⲩⲱ ⲛϥ̅ⲥⲟⲟⲩⲛ ⲁⲛ ⲡⲉ ϫⲉ ⲡⲉϥϣⲏⲣⲉ",
+      "ⲡⲉ· ⲁⲩⲱ ⲛϥ̅ϫⲱ ⲙ̅ⲙⲟⲥ ⲛ̅ϭⲓ ⲡⲉϥⲉⲓⲱⲧ ϫⲉ ϥⲟⲛϩ̅",
+      "ⲛ̅ϭⲓ ⲡϫⲟⲉⲓⲥ· ϫⲉ ⲡⲁ ϩⲏⲧ | ⲙⲟⲕϩ̅ ⲉ ⲣⲟⲓ ⲉ ⲧⲃⲉ ⲡⲉⲓ ⟦i⟧[Fol. 78a ⲣ̅ⲛ̅ⲉ̅]⟦/i⟧",
+      "ⲣⲱⲙⲉ ⲛ̅ϭⲱⲃ· ϫⲉ ϥϣⲟⲟⲡ ϩⲛ̅ ⲛⲉⲓ ϫⲁϥ ⲉϥⲕⲏ ⲕⲁ",
+      "ϩⲏⲩ ⲛ̅ⲧⲓϩⲉ ⲉⲙⲛ̅ ϩⲃ̅ⲥⲱ ⲧⲟ ϩⲓⲱⲱϥ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲙⲛ̅",
+      "ⲧⲉⲩϣⲏ· ⲁⲩⲱ ⲛϥ̅ϣⲟⲟⲡ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲛ̅ϭⲓ",
+      "ⲓ̅ⲱ̅ⲥ̅ ⲛϥ̅ⲟⲩⲱϣ ⲁⲛ ⲉ ⲉⲓ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧϥ̅· ⲁⲩⲱ ⲡⲉϥ-",
+      "ⲉⲓⲱⲧ ⲛϥ̅ϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲟⲩⲛⲁⲏⲧ ⲡⲉ ⲡϫⲥ̅ ⲁⲩⲱ",
+      "ϥⲛⲁⲣ̅ ⲟⲩⲛⲁ ⲛⲙ̅ⲙⲁⲛ ⲉ ⲧⲃⲏⲏⲧϥ̅· ⲁⲩⲱ ⲁϥϯ ϩⲓⲱⲱϥ·",
+      "ⲛ̅ⲟⲩⲕⲟⲩⲓ ⲛ̅ϩⲃⲟⲟⲥ ⲉ ⲧⲃⲉ ⲡⲛⲟⲩⲧⲉ· ϫⲉ ⲛϥ̅ ⲕⲏ ⲕⲁ ϩⲏⲩ",
+      "ⲅⲁⲣ ⲡⲉ ⲛ̅ⲧⲉⲩϣⲏ ⲙⲛ̅ ⲡⲉϩⲟⲟⲩ· ⲟⲩϩⲟⲟⲩ ⲇⲉ ⲉ ⲃⲟⲗ ϩⲛ̅",
+      "ⲟⲩϩⲟⲟⲩ· ⲁⲥⲉⲓ ⲉ ⲡⲉⲥⲏⲧ ⲛ̅ϭⲓ ⲧϥ̅ⲙⲁⲁⲩ· ⲁⲥⲛⲁⲩ ⲉ ⲣⲟϥ",
+      "ϩⲛ̅ ⲧⲉⲓ ⲙⲛ̅ ⲧ̅ϭⲁⲓⲉ ⲉⲧ ϥ̅ϣⲟⲟⲡ ⲛ̅ ϩⲏⲧⲥ̅· ⲙⲛ̅ ⲡⲉϣ-",
+      "ⲛⲟϣ ⲙ̅ ⲡⲉϥⲥⲱⲙⲁ· ⲁ ⲡⲉⲥϩⲏⲧ ϯⲃⲉ ⲁⲩⲱ ⲁⲥⲕⲁ ⲃⲟⲗ",
+      "ⲉ ⲧⲃⲉ ϯⲁⲁⲃⲉ ⲙ̅ ⲡϥ̅ⲥⲱⲙⲁ· ⲛⲉ ⲁ ⲡϥ̅ⲥⲱⲙⲁ ϣⲟⲟⲩⲉ",
+      "ⲁⲩⲱ ⲁϥⲕⲛⲱⲱⲥ ϩⲓⲧⲛ̅ ⲡⲛⲟϭ ⲛ̅ ϫⲱⲗϭ̅ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ⲛⲉϥⲁⲥⲕⲏⲥⲓⲥ ⲉⲧ ϥ̅ⲛ̅ϩⲏⲧⲟ̅ⲩ̅ ⲙⲛ̅ ⲡⲙ̅ⲕⲁϩ ⲛ̅ ϩⲏⲧ ⲉⲧ",
+      "ϥ̅ ⲛ̅ ϩⲏⲧϥ̅· ⲉϥⲟ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲣⲉϥⲙⲟⲟⲩⲧ· ⲡⲉϫⲁⲥ ⲛ̅",
+      "ⲛⲉⲥϩⲙ̅ϩⲁⲗ· ϫⲉ ⲛⲉϫ ⲡⲁⲓ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲓ ⲙⲁ ϫⲉ",
+      "ϯⲛⲁⲃⲱⲕ ⲁⲛ ⲉ ϩⲣⲁⲓ· ⲙ̅ⲡⲉ ⲧⲉⲧⲛ̅ⲛⲟϫϥ̅ ⲉ ⲃⲟⲗ ⲙ̅",
+      "ⲡⲉⲓ ⲙⲁ· ⲙⲛ̅ ϣϭⲟⲙ ⲙ̅ⲙⲟⲓ ⲉ ⲡⲁⲣⲁⲅⲉ ⲙ̅ ⲡⲙⲁ·",
+      "ⲉⲧ ⲉⲣⲉ ⲡⲁⲓ ⲛ̅ ϩⲏⲧϥ̅· ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁⲛϩⲙ̅ϩⲁⲗ ⲛⲟϫϥ̅",
+      "ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ ϥ̅ ⲛ̅ ϩⲏⲧϥ̅· ⲁϥⲧⲱ|ⲟⲩⲛ ⲇⲉ ⲉ ⟦i⟧[Fol. 78b ⲣ̅ⲛ̅ⲋ̅]⟦/i⟧",
+      "ⲃⲟⲗ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲁϥⲥⲟⲕϥ̅ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ⲟⲩⲕⲟⲩⲓ· ⲙⲡ ϥ̅ⲃⲱⲕ ⲧⲉⲱⲥ ⲛϥ̅ⲕⲁ ⲡⲙⲁ ⲉ ⲃⲟⲗ· ⲁⲗⲗⲁ",
+      "ⲛϥ̅ϩⲏⲛ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲡⲩⲗⲱⲛ· ⲛ̅ ⲧⲉⲣ ϥ̅ⲛⲁⲩ ⲇⲉ ⲉ ⲣⲟϥ",
+      "ⲛ̅ϭⲓ ⲡⲉⲧ ⲣⲟⲉⲓⲥ ⲉ ⲡⲣⲟ· ⲁϥⲧⲓⲧⲱⲛ ⲛⲙ̅ⲙⲁϥ ⲉϥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ· ϫⲉ ⲙⲟⲟϣⲉ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲉⲓ ⲙⲁ· ⲱ̅ ⲡⲣⲱⲙⲉ·",
+      "ⲉ ⲧⲃⲉ ⲧⲁ ϫⲥ̅ ϫⲉ ⲛ̅ⲛⲉ ⲥⲛⲁⲩ ⲉ ⲣⲟⲕ· ⲛⲉⲥⲁⲡⲩⲗⲏ ⲉ ⲣⲟⲓ",
+      "ⲉ ⲧⲃⲏⲏⲧⲕ̅ ⁛—",
+      "Ⲓⲱϩⲁⲛⲛⲏⲥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ϯⲥⲟⲡⲥⲡ̅ ⲙ̅ⲙⲟⲕ ⲡⲁ",
+      "ⲥⲟⲛ· ⲡⲛⲁ ⲉⲧ ⲕ̅ⲉⲓⲣⲉ ⲙ̅ⲙⲟϥ ⲛⲙ̅ⲙⲁⲓ ϩⲁⲑⲏ ⲙ̅ⲡⲟⲟⲩ",
+      "ⲙ̅ⲡⲣ̅ ϩⲟⲩⲣⲱⲧ ⲙ̅ⲙⲟϥ· ⲁⲗⲗⲁ ⲛ̅ⲧⲟϥ ⲉⲕⲉⲧⲁⲙⲓⲟ ⲛⲁⲓ",
+      "ⲛ̅ ⲟⲩⲕⲟⲩⲓ ⲛ̅ⲕⲁⲗⲩⲃⲏ ⲙⲛ̅ ⲟⲩⲕⲟⲩⲓ ⲙ̅ⲙⲁ ⲛ̅ⲧⲁⲃⲱⲕ"
+     ]
+    }
+   ],
+   "ours": [
+    "his own table, not knowing that it was his son. His father would say, “As the Lord lives, my heart aches for this poor man, living out here in the cold, stripped like this, with no garment on him day or night.” And Iōhannēs stayed in that place and would not leave it. His father would say, “The Lord is merciful, and he will have mercy on us for his sake.” And he gave him a small garment for God’s sake, for he went naked night and day.",
+    "One day his mother came down and saw him in the misery he was in, and the filth (?) of his body. Her heart was sickened, and she turned away because of the foulness of his body; for his body had wasted away and stank, through the great perfection of the ascetic exercises he practised and the grief of heart that was in him, so that he was like a dead man. She said to her servants, “Throw this man out of here, for I will not go out (?) — you have not thrown him out of this place, and I cannot pass the place where he is.” At once the servants threw him out of the place where he was.",
+    "He got up from that place and moved back a little. He did not go away and leave the place, but stayed close to the gate. When the gatekeeper saw him, he argued with him, saying, “Get away from here, man, for my lady’s sake, so that she does not see you; she will be hard on me because of you.” Iōhannēs said to him, “I beg you, my brother, do not take away the kindness you have shown me until today. Only make me a little hut and a little place to"
+   ]
+  },
+  {
+   "n": "15",
+   "label": "Page 15",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟϥ ⲉ ⲧⲃⲉ ⲧⲕ̅ϫⲥ̅ ϫⲉ ⲛ̅ⲛⲉ ⲥⲙⲓ̈ϣⲉ ⲛⲙ̅ⲙⲁⲕ·",
+      "ⲡⲉⲙⲛⲟⲩⲧ ⲇⲉ ⲙ̅ⲡ ⲉϥⲁⲙⲉⲗⲉⲓ ⲉ ⲡϩⲱⲃ ⲁⲗⲗⲁ ⲁϥ-",
+      "ⲧⲁⲙⲓⲟ ⲛⲁϥ ⲛ̅ⲧⲕⲟⲩⲓ ⲛ̅ⲕⲁⲗⲩⲃⲏ ⲁϥϭⲱ ⲛ̅ ϩⲏⲧⲥ̅· ⲉⲣⲉ",
+      "ⲡϥ̅ⲉⲓⲱⲧ ϫⲟⲟⲩ ⲛⲁϥ ⲛ̅ ⲧϥ̅ⲇⲁⲡⲁⲛⲏ ⲙ̅ⲙⲏⲏⲛⲉ· ⲉ ⲃⲟⲗ",
+      "ϩⲛ̅ ⲧϥ̅ⲧⲣⲁⲡⲉⲍⲁ· ⲛ̅ⲧⲟϥ ⲇⲉ",
+      "Ⲓⲱ̅ⲥ̅ ⲛⲉⲧ ⲟⲩϫⲟⲟⲩ ⲙ̅ⲙⲟⲟⲩ ⲛⲁϥ ⲙ̅ⲙⲏⲏⲛⲉ· ⲛϥ̅ϯ ⲙ̅-",
+      "ⲙⲟⲟⲩ ⲙ̅ ⲙⲛ̅ⲧⲛⲁ ⲛ̅ ⲛ̅ϩⲏⲕⲉ ⲙⲛ̅ ⲛⲉⲧ ϣⲁⲁⲧ ⲛⲉⲙϥ̅-",
+      "ⲟⲩⲉⲙ ⲗⲁⲁⲩ ⲉ ⲃⲟⲗ ⲛ̅ϩⲏⲧⲟⲩ ⲉⲓ ⲙⲏ ⲧⲉⲓ ⲟⲩⲟⲉⲓⲕ ⲙⲛ̅",
+      "ⲟⲩϩⲙⲟⲩ· ⲛⲉⲥⲛⲏⲩ ⲇⲉ ⲛ̅ⲕⲱⲃ· ⲉⲧ ϩⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲛⲉⲩ-",
+      "⟦i⟧[Fol. 79a ⲣ̅ⲛ̅ⲍ̅]⟦/i⟧ ⲛⲏⲩ | ϣⲁ ⲣⲟϥ· ⲉϥⲥⲁⲛϣ̅ ⲙ̅ⲙⲟⲟⲩ· ⲛ̅ⲧⲟϥ ⲇⲉ",
+      "ⲓⲱϩⲁⲛⲛⲏⲥ ϩⲓⲧⲛ̅ ⲡⲁϣⲁⲓ ⲛ̅ ⲛϥ̅ⲁⲥⲕⲏⲥⲓⲥ· ⲁ ⲡⲉϥ-",
+      "ⲥⲱⲙⲁ ⲣ̅ϭⲱⲃ ⲉⲙⲁⲧⲉ ϩⲱⲥ ⲧⲉ ⲛ̅ⲥⲉⲟⲩⲱⲛϩ̅ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ϭⲓ ⲛϥ̅ⲕⲉⲉⲥ ⲟⲩⲉⲓ ⲟⲩⲉⲓ· ⲙⲛ̅ⲛ̅ⲥⲁ ⲙⲏⲏⲧⲉ ⲇⲉ ⲛ̅ⲣⲟⲙ-",
+      "ⲡⲉ ⲛ̅ϩⲟⲟⲩ· ⲛ̅ ⲧⲉⲣ ϥ̅ⲛⲁⲩ ⲛ̅ϭⲓ ⲡⲁⲅⲁⲑⲱⲛ ⲛ̅ ⲛⲟⲩⲧⲉ· ⲉ",
+      "ⲧϥ̅ⲛⲟϭ ⲛ̅ϩⲩⲡⲟⲙⲟⲛⲏ ⲙⲛ̅ ⲛϥ̅ⲁⲥⲕⲏⲥⲓⲥ· ⲙⲛ̅ ⲧϥ̅ⲙⲛ̅ⲧ-",
+      "ϫⲱⲱⲣⲉ· ⲁ ⲡϫⲟⲉⲓⲥ ⲟⲩⲱⲛϩ̅ ⲉ ⲣⲟϥ ⲛ̅ⲧⲉⲩϣⲏ ϩⲛ̅",
+      "ⲟⲩϩⲟⲣⲟⲙⲁ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁϥ ϫⲉ ⲭⲁⲓⲣⲉ ⲓ̅ⲱ̅ⲥ̅·",
+      "ⲉⲡⲉⲓ ⲇⲏ ⲕⲁⲧⲁ ⲡⲣⲁⲛ ⲛ̅ⲧⲁⲩⲧⲁⲁϥ ⲉ ⲣⲟⲕ ϫⲉ ⲓ̅ⲱ̅ⲥ̅",
+      "ⲁⲕϣⲱⲡⲉ ϩⲱⲱⲕ ⲙ̅ ⲡⲁⲣⲑⲉⲛⲟⲥ ⲛ̅ⲧϥ̅ϩⲉ ⲙⲁⲗⲓⲥⲧⲁ·",
+      "ⲁⲕⲕⲱ ⲙ̅ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ ⲛ̅ⲥⲱⲕ ⲙⲛ̅ ⲡⲉϥⲉⲟⲟⲩ ⲧⲏⲣϥ̅",
+      "ⲁⲕⲉⲓ ⲁⲕⲟⲩⲁϩⲕ̅ ⲛ̅ⲥⲱⲓ· ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁϥϫⲱⲕ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ϭⲓ ⲡⲉⲟⲩⲟⲉⲓϣ ⲛ̅ ⲛ̅ϩⲓⲥⲉ ⲛ̅ⲧⲁⲕϣⲟⲡⲟⲩ· ⲙⲛ̅ ⲛⲉⲕ-",
+      "ⲡⲟⲗⲩϯⲁ ⲛ̅ⲧⲁⲕϣⲟⲡⲟⲩ ⲉ ⲧⲃⲉ ⲡⲁ ⲣⲁⲛ· ⲁⲓⲧⲉⲓ ⲕⲉ",
+      "ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ϩⲟⲟⲩ ⲛⲉⲧⲉ ⲟⲩⲛ̅ⲧⲁⲕ ⲥⲟⲩ ϩⲙ̅ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ·",
+      "ϣⲁⲛⲧ ⲕ̅ⲉⲓ ⲉ ϩⲣⲁⲓ ⲉⲙ̅ⲡⲏⲩⲉ ϩⲁϩⲧⲏⲓ· ⲛⲅ̅ ⲙ̅ⲧⲟⲛ ⲙ̅-",
+      "ⲙⲟⲕ ⲙⲛ̅ ⲛⲁⲡⲉⲧ ⲟⲩⲁⲁⲃ· ⲁϥⲧⲱⲟⲩⲛ ⲇⲉ ⲛ̅ϭⲓ ⲓ̅ⲱ̅ⲥ̅",
+      "ϩⲙ̅ ⲡϩⲟⲣⲟⲙⲁ· ⲁϥⲣⲓⲙⲉ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ϯⲥⲙⲟⲩ",
+      "⟦i⟧[Fol. 79 ⲣ̅ⲛ̅ⲏ̅]⟦/i⟧ Ⲉ ⲣⲟⲕ ⲡⲁ ϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅· ⲁⲛⲟⲕ ⲡⲉⲓ ⲁ|ⲧ ⲙ̅ⲡϣⲁ",
+      "ⲉϣⲱⲡⲉ ϩⲟⲗⲱⲥ ϯⲙ̅ⲡϣⲁ ⲛ̅ⲛⲁⲩ ⲉ ⲡϩⲟ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ⲁⲗⲗⲁ ϯⲥⲟⲡⲥⲡ̅ ⲙ̅ⲙⲟⲕ ⲡⲁ ϫⲥ̅ ⲉ ⲧⲃⲉ ⲛⲁⲉⲓⲟⲟⲧⲉ· ϫⲉ",
+      "ⲕⲁⲥ ⲉⲕⲉϣ ⲛ̅ϩⲧⲏⲕ ⲉ ϫⲱⲟⲩ ⲛⲅ̅ ⲕⲱ ⲛⲁⲩ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ⲛⲉⲩⲛⲟⲃⲉ ϫⲉ ⲛ̅ⲧⲟⲕ ⲟⲩⲁⲧ ⲛⲟⲃⲉ ⲙⲁⲩⲁⲁⲕ· ⲡϫⲥ̅",
+      "ⲡⲛⲟⲩⲧⲉ ⲡⲡⲁⲛⲧⲱⲕⲣⲁⲧⲱⲣ ⲙⲁⲩⲁⲁϥ· ⲛⲁⲓ ⲇⲉ ⲛ̅ ⲧⲉ",
+      "Ⲣⲉ ϥϫⲟⲟⲩ ⲛ̅ϭⲓ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲓ̅ⲱ̅ⲥ̅· ⲁϥⲙⲟⲩⲧⲉ ⲉ ⲡⲉⲙ-"
+     ]
+    }
+   ],
+   "ours": [
+    "go into, for your lady’s sake, so that she does not quarrel with you.” The gatekeeper did not neglect it, but made him the little hut, and he stayed in it. His father sent him his food every day from his own table; but Iōhannēs gave everything they sent him each day as alms to the poor and those in need, and ate none of it except some bread and a little salt. The poor brothers who were in the city used to come to him, and he fed them. And through the great number of his ascetic exercises Iōhannēs’s body grew so weak that his bones showed one by one.",
+    "After some years (?), when the good God saw his great endurance, his ascetic exercises and his strength, the Lord appeared to him in the night in a vision, saying to him, “Greetings, Iōhannēs. As the name they gave you is Iōhannēs, you too have become a virgin like him; and above all, you left this world and all its glory and came and followed me. See, the time of the toils you have endured, and of the ways of life you have endured for my name’s sake, is complete. I have asked for three more days for you to have in this world, until you come up to heaven to me and rest with my saints.”",
+    "Iōhannēs rose from the vision and wept, saying, “I bless you, my Lord Iēsous Christ. I am unworthy, if I am worthy at all, to see the face of the saints. But I beg you, my Lord, for my parents: have compassion on them and forgive them their sins; for you alone are without sin, the Lord God, the Almighty, alone.” When the blessed Iōhannēs had said these things, he called the"
+   ]
+  },
+  {
+   "n": "16",
+   "label": "Page 16",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲟⲩⲧ· ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ϯⲥⲟⲟⲩⲛ ϫⲉ ⲁⲕⲣ̅ ⲡⲣⲱϣⲉ",
+      "ⲙ̅ ⲡⲉⲧ ⲛⲁⲛⲟⲩϥ ⲛⲙ̅ⲙⲁⲓ· ⲗⲟⲓⲡⲟⲛ ⲟⲛ ⲉⲓⲟⲩⲱϣ",
+      "Ⲉ ⲧⲣⲁ ⲁⲓⲧⲉⲓ ⲙ̅ⲙⲟⲕ ⲛ̅ ⲟⲩϩⲱⲃ· ⲉ ⲧⲣⲕ̅ⲃⲱⲕ ⲛⲅ̅ ⲧⲁⲙⲉ",
+      "ⲧⲕ̅ϫⲟⲉⲓⲥ ⲉ ⲡⲉⲓ ⲕⲟⲩⲓ ⲛ̅ϣⲁϫⲉ· ⲉ ϯⲛⲁϫⲟⲟϥ ⲛⲁⲕ·",
+      "ⲡⲉϫⲉ ⲡⲉⲙⲛⲟⲩⲧ ⲛⲁϥ· ϫⲉ ⲡⲉⲧ ⲕ̅ⲟⲩⲁϣϥ̅ ⲧⲏⲣϥ̅",
+      "ⲧⲁⲙⲟⲓ ⲉ ⲣⲟϥ· ⲧⲁϫⲟⲟϥ ⲉ ⲣⲟⲥ· ⲡⲉϫⲉ ⲓ̅ⲱ̅ⲥ̅ ⲛⲁϥ·",
+      "ϫⲉ ⲃⲱⲕ ⲛⲅ̅ ϫⲟⲟⲥ ⲛⲁⲥ ϫⲉ ⲡⲉϫⲉ ⲡⲉⲓ ⲣⲱⲙⲉ ⲛ̅ϩⲏⲕⲉ",
+      "ⲁⲩⲱ ⲛ̅ϭⲱⲃ ⲉⲧ ⲥⲁ ⲃⲟⲗ ⲙ̅ ⲡⲟⲩⲣⲟ ⲡⲁⲓ ⲛ̅ⲧⲁⲣϫⲟⲟⲥ",
+      "ϫⲉ ⲛⲟϫϥ̅ ⲉ ⲃⲟⲗ· ϫⲉ ϯⲥⲟⲡⲥⲡ̅ ⲙ̅ⲙⲟ ⲧⲁ ϫⲥ̅ ϫⲉ",
+      "ⲉϣⲱⲡⲉ ϣⲁⲣⲃⲁⲃⲱⲱⲧ ϫⲉ ⲁⲛⲅ̅ ⲟⲩⲣⲱⲙⲉ ⲛ̅ϭⲱⲃ",
+      "ⲁⲗⲗⲁ ⲁⲣⲓⲥ ⲛⲙ̅ⲙⲁⲓ ⲉ ⲧⲃⲉ ⲡⲛⲟⲩⲧⲉ ⲛ̅ⲧⲉⲕⲁⲧⲁⲝⲓⲟⲩ",
+      "ⲙ̅ⲙⲟ ⲛ̅ⲧⲉⲉⲓ ϣⲁ ⲣⲟⲓ ⲉ ⲡⲉⲓ ⲙⲁ· ϫⲉ ⲟⲩⲛ̅ⲧⲁⲓ ⲟⲩ-",
+      "ϣⲁϫⲉ ⲉ ϫⲟⲟϥ ⲉⲣⲟ· ⲁϥⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲛ̅ϭⲓ ⲡⲉⲙ-",
+      "ⲛⲟⲩⲧ ⲁϥϫⲱ ⲉ ⲣⲟⲥ ⲛ̅ϩⲱⲃ ⲛⲓⲙ ⲛ̅ⲧⲁ | ⲓ̅ⲱ̅ⲥ̅ ϫⲟⲟⲩ ⲉ ⟦i⟧[Fol. 80a ⲣ̅ⲛ̅ⲑ̅]⟦/i⟧",
+      "ⲣⲟϥ· ⲧⲟⲧⲉ ⲡⲉϫⲁⲥ ⲛⲁϥ ϫⲉ ⲟⲩ ⲡⲉⲧ ⲉϥⲟⲩⲉϣ ϫⲟⲟϥ",
+      "ⲉ ⲣⲟⲓ ⲛ̅ϭⲓ ⲡⲉⲓ ⲣϥ̅ⲧⲱⲃϩ̅ ⲙⲛ̅ϣϭⲟⲙ ⲙ̅ⲙⲟⲓ ⲛ̅ ⲛⲁⲩ ⲉ",
+      "ⲣⲟϥ ⲉ ⲡⲧⲏⲣϥ̅· ⲏ ⲉ ϭⲱϣⲧ̅ ⲉ ⲣⲟϥ ϩⲱⲗⲟⲥ· ⲛ̅ⲧⲟⲥ",
+      "ⲇⲉ ⲁⲥⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲁⲥⲧⲁⲙⲉ ⲡⲉⲥϩⲁⲓ· ⲙⲛ̅ ⲛⲁ ⲡⲉⲥⲏⲓ",
+      "ⲉ ⲡⲉ ⲛⲧⲁ ⲓ̅ⲱ̅ⲥ̅ ϫⲟⲟϥ ⲉ ⲡⲉⲙⲛⲟⲩⲧ· ⲁⲩⲱ ⲡⲉϫⲉ",
+      "ⲡⲉⲥϩⲁⲓ ⲛⲁⲥ ϫⲉ ⲃⲱⲕ ⲧⲁ ⲥⲱⲛⲉ ϣⲁ ⲣⲟϥ ⲛ̅ⲧⲉⲉⲓⲙⲉ",
+      "ϫⲉ ⲉϥⲛⲁϫⲟⲟⲥ ⲛⲏ ϫⲉ ⲟⲩ· ⲁⲩⲱ ⲙ̅ⲡⲣ̅ ⲛϭ̅ⲛⲟⲩϭϥ̅",
+      "ϫⲉ ⲟⲩⲣⲱⲙⲉ ϩⲱⲱϥ ⲡⲉ ⲛ̅ⲧⲛ̅ϩⲉ ⲕⲁⲓ ⲅⲁⲣ ⲛ̅ϭⲱⲃ",
+      "ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲛⲉ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲥⲟⲧⲡⲟⲩ· ⲛ̅ⲧⲟⲥ ⲇⲉ",
+      "ⲙ̅ⲡ ⲉⲥⲟⲩⲱϣ",
+      "Ⲉ ⲃⲱⲕ ϣⲁ ⲣⲟϥ· ⲡⲁⲗⲓⲛ ⲟⲛ ⲁϥϫⲟⲟⲩ ϣⲁ ⲣⲟⲥ ⲙ̅",
+      "ⲡⲙⲉϩ ⲥⲡ̅ ⲥⲛⲁⲩ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ϯⲧⲁⲙⲟ ⲙ̅ⲙⲟ",
+      "ϫⲉ ⲕⲉ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ϩⲟⲟⲩ ⲛⲉⲧⲉ ⲟⲩⲛ̅ⲧⲁⲓ ⲥⲟⲩ ϩⲙ̅ ⲡⲉⲓ",
+      "ⲕⲟⲥⲙⲟⲥ· ⲉϣⲱⲡⲉ ⲙⲉⲣⲉⲓ ⲛ̅ⲧⲁϣⲁϫⲉ ⲛⲙ̅ⲙⲏ· ⲁⲩⲱ",
+      "ⲛ̅ⲧⲁϫⲱ ⲉ ⲣⲟ ⲙ̅ ⲡⲉⲓ ϣⲁϫⲉ ⲙ̅ⲡⲁⲧ ⲉⲓⲙⲟⲩ· ⲁⲩⲱ ⲣ̅",
+      "ⲧⲙ̅ ⲉⲓ ⲧⲣ̅ⲛⲁⲣ̅ ϩⲧⲏ ⲉⲓϣⲁⲛⲙⲟⲩ·",
+      "Ⲛ̅ ⲧⲉⲣ ⲉⲥⲥⲱⲧⲙ̅ ⲇⲉ ⲉ ⲧⲃⲉ ⲡⲉϥⲙⲟⲩ· ⲁⲥⲧⲱⲟⲩⲛ ⲁⲥⲉⲓ",
+      "ⲉ ⲡⲉⲥⲏⲧ· ⲡⲉϫⲁⲥ ⲛ̅ ⲛⲉⲥϩⲙ̅ϩⲁⲗ· ϫⲉ ⲃⲱⲕ ⲁⲛⲓϥ ⲛⲁⲓ",
+      "ⲉ ⲡⲉⲓ ⲙⲁ·",
+      "Ⲧⲟⲧⲉ ⲛ̅ϩⲙ̅ϩⲁⲗ ⲁⲩⲙⲟⲩⲧⲉ ⲉ ⲣⲟϥ ⲛⲁⲥ ⲙ̅ⲡⲉ ⲥⲥⲟⲩⲱⲛϥ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "gatekeeper and said to him, “I know that you have done good to me abundantly. Now I want to ask one more thing of you: go and tell your lady this little word that I will tell you.” The gatekeeper said to him, “Whatever you want, tell me, and I will tell her.” Iōhannēs said to him, “Go and say to her: ‘The poor and sickly man outside the door, the one you told them to throw out, says, “I beg you, my lady, even if you are disgusted with me because I am a sickly man, do this for me for God’s sake: be so kind as to come to me here, for I have something to tell you.”’”",
+    "The gatekeeper went in and told her everything Iōhannēs had said to him. Then she said to him, “What does this beggar want to tell me? I cannot look at him at all, or bear to see him.” She went in and told her husband and her household what Iōhannēs had said to the gatekeeper. Her husband said to her, “Go to him, my sister, and find out what he has to say to you. Do not despise him, for he too is a man like us; indeed, it is the weak of the world whom God has chosen.” But she did not want to go to him.",
+    "Again he sent to her a second time, saying, “I tell you that I have three more days in this world. If you do not come, so that I may speak with you and tell you this word before I die, you will be sorry when I am dead.” When she heard about his death, she got up and came down. She said to her servants, “Go, bring him to me here.” So the servants called him to her. She did not recognise him —"
+   ]
+  },
+  {
+   "n": "17",
+   "label": "Page 17",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ϭⲓ ⲧⲉϥⲙⲁⲁⲩ ⲉ ⲧⲃⲉ ⲧⲁϣⲏ ⲛ̅ ⲛ̅ⲁⲥⲕⲏⲥⲓⲥ ⲉⲧ ϥ̅ⲉⲓⲣⲉ |",
+      "⟦i⟧[Fol. 80b ⲣ̅ⲝ̅]⟦/i⟧ ⲙ̅ⲙⲟⲟⲩ· ⲡⲉϫⲉ ⲓ̅ⲱ̅ⲥ̅ ⲡⲉⲥϣⲏⲣⲉ ⲛⲁⲥ ϫⲉ ⲁⲛ ⲟⲩ ⲡⲉⲧ",
+      "ⲛⲁⲛⲟⲩϥ· ⲉⲧⲣ̅ⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ ⲃⲱⲕ ⲉ ϩⲣⲁⲓ ϣⲁ",
+      "ⲡⲛⲟⲩⲧⲉ· ⲕⲁⲧⲁ ⲑⲉ ⲉⲧ ⲥⲏϩ· ϫⲉ ⲡⲉⲧⲉⲧⲛ̅ⲁⲁϥ ⲛ̅ⲟⲩⲁ·",
+      "ⲁⲛⲟⲕ ⲡⲉⲧⲉⲧⲛⲁⲁϥ ⲛⲁⲓ ⲗⲟⲓⲡⲟⲛ· ⲁⲛⲅ̅ ⲟⲩⲣⲱⲙⲉ",
+      "ⲛ̅ϭⲱⲃ· ⲁⲩⲱ ⲛ̅ϩⲏⲕⲉ ⲙⲛ̅ ⲗⲁⲁⲩ ϣⲟⲟⲡ ⲛⲁⲓ ⲛ̅ⲧⲁ",
+      "ⲧⲟⲩⲉⲓⲟ ⲛⲏ· ⲉ ⲡⲙⲁ ⲛ̅ⲛⲉ ⲛⲧⲁⲣⲁⲁⲩ ⲛⲙ̅ⲙⲁⲓ ⲙⲛ̅",
+      "' ⲡⲁ ϫⲥ̅ ⲡⲁⲣⲭⲱⲛ ⲛ̅ⲧⲉⲧⲛ̅ⲣ̅ ⲡⲁ ⲙⲉⲉⲩⲉ ⲛ̅ ϩⲏⲧϥ̅",
+      "' ⲙⲛ̅ⲛ̅ⲥⲁ ⲡⲁ ⲙⲟⲩ· ⲁⲗⲗⲁ ⲧⲱⲟⲩⲛ· ⲛ̅ⲧⲉⲱⲣⲕ̅ ⲛⲁⲓ·",
+      "ϫⲉ ⲡⲉⲧ ⲉⲓⲛⲁϫⲟⲟϥ ⲛⲏ ⲧⲣ̅ⲕⲁⲁⲁϥ· ⲁⲩⲱ ⲙⲉⲣⲕⲱ",
+      "ⲉ ⲡⲁϩⲟⲩ ⲛ̅ ϩⲏⲧϥ̅· ⲁⲩⲱ ϯⲛⲁϯ ⲛⲏ ⲙ̅ ⲡⲉ ⲛⲧⲁ ⲡϫⲥ̅",
+      "ⲧⲟϣⲧ̅ ⲉ ⲣⲟϥ· ⲛ̅ⲧⲟⲥ ⲇⲉ ⲡⲉϫⲁⲥ ⲛⲁϥ ϫⲉ ϥⲟⲛϩ̅ ⲛ̅ϭⲓ",
+      "ⲡϫⲥ̅ ϫⲉ ϯⲛⲁⲉⲓⲣⲉ ⲕⲁⲧⲁ ⲑⲉ ⲉⲧ ⲕ̅ⲛⲁϫⲟⲟⲥ ⲛⲁⲓ ⲛ̅ⲧⲟϥ",
+      "ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲥ ϫⲉ ⲱⲣⲕ̅ ⲛⲁⲓ ⲛ̅ϣⲟⲣⲡ· ⲛ̅ⲧⲟⲥ ⲇⲉ",
+      "ⲁⲥⲱⲣⲕ̅ ⲛⲁϥ ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲥ ϫⲉ ϯⲧⲁⲣⲕⲱ",
+      "ⲙ̅ⲙⲟ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉⲧ ⲟⲛϩ̅ ⲉϣⲱⲡⲉ ⲉⲓ̈ϣⲁⲛⲙⲟⲩ ⲙ̅ⲡⲣ̅",
+      "ⲕⲁⲁⲧ ⲕⲁ ϩⲏⲩ ⲛ̅ⲑⲃ̅ⲥⲱ ⲉⲧ ⲧⲟ ϩⲓⲱⲱⲧ· ⲁⲗⲗⲁ ⲛ̅ⲑⲉ ⲉⲧ",
+      "ⲉⲓϣⲟⲟⲡ ⲛ̅ ϩⲏⲧⲥ̅· ⲧⲉⲛⲟⲩ ⲉⲧⲉⲧⲛ̅ ⲉ ⲧⲟⲙⲥⲧ̅ ⲙ̅ⲙⲟⲥ ⲛ̅",
+      "ϩⲟⲩⲛ ⲛ̅ ⲧⲉⲓ ⲕⲟⲩⲓ ⲛ̅ⲕⲁⲗⲩⲃⲏ· ⲛⲁⲓ ⲇⲉ ⲛ̅ ⲧⲉⲣ ϥ̅ϫⲟⲟⲩ",
+      "⟦i⟧[Fol. 81a ⲣ̅ⲝ̅ⲁ̅]⟦/i⟧ ⲛ̅ϭⲓ ⲓⲱϩⲁⲛⲛⲏⲥ ⲁϥⲉⲓⲛⲉ ⲉ ⲃⲟⲗ ⲙ̅ | ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ",
+      "ⲛ̅ⲛⲟⲩⲃ· ⲁϥⲧⲁⲁϥ ⲛⲁⲥ· ⲡⲁⲓ ⲛ̅ⲧⲁⲩⲥⲙⲛ̅ⲧϥ̅ ⲛⲁϥ ⲙ̅-",
+      "ⲡⲁⲧ ϥⲣ̅ ⲙⲟⲛⲟⲭⲟⲥ· ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲥ· ϫⲉ ⲙⲁⲣⲉ",
+      "ⲡⲁⲓ ϣⲱⲡⲉ ⲛⲏ ⲛ̅ ⲟⲩⲣ̅ ⲡⲙⲉⲉⲩⲉ· ϩⲙ̅ ⲡⲉⲓ ⲁⲓⲱⲛ ⲙⲛ̅",
+      "ⲡⲉⲧ ⲛⲏⲩ·",
+      "Ⲛⲧⲟⲥ ⲇⲉ ⲁⲥϭⲱ ⲉⲥⲡⲱⲱⲛⲉ ⲙ̅ⲙⲟϥ ⲉ ⲡⲉⲓ ⲥⲁ ⲙⲛ̅ ⲡⲁⲓ",
+      "ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲉⲣⲉ ⲡⲉⲓ ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉⲓⲛⲉ ⲙ̅ ⲡⲉⲩ-",
+      "ⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̅ⲧⲁ ⲡⲁ ϫⲥ̅ ⲛ̅ⲥⲟⲛ ⲧⲁⲙⲓⲟⲟϥ· ⲙ̅ ⲡⲁ",
+      "ⲙⲉⲣⲓⲧ ⲛ̅ ϣⲏⲣⲉ ⲓ̅ⲱ̅ⲥ̅· ⲧⲟⲧⲉ",
+      "Ⲁⲥⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲁⲩⲱ ⲁⲥⲣⲓⲙⲉ ϩⲛ̅ ⲟⲩⲥⲓϣⲉ ⲁ ⲡⲉⲥϩⲏⲧ",
+      "ϣⲧⲟⲣⲧⲣ̅ ⲉ ⲡⲉϩⲟⲩⲟ ⲁⲥⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁⲥⲧⲥⲁ-",
+      "ⲃⲟϥ ⲉ ⲡⲉⲥϩⲁⲓ ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲟⲩⲛ̅ ⲡⲁⲓ̈ ⲛⲁⲕ· ⲁⲩⲱ",
+      "ⲁⲛⲁⲩ ϫⲉ ⲡⲁ ⲛⲓⲙ ⲡⲉ· ⲁϥⲥⲟⲩⲱⲛϥ̅ ⲇⲉ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁⲩⲱ",
+      "Ⲡⲉϫⲁϥ ϫⲉ ⲁⲗⲏⲑⲱⲥ· ⲡⲁⲓ ⲡⲉ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲙ̅ ⲡⲛ̅-",
+      "ⲙⲉⲣⲓⲧ ⲛ̅ϣⲏⲣⲉ ⲓ̅ⲱ̅ⲥ̅· ⲁⲩⲱ ⲛ̅ⲕⲉ ⲟⲩⲁ ⲁⲛ ⲡⲉ ⲛ̅ⲃⲗ̅-"
+     ]
+    }
+   ],
+   "ours": [
+    "his own mother — because of the great number of the ascetic exercises he practised. Iōhannēs her son said to her, “The good deeds that you do go up to God, as it is written, ‘What you have done to one of these, you have done to me.’ Now, I am a sickly man and poor, and I have nothing to give you for what you have done for me. My lord the archon (?) — remember me by it after my death. But rise and swear to me that what I am going to tell you, you will do, and not set it aside; and I will give you what the Lord has appointed for it.” She said to him, “As the Lord lives, I will do as you tell me.” He said to her, “Swear to me first.” And she swore to him. He said to her, “I adjure you by the living God: when I die, do not strip me of the garment I am wearing; but bury me just as I am now, inside this little hut.”",
+    "When Iōhannēs had said these things, he brought out the Gospel of gold that they had made for him before he became a monk, and gave it to her, saying, “Let this be a remembrance for you in this age and in the age to come.” She kept turning it this way and that, saying, “This Gospel is like the Gospel that my lord brother made for my beloved son Iōhannēs.” Then she remembered, and wept bitterly; her heart was greatly troubled. She went in at once and showed it to her husband, saying, “Here, take this, and see whose it is.” He recognised it at once and said, “Truly this is the Gospel of our beloved son Iōhannēs, and no other."
+   ]
+  },
+  {
+   "n": "18",
+   "label": "Page 18",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲗⲁϥ· ⲛ̅ⲧⲁ ⲡⲉⲓ ⲣⲱⲙⲉ ⲛ̅ϭⲱⲃ· ϭⲛ̅ ⲡⲁⲓ ⲧⲱⲛ ⲟ̅",
+      "ⲡⲁⲛⲧⲱⲥ· ⲡⲁⲓ̈ ⲥⲟⲟⲩⲛ ϫⲉ ⲉⲣⲉ ⲡⲉⲛⲙⲉⲣⲓⲧ ⲛ̅ϣⲏⲣⲉ ⲓ̅ⲱ̅ⲥ̅",
+      "ⲧⲱⲛ· ⲧⲟⲧⲉ ⲁⲩⲉⲓ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉⲥⲛⲁⲩ ⲉⲩϣⲧⲣ̅ⲧⲱⲣ·",
+      "ⲁⲩⲉⲓ ⲉ ⲡⲙⲁ ⲉⲧ ⲉⲣⲉ ⲡⲉⲩϣⲏⲣⲉ ⲛ̅ ϩⲏⲧϥ̅ ⲉϥⲛ̅ⲕⲟⲧⲕ̅·",
+      "ⲡⲉϫⲁⲩ ⲛⲁϥ· ϫⲉ ⲧⲉⲛⲧⲁⲣⲕⲟ ⲙ̅ⲙⲟⲕ ⲛ̅ ⲧⲉⲧⲣⲓⲁⲥ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ | ⲉⲧ ⲛⲁϣⲓⲃⲉ ⲁⲛ· ⲙⲛ̅ ϯⲛⲟϭ ⲛ̅ ⲁⲛⲁⲛⲁⲅⲕⲏ ⟦i⟧[Fol. 81b ⲣ̅ⲝ̅ⲃ̅]⟦/i⟧",
+      "ⲉⲧ ⲕⲱⲧⲉ ⲉ ⲣⲟⲕ· ϫⲉ ⲉⲕⲉⲧⲁⲙⲟⲛ ⲉ ⲧⲙⲉ· ϫⲉ ⲛ̅ⲧⲁⲕ",
+      "ϭⲛ̅ ⲡⲉⲓ ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲧⲱⲛ· ⲛⲉⲣⲉ ⲡⲉⲩϩⲏⲧ ⲅⲁⲣ",
+      "ϣⲧⲣ̅ⲧⲱⲣ ⲉ ⲣⲟⲟⲩ· ⲉⲣⲉ ⲛⲉⲩⲣ̅ⲙ̅ⲉⲓⲟⲟⲩⲉ ϣⲟⲩⲟ· ⲉϫⲙ̅",
+      "ⲡⲕⲁϩ· ⲁⲩⲱ ⲙ̅ⲡ ⲟⲩⲉϣ ⲧⲱⲟⲩⲛ ⲉ ϩⲣⲁⲓ ⲉ ⲧⲃⲉ ⲧⲁϣⲏ·",
+      "ⲛ̅ ⲛⲉⲩⲣ̅ⲙ̅ⲉⲓⲟⲟⲩⲉ·",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉ ⲙ̅ⲡ ⲉⲧⲉⲧⲛ̅ⲥⲟⲩⲱⲛⲧ̅ ϫⲉ ⲁⲛⲅ̅ ⲛⲓⲙ·",
+      "ⲛ̅ⲧⲟⲟⲩ ⲇⲉ ⲡⲉϫⲁⲩ ⲛⲁϥ· ϫⲉ ⲛ̅ⲛⲁⲥⲟⲩⲱⲛⲅ̅ ⲛ̅ ⲁϣ ⲛ̅",
+      "ϩⲉ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉ ⲁⲛⲟⲕ ⲡⲉ ⲓ̅ⲱ̅ⲥ̅ ⲡⲉⲧⲛ̅-",
+      "ϣⲏⲣⲉ· ⲁⲩⲱ ⲡⲉⲓ ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̅ ⲛⲟⲩⲃ· ⲡⲁⲓ ⲡⲉ ⲛⲧ",
+      "ⲁⲓⲁⲓⲧⲉⲓ ⲙ̅ⲙⲟϥ ⲛ̅ⲧⲟⲟⲧ ⲧⲏⲩⲧⲛ̅ ⲁⲓϥⲓⲧϥ̅ ⲛⲙ̅ⲙⲁⲓ ⲉ",
+      "ⲡⲙⲁ ⲉ ϯⲛⲁⲃⲱⲕ ⲉ ⲣⲟϥ ⁛—",
+      "Ⲁⲗⲗⲁ ⲉⲡⲉⲓ ⲇⲏ ⲁⲓ̈ⲉⲡⲉⲓⲑⲩⲙⲉⲓ ⲉ ⲡϫⲥ̅ ⲁⲩⲱ ⲁⲓ̈ⲫⲟⲣⲉⲓ ⲛ̅",
+      "ⲧϥ̅ϭⲟⲙ ⲉⲧ ⲟⲩⲁⲁⲃ· ϩⲙ̅ ⲡⲉⲥⲭⲏⲙⲁ ⲉⲧ ⲑⲃ̅ⲃⲓⲏⲩ ⲛ̅",
+      "ⲧⲉⲓ ϩⲉ",
+      "Ⲛ̅ ⲧⲉⲣ ⲟⲩⲥⲱⲧⲙ̅ ⲇⲉ ⲛ̅ϭⲓ ⲛϥ̅ⲉⲓⲟⲟⲧⲉ ⲁⲩϣⲧⲟⲣⲧⲣ̅ ⲛ̅ϭⲓ",
+      "ⲛⲉⲩⲥⲡⲗⲁⲭⲛⲟⲛ ⲙ̅ⲡ ⲉⲩⲉϣϭⲙ̅ϭⲟⲙ ⲉϭⲱ ⲛ̅ⲟⲩⲉϣ",
+      "ⲛ̅ ⲣⲓⲙⲉ· ⲁⲗⲗⲁ ⲛⲉⲩⲣⲓⲙⲉ ϩⲛ̅ ⲟⲩⲥⲓϣⲉ ⁛—",
+      "Ⲧⲟⲧⲉ ⲁⲩⲡⲁϩⲧⲟⲩ ⲉϫⲛ̅ ⲧϥ̅ⲙⲉⲥⲑⲏⲧ ⲁⲩⲱⲗⲙ̅ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲣⲟϥ ⲛ̅ⲟⲩⲛⲟϭ ⲛ̅ ⲛⲁⲩ ϫⲓⲛ ⲧ̅ϣⲟⲣⲡ̅ ⲛ̅ⲟⲩⲣ̅ϣⲉ ⲛ̅-",
+      "ⲧⲉⲩϣⲏ· ϣⲁ ϫⲡ̅ ⲥⲟ ϩⲱⲥ ⲧⲉ ⲛ̅ⲥⲉⲉⲓ ⲧⲏⲣⲟⲩ | ⲛ̅ϭⲓ ⲛ̅ ⟦i⟧[Fol. 82a ⲣ̅ⲝ̅ⲅ̅]⟦/i⟧",
+      "ⲛⲟϭ ⲙ̅ ⲡⲡⲁⲗⲗⲁϯⲟⲛ· ⲛ̅ⲥⲉⲣⲓⲙⲉ ⲧⲏⲣⲟⲩ ⲛⲙ̅ⲙⲁⲩ·",
+      "ⲉ ⲧⲃⲉ ϫⲉ ⲛ̅ⲧⲁⲩϭⲛ̅ ⲓ̅ⲱ̅ⲥ̅ ϩⲛ̅ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲑⲃ̅ⲃⲓⲟ· ⲛ̅",
+      "ϩⲟⲥⲟⲛ ⲇⲉ",
+      "Ⲉⲩⲡⲁϩⲧ̅ ⲉ ⲡⲉⲥⲏⲧ ⲉ ϫⲱϥ ⲛ̅ϭⲓ ⲛⲉϥⲉⲓⲟⲟⲧⲉ· ⲛ̅ⲧⲉⲩⲛⲟⲩ",
+      "ⲇⲉ ⲁϥⲟⲩⲱⲛ ⲛ̅ ⲣⲱϥ ⲁϥⲧⲓ ⲙ̅ ⲡϥ̅ⲡⲛ̅ⲁ̅ ⲛ̅ϭⲓϫ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ ⲛ̅ϭⲓ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲓ̅ⲱ̅ⲥ̅· ⲱ̅ ⲟⲩⲏⲏⲣ ⲡⲉ",
+      "Ⲡϩⲏⲃⲉ ⲛ̅ⲧⲁϥϣⲱⲡⲉ ϩⲛ̅ ⲧⲡⲟⲗⲓⲥ ⲧⲏⲣⲥ̅ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲉⲧ",
+      "ⲙ̅ⲙⲁⲩ· ⲕⲁⲓ ⲅⲁⲣ ϩⲉⲛⲛⲟϭ ⲛ̅ⲅⲣⲁⲩⲅⲏ ⲁⲩϣⲱⲡⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "Where did this poor man find it? Surely he knows where our beloved son Iōhannēs is.”",
+    "Then the two of them came out, troubled, to the place where their son lay, and said to him, “We adjure you by the holy Trinity that does not change, and by the great distress that surrounds you, tell us the truth: where did you find this Gospel?” For their hearts were troubled within them; their tears were pouring onto the ground, and they could not get up for the abundance of their tears. He said to them, “Did you not recognise me, who I am?” They said to him, “How could we recognise you?” He said to them, “I am Iōhannēs, your son; and this Gospel of gold is the one I asked of you and took with me to the place where I was going. But I desired the Lord, and I have worn his holy power in this humble habit, as you see.”",
+    "When his parents heard this, their hearts were shaken within them. They could not stop weeping; they wept bitterly. Then they threw themselves on his breast and held him for a long time, from the first hour of the night until the sixth, so that all the great men of the palace came and wept with them, because they had found Iōhannēs in such great humility. While his parents lay upon him, the blessed Iōhannēs at once opened his mouth and gave his spirit into the hands of God.",
+    "O how great was the mourning in the whole city that day! For great cries went up"
+   ]
+  },
+  {
+   "n": "19",
+   "label": "Page 19",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϩⲛ̅ ⲛ̅ⲛⲟϭ ⲛ̅ⲧⲡⲟⲗⲓⲥ· ⲛ̅ⲣⲙ̅ⲙⲁⲟ ⲙⲛ̅ ⲛ̅ϩⲏⲕⲉ· ⲛ̅ϩⲟⲟⲩⲧ",
+      "ⲙⲛ̅ ⲛⲉϩⲓⲟⲟⲙⲉ ⲛ̅ⲕⲟⲩⲓ ⲙⲛ̅ ⲛ̅ⲛⲟϭ· ⲁⲩⲉⲓ ⲧⲏⲣⲟⲩ",
+      "ⲉⲩⲱϣ ⲉ ⲛⲁⲩ ⲉ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲓ̅ⲱ̅ⲥ̅· ⲧϥ̅ⲙⲁⲁⲩ",
+      "ⲇⲉ ⲟⲛ",
+      "Ϩⲓⲧⲙ̅ ⲡⲁϣⲁⲓ ⲙ̅ ⲡⲉⲥⲙ̅ⲕⲁϩ ⲁⲩⲱ ⲉ ⲧⲃⲉ ⲡⲉϣⲧⲟⲣⲧⲣ̅",
+      "ⲛ̅ⲙ̅ⲙⲏⲏϣⲉ ⲁⲥⲣ̅ ⲡⲱⲃϣ̅ ⲙ̅ ⲡⲁⲛⲁϣ ⲛ̅ⲧⲁⲥⲱⲣⲕ̅ ⲙ̅-",
+      "ⲙⲟϥ ⲙ̅ ⲡⲉⲥϣⲏⲣⲉ· ⲧⲟⲧⲉ ⲁⲥⲧⲣⲉⲩⲕⲁⲁϥ ⲕⲁ ϩⲏⲩ",
+      "ⲛ̅ ⲛ̅ϩⲟⲓⲧⲉ ⲙ̅ ⲡⲗ̅ϭⲉ· ⲉⲧ ⲧⲟ ϩⲓⲱⲱϥ ⲙⲛ̅ ⲛ̅ⲕⲉ ϩⲱⲧ",
+      "ⲛ̅ⲧⲁⲩⲣ̅ ϩⲣⲏⲥⲥⲉ ⲁⲥϯ ϩⲓⲱⲱϥ· ⲛ̅ ⲟⲩϩⲃ̅ⲥⲱ ⲉⲥⲧⲁⲓⲏⲩ",
+      "ⲕⲁⲧⲁ ⲡⲙ̅ⲡϣⲁ ⲛ̅ ⲧⲙⲛ̅ⲧⲉⲣⲟ· ⲛ̅ⲧⲉⲩⲛⲟⲩ",
+      "Ⲇⲉ ⲁϥⲉⲓ ⲛ̅ϭⲓ ⲟⲩⲁⲅⲅⲉⲗⲟⲥ ⲁϥϫⲱϩ ⲉⲛⲟⲩⲣⲏⲏⲧⲉ ⲛ̅",
+      "ⲧϥ̅ⲙⲁⲁⲩ· ⲁⲩϩⲓⲟⲩⲉ ⲉ ϩⲟⲩⲛ ϩⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ ϩⲛ̅ ⲟⲩⲛ̅-",
+      "⟦i⟧[Fol. 82b ⲣ̅ⲝ̅ⲇ̅]⟦/i⟧ ϩⲟⲧ ⲙⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ⲧⲕⲁⲥ· ⲉ ⲧⲃⲉ ⲡⲁⲛⲁϣ | ⲛ̅ ⲓ̅ⲱ̅ⲥ̅",
+      "ⲡⲉⲥϣⲏⲣⲉ· ⲛ̅ⲧⲁⲥⲣ̅ ⲟⲩⲱⲃϣ̅· ⲧⲟⲧⲉ ⲁϥⲉⲓ ⲛ̅ϭⲓ ⲡⲉϥ-",
+      "ⲉⲓⲱⲧ ⲁϥⲛⲁⲩ ⲉ ⲣⲟⲥ· ⲉⲥϩⲁⲃⲁⲥⲁⲛⲟⲥ ⲡⲉϫⲁϥ ⲛⲁⲥ",
+      "ϫⲉ ϩⲛ̅ ⲟⲩⲙⲉ ⲱ̅ ⲧⲁ ⲥⲱⲛⲉ· ⲛ̅ⲧⲁ ⲡⲁⲓ ϣⲱⲡⲉ ⲙ̅ⲙⲟ",
+      "ⲉ ⲧⲃⲉ ⲡⲁⲛⲁϣ ⲙ̅ ⲡⲉⲛϣⲏⲣⲉ ⲓ̅ⲱ̅ⲥ̅ ⲛ̅ⲧⲁⲣⲕⲁⲧⲁⲫⲣⲟⲛⲉⲓ",
+      "ⲙ̅ⲙⲟϥ· ⲧⲟⲧⲉ ⲁ ⲡⲉⲓ ϩⲱⲃ ⲣ̅ ⲣⲟⲟⲩϣ ⲛⲁⲩ· ⲁⲩⲱ",
+      "ⲁⲩϥⲓ ⲛ̅ϩⲟⲓⲧⲉ ⲉⲧ ⲛⲁⲛⲱⲟⲩ ϩⲓ ϫⲱϥ ⲁⲩϯ ϩⲓⲱⲱϥ ⲛ̅",
+      "ⲛ̅ϩⲟⲓⲧⲉ ⲙ̅ ⲡⲗ̅ϭⲉ ⲛ̅ⲧⲉⲩϩⲉ· ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁ ⲡⲉⲧⲕⲁⲥ",
+      "ϭⲱ ϩⲛ̅ ⲛⲉⲥⲟⲩⲣⲏⲏⲧⲉ· ⲁⲩⲱ ⲁⲥϥⲓ ϩⲣⲁⲥ ⲉ ⲃⲟⲗ",
+      "ⲁⲥⲣⲓⲙⲉ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲙ̅ⲕⲁϩ ⲛ̅ϩⲏⲧ ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ·",
+      "ϫⲉ ⲟⲩⲟⲓ ⲛⲁⲓ ⲧⲁ ⲙⲉⲣⲓⲧ ⲛ̅ϣⲏⲣⲉ ⲓ̅ⲱ̅ⲥ̅· ⲱ̅ ⲡⲉⲛⲧⲁϥ-",
+      "ϣⲱⲡⲉ ⲙ̅ⲙⲟⲕ· ⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ ⲛⲁⲃⲁⲗ ϣⲁⲛⲧ ⲕ̅ⲉⲓ ⲉ",
+      "ϩⲣⲁⲓ ⲉ ⲡⲉⲓ ⲛⲟϭ ⲛ̅ ⲑⲃ̅ⲃⲓⲟ ⲛ̅ ⲧⲉⲓ ϭⲟⲧ· ⲙⲛ̅ ⲧⲉⲓ ⲛⲟϭ",
+      "ⲙ̅ ⲙⲛ̅ⲧ̅ϩⲏⲕⲉ· ⲛⲁⲓⲁⲧⲥ̅ ⲛ̅ⲧⲁⲕⲁⲗⲁϩⲏ ϫⲉ ⲁⲥϥⲓ ϩⲁ ⲣⲟⲕ·",
+      "ⲁⲩⲱ ⲛⲁⲉⲕⲓⲃⲉ· ϫⲉ ⲁⲩⲥⲁⲛⲟⲩϣⲕ̅· ⲱ̅ ⲡⲁ ϣⲏⲣⲉ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ⲁⲩⲣ̅ ϣⲡⲏⲣⲉ ⲛ̅ϭⲓ ⲡⲙⲏⲏϣⲉ ⲧⲏⲣϥ̅ ⲉϫⲛ̅",
+      "ⲧⲁⲣⲉⲧⲏ ⲙ̅ ⲡϣⲏⲣⲉ ϣⲏⲙ· ϫⲉ ⲛ̅ ⲁϣ ⲛ̅ ϩⲉ ⲁϥⲁ-",
+      "ⲙⲁϩⲧⲉ ⲙ̅ⲙⲟϥ ϩⲛ̅ ϯϭⲟⲧ ⲛ̅ϩⲩⲡⲟⲙⲟⲛⲏ· ⲁⲩⲱ ⲁⲩϯ",
+      "⟦i⟧[Fol. 83a ⲣ̅ⲝ̅ⲉ̅]⟦/i⟧ ⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ | ⲛϥ̅ⲉⲓⲟⲟⲧⲉ ⲇⲉ ⲁⲩⲧⲱⲙⲥ̅ ⲙ̅ⲙⲟϥ",
+      "ϩⲛ̅ ϩⲛ̅ ⲧⲕⲁⲗⲩⲃⲏ ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧⲁϥϫⲟⲟⲥ ⲛⲁⲩ ⲁⲩⲱ",
+      "ⲁⲩⲕⲱⲧ ⲉ ϫⲱϥ ⲛ̅ ⲟⲩⲙⲁⲣⲧⲩⲣⲓⲟⲛ ⲁⲩϥⲓ ⲙ̅",
+      "ⲡⲉⲧⲛ̅ⲧⲁⲩ ⲧⲏⲣϥ̅· ⲁⲩⲥⲟⲣϥ̅ ⲛ̅ ⲛ̅ϩⲏⲕⲉ ⲙⲛ̅ ⲛⲉⲧ"
+     ]
+    }
+   ],
+   "ours": [
+    "among the great men of the city, among rich and poor, men and women, small and great. They all came, crying out, to see the blessed Iōhannēs. And his mother, in the greatness of her grief and the confusion of the crowds, forgot the oath she had sworn to her son. She had them strip him of the rags and tatters he was wearing and the torn cloak, and she put on him a precious garment fit for a king.",
+    "At once an angel came and struck his mother’s feet, so that they knocked against each other in great pain, because of the oath to her son Iōhannēs that she had forgotten. Then his father came and saw her in torment, and said to her, “Truly, my sister, this has happened to you because of the oath to our son Iōhannēs, which you despised.” Then they took the matter to heart, took the fine garments off him, and put the rags back on him as before. At once the pain left her feet. She lifted up her voice and wept in great grief, saying, “Woe is me, my beloved son Iōhannēs! O what has happened to you, light of my eyes, that you came down to such great humility and such great poverty? Blessed is the womb that carried you, and the breasts that nursed you, O my holy son.”",
+    "The whole crowd marvelled at the virtue of the young boy, how he had held fast in such endurance, and they gave glory to God. His parents buried him in the hut, as he had told them, and built a martyr-shrine over him. They took all that they had and gave it away to the poor and"
+   ]
+  },
+  {
+   "n": "20",
+   "label": "Page 20",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϣⲁⲁⲧ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁ ⲛϥ̅ⲉⲓⲟⲟⲧⲉ ϫⲱⲕ ⲉ ⲃⲟⲗ ϩⲛ̅",
+      "ⲟⲩⲃⲓⲟⲥ ⲉⲛⲁⲛⲟⲩϥ ⲉⲩϯ ⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙⲛ̅",
+      "ⲛⲉϣⲗⲏⲗ ⲛ̅ ⲛⲉⲛⲉⲓⲟⲟⲧⲉ ⲉⲧ ⲟⲩⲁⲁⲃ ⁛— ⲡⲁⲓ ⲡⲉ",
+      "ⲡⲁⲅⲱⲛ",
+      "Ⲙ̅ ⲡⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲓ̅ⲱ̅ⲥ̅ ⲛ̅ⲧⲁϥϭⲙ̅ϭⲟⲙ ⲛ̅ ϩⲏⲧϥ̅· ⲉⲡⲉⲓ ⲇⲏ",
+      "ⲁϥϩⲟⲕϥ̅ ⲁϥⲣ̅ ϩⲙ̅ϩⲁⲗ ⲙ̅ ⲡϫⲟⲉⲓⲥ ⲓⲥ̅ ⲡⲉⲭⲥ̅ ϩⲛ̅ ⲟⲩ-",
+      "ⲛⲟϭ ⲛ̅ϩⲩⲡⲟⲙⲟⲛⲏ ϫⲉ ⲕⲁⲥ ⲉⲉϥⲉϫⲓ ϩⲙⲟⲧ ⲉ ϫⲱⲛ",
+      "ⲛ̅ ⲛⲁϩⲣⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛϥ̅ⲕⲱ ⲡⲁϣⲁⲓ ⲛ̅ ⲛⲉⲛⲛⲟⲃⲉ ⲛⲁⲛ",
+      "ⲉ ⲃⲟⲗ :—",
+      "Ⲡⲁⲓ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧϥ̅ ⲡⲉⲟⲟⲩ ⲛⲁϥ ⲙⲛ̅ ⲡϥ̅ⲉⲓⲱⲧ ⲛ̅",
+      "ⲁⲅⲁⲑⲟⲥ ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ϣⲁ ⲉⲛⲉϩ ⲛ̅ⲉⲛⲉϩ",
+      "ϩⲁⲙⲏⲛ ⁛",
+      "— ·· — ·· — ·· — ·· — ·· —",
+      "⟦i⟧COLOPHON⟦/i⟧",
+      "ⲉⲅⲣⲁⲫⲏⲙⲉⲛⲏ ⲙⲩϭⲟⲩⲣⲏ ⲕⲅ ⲓⲛⲇ ⲁ· ⲁⲡⲟ ⲧⲟⲛ ⲁⲅⲓⲱⲛ",
+      "ⲙ←ⲣ [ⲙⲁⲣⲧⲩⲣⲱⲛ] ϯⲓⲑ ⲉⲧⲟⲩⲥ ⲧⲝⲅ",
+      "ⲉⲅⲱ ⲧⲁⲗⲁⲥ ⲁⲙⲁⲣⲧⲱⲗⲟⲩⲥ ⲃⲓⲕⲧⲱⲣ ⲉⲗⲁⲭ[ⲓⲥⲧⲟⲥ]",
+      "ⲇⲓⲁⲕⲟ[ⲛⲟⲥ] ⲡⲁⲓⲥ ⲧⲟⲩ ⲙⲁⲕⲁⲣⲓⲟⲥ ⲙ̅ⲉ̅ⲣ̅ ⲇⲓⲁⲕⲟ[ⲛⲟⲥ]",
+      "ⲩ̅ⲩ̅ ⲙⲁⲕⲁⲣⲓⲟⲥ ⲉⲡⲱⲛⲩⲭⲟⲥ ⲁⲣⲭ[ⲏ]ⲇⲓⲁⲕⲟ[ⲛⲟⲥ] ⲧⲟⲩ",
+      "ⲁⲅⲓⲟⲩ ⲙⲉⲣⲕⲟⲩⲣⲓⲟⲩ ⲙⲉⲅⲁ ⲥⲧⲣⲁⲧⲏⲗⲁⲧⲁ ⲁⲡⲟ ⲧⲏⲥ",
+      "ⲡⲟⲗ̅ ⲗⲁⲧⲱⲛ ⲉⲅⲣⲁⲯⲁⲥ ⲃⲓⲃⲗⲟⲥ ⲙⲛⲏⲥⲑⲓϯ ⲙⲟⲩ ⲕⲉ̅",
+      "ⲟⲧⲁⲛ ⲏⲗⲑⲉⲥ ⲉⲛ ⲧⲏ ⲃⲁⲥⲓⲗⲓⲁ ⲥⲟⲩ ϥ̅ⲑ̅.",
+      "ϩⲓⲧⲛ̅ ⲇⲉ ⲥⲡⲟⲩⲇⲏ ⲙⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲃⲁⲓⲣⲟⲟⲩϣ ⲙ̅ ⲡⲉⲛ- ⟦i⟧[Fol. 83b ⲣ̅ⲝ̅ⲋ̅]⟦/i⟧",
+      "ⲙⲁⲓⲛⲟⲩⲧⲉ ⲛ̅ⲥⲟⲛ ⲉⲧⲟⲩⲧ ⲍⲁⲭⲁⲣⲓ̈ⲁⲥ ⲡⲇⲓⲁⲕⲱⲛⲟⲥ",
+      "ⲁⲩⲱ ⲡⲙⲟⲛⲟⲭⲟⲥ ⲙ̅ ⲡϩⲁⲅⲓⲟⲥ ⲙⲉⲣⲕⲟⲩⲣⲓⲟⲥ ⲙ̅ ⲡⲧⲟⲟⲩ",
+      "ⲛ̅ⲧⲃⲱ· ⲁϥⲥⲙⲛ̅ ⲡⲉⲓ ϫⲱⲱⲙⲉ ϩⲛ̅ ⲛϥ̅ϩⲓⲥⲉ ⲙ̅ⲙⲓⲛ ⲙ̅-",
+      "ⲙⲟϥ ⲁϥⲇⲟⲣⲓⲍⲉ ⲙ̅ⲙⲟϥ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲧⲟⲡⲟⲥ ⲙ̅ ⲫⲁⲅⲓⲟⲥ",
+      "ⲙⲉⲣⲕⲟⲩⲣⲓⲟⲥ· ⲙ̅ ⲡⲧⲟⲟⲩ ⲛ̅ⲧⲃⲱ· ⲡⲁⲓ ⲉⲧ ϥϣⲟⲟⲡ ⲛ̅ ϩⲏⲧϥ̅",
+      "ϩⲁ ⲡⲟⲩϫⲁⲓ ⲛ̅ ⲧϥ̅ⲯⲩⲭⲏ ϫⲉ ⲕⲁⲥ ⲉⲣⲉ ⲫⲁⲅⲓⲟⲥ ⲙⲉⲣ-",
+      "ⲕⲟⲩⲣⲓⲟⲥ ⲙⲛ̅ ⲛ̅ⲕⲉ ⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ ⲛ̅ⲧⲁⲛⲥⲏϩ ⲡⲉⲩⲣ̅",
+      "ⲡⲙⲉⲉⲩⲉ ⲉ ⲡⲉⲓ ϫⲱⲱⲙⲉ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲕⲁⲧⲁ ⲡϥ̅ⲣⲁⲛ",
+      "ⲛⲁⲥⲙⲟⲩ ⲉ ⲣⲟϥ ϩⲛ̅ ⲥⲙⲟⲩ ⲛⲓⲙ ⲙ̅ ⲡⲛ̅ⲓ̅ⲕⲟⲛ ⲁⲩⲱ ⲛ̅ⲉ-"
+     ]
+    }
+   ],
+   "ours": [
+    "the needy. After this his parents ended their lives in a good life, giving glory to God, by the prayers of our holy fathers.",
+    "This is the contest of the holy Iōhannēs, in which he prevailed; for he made himself poor and became a servant of the Lord Iēsous Christ in great endurance, so that he may win grace for us before God, and God may forgive us the multitude of our sins. Through him be glory to Christ, and to his good Father and the Holy Spirit, for ever and ever. Amen.",
+    "[Colophon, in Greek.] Written on the 23rd of Mesore (?), in the first indiction, in the year 719 (?) of the holy Martyrs, year 363. I, the wretched sinner Biktōr (Victor), the least of deacons, son of the blessed Merkourios (Mercurius), deacon, son of the blessed Eponychos, archdeacon of Saint Merkourios the great general, from the city of Latopolis, wrote this book. Remember me, Lord, when you come into your kingdom. Amen.",
+    "[In Coptic.] Through the zeal and diligence of our God-loving brother Zacharias, the deacon and monk of the holy Merkourios of the Mountain of Tbo, this book was made from his own labours, and he gave it to the shrine of Saint Merkourios of the Mountain of Tbo, where he lives, for the salvation of his soul; so that Saint Merkourios, and all the other saints whose stories are written in this book, may each by name remember him and bless him with every spiritual and"
+   ]
+  },
+  {
+   "n": "21",
+   "label": "Page 21",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲟⲩⲣⲁⲛⲓⲟⲛ ⲛϥ̅ⲭⲁⲣⲓⲍⲉ ⲛⲁϥ ⲛ̅ⲟⲩϩⲩⲡⲟⲙⲟⲛⲏ ⲛϥ̅-",
+      "ⲧⲟⲩϫⲟϥ ⲛ̅ϭⲟⲣϭⲥ̅ ⲧⲏⲣⲟⲩ ⲙ̅ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲙⲛ̅ ⲛ̅ⲣⲱⲙⲉ",
+      "ⲙ̅ ⲡⲟⲛⲩⲣⲟⲥ· ⲛϥ̅ϯⲑⲉ ⲛⲁϥ ⲉ ⲧⲣϥ̅ϫⲱⲕ ⲉ ⲃⲟⲗ·",
+      "ⲛ̅ⲧⲗⲩⲧⲟⲩⲣⲅⲓⲁ ⲙ̅ ⲡⲙⲁ ⲉⲧ ⲟⲩⲁⲁⲃ ⲙⲛ̅ ⲡⲉⲛⲧⲁϥ-",
+      "ⲕⲗⲏⲣⲟⲩ ⲉ ⲣⲟϥ ⲉⲧⲉ ⲇⲓⲁⲕⲟ[ⲛⲟⲥ] ⲡⲉ ϩⲓ ⲙⲟⲛⲟⲭⲟⲥ·",
+      "ⲉϥϣⲁⲛϫⲱⲕ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲇⲓⲁⲑⲉⲥⲓⲥ ⲙ̅ ⲡⲉⲓ ⲃⲓⲟⲥ ⲡⲣⲟⲥ",
+      "ⲡⲉⲧ ⲕⲏ ⲉ ϩⲣⲁⲓ ⲛ̅ⲣⲱⲙⲉ ⲛⲓⲙ· ⲉⲣⲉ ⲫⲁⲅⲓⲟⲥ ⲙ̅ⲉ̅ⲣ̅",
+      "ⲙⲛ̅ ⲛ̅ⲕⲉ ⲡⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅ⲧⲁⲩⲥⲉϩ ⲡⲉⲩⲣⲁⲛ ⲉ ⲡⲉⲓ ϫⲱⲱⲙⲉ",
+      "ⲛⲁⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ ⲡⲉⲭⲥ̅ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱϥ· ⲛϥ̅ⲛⲟϫϥ̅ ⲉ",
+      "ⲕⲟⲩⲟⲛϥ̅ ⲛ̅ ⲁⲃⲣⲁϩⲁⲙ ⲙⲛ̅ ⲓⲥⲁⲕ ⲙⲛ̅ ⲓⲁⲕⲱⲃ ⲛϥ̅ϫⲓ ⲕⲗⲏ-",
+      "ⲣⲟⲛⲟⲙⲓⲁ ⲙⲛ̅ ⲛ̅ⲉⲓⲟⲟⲧⲉ ⲛ̅ ⲧⲕⲟⲓⲛⲱⲛⲓⲁ ⲁⲡⲁ ⲡⲁⲗⲁⲙⲱⲛ·",
+      "ⲙⲛ̅ ⲡⲁϩⲱⲙⲓⲟ· ⲙⲛ̅ ϩⲟⲣ ⲥⲓ ⲉⲥⲓⲟⲥ· ⲙⲛ̅ ⲁⲡⲁ ⲡⲉⲧⲣⲟ-",
+      "ⲛⲓⲟⲥ· ⲙⲛ̅ ⲧⲉⲟⲇⲱⲣⲟⲥ· ⲙⲛ̅ ⲁⲡⲁ ϣⲉⲛⲟⲩⲧⲉ ⲙⲛ̅ ⲛⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ ⲛϥ̅ⲣ̅ ⲡⲙ̅ⲡϣⲁ ⲛ̅ⲥⲱⲧⲙ̅ ϫⲉ ⲕⲁⲗⲱⲥ·",
+      "ⲡϩⲙ̅ϩⲁⲗ ⲉⲧ ⲛⲁⲛⲟⲩϥ ⲁⲩⲱ ⲙ̅ⲡⲉⲓⲥⲧⲟⲥ ⲉⲡⲉⲓ ⲇⲏ ⲛⲉⲕⲛ̅-",
+      "ϩⲟⲧⲉ ϩⲉⲛⲕⲟⲩⲓ ϯⲛⲁⲕⲁⲑⲓⲥⲁ ⲙ̅ⲙⲟⲕ ⲉϫⲛ̅ ϩⲁϩ ⲃⲱⲕ ⲉ",
+      "ϩⲟⲩⲛ ⲉ ⲡⲣⲁϣⲉ ⲙ̅ ⲡⲕ̅ ϫⲥ̅· ϩⲁⲙⲏⲛ ⲉⲥⲉϣⲱⲡⲉ ϥ̅ⲑ̅·"
+     ]
+    }
+   ],
+   "ours": [
+    "heavenly blessing; grant him endurance; keep him from all the snares of the devil and of evil men; and enable him to complete the service of the holy place and of the office to which he was appointed, that is, deacon and monk. And when he completes the course of this life, toward what is set before all men, may Saint Merkourios and the other saints whose names are written in this book plead with Christ for him, so that Christ may place him in the bosom of Abraham, Isak (Isaac) and Iakōb (Jacob), and he may receive an inheritance with the fathers of the Koinonia — Apa Palamōn (Palamon), Pahōmios (Pachomius), Horsiēse (Horsiesius), Apa Petrōnios (Petronius), Theodōros (Theodore), Apa Shenoute and all the saints — and be worthy to hear, “Well done, good and faithful servant; since you were faithful over a little, I will set you over much; enter into the joy of your Lord.” Amen, so be it. Amen."
+   ]
+  }
+ ],
+ "prev": {
+  "id": "cm07",
+  "label": "Another Epistle of Apa Ephraim to a Beloved Disciple"
+ },
+ "next": {
+  "id": "cm09",
+  "label": "The Life of Apa Onnophrios, the Anchorite"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Coptic text, made for this library and free to read, copy and use. It has been read a second time against the Coptic, word by word, and corrected where the first draft had strayed; the notes point out Coptic words and readings worth noticing. It has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "This is the Sahidic Coptic Life of John the Monk, from British Museum MS Oriental 6783, as published by E. A. Wallis Budge in Coptic Martyrdoms (1914). Our English is our own, made from the Coptic.",
+   "The story is a Coptic form of the legend of Saint John Calybites, “John of the Hut”, which is also told in Greek and Latin. The Greek versions set it in Constantinople, near the real monastery of the Akoimetoi (“Sleepless Ones”), whose monks prayed in shifts so that worship never stopped. Our Coptic text sets it in Rome.",
+   "The text dates John’s death to the 4th of Mechir, a month of the Coptic calendar (late January). The money is counted in holokottinoi, gold coins (solidi). Where the mother is called “my lady” and the father “the archon”, these are polite forms of address.",
+   "Pages 20–21 are the closing note of the whole manuscript. The Greek part names the scribe, Victor, a deacon from Latopolis (Esna); its date numbers are hard to read in this copy and are marked (?). The Coptic part says that the deacon and monk Zacharias paid for the book and gave it to the monastery of Saint Mercurius on the “Mountain of Tbo” (Edfu). The “fathers of the Koinonia” are Pachomius and the monks who led his community after him. Shenoute led a different monastery but is named with them.",
+   "Other words marked (?) are uncertain: the saying about self-control on page 10, a phrase about the servant on page 6, a cry of the mother on page 8, the boys’ boasting on page 5, the number of years on page 15 (the Coptic seems to say “after the middle of the years”), and a phrase on page 17.",
+   "Corrections made on the second reading: on page 9 the novices prove their endurance for “forty days” (ϩⲙⲉ is the numeral forty, not “some”); on page 7 John asks the servant to report back “quickly” (ϩⲛ ⲟⲩⲥⲉⲡⲏ, a spelling of ϭⲉⲡⲏ, haste), not “quietly”; on page 14 he asks the gatekeeper not to “take away” (ϩⲟⲩⲣⲱ⸗, deprive) his kindness; and on page 5 the other boys “boast” (ϣⲟⲩϣⲟⲩ) of their golden Gospels rather than tease him.",
+   "Words worth noticing: the Lord tells John on page 15 that he has become “a virgin like him” whose name he bears — John the Evangelist, whom early tradition held to be unmarried. John’s hut is a ⲕⲁⲗⲩⲃⲏ (kalybē), the Greek word that gives him his name Calybites. On page 18 the parents adjure him “by the great distress (ⲁⲛⲁⲅⲕⲏ) that surrounds you” — the same word that probably lies behind the puzzling “love” in the Asketikon of Ephraim.",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Iōhannēs (John), Hrōmē (Rome), Eutropios (Eutropius), Theodōra (Theodora), Ierousalēm (Jerusalem), Satanas (Satan), Iēsous (Jesus), Biktōr (Victor), Merkourios (Mercurius), Isak (Isaac), Iakōb (Jacob), Palamōn (Palamon), Pahōmios (Pachomius), Horsiēse (Horsiesius), Petrōnios (Petronius), Theodōros (Theodore). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

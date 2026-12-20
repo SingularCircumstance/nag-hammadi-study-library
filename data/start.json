@@ -1,0 +1,87 @@
+{
+ "id": "start",
+ "title": "Start here: a reading path",
+ "lead": [
+  "The library holds more than fifty texts, and some of them are very hard. This is one way in: eight texts in an order that goes from the plainest to the most demanding. It was written for this library and is a suggestion, not a rule.",
+  "Read slowly, and read aloud where you can. Square brackets mark places where the manuscript is damaged and the words have been restored. Small numbers in a box are manuscript pages.",
+  "Names in our own explanations are given as the Coptic spells them, with the usual English form in parentheses at the first mention. Quotes, titles and link labels keep the spelling of the translation they come from."
+ ],
+ "steps": [
+  {
+   "id": "thomas",
+   "why": "Short sayings of Iēsous (Jesus) with no story around them. Many will sound familiar from the Gospels, and some will not. It asks nothing of you but attention, and it sets the theme of the whole library: the kingdom is already here, to be found.",
+   "tip": "Read ten sayings at a sitting. Do not try to solve each one.",
+   "title": "Gospel of Thomas"
+  },
+  {
+   "id": "mary",
+   "why": "A few pages, with the middle missing. The risen Savior teaches, the disciples lose heart, and Mariham Magdalēnē (Mary Magdalene) steadies them and tells what he showed her about the soul's way past the powers. Petros (Peter) doubts her and Leuei (Levi) defends her.",
+   "tip": "Notice who is afraid and who is not.",
+   "title": "Gospel of Mary"
+  },
+  {
+   "id": "truth",
+   "why": "A sermon, not a story. It uses almost none of the strange names. Its subject is forgetting and waking: people live in fear because they do not know the Father, and knowing him is like waking from a bad dream.",
+   "tip": "It circles its subject. Let the images pile up; do not look for an outline.",
+   "title": "Gospel of Truth"
+  },
+  {
+   "id": "philip",
+   "why": "A collection of short reflections on baptism, anointing, the meal and the bridal chamber. It is the text that speaks of Mariham Magdalēnē as the companion of the Lord. It assumes you know the story the next texts tell, so some lines will only come clear later.",
+   "tip": "Treat it like a notebook. Mark what speaks to you and move on.",
+   "title": "Gospel of Philip"
+  },
+  {
+   "id": "ii6",
+   "why": "The whole teaching told as one plain story: the soul, pictured as a woman, leaves her Father's house, is used and abandoned, repents, and is taken home. It quotes the prophets and Homer along the way.",
+   "tip": "Its picture of the soul's misery is sexual and blunt. Its point is her return.",
+   "title": "Exegesis on the Soul"
+  },
+  {
+   "id": "vi2",
+   "why": "A poem in the voice of a divine woman who names herself in opposites. Nothing else in the library sounds like it. It gives no doctrine at all, and it makes a good text to read aloud in a gathering.",
+   "tip": "Read it aloud in one go, then ask who is speaking.",
+   "title": "Thunder, Perfect Mind"
+  },
+  {
+   "id": "ii1",
+   "anchor": "ii1-bg-1",
+   "why": "Now the full story, which the earlier texts take for granted: the unseen Spirit, Barbēlō (Barbelo), the error of Sophia, the birth of the chief ruler, the making of Adam and Euha (Eve) and the rescue of humankind. The library gives all four surviving copies. The link opens the shorter Berlin copy, which is the easier one to begin with.",
+   "tip": "Keep the Words and names page open beside it.",
+   "title": "Secret Book of John"
+  },
+  {
+   "id": "ps1",
+   "why": "The longest telling of Sophia's fall and repentance, as a conversation between the risen Iēsous and his disciples in which Mariham Magdalēnē speaks more than anyone. It is slow and repetitive, and it has a full study guide to carry you through.",
+   "tip": "Start with the guide's outline, then read one repentance at a time.",
+   "title": "Pistis Sophia Book 1"
+  }
+ ],
+ "after": "After these, follow your interest. For more of the story of creation, read the Substance of the Archons and On the Origin of the World. For prayer and praise, the Three Steles of Seth and the Prayer of Thanksgiving. For Iēsous in conversation with his disciples, the Dialogue of the Savior and the Sophia of Jesus Christ.",
+ "after_links": [
+  [
+   "ii4",
+   "Substance of the Archons"
+  ],
+  [
+   "ii5",
+   "On the Origin of the World"
+  ],
+  [
+   "vii5",
+   "Three Steles of Seth"
+  ],
+  [
+   "vi7",
+   "Prayer of Thanksgiving"
+  ],
+  [
+   "iii5",
+   "Dialogue of the Savior"
+  ],
+  [
+   "iii4",
+   "Sophia of Jesus Christ"
+  ]
+ ]
+}

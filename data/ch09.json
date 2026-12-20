@@ -1,0 +1,905 @@
+{
+ "id": "ch09",
+ "title": "A Discourse concerning the Soul and the Body, attributed to Athanasius",
+ "copt": true,
+ "codex": "British Museum MS Oriental 5001",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Homilies (1910), public domain",
+ "intro": [
+  "Budge’s heading for it reads: “The Discourse which the holy Patriarch, Apa Athanasius, Archbishop of Rakote, pronounced concerning the Soul and the Body”.",
+  "A sermon under the name of Athanasius of Alexandria on what death does to a person — binding the soul in Amente and dissolving the body in the earth — and how Christ, by his death and descent to Amente, reunites them. It includes a long lament on the miseries of human life and a vivid scene of the creation reacting to the crucifixion. The attribution should not be taken as certain.",
+  "This is the subject of several books in the library, above all the Exegesis on the Soul and the Authentic Logos.",
+  "Our own English translation is printed below, section by section. Turn on Coptic to see the Coptic beside it."
+ ],
+ "questions": [
+  "The preacher pictures the soul as a pilot or a king and the body as a ship or a city. What happens to each when death separates them?",
+  "He asks whether a person is ever truly happy — in the womb, as a child, as a youth, in old age. What is the point of this gloomy survey in the sermon as a whole?",
+  "How does the descent of Christ’s spirit to Amente, while his body hangs on the cross, answer the problem set out at the start?",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic.",
+  "This work comes from the same Egypt, and the same language, as the Nag Hammadi books, but from the church that rejected them. What would its writer and the writer of the Gospel of Truth agree on, and where would they part?"
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Homilies in the Dialect of Upper Egypt (London: British Museum, 1910), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s volume also has an English translation; the English here is our own. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲞⲨⲖⲞⲄⲞⲤ ⲈⲀϤⲦⲀⲨⲞϤ Ⲛ̅ϬⲒ Ⲡ̅ⲠⲀⲦⲢⲒ- ⟦i⟧[Fol. 142b col. 1]⟦/i⟧",
+      "ⲀⲢⲬⲎⲤ ⲈⲦ ⲞⲨⲀⲀⲂ ⲀⲠⲀ ⲀⲐⲀⲚⲀⲤⲒⲞⲤ",
+      "ⲠⲀⲢⲬⲎ̅ⲈⲠⲒⲤⲔⲞⲠⲞⲤ Ⲛ̅ ⲢⲀⲔⲞⲦⲈ· ⲈⲦⲂⲈ",
+      "ⲦⲈⲮⲨⲬⲎ ⲘⲚ̅ ⲠⲤⲰⲘⲀ·",
+      "◈◈ — ◈◈ — ◈◈ — ◈◈ — ◈◈",
+      "Ⲡϣⲁϫⲉ ⲙⲉⲛ ⲉⲧ ⲟⲩⲧⲛ̅ⲛⲟⲟⲩ ⲙ̅ⲙⲟϥ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ̅",
+      "ⲙⲛ̅ ⲡⲑⲟⲛⲟⲥ ⲛ̅ ϩⲏⲧϥ̅· ⲡⲁⲓ̈ ⲉⲧⲥⲃ̅ⲧⲱⲧ̅ ⲉ ϫⲱⲕⲣ̅ ⲛ̅ ⲛⲉⲧ",
+      "ⲙ̅ ⲯⲩⲭⲏ· ⲛ̅ⲧⲱⲧⲛ̅ ϩⲱⲧ ⲧⲏⲩⲧⲛ̅ ϣⲱⲡⲉ ⲉⲧⲉⲧⲛ̅ⲥⲃ̅ⲧⲱⲧ̅",
+      "ⲡⲣⲟⲥ ⲧϭⲟⲙ ⲙ̅ ⲡϣⲁϫⲉ· ⲁⲗⲗⲁ ⲥⲉⲣ̅ ⲭⲣⲓⲁ ⲟⲛ ⲙ̅",
+      "ⲡⲉⲧ ⲥⲱⲧⲙ̅· ⲛ̅ ⲑⲉ ⲅⲁⲣ ⲙ̅ ⲡϩⲟⲩ ⲙ̅ | ⲡⲉ̅ ⲉⲧⲉ ⲙ̅ ⟦i⟧[Fol. 142b col. 2]⟦/i⟧",
+      "ⲉϥϯ ⲕⲁⲣⲡⲟⲥ ⲉϫⲙ̅ ⲡⲕⲁϩ· ⲟⲩⲇⲉ ⲙ ⲁⲣⲉ ⲡⲕⲁϩ ϯⲟⲩⲱ̅",
+      "ⲉϫⲙ̅ ⲡϩⲟⲩ ⲙ̅ ⲡⲉ̅· ⲧⲁⲓ̈ ⲧⲉ ⲑⲉ ⲉⲧⲉ ⲙ ⲁⲣⲉ ⲡⲁⲕⲣⲟⲁ-",
+      "ⲧⲏⲥ ϯϩⲏⲩ ⲉϫⲙ̅ ⲡⲉⲧ ϯ ⲥⲃⲱ̅ ⲛⲁϥ· ⲟⲩⲇⲉ ⲡⲉⲧ ϯ ⲥⲃⲱ̅",
+      "ⲉϫⲙ̅ ⲡⲉⲧ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱϥ· ⲡⲗⲟⲅⲟⲥ ⲇⲉ ⲛⲁϯ ⲙ̅ ⲡϣⲁϫⲉ·",
+      "ⲁⲩⲱ ⲧⲙⲛⲧ̅ⲥⲧⲙⲏⲧ̅ ⲙⲁⲣⲟⲩϫⲟⲕⲥ̅ ⲉ ⲃⲟⲗ ⲛ̅ϭⲓ ⲛⲉⲧ",
+      "ⲥⲱⲧⲙ̅·",
+      "Ⲉⲓⲥ ⲡⲗⲟⲅⲟⲥ ⲅⲁⲣ ϯ ⲛ̅ ⲧⲉϥϭⲟⲙ· ⲛ̅ⲧⲉⲧⲛ̅ ϩⲱⲧ |",
+      "ⲧⲏⲩⲧⲛ̅ ⲁϫⲙ̅ ⲡⲑⲟⲛⲟⲥ ⲉⲁ ⲧⲉⲧⲛ̅ ⲣ̅ ϣⲟⲣⲡ̅ ⲉⲧⲃ̅ⲃⲉ ⟦i⟧[Fol. 143a col. 1 ⲟ̅ⲑ̅]⟦/i⟧",
+      "ⲧⲏⲩⲧⲛ̅ ⲉ ⲃⲟⲗ ϩⲛ̅ ϩⲱⲕ ⲛⲓⲙ· ϩⲓ ⲡⲑⲟⲛⲟⲥ ⲙⲛ̅",
+      "ⲧ̅ⲙⲛⲧ̅ ⲁ ⲡⲓⲥⲧⲟⲥ ϫⲉ ⲥⲉⲟ̅ ⲛ̅ ϫⲁϫⲉ ⲉ ⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ·",
+      "Ⲡⲕⲱϩ ⲅⲁⲣ ϯ ⲟⲩⲃⲉ ⲧⲁⲅⲁⲡⲏ̅· ⲁⲩⲱ ⲧⲙⲛ̅ⲧ̅ ⲁ ⲡⲓⲥⲧⲟⲥ",
+      "ⲟⲩⲃⲉ ⲧⲡⲓⲥⲧⲓⲥ· ⲛ̅ ⲑⲉ ⲟⲛ ⲉⲧ ⲉⲣⲉ ⲡ ⲉⲧ ⲥⲁϣⲉ ϯ ⲟⲩⲃⲉ",
+      "ⲡ ⲉⲧ ϩⲟⲗϭ̅· ⲁⲩⲱ ⲡⲕⲁⲕⲉ ϯ ⲟⲩⲃⲉ ⲡⲟⲩⲟⲉⲓⲛ· ⲁⲩⲱ"
+     ]
+    }
+   ],
+   "ours": [
+    "A discourse which the holy patriarch Apa Athanasios (Athanasius), archbishop of Rakote (Alexandria), spoke concerning the soul and the body.",
+    "The word sent from heaven, and the grace in it, is ready to season those who have souls. You too, be ready according to the power of the word. But the hearer is needed as well. For just as the rain of heaven, unless it gives fruit upon the earth — nor does the earth give fruit without the rain of heaven — so the hearer does not profit without the one who teaches him, nor the teacher without the one who listens to him. The Word will give the speech, and let those who hear complete the hearing. For see, the Word gives its power; and you, without envy, having first cleansed yourselves of every envy — envy and faithlessness, because they are enemies of righteousness. For anger opposes love, and faithlessness opposes faith; just as what is bitter opposes what is sweet, and darkness opposes light, and"
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 143a col. 2]⟦/i⟧ ⲡ̅ ⲡ ⲉⲑⲟⲟⲩ ⲟⲩⲃⲉ ⲡ̅ ⲡ ⲉⲧ ⲛⲁ|ⲛⲟⲩϥ· ⲡⲙⲟⲩ ϯ",
+      "ⲟⲩⲃⲉ ⲡⲱⲛϩ̅· ⲁⲩⲱ ⲡϭⲟⲗ ϯ ⲟⲩⲃⲉ ⲧⲙⲉ̅· ⲛⲉⲧ ϫⲏⲕ",
+      "ⲇⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧϭⲟⲙ ⲙ̅ ⲡⲁⲛⲧⲓⲕⲓⲙⲉⲛⲟⲥ ⲛⲉⲧ ⲉⲩⲛⲧⲁⲩ",
+      "ⲙ̅ⲙⲁⲩ· ⲛ ⲟⲩⲕⲱϩ ⲙⲛ̅ ⲟⲩⲡⲑⲟⲛⲟⲥ· ⲙⲛ̅ ⲧⲙⲛⲧ̅ ⲁ",
+      "ⲡⲓⲥⲧⲟⲥ ⲉⲩⲙⲟⲥⲧⲉ ⲛ̅ ⲧⲁⲅⲁⲡⲏ· [ⲙⲛ̅] ⲙⲛ̅ⲧⲡⲓⲥⲧⲓⲥ ⲛⲉⲧ",
+      "ⲙⲟⲥⲧⲉ ⲇⲉ ⲛ̅ ⲛⲁⲓ̈· ⲥⲉⲟ̅ ⲛ ϫⲁϫⲉ ⲉ ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲧⲛ̅ⲥⲟⲟⲩⲛ ⲅⲁⲣ ⲛⲁ ⲙⲉⲣⲁⲧⲉ ϫⲉ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧ",
+      "⟦i⟧[Fol. 143b col. 1]⟦/i⟧ ⲙⲏϩ ⲛ̅ ⲕⲱϩ ϩⲓ ⲡⲑⲟⲛⲟⲥ ϩⲓ | ⲁⲡⲓⲥⲧⲓⲁ· ⲥⲉⲟ̅ ⲛ̅ ϫⲁϫⲉ",
+      "ⲉ ⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ· ⲣⲟⲉⲓⲥ ϭⲉ ⲉ ⲣⲱⲧⲛ̅ ⲉⲛⲉⲧⲟ̅ ⲛ̅ ϫⲁϫⲉ",
+      "ⲉ ⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ· ⲛ̅ⲧⲉⲧⲛ̅ϣⲱⲡ̅ ⲉ ⲣⲱⲧⲛ̅ ⲛ ⲧ̅ⲡⲓⲥⲧⲓⲥ ⲙⲛ̅",
+      "ⲧⲁⲅⲁⲡⲏ̅· ϫⲉ ⲉⲧⲃⲉ ⲛⲁⲓ̈ ⲛ̅ⲧⲁ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ",
+      "ⲟⲩϫⲁⲓ̈· ϫⲓⲛ ⲛ̅ ⲧⲉϩⲟⲩⲉⲓ̈ⲧⲉ ϣⲁⲁ ϩⲣⲁⲓ̈ ⲉ ⲧⲉⲛⲟⲩ·",
+      "Ⲟⲩⲱⲛϩ̅ ϭⲉ ⲉ ⲃⲟⲗ ⲛ ⲧ̅ϭⲟⲙ ⲛ̅ ⲧⲁⲅⲁⲡⲏ̅ ⲙ̅ ⲡϣⲁϫⲉ",
+      "ⲙ̅ⲙⲁⲧⲉ ⲁⲛ ⲁⲗⲗⲁ ϩⲙ̅ ⲡϩⲱⲃ· ⲁϥⲧⲁⲁϥ ⲅⲁⲣ ⲛ̅ ⲥⲱⲧⲉ",
+      "ϩⲁ ⲣⲟⲛ ⲧⲏⲣⲛ̅ ⲛ̅ϭⲓ ⲡϫⲟⲉⲓⲥ· ⲛ̅ ⲑⲉ ⲅⲁⲣ ⲛ̅ⲧⲁ ⲡⲕⲟⲥ-",
+      "⟦i⟧[Fol. 143b col. 2]⟦/i⟧ ⲙⲟⲥ | ⲧⲏⲣϥ̅ ϣⲱⲡⲉ ϩⲙ̅ ⲡϣⲁϫⲉ ⲛ̅ ⲣⲱϥ ⲛ̅ⲧⲁⲛϣⲱⲡⲉ",
+      "ϩⲱⲱⲛ ⲁⲛ· ⲁⲗⲗⲁ ⲁϥⲧⲁⲙⲓⲟⲛ ϩⲙ̅ ⲡϣⲁϫⲉ ⲙⲛ̅",
+      "ⲡϩⲱⲃ·",
+      "Ⲙ̅ⲡⲉ ⲡⲛⲟⲩⲧⲉ ϩⲱ̅ ⲉ ⲣⲟϥ ⲉ ⲧⲣⲉ ϥϫⲟⲟⲥ ϫⲉ ⲙⲁⲣⲛ̅",
+      "ⲧⲁⲙⲉⲓ̈ⲟ̅ ⲛ ⲟⲩⲣⲱⲙⲉ· ⲕⲁⲧⲁ ⲡⲉⲛⲉⲓ̈ⲛⲉ ⲙⲛ̅ ⲧⲉⲛϩⲓⲕⲱⲛ·",
+      "ⲁⲗⲗⲁ ϥ ⲧⲣⲉ ⲡϩⲱⲃ ⲟⲩⲁϩϥ̅ ⲛ̅ⲥⲁ ⲡϣⲁϫⲉ· ⲁ ⲡⲛⲟⲩⲧⲉ",
+      "ⲅⲁⲣ ϫⲓ ⲛ ⲟⲩⲕⲁϩ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲕⲁϩ· ⲁϥⲡⲗⲁⲥⲥⲉ",
+      "⟦i⟧[Fol. 144a col. 1 ⲡ̅ⲁ̅]⟦/i⟧ ⲙ̅ⲙⲟϥ | ⲛ ⲟⲩⲣⲱⲙⲉ· ⲕⲁⲧⲁ ⲧⲉϥϩⲓⲕⲱⲛ ⲙⲛ̅ ⲡⲉϥⲉⲓ̈ⲛⲉ·",
+      "ⲁϥⲛⲓϥⲉ ⲉ ϩⲟⲩⲛ ϩⲙ̅ ⲡⲉϥϩⲟ̅ ⲛ ⲟⲩⲡⲛⲟⲏ̅ ⲛ ⲱⲛϩ̅·",
+      "Ⲁⲇⲁⲙ ⲇⲉ ⲁϥϣⲱⲡⲉ ϩⲁ ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲙⲟⲩ· ⲉⲧⲃⲉ",
+      "ⲧⲉϥⲡⲁⲣⲁⲃⲁⲥⲓⲥ· ⲁⲩⲱ ⲁ ⲡⲉⲡⲗⲁⲥⲙⲁ̅ ⲛ̅ ⲁⲇⲁⲙ ⲣ̅",
+      "ⲭⲣⲓⲁ ⲉ ⲧⲣⲉ ⲩⲡⲗⲁⲥⲥⲉ ⲙ̅ⲙⲟϥ ⲛ̅ ⲕⲉ ⲥⲟⲡ̅ ⲉ ⲃⲟⲗ ϩⲓ",
+      "ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲡⲇⲏⲙⲓⲟⲩⲣⲅⲟⲥ· ϫⲉ ⲕⲁⲥ ⲉϥⲉⲟⲩ-",
+      "⟦i⟧[Fol. 144a col. 2]⟦/i⟧ ϫⲁⲓ̈· ⲁ ⲡⲣⲱⲙⲉ ⲅⲁⲣ ⲥⲣⲟϥⲣⲉϥ ⲧⲟⲙⲥ̅ | ⲉ ⲡⲕⲁϩ· ⲉⲁ",
+      "ⲡⲉⲡⲛⲁ̅ ⲡⲱⲣϫ̅ ⲉ ⲃⲟⲗ ⲙ̅ⲙⲟϥ· ⲡⲁⲓ̈ ⲉⲛⲧ ⲁϥⲛⲓϥⲉ ⲉ",
+      "ϩⲟⲩⲛ ⲉ ϩⲣⲁϥ ⲛ̅ ϩⲏⲧϥ̅· ⲉ ⲁϥϣⲱⲡⲉ ⲛ ⲟⲩⲡⲛⲟⲏ̅ ⲛ",
+      "ⲱⲛϩ̅· ⲡⲁⲓ̈ ϭⲉ ⲁⲩⲁⲙⲁϩⲧⲉ ⲙ̅ⲙⲟϥ· ϩⲛ̅ ⲟⲩⲧⲟⲡⲟⲥ ⲛ̅",
+      "ⲕⲁⲕⲉ ⲛ̅ⲧ ⲉⲣⲉ ϥⲙⲟⲩ· ϩⲙ̅ ⲡⲙⲁ̅ ⲉⲧⲟⲩⲙⲟⲩⲧⲉ ⲉ ⲣⲟϥ",
+      "ϫⲉ ⲁⲙⲛ̅ⲧⲉ·"
+     ]
+    }
+   ],
+   "ours": [
+    "evil opposes good, death opposes life, and falsehood opposes truth. Those who are made perfect in the power of the adversary are those who have anger and envy and faithlessness, hating love and faith; and those who hate these are enemies of God. For we know, my beloved, that everyone who is full of anger or envy or unbelief is an enemy of righteousness. Watch yourselves, then, lest you be enemies of righteousness; and receive faith and love; for it was through these that all the saints were saved, from the beginning until now.",
+    "Show, then, the power of love, not in word only but in deed. For the Lord gave himself as a ransom for all of us. For just as the whole world came into being by the word of his mouth, we too did not come into being so; but he made us by word and by deed. God was not content to say, “Let us make a man after our likeness and our image”; but he made the deed follow the word. For God took earth from the earth and formed him into a man after his image and his likeness, and breathed into his face a breath of life.",
+    "But Adam came under the power of death because of his transgression, and the creature (plasma) Adam needed to be formed again by God the Creator, so that he might be saved. For man was stretched out and buried in the earth, when the spirit was separated from him — the one that had been breathed into his face and had become in him a breath of life. This one, then, was seized in a place of darkness when he died, in the place they call Amente."
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲧⲉⲯⲩⲭⲏ ⲅⲁⲣ ⲙⲛ̅ ⲡⲥⲱⲙⲁ ⲁⲩⲡⲱϣ· ⲁⲩⲱ",
+      "ⲁ ⲡⲙⲟⲩ ⲡⲟⲣϫⲟⲩ ⲉ ⲛⲉⲩⲉⲣⲏⲩ· ⲧⲉⲯⲩⲭⲏ̅ ⲙⲉⲛ",
+      "ⲁⲩⲙⲟⲣⲥ̅ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ· | ⲧⲥⲁⲣⲝ̅ ⲇⲉ ϩⲱⲱⲥ ⲁⲥⲃⲱⲗ ⲉ ⟦i⟧[Fol. 144b col. 1 ⲡ̅ⲃ̅]⟦/i⟧",
+      "ⲃⲟⲗ ϩⲙ̅ ⲡⲕⲁϩ· ⲁⲩⲱ ⲛⲉⲩ ⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲟⲩⲉ̅ ⲟⲩⲧⲱⲟⲩ",
+      "ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ· ⲧⲥⲁⲣⲝ̅ ⲙⲛ̅ ⲧⲉⲯⲩⲭⲏ· ⲧⲥⲁⲣⲝ̅ ⲙⲉⲛ",
+      "ⲁⲥⲱϫⲛ̅ ⲁⲩⲱ ⲁⲥϫⲱⲣ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲕⲁϩ· ⲉⲛⲧ ⲁⲩⲧⲟⲙⲥ̅",
+      "ⲛ̅ ϩⲏⲧϥ̅· ⲧⲉⲯⲩⲭⲏ ⲇⲉ ϩⲱⲱⲥ ⲁⲥⲣ̅ ⲁⲧ ϭⲟⲙ ϩⲛ̅",
+      "ⲙ̅ ⲙⲣ̅ⲣⲉ ⲛ ⲁⲙⲛ̅ⲧⲉ· ⲧⲉⲯⲩⲭⲏ̅ ⲉⲧ ϭⲙ̅ϭⲟⲙ ⲁⲩⲙⲟⲣⲥ̅",
+      "ϩⲙ̅ ⲡⲕⲁⲕⲉ·",
+      "Ⲡϭⲱⲃ ϩⲱⲱϥ ⲡⲥⲱⲙⲁ ⲁϥⲃⲱⲗ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲕⲁϩ·",
+      "ⲡⲥⲱⲙⲁ ⲅⲁⲣ ⲛⲁϣϭⲙ̅ϭⲟⲙ ⲁⲛ ⲉ ⲕⲓⲙ ⲉϥ|ⲃⲏⲗ ⲉ ⲃⲟⲗ ⟦i⟧[Fol. 144b col. 2]⟦/i⟧",
+      "ϩⲙ̅ ⲡⲧⲟⲟⲩ· ⲟⲩⲇⲉ ⲧⲉⲯⲩⲭⲏ ⲛⲁϣϭⲙ̅ϭⲟⲙ ⲁⲛ ⲉⲣ̅",
+      "ⲟⲩϩⲱⲃ ⲉⲥⲙⲏⲣ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ· ⲛ̅ⲧ ⲉⲣⲉ ⲡⲙⲟⲩ ⲅⲁⲣ ϥⲓ",
+      "ⲙ̅ ⲡⲣⲱⲙⲉ ⲡϫⲱⲱⲣⲉ ⲙⲉⲛ ⲁϥⲙⲟⲣϥ̅ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ ⲉⲧⲉ",
+      "ⲧⲉⲯⲩⲭⲏ ⲧⲉ· ⲡϭⲱⲃ ϩⲱⲱϥ ⲁϥϥⲟⲗϥ̅ ⲉ ⲃⲟⲗ ϩⲙ̅",
+      "ⲡⲕⲁϩ· ⲉⲧⲉ ⲧⲥⲁⲣⲝ̅ ⲧⲉ·",
+      "Ⲛ̅ ⲑⲉ ⲅⲁⲣ ⲛ ⲟⲩⲧⲩⲣⲁⲛⲛⲟⲥ ⲁϥⲛⲁϫⲓ ⲛ ⲟⲩⲡⲟⲗⲓⲥ",
+      "ⲛⲣ̅ⲣⲟ̅· ⲛϥ̅ⲣ̅ϣⲟⲣⲡ ⲛϥ̅ⲁⲙⲁϩⲧⲉ ⲉ|ϫⲱ̅ ⲡ ⲣ̅ⲣⲟ̅ ⲛϥ̅ⲟⲣϫϥ̅ ⟦i⟧[Fol. 145a col. 1 ⲡ̅ⲅ̅]⟦/i⟧",
+      "ϩⲁ ⲧⲟⲟⲧϥ̅·",
+      "Ⲧⲁⲓ̈ ⲧⲉ ⲑⲉ ⲉⲧ ⲉⲣⲉ ⲡⲙⲟⲩ ⲣ̅ ϣⲟⲣⲡ̅ ⲉ ⲧⲉⲯⲩⲭⲏ̅·",
+      "ⲉⲁ ⲡⲥⲱⲙⲁ ϣⲱⲡⲉ ⲛ̅ ⲑⲉ ⲛ ⲟⲩϫⲁⲓ̈ ⲉ ⲙⲛ̅ ⲣⲉϥⲣ̅ϩⲙ̅ⲙⲉ",
+      "ϩⲓⲱⲱϥ· ⲧⲁⲓ̈ ⲧⲉ ⲑⲉ ⲛ̅ⲧⲁ ⲡⲥⲱⲙⲁ ⲧⲁⲕⲟ̅· ⲁϥⲣ̅",
+      "ⲙⲉⲗⲟⲥ ⲙⲉⲗⲟⲥ ⲉ ⲃⲟⲗ ϫⲉ ⲁ ⲧⲉⲯⲩⲭⲏ ⲗⲟ̅ ⲉⲥⲣ̅",
+      "ϩⲙ̅ⲙⲉ ⲙ̅ⲙⲟϥ· ⲁⲩⲱ ⲁⲙⲙⲉⲗⲟⲥ ϫⲱⲱⲣ ⲉ ⲃⲟⲗ ϩⲙ̅",
+      "ⲡⲧⲟⲟⲩ· ⲁⲩⲧⲁⲕⲟ̅ ⲛ̅ ⲑⲉ ⲛ ⲟⲩⲡⲟⲗⲓⲥ ⲉⲥϣⲏϥ· | ⲛ̅ ⲑⲉ ⟦i⟧[Fol. 145a col. 2]⟦/i⟧",
+      "ⲛ ⲟⲩϫⲟⲓ̈ ⲉ ⲙⲛ̅ ⲣⲉϥⲣ̅ ϩⲙ̅ⲙⲉ ⲛ̅ ϩⲏⲧϥ̅ ⲉ ⲁϥⲱⲙⲥ̅ ϩⲣⲁⲓ̈",
+      "ϩⲙ̅ ⲡⲙⲟⲟⲩ· ⲉⲣⲉ ⲧⲉⲯⲩⲭⲏ ⲅⲁⲣ ⲣ̅ ϩⲙ̅ⲙⲉ ⲙ̅",
+      "ⲡⲉⲥⲥⲱⲙⲁ ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟⲥ ⲛ̅ ⲑⲉ ⲛ ⲟⲩⲣ̅ⲣⲟ ⲉϥⲟⲓⲕⲟ-",
+      "ⲛⲟⲙⲉⲓ ⲛ̅ⲧⲉϥⲡⲟⲗⲓⲥ·",
+      "Ⲛ̅ⲧ ⲉⲣⲉ ⲡⲣⲱⲙⲉ ⲅⲁⲣ ⲙⲟⲩ ⲙ̅ⲡⲉ ⲧⲉϥⲯⲩⲭⲏ̅ ϭⲙ̅ϭⲟⲙ",
+      "ⲉ ⲕⲩⲃⲉⲣⲛⲏⲧⲉⲩⲉ ⲛ̅ⲧⲉϥⲥⲁⲣⲝ̅ ⲉ ⲃⲟⲗ ϫⲉ ⲥⲙⲏⲣ̅ ϩⲛ̅",
+      "ⲁⲙⲛ̅ⲧⲉ· ⲁⲩⲱ ⲁⲥⲥⲱⲣⲙ̅ ϩⲛ̅ ⲛⲉϩⲓⲟⲟⲩⲉ ⲛ ⲧ̅ⲇⲓⲕⲁⲓⲟ-",
+      "ⲥⲩⲛⲏ̅· ⲛ̅ ⲑⲉ ⲛ ⲟⲩ | ⲕⲉⲃⲉⲣⲛⲏⲧⲏⲥ ⲉⲁ ⲡⲉϥϫⲟⲓ̈ ⲥⲱⲣⲙ̅ ⟦i⟧[Fol. 145b col. 1]⟦/i⟧",
+      "ϩⲛ̅ ⲑⲁⲗⲁⲥⲥⲁ̅· ⲁⲥⲣⲓⲕⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉϩⲓⲟⲟⲩⲉ ⲉⲧ"
+     ]
+    }
+   ],
+   "ours": [
+    "For the soul and the body were divided, and death separated them from each other. The soul was bound in Amente, and the flesh, for its part, dissolved into the earth. And there was a great distance between them, the flesh and the soul. The flesh was swallowed up and scattered in the earth in which it was buried; the soul, for its part, became powerless in the bonds of Amente. The strong one, the soul, was bound in the darkness; the weak one, the body, was dissolved in the earth. For the body could not move while it was dissolved in the tomb, nor could the soul do any work while it was bound in Amente.",
+    "For when death took the man, the strong one was bound in Amente — that is, the soul; and the weak one was destroyed out of the earth — that is, the flesh. For as a tyrant who will take a king's city first seizes the king and makes him fast under his hand, so death first seizes the soul; and the body becomes like a ship with no pilot. This is how the body perished: it fell apart, member by member, because the soul ceased to steer it; and the members were scattered in the tomb and perished, like a city laid waste, like a ship without a pilot that has sunk in the water. For the soul steers its body continually, like a king governing his city. For when the man died, his soul could not steer his flesh, because it was bound in Amente; and it went astray from the ways of righteousness, like a pilot whose ship has gone astray at sea, having turned aside from the ways"
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲥⲟⲩⲧⲱⲛ ⲛ̅ϭⲓ ⲧⲉⲯⲩⲭⲏ̅· ⲉⲩϥⲱⲱⲣⲉ ⲙ̅ⲙⲟⲥ ⲉ ⲛⲉ-",
+      "ϩⲓⲟⲟⲩⲉ ⲛ ⲛ̅ ⲥⲟⲟⲛⲉ ⲉ ⲧⲣⲉ ⲩⲧⲟⲣⲡⲥ̅ ⲛ̅ ϩⲏⲧⲟⲩ· ⲉⲧⲉ",
+      "ⲛⲁⲓ̈ ⲛⲉ ⲙ̅ ⲙⲛⲧ̅ⲛⲟⲉⲓⲕ· ⲙⲛ̅ ⲙ̅ⲡⲟⲣⲛⲓⲁ· ⲙⲛ̅ ⲙⲛⲧ̅-",
+      "ⲙⲁⲓ̈ⲕⲟⲥⲙⲉⲓ̈· ⲙⲛ̅ ⲙ̅ ⲙⲛ̅ⲧ̅ⲣⲉϥϣⲙ̅ϣⲉ ⲉⲓⲇⲱⲗⲟⲛ· ⲙⲛ̅",
+      "ⲙ̅ ⲙⲛⲧ̅ⲣⲉϥϩⲉⲧⲃ̅ ⲣⲱⲙⲉ· ⲙⲛ̅ ⲙ̅ ⲙⲟⲥⲧⲉ·",
+      "Ⲛⲁⲓ̈ ⲅⲁⲣ ⲛⲉ ⲛⲧⲁⲥⲧⲁⲕⲉ ⲡⲣⲱⲙⲉ ⲛ̅ ϩⲏⲧⲟⲩ ⲛ̅ϭⲓ |",
+      "⟦i⟧[Fol. 145b col. 2]⟦/i⟧ ⲧⲉⲯⲩⲭⲏ· ⲁⲩⲱ ⲉⲧⲃⲉ ⲛⲁⲓ̈ ⲛ̅ⲧⲁϥⲣ̅ϫⲟⲗⲉⲥ ϩⲛ̅ ⲛ̅ⲧⲟⲟⲩ·",
+      "ⲁⲩⲧⲁⲁⲥ ⲇⲉ ϩⲓⲧⲙ̅ ⲡ̅ⲡⲟⲛⲏⲣⲟⲥ ⲉⲛⲧ ⲁⲥⲟⲩⲁϩⲥ̅ ⲛ̅ⲥⲱϥ·",
+      "ⲉ ⲧⲣⲉ ⲩⲁⲙⲁϩⲧⲉ ⲙ̅ⲙⲟⲥ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ· ⲉ ⲃⲟⲗ ϫⲉ",
+      "ⲁϥⲥⲩⲗⲁ̅ ⲙ̅ⲙⲟⲥ ⲛ̅ ⲑⲉ ⲛ ⲟⲩⲥⲟⲟⲛⲉ·",
+      "Ⲡⲗⲏⲛ ⲁϥⲕⲁⲁⲥ ⲉ ⲣⲟⲥ ⲉ ⲧⲙ̅ ⲧⲣⲉⲥ ϭⲙ̅ϭⲟⲙ ⲉ",
+      "ⲃⲟⲏⲑⲉⲓ̈ ⲉ ⲡⲉⲥⲥⲱⲙⲁ ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟⲥ ⲉ ⲁϥⲧⲁⲕⲟ̅· ⲁ",
+      "⟦i⟧[Fol. 146a col. 1]⟦/i⟧ ⲧⲥⲁⲣⲝ̅ ⲃⲱⲗ ⲉ | ⲃⲟⲗ ϩⲙ̅ ⲡⲕⲁϩ· ϩⲛ̅ ⲛⲉⲥϩⲟⲣⲙⲁ ⲕⲏ·",
+      "ⲉ ⲁⲛ ⲙⲉⲗⲟⲥ ⲟⲩⲉ̅ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ ⲉ ⲃⲟⲗ ϫⲉ ⲧⲉ-",
+      "ⲯⲩⲭⲏ̅ ϣⲟⲟⲡ̅ ⲁⲛ ⲛ̅ ϩⲏⲧⲟⲩ ⲉⲥⲙⲟⲩⲣ̅ ⲙ̅ⲙⲟⲟⲩ·",
+      "ⲧⲉⲯⲩⲭⲏ ϩⲱⲱⲥ ⲥⲙⲏⲣ̅ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ ϩⲛ̅ ϩⲉⲛ ⲡⲉⲇⲏⲥ",
+      "ⲁⲛ· ⲁⲗⲗⲁ ϩⲛ̅ ϩⲉⲛ ⲙⲣ̅ⲣⲉ·",
+      "Ⲉⲧⲃⲉ ⲡⲁⲓ̈· ⲙ̅ⲡ ⲥ̅ ⲉϣϭⲙ̅ϭⲟⲙ ⲉ ⲃⲟⲏⲑⲉⲓ ⲉ ⲡⲉⲥⲥⲱⲙⲁ",
+      "ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟⲥ ⲉ ⲧⲙ̅ ⲧⲣⲉ ϥⲧⲁⲕⲟ̅ ϩⲙ̅ ⲡⲕⲁϩ· ⲛ̅ ⲑⲉ",
+      "⟦i⟧[Fol. 146a col. 2]⟦/i⟧ ⲅⲁⲣ ⲛ ⲟⲩⲣⲉϥ | ⲣ̅ ϩⲙ̅ⲙⲉ ⲉϥⲛⲁⲙⲟⲩ ⲛ̅ⲧⲉ ⲡⲉϥϫⲟⲓ̈",
+      "ⲃⲱⲕ ⲛ̅ⲧⲙ̅ⲧⲱ̅·",
+      "Ⲧⲁⲓ̈ ϩⲱⲱϥ ⲧⲉ ⲑⲉ ⲉⲛ ⲉⲣⲉ ⲧⲉⲯⲩⲭⲏ ⲙⲏⲣ̅ ⲁⲛ ϩⲛ̅",
+      "ⲁⲙⲛ̅ⲧⲉ ⲡⲉ ⲛⲉⲥⲛⲁⲣ̅ ϩⲙ̅ⲙⲉ ⲙ̅ ⲡⲉⲥⲥⲱⲙⲁ ⲡⲉ ⲉ ⲧⲙ̅",
+      "ⲧⲣⲉ ϥⲧⲁⲕⲟ̅· ⲧⲉⲯⲩⲭⲏ ϭⲉ ⲁⲩⲙⲟⲣⲥ̅ ⲟⲩ ⲙⲟⲛⲟⲛ ϩⲛ̅",
+      "ϩⲉⲛⲙⲣ̅ⲣⲉ ⲁⲗⲗⲁ ⲁⲩⲙⲟⲣⲥ̅ ϩⲛ̅ ⲛⲉⲥⲛⲟⲃⲉ ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟⲥ",
+      "ⲛ̅ ⲑⲉ ⲛ̅ ϩⲉⲛⲛⲟⲩϩ· ⲉⲧⲃⲉ ⲡⲁⲓ̈ ϭⲉ ⲁⲥⲣ̅ ⲁⲧ ϭⲟⲙ·",
+      "⟦i⟧[Fol. 146b col. 1]⟦/i⟧ ⲁⲥⲕⲁ ⲡⲉⲥⲥⲱ|ⲙⲁ̅ ⲛ̅ⲥⲱⲥ ⲉ ⲁϥⲧⲁⲕⲟ̅ ϩⲙ̅ ⲡⲕⲁϩ· ⲧⲉ-",
+      "ⲯⲩⲭⲏ ⲇⲉ ⲟⲛ ⲥⲉϩⲟϫϫⲉϫ ⲙ̅ⲙⲟⲥ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ·",
+      "ⲉ ⲁⲥϣⲱⲡⲉ ⲛ̅ ϩⲩⲡⲟⲡⲟⲇⲓⲟⲛ ⲙ̅ ⲡⲙⲟⲩ·",
+      "Ϣ̅ϣⲟⲟⲡ̅ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ ⲉⲥⲣⲓⲙⲉ ⲁⲩⲱ ⲥⲁϣⲁϩⲟⲙ ⲉϫⲙ̅",
+      "ⲡⲉⲥⲥⲱⲙⲁ ⲉⲧ ⲛⲁⲛⲟⲩϥ· ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲉϥⲧⲱⲛ ⲡⲁ",
+      "ⲥⲱⲙⲁ· ⲡⲁⲓ̈ ⲉϣⲁⲓ̈ϫⲱ̅ ⲛ̅ ϩⲏⲧϥ̅ ⲛ̅ ϩⲏⲧϥ̅ ⲛ̅ ϩⲉⲛⲟⲩⲗ̅ⲗⲉ·",
+      "ⲉϥⲧⲱⲛ ⲡⲁ ⲥⲱⲙⲁ ⲡⲁⲓ̈ ⲉϣⲁⲓ̈ϣⲗⲏⲗ ⲉ ⲡⲛⲟⲩⲧⲉ ⲛ̅ ϩⲏⲧϥ̅·",
+      "⟦i⟧[Fol. 146b col. 2]⟦/i⟧ ⲉϥⲧⲱⲛ ⲡⲁ ⲥⲱⲙⲁ̅ ⲉⲧ ⲛⲁⲛⲟⲩϥ | ⲡⲁⲓ̈ ⲉⲛⲉⲓ̈ⲟ̅ ⲛ̅ ⲣⲱⲙⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "that are straight — that is, the soul, when it is carried off onto the roads (ϩⲓⲟⲟⲩⲉ) of the robbers, so that they may plunder it on them: these are adultery and fornication and love of adornment and the worship of idols and murder and hatred. For it is in these that the soul destroyed the man, and because of these it ran aground (?) in them. And it was given over through the evil one whom it followed, to be seized in Amente, because he had robbed it like a thief. Yet he left it so that it could not help its own body when it was destroyed. The flesh was dissolved in the earth, its sinews loosened, the members separated from one another, because the soul was no longer in them binding them. The soul, for its part, is bound in Amente — not in fetters, but in bonds. That is why it could not help its own body so that it should not perish in the earth. For as when a pilot dies his ship sinks, so it is too: if the soul were not bound in Amente, it would steer its body so that it should not perish. The soul, then, is bound not only in bonds, but it is bound in its own sins, as in chains. That is why it became powerless and left its body behind, and it perished in the earth.",
+    "The soul too is oppressed in Amente, having become a footstool of death. It is in Amente, weeping and sighing over its good body, saying, “Where is my body, in which I used to sing songs? Where is my body, in which I used to pray to God? Where is my good body, in which I was a man"
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ ϩⲏⲧϥ̅ ⲙⲛ̅ ⲛⲁϣⲃⲉⲉⲣ̅ ⲙⲛ̅ ⲛⲁⲥⲩⲛⲅⲉⲛⲏⲥ ⲉⲓ̈ⲙⲟⲟϣⲉ",
+      "ⲛⲙ̅ⲙⲁⲩ ⲛ̅ ϩⲏⲧϥ̅· ⲉⲓ̈ⲭⲟⲣⲉⲩⲉ ϩⲙ̅ ⲡⲁ ⲥⲱⲙⲁ· ⲉⲩ-",
+      "ⲙⲟⲩⲧⲉ ⲅⲁⲣ ⲉ ⲣⲟⲓ̈ ⲉⲓ̈ϣⲟⲟⲡ̅ ϩⲙ̅ ⲡⲁ ⲥⲱⲙⲁ ϫⲉ ⲣⲱⲙⲉ·",
+      "ⲧⲉⲛⲟⲩ ⲇⲉ ⲁⲛⲅ̅ ⲟⲩⲣⲱⲙⲉ ⲁⲛ ⲁⲗⲗⲁ ⲁⲛⲅ̅ ⲟⲩⲯⲩⲭⲏ·",
+      "Ⲉⲣϣⲁⲛ ⲡⲙⲟⲩ ⲅⲁⲣ ⲡⲱⲣϫ̅ ⲛ̅ ⲧⲉⲯⲩⲭⲏ ⲉ ⲃⲟⲗ ⲙ̅",
+      "ⲡⲥⲱⲙⲁ ⲉⲩⲙⲟⲩⲧⲉ ⲉ ⲣⲟϥ ϫⲉ | ⲕⲱⲱⲛⲥ̅· ⲉϥⲟ̅ ⲛⲥ̅ϯ ⟦i⟧[Fol. 147a col. 1 ⲡ̅ⲍ̅]⟦/i⟧",
+      "ⲃⲱⲱⲛ· ⲛⲉⲓ̈ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡⲁ ⲥⲱⲙⲁ ⲛⲉⲓ̈ϣⲓⲛⲉ ⲁⲛ ⲛ̅ⲥⲁ",
+      "ⲡⲁ ⲣⲁⲛ· ⲡⲁⲓ̈ ⲉⲛⲉⲓ̈ⲟ̅ ⲛ̅ ⲣⲱⲙⲉ ⲛⲙ̅ⲙⲁϥ· ⲁⲩⲱ ⲉⲓ̈-",
+      "ϣⲁϫⲉ ⲛ̅ ϩⲏⲧϥ̅·",
+      "Ⲉⲣϣⲁⲛ ⲧⲉⲯⲩⲭⲏ ⲅⲁⲣ ⲗⲟ̅ ϩⲙ̅ ⲡⲉⲥⲥⲱⲙⲁ ⲙ",
+      "ⲉϥⲕⲟⲧϥ̅ ⲉ ϣⲁϫⲉ ϩⲛ̅ ⲟⲩⲥⲙⲏ̅ ⲉⲛⲉⲥⲱⲥ· ⲁⲗⲗⲁ ϩⲛ̅",
+      "ⲟⲩⲥⲙⲏ̅ ⲉⲥϭⲟϫϥ̅· ⲁⲩⲱ ⲉⲥⲟⲕⲙ̅ ⲉⲙⲁⲧⲉ· ⲛ̅ ⲑⲉ ⲛ",
+      "ⲟⲩⲙⲟⲩⲥⲓⲕⲟⲛ ⲉ ⲙⲛ̅ ⲥ|ⲙⲏ̅ ⲙ̅ⲙⲟϥ· ⲉϥⲟ̅ ⲛ ⲁⲧ ϣⲁϫⲉ· ⟦i⟧[Fol. 147 col. 2]⟦/i⟧",
+      "Ⲧⲁⲓ̈ ⲧⲉ ⲑⲉ ⲛ̅ ⲧⲉⲯⲩⲭⲏ ⲉ ⲙⲛ̅ⲧⲁⲥ ⲙ̅ⲙⲁⲩ ⲙ̅",
+      "ⲡⲥⲱⲙⲁ ⲉ ⲧⲣⲉ ⲥϫⲓϣⲕⲁⲕ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧϥ̅· ⲁϥⲧⲁⲕⲟ̅",
+      "ⲅⲁⲣ ϩⲙ̅ ⲡⲕⲁϩ ⲛ̅ ⲑⲉ ⲛ̅ ⲟⲩⲥⲕⲉⲩⲟⲥ ⲉ ⲁϥⲟⲩⲱϭⲡ̅ ⲉ ⲁϥⲣ̅",
+      "ⲁⲧ̅ ϣⲁⲩⲉ ⲙⲛ̅ ⲥⲙⲏ ⲙ̅ⲙⲟϥ· ⲟⲩⲇⲉ ϩⲣⲟⲟⲩ· ⲉϥⲟ̅ ⲛ",
+      "ⲁⲧ ⲕⲓⲙ ⲟⲩⲕⲱⲱⲛⲥ̅ ⲅⲁⲣ ⲡⲉ· ⲧⲉⲯⲩⲭⲏ ⲅⲁⲣ ⲉϣⲁⲥ-",
+      "ⲕⲟⲥⲙⲉⲓ ⲉ ⲣⲟϥ ⲁⲥⲃⲱⲕ· ⲁⲩϥⲓ ⲛ̅ ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲣⲉϥ |",
+      "ϣⲁϫⲉ· ⲟⲩⲇⲉ ⲅⲁⲣ ⲙⲛ̅ ϣϭⲟⲙ ⲉⲥⲟⲩⲛ̅ ⲑⲓⲕⲱⲛ ⲛ̅ ⟦i⟧[Fol. 147b col. 1]⟦/i⟧",
+      "ⲗⲁⲁⲩ ⲛ̅ ⲣⲱⲙⲉ ⲉ ⲁϥⲙⲟⲩ· ϫⲉ ⲁϥⲥⲣⲟϥⲣⲉϥ ϩⲙ̅",
+      "ⲡϣⲱ̅· ⲟⲩⲇⲉ ⲟⲛ ⲛⲉⲕⲥⲟⲩⲛ̅ ⲡⲉϥϩⲟ ⲟⲩⲇⲉ ⲡⲓⲛⲉ ⲙ̅",
+      "ⲡⲉϥⲥⲱⲙⲁ̅· ⲟⲩⲇⲉ ⲧⲉϥⲙⲛⲧ̅ⲛⲟϭ· ⲟⲩⲇⲉ ⲙ ⲉⲕⲥⲱⲧⲙ̅",
+      "ⲉ ⲧⲉⲥⲙⲏ̅ ⲛ̅ ⲗⲁⲁⲩ·",
+      "Ⲡϣⲏⲣⲉ ⲅⲁⲣ ⲛⲁⲥⲟⲩⲛ̅ ⲡⲉϥⲉⲓ̈ⲱⲧ̅ ⲁⲛ ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟϥ·",
+      "ⲟⲩⲇⲉ ⲧⲉϥⲙⲁⲁⲩ· ⲟⲩⲇⲉ ⲡⲉϥⲥⲟⲛ ⲟⲩⲇⲉ ⲡⲉϥϣⲃⲏⲣ̅·",
+      "ⲙⲛ̅ ϣϭⲟⲙ ⲅⲁⲣ ⲉⲥⲟⲩⲛ̅ ⲡⲉϥϩⲟ̅ ϩⲛ̅ ⲛ̅ ⲧⲁⲫⲟⲥ· ⲁⲩⲱ",
+      "ⲛⲉϥⲥⲡⲟⲧⲟⲩ· | ⲁⲩⲥⲣⲟϥⲣⲉϥ ⲡϣⲁ̅ ⲁϥⲗⲟϥⲗⲉϥ· ⲛ̅ ⲃⲁⲗ ⟦i⟧[Fol. 147b col. 2]⟦/i⟧",
+      "ⲁⲩϣⲧⲁⲙ· ⲡⲁⲩⲁⲛ ⲙ̅ ⲡⲉϥϩⲟ̅ ⲁϥⲡⲱⲱⲛⲉ· ⲙⲛ̅",
+      "ϣϭⲟⲙ ⲇⲉ ⲉⲥⲟⲩⲛ̅ ⲗⲁⲁⲩ ⲛ̅ ϩⲏⲧⲟⲩ· ⲉⲃⲟⲗ ϫⲉ ⲁⲩⲣ̅",
+      "ϣⲟⲉⲓϣ ⲧⲏⲣⲟⲩ ⲛ̅ϭⲓ ⲛ̅ ⲥⲱⲙⲁ ϩⲛ̅ ⲛ̅ ⲧⲁⲫⲟⲥ ⲁⲩⲧⲁⲕⲟ̅",
+      "ⲅⲁⲣ ⲁⲩⲱ ⲙⲛ̅ ϣⲱϫⲡ̅ ⲛ̅ ϩⲏⲧⲟⲩ ⲛⲁϩⲣⲁⲛ·",
+      "Ⲙⲛ̅ϣϭⲟⲙ ⲅⲁⲣ ⲙ̅ⲙⲟⲛ ⲉⲥⲟⲩⲛ̅ ⲟⲩⲕⲉⲉⲥ ⲉ ⲧⲣⲉ",
+      "ⲩⲧⲟϭϥ̅ ⲉ ⲡⲉϥⲥⲱⲙⲁ̅ ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟϥ· ⲉ ⲃⲟⲗ ϫⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "with my friends and my kinsfolk, walking with them in it, dancing in my body? For they used to call me ‘man’ while I was in my body; but now I am not a man, but a soul.” For when death separates the soul from the body, they call it “corpse,” being foul-smelling (?). “I used to be sought by my body; I used not to be sought by my name — the body in which I was a man, and in which I spoke.”",
+    "For when the soul ceases to be in its body, it no longer turns to speak with a sweet voice, but with a voice that is cut off and very troubled, like a musical instrument that has no voice, being dumb. This is how the soul is, having no body through which to cry out. For it perished in the earth like a vessel that was broken and became useless; it has no voice, nor sound, being motionless, for it is a corpse. For the soul which used to adorn it has gone; the speaker has been taken from it. For it is not possible to recognise the image of any man who has died, because he has decayed in the pit. Nor do you know his face, nor the likeness of his body, nor his size; nor do you hear the voice of anyone. For a son will not know his own father, nor his mother, nor his brother, nor his friend; for it is not possible to recognise his face in the tombs, or his lips. The nose has decayed and fallen in; the eyes have closed; the colour of his face has changed. It is not possible to recognise any of them, because all the bodies have become dust in the tombs; for they have perished, and nothing of them remains to us. For it is not possible for us to recognise a bone, so as to join it to its own body, because"
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 148a col. 1 ⲡ̅ⲑ̅]⟦/i⟧ ⲡⲕⲁⲥ ϭⲟ|ⲗⲡ̅ ⲉ ⲃⲟⲗ ⲉ ⲙⲛ̅ ⲥⲁⲣⲝ̅ ϩⲱⲃⲥ̅ ⲙ̅ⲙⲟϥ·",
+      "ⲟⲩⲇⲉ ⲟⲛ ⲉⲙⲡⲁⲧⲉ ⲧⲥⲁⲣⲝ̅ ⲗⲟϥⲗⲉϥ ⲉⲧ ϭⲟⲟⲗⲉ ⲉ ⲡⲕⲁⲥ·",
+      "ⲙⲛ̅ ϣϭⲟⲙ ⲙ̅ⲙⲟⲕ ⲉ ⲥⲉⲟⲩⲱⲛϥ̅ ϫⲉ ⲡⲁ ⲛⲓⲙ ⲡⲉ·",
+      "Ⲛ̅ⲧⲁ ⲛⲓⲙ ⲅⲁⲣ ⲉⲛⲉϩ ⲥⲟⲩⲛ̅ ⲟⲩⲕⲁⲥ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲙ̅",
+      "ⲙⲉⲗⲟⲥ· ⲏ̅ ⲛⲓⲙ ⲡⲉⲧ ⲛⲁϣⲧⲁⲙⲟⲛ̅ ⲉ ⲡⲁⲩⲁⲛ̅ ⲛ̅ ⲟⲩⲁ̅",
+      "ⲉ ⲁϥⲙⲟⲩ· ⲙⲛ̅ ϣϭⲟⲙ ⲅⲁⲣ ⲉ ⲧⲣⲉ ⲕⲉⲓ̈ⲙⲉ ⲉⲛⲕⲉⲉⲥ ⲛ",
+      "⟦i⟧[Fol. 148a col. 2]⟦/i⟧ ⲁⲇⲁⲙ· ⲏ̅ ⲁϣ ⲛⲉ ⲛⲁⲡⲣⲟⲫⲏⲧⲏⲥ· ⲏ̅ ⲁϣ | ⲛⲉ ⲛ̅",
+      "ⲥⲱⲙⲁ ⲛ ⲙ̅ ⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ· ⲏ̅ ⲛⲁ ⲛ ⲁⲡⲟⲥⲧⲟⲗⲟⲥ·",
+      "ⲥⲉⲡⲁϩⲧ̅ ⲉ ⲃⲟⲗ ⲧⲏⲣⲟⲩ ϩⲙ̅ ⲡⲕⲁϩ· ⲛⲉⲩⲁⲡⲏⲩⲉ ⲙⲛ̅",
+      "ⲛⲉⲩⲥⲱⲙⲁ ⲡⲁϩⲧ̅ ⲉ ⲃⲟⲗ·",
+      "Ⲉⲣϣⲁⲛ ⲡϣⲏⲣⲉ ϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲡⲉϥⲉⲓⲱⲧ̅ ϥⲛⲁⲥⲉⲟⲩⲱⲛϥ̅",
+      "ⲁⲛ ϩⲙ̅ ⲡⲉⲙϩⲁⲁⲩ· ⲟⲩⲇⲉ ⲟⲩϣⲃⲏⲣ̅ ⲙ̅ ⲡⲉϥϣⲃⲏⲣ̅",
+      "ⲟⲩⲇⲉ ⲟⲩⲥⲟⲛ ⲙ̅ ⲡⲉϥⲥⲟⲛ· ⲁⲩⲱ ϥⲛⲁϭⲙ̅ ⲡⲣⲁⲛ̅ ⲛ̅",
+      "ⲗⲁⲁⲩ ⲁⲛ ⲉⲥⲉⲟⲩⲱⲛϥ̅ ϫⲉ ⲛ̅ⲧⲟϥ ⲡⲉ ϩⲛ̅ ⲟⲩⲙⲉ̅· ⲁⲩⲱ |",
+      "⟦i⟧[Fol. 148b col. 1]⟦/i⟧ ⲛⲉϥⲥⲟⲩⲛ̅ ⲡⲉϥⲉⲓ̈ⲛⲉ ⲉ ⲃⲟⲗ ϫⲉ ⲁⲩⲣ̅ϣⲟⲉⲓϣ· ϩⲙ̅ ⲡⲉ-",
+      "ⲙϩⲁⲁⲩ· ⲉⲙⲛ̅ ⲥⲙⲟⲧ̅ ⲛ̅ ⲗⲁⲁⲩ ⲛ̅ ⲣⲱⲙⲉ ⲛ̅ ϩⲏⲧⲟⲩ·",
+      "ⲡⲣⲱⲙⲉ ⲅⲁⲣ ϫⲟⲟⲣⲉ ⲉ ⲃⲟⲗ ϩⲓϫⲙ̅ ⲡϩⲟ ⲙ̅ ⲡⲕⲁϩ",
+      "ⲧⲏⲣϥ̅· ⲁⲩⲱ ϥ̅ⲡⲁϩⲧ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲙⲁ̅ ⲛⲓⲙ· ⲉⲣⲉ",
+      "ⲡⲕⲁϩ ⲅⲁⲣ ϭⲏⲩ ϩⲛ̅ ⲛ̅ ⲧⲁⲫⲟⲥ· ⲙⲛ̅ ⲛⲉ ⲙϩⲁⲁⲩ·",
+      "ⲁⲩⲱ ⲁ ⲙⲁ̅ ⲛⲓⲙ ⲙⲟⲩϩ ϩⲛ̅ ⲧⲉⲓⲁⲃⲉ ⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ̅·",
+      "Ⲡⲕⲁϩ ⲟⲛ ⲁϥϣⲱⲡⲉ ⲛ ⲟⲩⲙ̅ϩⲁⲁⲩ ⲛ̅ ⲟⲩⲱⲧ̅ ⲛ̅ ⲛⲉⲧ",
+      "⟦i⟧[Fol. 148b col. 2]⟦/i⟧ ⲙⲟⲟⲩⲧ̅· ⲟⲩⲣⲱⲙⲉ ⲛ̅ ⲟⲩⲱⲧ̅ ⲡⲉ ⲛⲧ ⲁⲩ|ϫⲓⲧϥ̅ ⲉ ⲃⲟⲗ",
+      "ϩⲙ̅ ⲡⲕⲁϩ· ϩⲉⲛϣⲟ̅ ⲛ̅ ϣⲟ̅ ⲙⲛ̅ ϩⲉⲛⲧⲃⲁ̅ ⲛ̅ ⲧⲃⲁ̅ ⲛⲉ",
+      "ⲛⲧⲁⲩⲧⲟⲙⲥⲟⲩ ⲛ̅ ϩⲏⲧϥ̅·",
+      "Ⲁ ⲙⲁ̅ ⲛⲓⲙ ⲙⲟⲩϩ ⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ̅· ⲑⲁⲗⲁⲥⲥⲁ̅",
+      "ⲙⲛ̅ ⲛⲓ̈ⲉⲣⲱⲟⲩ· ⲡⲕⲁϩ ⲙⲛ̅ ⲛ̅ ⲧⲟⲩⲉⲓ̈ⲏ̅· ⲛⲉ ⲑⲏⲣⲓⲟⲛ",
+      "ⲙⲛ̅ ⲛ̅ ϩⲁⲗⲁⲧⲉ ⲁⲩⲟⲩⲱⲙ ⲁⲩⲥⲉⲓ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛ̅ ϩⲁⲧⲃⲉⲥ",
+      "ⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ̅· ⲁⲩⲱ ⲁⲙⲛ̅ⲧⲉ ⲁϥⲙⲟⲩϩ ⲉ ⲃⲟⲗ ϩⲛ̅",
+      "⟦i⟧[Fol. 149a col. 1 ϥ̅ⲁ̅]⟦/i⟧ ⲛⲉⲯⲩⲭⲏ̅ ⲉⲩⲙⲏⲣ̅· | ⲱ̅ ⲡⲉ ⲡⲗⲁⲥⲙⲁ̅ ⲙ̅ ⲡⲕⲁϩ ⲉⲧ",
+      "ⲟϣ ⲛ̅ ⲗⲩⲡⲏ· ⲱ̅ ⲡⲉ ⲡⲗⲁⲥⲙⲁ ⲛ ⲛ̅ ⲣⲱⲙⲉ ⲉϥⲁⲩⲝⲁⲛⲉ",
+      "ⲉⲩⲧⲁⲕⲟ̅· ⲁⲩⲱ ⲉϥϯ ⲟⲩⲱ̅ ϩⲛ̅ ϩⲉⲛⲗⲩⲡⲏ̅ ⲙⲛ̅ ϩⲉⲛⲁ-",
+      "ϣⲁϩⲟⲙ· ⲡⲣⲟⲥ ⲟⲩⲟⲩⲛⲟⲩ ⲡⲉ ⲡⲣⲁϣⲉ ⲛ̅ ⲛⲉⲧ ϩⲓϫⲙ̅",
+      "ⲡⲕⲁϩ· ⲁⲩⲱ ⲛ̅ⲧⲟⲟⲩ ⲉⲛⲉⲩⲙⲉⲉⲩⲉ ⲉ ⲣⲟϥ ϫⲉ ⲟⲩⲛⲟϭ",
+      "ⲡⲉ· ϣⲁϥⲱϫⲛ̅ ⲇⲉ ϩⲛ̅ ⲟⲩϭⲉⲡⲏ̅ ⲛ̅ ⲧⲟⲟⲧⲟⲩ·"
+     ]
+    }
+   ],
+   "ours": [
+    "the bone is uncovered, with no flesh covering it. And again, before the flesh rots that is wrapped around the bone, you cannot recognise whose it is. For who has ever recognised a bone from the members? Or who will be able to tell us the colour of someone who has died? For it is not possible for you to know the bones of Adam, or which are those of the prophets, or which are the bodies of the patriarchs or of the apostles; they are all poured out in the earth; their heads and their bodies are poured out.",
+    "If a son seeks his father, he will not recognise him in the tomb; nor a friend his friend, nor a brother his brother. And he will not find anyone's name to recognise that it is truly he; and he does not know his likeness, because they have become dust in the tomb, with no form of any man in them. For man is scattered over the face of the whole earth, and he is poured out in every place. For the earth is full of tombs and graves, and every place is full of the bones (?) of the dead. The earth again has become a single grave of the dead. One man was taken from the earth; thousands of thousands and ten thousands of ten thousands have been buried in it. Every place is full of the dead: the sea and the rivers, the earth and the mountains. Wild beasts and birds have eaten and been filled with the corpses of the dead; and Amente is full of the bound souls.",
+    "O, this creature of earth, full of grief! O, this creature of man, growing up to perish, and bearing fruit in griefs and sighs! The joy of those on earth is for an hour, and they used to think it was great; but it is swallowed up suddenly from their hands."
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲉⲓⲥ ⲟⲩⲁ̅ ⲅⲁⲣ ⲉϥⲣⲁϣⲉ ⲉϥⲛⲁϫⲓ ⲥϩⲓⲙⲉ ⲁⲩⲱ | ⲟⲛ ⟦i⟧[Fol. 149a col. 2]⟦/i⟧",
+      "ϥ̅ⲣⲓⲙⲉ ⲉ ⲣⲟⲥ ⲉ ⲁⲥⲙⲟⲩ· ⲉⲓⲥ ⲟⲩⲁ̅ ⲟⲛ ⲉϥⲣⲁϣⲉ ⲉϫⲛ̅",
+      "ⲛⲉϥϣⲏⲣⲉ· ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲟⲛ ϥ̅ⲣⲓⲙⲉ ⲉϫⲙ̅ ⲡⲉⲩⲧⲁⲫⲟⲥ·",
+      "Ⲉⲓⲥ ⲟⲩⲁ̅ ⲟⲛ ⲧⲉⲗⲏⲗ ⲉϫⲙ̅ ⲡⲉϥⲉⲓ̈ⲱⲧ̅ ⲙⲛ̅ⲛ̅ⲥⲱⲥ",
+      "ⲉϥⲛⲉϩⲡⲉ̅ ⲉⲩⲧⲱⲙ̅ⲥ ⲙ̅ⲙⲟϥ· ⲟⲩ ⲅⲁⲣ ⲡⲉ ⲡϩⲏⲩ ⲙ̅",
+      "ⲡⲣⲱⲙⲉ· ⲟⲩϩⲏⲃⲉ ⲡⲉ ⲡⲣⲱⲙⲉ ⲉⲙⲛ̅ ⲥⲟⲗⲥⲗ̅ ⲛ̅ ϩⲏⲧϥ̅·",
+      "ⲙⲛ̅ ϣϭⲟⲙ ⲉ ⲡⲁⲣⲁⲙⲩⲑⲓⲍⲉ ⲙ̅ ⲡⲉⲧ ⲛⲁⲧⲁⲕⲟ̅· ⲟⲩⲇⲉ",
+      "ϥ̅ϣⲟⲟⲡ̅ ⲁⲛ ⲛ̅|ϭⲓ ⲡⲉⲧⲛⲁⲥⲗ̅ⲥⲱⲗϥ̅· ⲟⲩⲣⲱⲙⲉ ⲡⲉ ⟦i⟧[Fol. 149b col. 1]⟦/i⟧",
+      "ⲛ̅ⲧⲉϥϩⲉ ⲛ̅ⲧⲟϥ ϩⲱⲱϥ ϣⲁϥⲙⲟⲩ· ⲟⲩ ⲛ ⲟⲩϣⲃⲏⲣ",
+      "ⲛⲁⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ ⲡⲉϥϣⲃⲏⲣ̅ ⲛ̅ⲧⲟϥ ϩⲱⲱϥ ϥ̅ϩⲩⲡⲟ-",
+      "ⲕⲓⲥⲑⲁⲓ ⲙ̅ ⲡⲙⲟⲩ· ⲟⲩ ⲛ ⲟⲩⲡⲣⲟⲫⲏⲧⲏⲥ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲛⲁⲥⲗ̅ⲥⲱⲗⲟⲩ· ⲁⲗⲗⲁ ⲛ̅ⲧⲟⲟⲩ ⲥⲉⲛⲁⲥⲱⲧⲙ̅ ⲛ̅ⲥⲱϥ ⲁⲛ·",
+      "ⲟⲩⲇⲉ ⲣⲱ̅ ⲙ̅ⲡ ⲟⲩⲡⲓⲥⲧⲉⲩⲉ ⲉ ⲡⲛⲟⲩⲧⲉ ⲛ̅ ⲧ̅ⲡⲉ̅· ⲟⲩⲇⲉ",
+      "ⲙ̅ⲡ ⲟⲩⲉⲓ̈ⲣⲉ ⲙ̅ ⲡⲉϥⲱϣ ϣⲁⲛⲧ ⲟⲩϩⲉ̅ ⲉ ϩⲣⲁⲓ̈ ⲉ ⲡⲙⲟⲩ·",
+      "Ⲉⲧⲓ̅ ⲅⲁⲣ ϥ̅ϭⲟⲛⲧ̅ ⲉ ⲡⲣⲱⲙⲉ ⲉⲧⲃⲉ ⲧⲉϥⲡⲁⲣⲁⲃⲁ|",
+      "ⲥⲓⲥ· ϩⲉⲛ ⲁⲧ ϫⲟⲟⲩ ⲁⲩⲱ ϩⲉⲛ ⲁⲧ ⲧⲁⲩⲟⲟⲩ ⲛⲉ ⲛⲧⲁⲕⲟ̅· ⟦i⟧[Fol. 149b col. 2]⟦/i⟧",
+      "ⲙ̅ ⲡⲣⲱⲙⲉ·",
+      "Ⲛ̅ⲕⲁ ⲅⲁⲣ ⲛⲓⲙ ϫⲓ ⲙ̅ ⲡⲣⲱⲙⲉ ⲛ̅ ϭⲟⲛⲥ̅ ⲉⲧⲃⲉ",
+      "ⲧⲉϥⲡⲁⲣⲁⲃⲁⲥⲓⲥ· ⲡϣⲱⲛⲉ ⲙⲛ̅ ⲡⲟⲥⲉ ⲙⲛ̅ ⲡⲗⲩⲡⲏ·",
+      "ⲡϩⲏⲃⲉ ⲙⲛ̅ ⲡϩⲓⲥⲉ ⲉⲧ ⲕⲱⲧⲉ ⲉ ⲣⲟϥ· ⲡⲁⲣⲟϣ ⲙⲛ̅",
+      "ⲡⲕⲁⲩⲙⲁ· ⲁⲩⲱ ⲡⲕⲱϩⲧ̅ ⲙⲛ̅ ⲛⲉⲑⲏⲣⲓⲟⲛ ⲙⲛ̅ ⲛ̅ ϩⲁ-",
+      "ⲗⲁⲧⲉ ⲙⲛ̅ ⲛ̅ ϫⲁⲧϥⲉ· ⲛⲉ ⲟⲩⲟⲉⲓϣ ⲙⲛ̅ ⲙ̅ | ⲙⲛⲧ̅ϩⲗ̅ⲗⲟ̅· ⟦i⟧[Fol. 150a col. 1 ϥ̅ⲅ̅]⟦/i⟧",
+      "ⲛⲁⲏⲣ̅ ⲙⲛ̅ ⲛ̅ ⲕⲓⲙⲧⲟ̅· ⲡϩⲟⲟⲩ ⲙⲛ̅ ϯⲱⲧⲉ ⲥⲉⲡⲗⲁⲡⲧⲉⲓ",
+      "ⲙ̅ ⲡⲣⲱⲙⲉ· ϣⲁⲣⲉ ⲛⲓⲉⲣⲱⲟⲩ ⲇⲉ ⲟⲛ ⲟⲙⲥϥ̅· ϣⲁⲩ-",
+      "ⲟⲩⲟⲙϥ̅ ⲇⲉ ⲟⲛ ϩⲓⲧⲛ̅ ⲛ ⲛⲉ ⲑⲏⲣⲓⲟⲛ ϣⲁⲩⲣⲟⲕϩϥ̅ ⲇⲉ",
+      "ⲟⲛ ϩⲓⲧⲙ̅ ⲡⲕⲱϩⲧ̅· ⲁⲩⲱ ϣⲁϥⲧⲁⲕⲟ̅ ϩⲓⲧⲙ̅ ⲡⲙⲟⲩ·",
+      "Ⲁⲩⲕⲁⲧⲁⲫⲣⲟⲛⲉⲓ̅ ⲙ̅ ⲡⲣⲱⲙⲉ ⲧⲏⲣⲟⲩ ⲛ̅ⲧ ⲉⲣⲉ ϥⲣ̅",
+      "ⲁⲧ ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ ⲡⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲛ̅ⲧ ⲉⲣ ⲟⲩⲛⲟϫϥ̅ ⲉ ⲃⲟⲗ",
+      "ϩⲙ̅ | ⲡ̅ ⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲁϥⲉⲓ̈ ⲉ ⲃⲟⲗ ⲉ ⲡⲉⲓ ⲕⲧⲏⲙⲁ ⲉⲧ ⟦i⟧[Fol. 150a col. 2]⟦/i⟧",
+      "ⲙⲏϩ ⲛ̅ ϩⲓⲥⲉ· ⲉⲩⲛ̅ ϩⲏⲧϥ̅ ⲛ̅ϭⲓ ⲛⲉⲫⲑⲟⲛⲟⲥ ⲙⲛ̅ ⲙ̅",
+      "ⲙⲛⲧ̅ⲟⲉⲓⲕ· ⲙⲛ̅ ⲙ̅ ⲡⲟⲣⲛⲓⲁ ⲙⲛ̅ ⲙ̅ ⲙⲛⲧ̅ⲣⲉϥϣⲙ̅ϣⲉ",
+      "ⲉⲓ̈ⲇⲱⲗⲟⲛ· ⲛⲁⲓ̈ ⲅⲁⲣ ⲛⲉ ⲛⲧⲁ ⲡⲣⲱⲙⲉ ⲙⲟⲩ ⲉⲧⲃⲏⲏⲧⲟⲩ·",
+      "Ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ⲁⲩϣⲱⲡⲉ ⲛ̅ϣⲃⲣ̅ ⲣ̅ ϩⲱⲃ ⲙ̅ ⲡⲙⲟⲩ ⲉ",
+      "ϩⲟⲩⲛ ⲉ ⲡⲣⲱⲙⲉ· ⲁⲩⲱ ⲁⲩϩⲟⲕⲟⲩ ⲉ ⲣⲟϥ· ϩⲛ̅ ϩⲉⲛⲁ-"
+     ]
+    }
+   ],
+   "ours": [
+    "For see, one rejoices that he will take a wife, and again he weeps over her when she dies. See, another rejoices over his children; and behold, again he weeps over their tomb. See, another is glad over his father, and afterwards he mourns as they bury him. For what is the profit of man? Man is a mourning with no comfort in it. He cannot comfort the one who is going to perish; nor is there anyone who will comfort him; for the one like him dies too. How will a friend console his friend, when he himself is subject to death? How will a prophet of God console them? But they will not listen to him; nor did they believe in the God of heaven, nor did they do his will, until they fell into death. For he is still angry with man because of his transgression; numberless and beyond telling are the destructions of man.",
+    "For all things have taken man by force because of his transgression: sickness and loss and grief, mourning and the toil that surrounds him, the frost and the heat, and the fire and the wild beasts and the birds and the creeping things, the times and old age, the airs (air) and the earthquakes, the day and the night, all harm man. The rivers too drown him; he is eaten by the wild beasts; he is burned by the fire; and he perishes through death. All of them despised man when he disobeyed God; and when they cast him out of paradise he came out into this possession full of toils, in which are envies and adulteries and fornication and idolatry. For it is because of these that man died. All these became fellow workers with death against man, and they girded themselves against him with lawless deeds,"
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲟⲙⲓⲁ ϫⲉ ⲕⲁⲥ ⲉϥⲉⲟⲩⲱϣϥ̅· ⲡⲣⲱⲙⲉ ⲅⲁⲣ ⲛ̅ ⲟⲩⲟ|",
+      "⟦i⟧[Fol. 150b col. 1]⟦/i⟧ ⲉⲓϣ ⲛⲓⲙ ⲙⲛ̅ⲧϥ̅ ⲗⲁⲁⲩ ⲛ ⲁⲡⲟⲗⲁⲩⲥⲓⲥ ⲛ̅ ⲗⲁⲁⲩ ⲛ̅",
+      "ⲥⲏⲩ· ⲛ̅ⲧⲁϥⲉⲩⲫⲣⲁⲛⲉ ⲅⲁⲣ ⲛ ⲁϣ ⲛ̅ ⲟⲉⲓϣ ⲉⲛⲉϩ ⲛ̅ϭⲓ",
+      "ⲡⲣⲱⲙⲉ·",
+      "Ⲁⲣⲁ̅ ⲁϥⲉⲩⲫⲣⲁⲛⲉ ⲉϥϩⲛ̅ ⲧⲙⲏⲧⲣⲁ ⲛ̅ ⲧⲉϥⲙⲁⲁⲩ·",
+      "ⲛ ⲁϣ ⲛ̅ ϩⲉ ⲉϥⲛⲁⲉⲩⲫⲣⲁⲛⲉ ⲉϥⲟⲧⲡ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲕⲁⲕⲉ",
+      "ⲙⲛ̅ ⲡⲉⲥϯⲃⲱⲱⲛ ⲉϥϩⲏϣ ⲁⲩⲱ ⲉϥϭⲏⲩ ⲛ̅ ⲥⲁ̅ ⲥⲁ̅ ⲛⲓⲙ",
+      "ϩⲙ̅ ⲡⲉⲥⲛⲟϥ ⲛ ⲧ̅ⲕⲁⲗⲁϩⲏ· ⲁⲗⲗⲁ ⲉϥⲛⲏⲩ ⲉ ⲃⲟⲗ",
+      "⟦i⟧[Fol. 150b col. 2]⟦/i⟧ ϩⲛ̅ ⲧⲟⲟⲧⲉ ⲁϥⲉⲩⲫⲣⲁⲛⲉ· | ⲛⲉϥⲕⲓⲛⲇⲏⲛⲉⲩⲉ ⲅⲁⲣ ⲛ̅",
+      "ϩⲟⲩⲟ̅ ⲉ ⲧⲣⲉ ϥⲙⲟⲩ· ⲁⲗⲗⲁ ⲁϥⲉⲩⲫⲣⲁⲛⲉ ⲉϥϩⲛ̅",
+      "ⲕⲟⲩⲛⲥ̅ ⲛ̅ ⲧⲉϥⲙⲁⲁⲩ ⲁⲩⲱ ⲉϥϫⲓ ⲉⲕⲓⲃⲉ· ⲛ ⲁϣ ⲛ̅ ϩⲉ",
+      "ϥ̅ϫⲓϣⲕⲁⲕ ⲉ ⲃⲟⲗ ⲁⲩⲱ ϥ̅ⲣⲓⲙⲉ·",
+      "Ⲡⲉⲧⲙⲟⲧⲛ̅ ⲅⲁⲣ ⲙ ⲉϥϫⲓϣⲕⲁⲕ ⲉ ⲃⲟⲗ ⲟⲩⲇⲉ ⲙ",
+      "ⲉϥⲣⲓⲙⲉ· ⲁⲗⲗⲁ ⲉϥⲟ̅ ⲛ̅ ϣⲏⲣⲉ ⲕⲟⲩⲓ̈ ⲁⲩⲱ ⲉϥⲥⲩⲣⲁ̅",
+      "ϩⲙ̅ ⲡⲕⲁϩ ⲁϥⲉⲩⲫⲣⲁⲛⲉ·",
+      "Ⲛ ⲁϣ ⲛ̅ ϩⲉ ⲉϥⲛⲁⲉⲩⲫⲣⲁⲛⲉ· ⲉϥϩⲩⲡⲟⲕⲓⲥⲑⲉ ⲉ",
+      "⟦i⟧[Fol. 151a col. 1 ϥ̅ⲉ̅]⟦/i⟧ ⲧⲣⲉ ⲟⲩ | ⲧⲃ̅ⲛⲏ̅ ⲉⲓ̈ ⲉ ϫⲱϥ ⲛϥ̅ⲣⲁϩⲧϥ̅ ⲛϥ̅ⲙⲟⲩ· ⲁⲩⲱ",
+      "ⲣⲱϥ ⲡⲏϣ ⲛ̅ ϫⲓϩ ϩⲓ ⲉⲓⲧⲛ̅· ϩⲓⲧⲙ̅ ⲡⲥⲩⲣⲁ̅ ϩⲓ ⲡⲉⲥⲏⲧ̅·",
+      "Ⲁⲗⲗⲁ ⲉϣⲱⲡⲉ ⲉϥϣⲁⲛⲣ̅ ⲃⲣ̅ⲣⲉ ϥⲛⲁⲉⲩⲫⲣⲁⲛⲉ·",
+      "ⲉϥⲛⲁⲉⲩⲫⲣⲁⲛⲉ ⲛ ⲁϣ ⲛ̅ ϩⲉ· ϥⲛⲁϣⲉⲩⲫⲣⲁⲛⲉ ⲁⲛ·",
+      "ⲧⲁⲅⲙⲏ ⲅⲁⲣ ⲛ ⲧ̅ⲙⲛⲧ̅ϣⲏⲣⲉ ϣⲏⲙ ⲕⲱⲧⲉ ⲉ ⲣⲟϥ ⲛ̅",
+      "ⲥⲁ ⲥⲁ̅ ⲛⲓⲙ ϩⲛ̅ ϩⲉⲛⲉⲡⲏⲑⲩⲙⲓⲁ̅ ⲉⲩⲙⲏϩ ⲛ̅ ⲕⲓⲛⲇⲩⲛⲟⲥ·",
+      "⟦i⟧[Fol. 151a col. 2]⟦/i⟧ ⲁⲩⲱ ⲉⲛⲥ̅ⲧⲟ̅ ⲛⲁϥ ⲁⲛ ⲉⲁ ⲁⲩϫⲉ | ⲛⲉϥⲙⲟⲩ ⲕⲁⲕⲱⲥ·",
+      "ⲁⲗⲗⲁ ⲉϥⲛⲁϫⲓ ⲥϩⲓⲙⲉ ⲛϥ̅ϫⲡⲉ ϣⲏⲣⲉ ϥⲛⲁⲉⲩⲫⲣⲁⲛⲉ·",
+      "ⲛ ⲁϣ ⲛ̅ ϩⲉ ⲉϥⲛⲁⲉⲩⲫⲣⲁⲛⲉ· ⲉϥ ϩⲙ̅ ⲡⲣⲟⲟⲩϣ ⲛ",
+      "ⲛ̅ ϣⲏⲣⲉ ϫⲉ ⲛⲉⲩⲣ̅ ⲥⲟϭ· ⲁⲗⲗⲁ ⲉϥϣⲁⲛⲣ̅ ϩⲗ̅ⲗⲟ̅·",
+      "ⲁϥⲙ̅ⲧⲟⲛ ⲛ ⲁϣ ⲛ̅ ϩⲉ· ⲉϥⲛⲁⲙ̅ⲧⲟⲛ ⲉⲩ ⲙ̅ⲙⲁⲩ ⲛ̅ϭⲓ",
+      "ⲛ̅ ⲕⲓⲛⲇⲩⲛⲟⲥ ⲛ ⲧ̅ⲙⲛⲧ̅ϩⲗ̅ⲗⲟ̅·",
+      "Ⲁⲩⲱ ⲉ ⲑⲁⲏ̅ ⲛ̅ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ⲧⲉ ⲡⲣⲟⲥⲇⲟⲕⲓⲁ ⲙ̅",
+      "⟦i⟧[Fol. 151b col. 1]⟦/i⟧ ⲡⲙⲟⲩ ⲧⲉ ϣⲁⲥⲟⲩⲱⲙ ⲥⲁ ⲧⲉⲯⲩⲭⲏ̅ | ⲛ̅ ⲑⲉ ⲛ ⲟⲩ-",
+      "ⲕⲱϩⲧ̅· ⲱ̅ ⲡⲙⲟⲩ ⲡⲁⲓ̈ ⲉϣⲁϥϥⲓ ⲛ̅ϭⲟⲧ̅ ⲛⲓⲙ· ϣⲏⲣⲉ",
+      "ϣⲏⲙ ϩⲓ ϩⲗ̅ⲗⲟ· ⲃⲣ̅ⲣⲉ ϩⲓ ⲛⲟϭ ⲛ̅ ⲣⲱⲙⲉ·",
+      "Ⲟⲩϣⲓ ⲅⲁⲣ ⲁⲛ ⲛ̅ ϩⲏⲗⲏⲕⲓⲁ ⲡⲉⲧ ⲕⲏ̅ ⲉ ϩⲣⲁⲓ̈ ⲙ̅",
+      "ⲡⲙⲟⲩ· ⲁⲗⲗⲁ ϣⲁϥϥⲓ ⲛ ϭⲟⲧ̅ ⲛⲓⲙ· ⲉⲣⲉ ⲡⲣⲱⲙⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "so that he might devour him. For man at no time has any enjoyment of any time. For when has man ever been glad? Was he glad in his mother's womb? How would he be glad, shut up in the darkness and its filth, hemmed in and narrow on every side in the blood of the belly? Or, coming out of the womb, was he glad? For he was in danger more than when he would die (?). Or was he glad in his mother's bosom, receiving the breast? How, when he cries and weeps? For the one at rest does not cry, nor does he weep. Or as a little child, crawling on the ground, was he glad? How will he be glad, liable for a beast to come upon him and strike him so that he dies, his mouth reaching mud and dung as he crawls below?",
+    "But perhaps if he becomes a youth he will be glad. How will he be glad? He will not be able to be glad. For the prime (akmē) of youth surrounds him on every side with desires full of dangers, and it is not fitting for him to have his parents speak ill of him (?). But if he takes a wife and begets children, he will be glad. How will he be glad, being in anxiety for the children lest they be foolish? But if he becomes old, he is at rest. How will he be at rest, when the dangers of old age are there? And at the end of all these is the expectation of death, which devours the soul like a fire.",
+    "O death, which carries off every stature — little child and old man, youth and grown man! For there is no measure of age set for death; but it carries off every stature. For how does man"
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲅⲁⲣ ϣⲟⲟⲡ̅ ⲛ ⲁϣ ⲛ̅ ϩⲉ· ⲟⲩⲛⲟϭ ⲅⲁⲣ ⲛ̅ ⲗⲩⲡⲏ ⲧⲉ",
+      "ⲉ ⲑⲉⲱⲣⲉⲓ ⲙ̅ ⲡⲙⲟⲩ ⲙ̅ ⲡⲣⲱⲙⲉ· ⲙⲛ̅ ⲡⲉϥⲧⲁⲕⲟ̅·",
+      "ⲡϩⲟ̅ ϣⲁϥⲟⲩⲟⲧⲟⲩⲉⲓⲧ̅ ϩⲙ̅ ⲡⲉⲥⲭⲏⲙⲁ̅ ⲙ̅ ⲡⲙⲟⲩ·",
+      "ⲙⲛ̅ ⲡⲥⲱⲙⲁ ⲛ̅ⲧⲁϥϭⲃ̅ⲃⲉ· ⲙⲛ̅ ⲧ̅ⲧⲁⲡⲣⲟ̅ | ⲉⲧ ϣⲟⲧⲙ̅· ⟦i⟧[Fol. 151b col. 2]⟦/i⟧",
+      "ⲙⲛ̅ ⲡϥⲱ̅ⲉ ⲛ̅ⲧⲁϥⲗⲱϭϫ̅· ⲙⲛ̅ ⲛ̅ⲃⲁⲗ ⲉⲛⲧ ⲁⲩⲥⲱⲧⲣ̅·",
+      "ⲁⲩϣⲧⲁⲙ· ⲙⲛ̅ ⲙ̅ ⲙⲉⲗⲟⲥ ⲉⲧⲉ ⲛ̅ⲥⲉⲕⲓⲙ ⲁⲛ·",
+      "Ⲡⲥⲉⲉⲡⲉ ⲅⲁⲣ ⲙ̅ ⲡⲥⲱⲙⲁ̅ ⲉⲧ ϩⲙ̅ ⲡⲕⲁϩ· ⲧⲥⲁⲣⲝ̅",
+      "ⲉⲛⲧ ⲁⲥⲥⲣⲟϥⲣⲉϥ· ⲙⲛ̅ ⲙ̅ ⲙⲟⲩⲧ̅ ⲉⲛⲧ ⲁⲩⲣ̅ ϫⲟⲟⲗⲉⲥ·",
+      "ⲙⲛ̅ ⲡ ⲕⲉ ⲥⲉⲉⲡⲉ ⲉⲛⲧ ⲁⲩⲃⲱϣ· ⲛⲉϣⲧⲙ̅ ⲟⲩⲱⲛ̅ ⲉⲛⲧ",
+      "ⲁⲩⲃⲱⲗ ⲉ ⲃⲟⲗ· ⲙⲛ̅ ⲛ̅ ⲁⲗⲕⲥ̅ ⲉⲛⲧ ⲁⲩϣⲟⲟⲩⲉ· ⲙⲛ̅",
+      "ⲡϣⲟⲉⲓϣ | ⲉⲧ ⲛⲁϣⲱϥ· ⲟⲩ ⲗⲁⲁⲩ ⲅⲁⲣ ⲡⲉ ⲡⲣⲱⲙⲉ ⟦i⟧[Fol. 152a col. 1 ϥ̅ⲍ̅]⟦/i⟧",
+      "ⲁⲩⲱ ⲉϥⲟ̅ ⲛ̅ ⲑⲉ ⲛ ⲟⲩϩⲣⲏⲣⲉ ⲛ̅ ⲭⲟⲣⲧⲟⲥ ⲉϣⲁϥϣⲟⲟⲩⲉ·",
+      "ⲛϥ̅ⲥⲣⲟϥⲣⲉϥ· ⲛ̅ ⲑⲉ ⲛ ⲟⲩϣⲉ̅ ⲉϣⲁϥⲣⲟⲕϩϥ̅ ϩⲓⲧⲛ̅",
+      "ⲟⲩⲕⲱϩⲧ̅ ⲛϥ̅ⲱϫⲛ̅· ⲙⲛ̅ⲛ̅ⲥⲁ ⲡⲧⲁⲕⲟ̅ ⲅⲁⲣ ⲙ̅ ⲡⲣⲱⲙⲉ",
+      "ⲙⲛ̅ ⲧⲉϥⲙⲛⲧ̅ⲉⲃⲓⲏⲛ̅ ⲉⲧ ⲛⲁϣⲱⲥ·",
+      "Ⲁ ⲡⲛⲟⲩⲧⲉ ϭⲙ̅ ⲡϣⲓⲛⲉ ⲙ̅ ⲡⲉϥⲡⲗⲁⲥⲙⲁ̅ ⲙ̅ⲙⲓⲛ",
+      "ⲙ̅ⲙⲟϥ· ⲡⲁⲓ̈ ⲉⲛⲧ ⲁϥⲧⲁⲙⲓⲟϥ· ⲕⲁⲧⲁ ⲡⲉϥ ⲉⲓ̈|ⲛⲉ ⟦i⟧[Fol. 152a col. 2]⟦/i⟧",
+      "ⲙⲛ̅ ⲧⲉϥϩⲓⲕⲱⲛ· ϫⲉ ⲕⲁⲥ ⲉⲛⲉϥϣⲱⲡⲉ ⲛ̅ ⲟⲩϫⲣⲟ̅ ⲛ̅ϭⲓ",
+      "ⲡⲙⲟⲩ· ⲛϥ̅ϣⲟⲩϣⲟⲩ ⲙ̅ⲙⲟϥ ϫⲉ ⲁⲓ̈ϫⲣⲟ̅ ⲉ ⲡⲣⲱⲙⲉ·",
+      "Ϥ̅ⲡⲟⲗⲉⲙⲉⲓ ⲅⲁⲣ ⲙⲛ̅ ⲡⲣⲱⲙⲉ ⲛ̅ ⲟⲩⲟⲉⲓϣ ⲛⲓⲙ ⲛ̅ϭⲓ",
+      "ⲡⲇⲓⲁⲃⲟⲗⲟⲥ· ⲁⲩⲱ ⲁϥϥⲓⲧϥ̅ ⲛ ⲁⲓⲭⲙⲁⲗⲱⲧⲟⲥ· ϩⲛ̅",
+      "ⲧⲕⲁⲕⲓⲁ ⲙ̅ ⲡⲙⲟⲩ· ⲙⲛ̅ ⲙ̅ ⲡⲩⲗⲏ ⲛ ⲁⲙⲛ̅ⲧⲉ· ⲉϥ-",
+      "ⲛⲟⲩϫⲉ ⲉ ⲡⲣⲱⲙⲉ ⲛ ⲟⲩⲟⲉⲓϣ ⲛⲓⲙ ⲛ̅ ⲛⲉϥⲁⲛⲟⲙⲓⲁ·",
+      "ϣⲁⲛⲧϥ̅ ⲟⲣϫϥ̅ ϩⲁ ⲧⲟⲟ|ⲧϥ̅ ⲙ̅ ⲡⲙⲟⲩ· ⲁⲩⲱ ⲁϥⲟⲣⲃⲉϥ̅ ⟦i⟧[Fol. 152b col. 1]⟦/i⟧",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲡⲉϣⲧⲉⲕⲟ̅· ⲛ ⲁⲙⲛ̅ⲧⲉ· ⲉⲧⲃⲉ ⲡⲁⲓ̈ ⲙ̅ⲡⲉ",
+      "ⲧⲉⲯⲩⲭⲏ ϭⲙ̅ϭⲟⲙ ⲉⲥⲙⲏⲣ̅ ϩⲙ̅ ⲡⲕⲁⲕⲉ ⲉ ⲧⲣⲉ ⲥⲣ̅ ⲃⲟⲗ",
+      "ϩⲛ̅ ⲙ̅ ⲙⲁ̅ ⲛ̅ ⲱⲧⲡ̅ ⲉ ϩⲟⲩⲛ ⲛ̅ ⲛⲉⲧⲙⲟⲟⲩⲧ·",
+      "Ⲉⲧⲃⲉ ⲡⲁⲓ̈ ⲁ ⲡⲓⲱⲧ ⲧⲛ̅ⲛⲟⲟⲩ ⲙ̅ ⲡⲉϥϣⲏⲣⲉ ⲉϫⲙ̅",
+      "ⲡⲕⲁϩ ⲉⲙⲛ̅ ⲥⲁⲣⲝ̅ ⲙ̅ⲙⲟϥ ⲉ ⲃⲟⲗ ϫⲉ ⲟⲩⲡⲛⲁ̅ ⲡⲉ",
+      "ⲉϥⲟⲩⲁⲁⲃ· ⲁϥ ⲧⲣⲉ ϥⲣ̅ ⲥⲁⲣⲝ̅ ϩⲛ̅ ⲧⲕⲁⲗⲁϩⲏ̅ ⲛ",
+      "ⲧ̅ⲡⲁⲣⲑⲉⲛⲟⲥ ⲉ ⲁϥϣⲱⲡⲉ | ⲛ̅ ⲣⲱⲙⲉ ⲛ̅ϭⲓ ⲡⲛⲟⲩⲧⲉ· ⲉ ⟦i⟧[Fol. 152b col. 2 ϥ̅ⲏ̅]⟦/i⟧",
+      "ⲧⲣⲉ ϥⲛⲟⲩϩⲙ̅ ⲙ̅ ⲡⲉ ⲛⲧ ⲁϥⲥⲱⲣⲙ̅ ⲁⲩⲱ ⲛϥ̅ⲥⲱⲟⲩϩ",
+      "ⲉ ϩⲟⲩⲛ ⲛ̅ ⲛⲉⲧϫⲟⲟⲣ ⲉ ⲃⲟⲗ ϩⲓⲧⲙ̅ ⲡⲉ ⲡⲑⲟⲛⲟⲥ ⲙ̅",
+      "ⲡⲇⲓⲁⲃⲟⲗⲟⲥ· ⲛϥ̅ⲥⲱⲟⲩϩ ⲙ̅ⲙⲟⲟⲩ ⲉ ⲧⲉϥⲁⲅⲉⲗⲏ·"
+     ]
+    }
+   ],
+   "ours": [
+    "live? For it is a great grief to behold the death of man and his decay: the face changes in the form of death; the body has grown weak; and the mouth that is shut, and the hair that has become loose (?), and the eyes that have turned and closed, and the members that do not move. For the rest of the body in the earth: the flesh that has decayed, and the sinews that have rotted, and the rest that has dissolved; the cheeks (?) that have come apart, and the jaws that have dried up; and the dust that will be his. For man is nothing; he is like a flower of grass that dries up and withers; like wood that is burned by fire and consumed.",
+    "For after the destruction of man and his wretchedness, how great it is, God visited his creature himself — this one whom he had made after his likeness and his image — so that death should not be a victor and boast of him, “I have overcome man.” For the devil fights with man at all times, and he carried him off captive in the wickedness of death and the gates of Amente, throwing his lawless deeds at man every time, until he made him fast under the hand of death and shut him into the prison of Amente. That is why the soul, bound in the darkness, could not escape from the places shut in with the dead.",
+    "That is why the Father sent his Son to the earth, having no flesh, because he is a holy Spirit. He caused him to become flesh in the womb of the virgin, God having become man, so that he might save what had gone astray and gather together those scattered by the envy of the devil, and gather them into his flock."
+   ]
+  },
+  {
+   "n": "10",
+   "label": "Page 10",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲛⲉ ⲛⲧⲁ ⲡⲙⲟⲩ ϫⲟⲟⲣⲟⲩ ⲉ ⲃⲟⲗ ⲉ ⲁϥⲡⲉϣ ⲡⲣⲱⲙⲉ·",
+      "ⲛⲁⲓ̈ ⲁ ⲡⲉⲭ̅ⲥ̅ ⲥⲟⲟⲩϩⲟⲩ ⲉ ϩⲟⲩⲛ· ⲉ ⲁϥⲣ̅ ⲡⲣⲱⲙⲉ ⲛ̅",
+      "⟦i⟧[Fol. 153a col. 1 ϥ̅ⲑ̅]⟦/i⟧ ⲟⲩⲁ̅ ⲛ̅ ⲕⲉ ⲥⲟⲡ̅· ⲙⲛ̅ ⲧⲉⲯⲩⲭⲏ̅ ⲙⲛ̅ ⲡⲥⲱⲙⲁ· | ⲡⲙⲟⲩ",
+      "ⲅⲁⲣ ⲁϥⲙⲉⲣ ⲧⲉⲯⲩⲭⲏ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ ⲉ ⲁϥⲃⲉⲗ ⲧⲥⲁⲣⲝ̅",
+      "ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲕⲁϩ· ⲁϥⲡⲉϣ ⲡⲣⲱⲙⲉ ⲉ ⲥⲛⲁⲩ·",
+      "Ⲡⲥⲱⲧⲏⲣ ϩⲱⲱϥ ⲓⲥ̅ ⲁϥⲃⲉⲗ̅ⲧⲉ ⲯⲩⲭⲏ̅ ⲉ ⲃⲟⲗ ϩⲛ̅",
+      "ⲛⲉⲥⲙⲣ̅ⲣⲉ· ⲉ ⲁϥⲙⲉⲣ ⲧⲥⲁⲣⲝ̅ ⲇⲉ ⲟⲛ ϩⲛ̅ ⲛⲉϣⲧⲙ̅",
+      "ⲟⲩⲱⲛ̅· ⲁⲩⲱ ⲁϥⲛ̅ⲧⲟⲩ ⲉ ϩⲟⲩⲛ ⲙ̅ ⲡⲉⲥⲛⲁⲩ· ⲁϥⲁⲁⲩ",
+      "ⲛ̅ ⲟⲩⲁ̅ ⲛ ⲟⲩⲱⲧ̅· ⲧⲉⲯⲩⲭⲏ̅ ⲙⲛ̅ ⲡⲥⲱⲙⲁ̅· ⲁϥϣⲟⲟⲛϥⲟⲩ",
+      "⟦i⟧[Fol. 153a col. 2]⟦/i⟧ ⲙⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ· | ⲁϥϯ ⲙ̅ ⲡⲥⲱⲙⲁ̅ ⲛ̅ ⲧⲉⲯⲩⲭⲏ· ⲁⲩⲱ",
+      "ⲧⲉⲯⲩⲭⲏ ⲙ̅ ⲡⲥⲱⲙⲁ̅· ⲁϥϯ ⲙ̅ ⲡⲟⲣⲅⲁⲛⲟⲛ ⲙ̅ ⲡⲣⲉϥ-",
+      "ϣⲁϫⲉ· ⲁϥϯ ⲛⲁϥ ⲛⲙ̅ ⲙⲉⲗⲟⲥ ⲉⲧ ⲧⲏϣ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲱ̅ ⲧⲉⲯⲩⲭⲏ̅ ⲯⲁⲗⲉⲓ ϩⲙ̅ ⲡⲟⲩⲥⲱⲙⲁ̅",
+      "ⲉⲩⲛ̅ⲧⲉ ⲙ̅ⲙⲁⲩ ⲙ̅ⲡ ⲟⲩⲛⲟⲩⲧⲉ ⲛ̅ ϩⲓⲇⲓⲟⲛ ⲁⲩⲱ ⲛ ⲁⲧ",
+      "ⲃⲱⲗ ⲉ ⲃⲟⲗ· ⲉⲧⲃⲉ ⲡⲁⲓ̈ ⲅⲁⲣ ⲛ̅ⲧⲁ ⲡⲉⲭⲥ̅ ⲙⲟⲩ ϩⲁ ⲣⲟⲛ·",
+      "⟦i⟧[Fol. 153b col. 1]⟦/i⟧ ϫⲉ ⲕⲁⲥ ⲁⲛⲟⲛ ⲉⲛⲁⲱⲛϩ̅ ⲛⲙ̅ⲙⲁϥ ϣⲁ ⲉⲛⲉϩ· | ⲙⲏ̅",
+      "ⲅⲁⲣ ⲉϥⲭⲣⲩⲱⲥⲧⲉ ⲛ ⲟⲩⲙⲟⲩ ⲉ ⲧⲣⲉ ϥⲙⲟⲩ ⲛ̅ ϩⲏⲧϥ̅·",
+      "ⲏ̅ ⲟⲩ ⲣⲱ̅ ⲧⲉ ⲧⲉⲭⲣⲓⲁ ⲉ ⲧⲣⲉ ϥⲣ̅ ⲣⲱⲙⲉ· ⲏ̅ ⲛ̅ⲧⲟϥ ⲉϥⲣ̅",
+      "ⲭⲣⲓⲁ ⲛ̅ϫⲓ ⲥⲁⲣⲝ̅· ⲉⲛⲧⲟϥ ⲡⲉ ⲡⲛⲟⲩⲧⲉ ⲉⲣⲉ ⲡⲉⲟⲟⲩ",
+      "ⲧⲏⲣϥ̅ ⲛ̅ ⲧⲙⲛⲧ̅ⲛⲟⲩⲧⲉ ⲧⲟ̅ ϩⲓⲱⲱϥ· ⲉⲧⲃⲉ ⲡⲁⲓ̈ ⲁϥϩⲩ-",
+      "ⲡⲟⲙⲓⲛⲉ ⲉ ⲡⲉϫⲡⲟ̅ ⲛ ⲛ̅ ⲣⲱⲙⲉ ⲉϣⲁⲩⲙⲟⲩ· ⲉⲛⲧⲟϥ",
+      "ⲡⲉ ⲡⲛⲟⲩⲧⲉ ⲡ ⲁⲧ ⲙⲟⲩ ⲙⲁⲩⲁⲁϥ·",
+      "Ⲉⲧⲃⲉ ⲟⲩ ⲇⲉ ⲁϥⲉⲓ̈ ⲉ ⲡⲉⲥⲏⲧ̅ ⲉϫⲙ̅ ⲡⲕⲁϩ ⲉⲛⲧⲟϥ",
+      "⟦i⟧[Fol. 153b col. 2]⟦/i⟧ ⲡⲉ ⲡⲣ̅ⲣⲟ̅ ⲉⲧⲟ̅ | ⲛ ⲣ̅ⲣⲟ̅ ⲉϫⲛ̅ ⲙ̅ ⲡⲏⲩⲉ· ⲛⲓⲙ ⲡⲉ",
+      "ⲛⲧⲁϥⲁⲛⲁⲅⲕⲁⲍⲉ ⲙ̅ⲙⲟϥ ⲉϯ ⲙ̅ⲡ ⲉϥⲛ̅ⲟⲩⲟⲉⲓ̈ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲡⲉⲥ⳨ⲟ̅ⲥ̅· ⲛϥ̅ⲙⲟⲩ ⲉϥⲣⲁϣⲉ· ⲉⲛⲧⲟϥ ⲡⲉ ⲡⲇⲏ-",
+      "ⲙⲓⲟⲩⲣⲅⲟⲥ ⲙ̅ ⲡⲧⲏⲣϥ̅· ⲉ ⲁϥϩⲩⲡⲟⲙⲓⲛⲉ ⲉ ⲧⲣⲉ",
+      "ⲩϫⲡⲟϥ ϩⲛ̅ ⲟⲩⲙⲓⲧⲣⲁ̅ ⲛ̅ ⲥϩⲓⲙⲉ ⲉ ⲁⲩϭⲟⲟⲗⲉϥ ⲛ̅",
+      "ϩⲉⲛⲧⲟⲉⲓⲥ:",
+      "Ⲡⲉⲧϭⲟⲟⲗⲉ ⲙ̅ ⲡⲉⲟⲟⲩ ⲧⲏⲣϥ̅ ⲙ̅ ⲡⲉϥⲉⲓⲱⲧ̅· ⲡ ⲉⲧ",
+      "⟦i⟧[Fol. 154a col. 1 ⲣ̅ⲁ̅]⟦/i⟧ ϩⲙⲟⲟⲥ ϩⲓϫⲛ̅ | ⲛ̅ ϩⲁⲣⲙⲁ ⲛⲉ ⲭⲉⲣⲟⲩⲃⲓⲛ ⲁⲩϫⲧⲟϥ",
+      "ϩⲛ̅ ⲟⲩⲟⲙϥ̅ ⲁϥϫⲓ ⲉⲕⲓⲃⲉ ϩⲛ̅ ⲕⲟⲩⲛⲥ̅ ⲛ ⲟⲩⲥϩⲓⲙⲉ·",
+      "ⲛ̅ϭⲓ ⲡⲉⲧ ⲉⲣⲉ ϩⲉⲛⲥⲁⲣⲁⲫⲓⲛ ⲁϩⲉ ⲣⲁⲧⲟⲩ ⲉ ⲣⲟϥ ϩⲛ̅",
+      "ⲟⲩⲥⲧⲱⲧ̅ ⲉⲩϯ ⲉⲟⲟⲩ ⲛ̅ ⲧⲉϥⲙⲛⲧ̅ⲛⲟⲩⲧⲉ·"
+     ]
+    }
+   ],
+   "ours": [
+    "Those whom death had scattered, dividing the man, Christ gathered together, making the man one again, with soul and body. For death bound the soul in Amente and dissolved the flesh in the earth; it divided the man in two. But the Saviour Iēsous (Jesus) loosed the soul from its bonds, and he bound the flesh too in the tombs, and brought them together, the two, and made them one single thing, the soul and the body. He joined them to each other: he gave the body to the soul, and the soul to the body; he gave the instrument to the speaker; he gave him the members that are joined together.",
+    "Now, then, O soul, sing in your body, while you have your own God, who does not dissolve. For this is why Christ died for us, so that we might live with him for ever. For did he owe a death, that he should die in it? Or what need was there for him to become man? Or did he need to take flesh, he who is God, on whom all the glory of the Godhead rests? That is why he endured the birth of men who die, he who alone is God, the immortal. Why did he come down upon the earth, he who is the King who reigns over the heavens? Who compelled him to set his mind on the cross, and to die gladly, he who is the Creator of all? — having endured being born of a woman's womb and wrapped in swaddling clothes: he who is clothed with all the glory of his Father; he who sits upon the chariots of the cherubim was laid in a manger; he took the breast in the bosom of a woman — he before whom the seraphim stand trembling, giving glory to his Godhead."
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Page 11",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲡⲉⲧ ⲧⲛ̅ⲛⲟⲟⲩⲛⲟⲩ ⲙⲟⲟⲩ ⲉ ⲧⲣⲉ ϥϩⲁⲧⲉ ϩⲛ̅ ⲛⲁⲓ̈",
+      "ⲉⲣⲱⲟⲩ· ⲁⲩⲱ ⲡϩⲟⲩⲙ ⲡⲉ ⲙⲛ̅ ϯⲱⲧⲉ· ⲉϥⲧⲛ̅ⲛⲟⲟⲩ",
+      "ⲙ̅ⲙⲟⲟⲩ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲡⲉ̅· ⲁϥϫⲓ ⲃⲁⲡⲧⲓⲥ|ⲙⲁ ϩⲙ̅ ⲡⲓⲟⲣ- ⟦i⟧[Fol. 154a col. 2]⟦/i⟧",
+      "ⲇⲁⲛⲏⲥ ϩⲓⲧⲛ̅ ⲟⲩⲣⲱⲙⲉ ⲉϣⲁϥⲙⲟⲩ· ⲡ ⲉⲧ ⲉⲣⲉ ⲡⲧⲏⲣϥ̅",
+      "ϫⲓ ⲟⲩⲟⲉⲓⲛ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧϥ̅ ⲁⲩⲥⲟϣϥ̅ ϩⲓⲧⲛ̅ ⲛⲓ̈ⲟⲩⲇⲁⲓ̈·",
+      "Ⲡ ⲉⲧ ⲉⲣⲉ ⲧⲥⲁϣϥⲉ ⲙ̅ ⲡⲉ ⲙⲛ̅ ⲡⲉⲥⲧⲉⲣⲉⲩⲙⲁ ⲁⲩⲱ",
+      "ⲡⲕⲁϩ ⲙⲛ̅ ⲁⲙⲛ̅ⲧⲉ ⲉⲩⲁϣⲉ ⲙ̅ ⲡⲉϥϣⲁϫⲉ ⲁⲩⲁϣⲧϥ̅",
+      "ⲉϫⲛ̅ ⲟⲩⲥ⳨ⲟ̅ⲥ̅ ⲛ̅ ϣⲉ·",
+      "Ⲡ ⲉⲛⲧ ⲁϥϫⲓ ⲛ ⲟⲩⲕⲁϩ ⲉϥⲙⲟⲟⲩⲧ̅ ⲁϥⲡⲗⲁⲥⲥⲉ ⲙ̅ⲙⲟϥ",
+      "ⲛ̅ ⲟⲩⲣⲱⲙⲉ ⲉϥ|ⲟⲛϩ̅ ⲁϥϩⲩⲡⲟⲙⲓⲛⲉ ⲉⲩⲥⲱϣ ⲙ̅ⲙⲟϥ· ⟦i⟧[Fol. 154b col. 1]⟦/i⟧",
+      "ϫⲉ ⲕⲁⲥ ϩⲙ̅ ⲡⲉϥⲥⲱϣ ⲉϥⲉⲧⲟⲩϫⲉ ⲡⲣⲱⲙⲉ ⲉⲛⲧ ⲁϥⲃⲱⲕ",
+      "ⲉ ⲡⲧⲁⲕⲟ̅· ϩⲓⲧⲙ̅ ⲡⲉϥⲛⲟⲃⲉ· ⲁϥϯ ⲛ̅ ⲧⲉϥⲯⲩⲭⲏ ⲛ̅",
+      "ⲥⲱⲧⲉ ϩⲁ ⲧⲉⲯⲩⲭⲏ̅ ⲛ ⲛ̅ ⲣⲱⲙⲉ· ⲁϥϯ ⲛ̅ⲧⲉϥⲥⲁⲣⲝ̅",
+      "ⲉⲧ ⲟⲩⲁⲁⲃ ϩⲁ ⲡⲉⲡⲗⲁⲥⲙⲁ ⲧⲏⲣϥ̅ ⲛ ⲁⲇⲁⲙ· ⲁⲩⲱ",
+      "ⲡⲉϥⲥⲛⲟϥ ⲁϥⲧⲁⲁϥ ϩⲁ ⲡⲧⲏⲣϥ̅· ⲁϥϯ ⲛ ⲟⲩⲣⲱⲙⲉ",
+      "ϩⲁ ⲟⲩⲣⲱⲙⲉ· ⲁⲩⲱ ⲡⲉϥⲙⲟⲩ ϩⲁ ⲡⲉⲛⲙⲟⲩ·",
+      "Ⲡⲙⲟⲩ ⲅⲁⲣ ⲉⲧ ⲉⲣⲉ ⲛ̅ ⲣⲱⲙⲉ ⲭⲣⲏ|ⲱⲥⲧⲓ ⲙ̅ⲙⲟϥ· ⟦i⟧[Fol. 154b col. 2]⟦/i⟧",
+      "ⲁⲩⲱ ⲉⲩⲣ̅ ϩⲟⲧⲉ ϩⲏⲧϥ̅· ⲁϥϣⲱⲡⲉ ⲛⲥ̅ⲙⲟⲩ ϫⲉ ⲁ ⲡⲉⲭⲥ̅",
+      "ⲙⲟⲩ ϩⲁ ⲣⲟⲛ·",
+      "Ⲧⲁⲓ̈ ⲧⲉ ⲧⲁⲅⲁⲡⲏ ⲛ̅ⲧⲁ ⲡⲉⲭⲥ̅ ⲟⲩⲟⲛϩⲥ̅ ⲉ ⲃⲟⲗ ⲉ",
+      "ⲁϥⲙⲟⲩ ϩⲁ ⲣⲟⲛ ⲁⲛⲟⲛ ⲛ̅ ⲣⲉϥⲣ̅ⲛⲟⲃⲉ· ϫⲉ ⲕⲁⲥ ⲉϥⲉ-",
+      "ⲧⲟⲩϫⲟⲛ· ⲛⲓⲙ ⲅⲁⲣ ⲛ̅ ⲇⲓⲕⲁⲓⲟⲥ ⲉⲛⲉϩ ⲡⲉ ⲛⲧ ⲁϥⲙⲟⲩ",
+      "ϩⲁ ⲟⲩⲣⲉϥⲣ̅ⲛⲟⲃⲉ ⲛ̅ ⲟⲩⲱⲧ̅· ⲏ̅ ⲛⲓⲙ ⲉⲓ̈ⲱⲧ ⲡⲉ ⲛⲧ",
+      "ⲁϥⲙⲟⲩ ϩⲁ ⲡⲉϥ ϣⲏⲣⲉ | ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟϥ ⲉⲛⲧ ⲁϥϫⲡⲟϥ· ⟦i⟧[Fol. 155a col. 1 ⲣ̅ⲅ̅]⟦/i⟧",
+      "ⲁϣ ⲟⲛ ⲛ̅ ϣⲃⲏⲣ ⲡⲉ ⲛⲧ ⲁϥⲙⲟⲩ ϩⲁ ⲡⲉϥϣⲃⲏⲣ· ⲏ̅",
+      "ⲟⲩⲥⲟⲛ ⲙ̅ ⲙⲉⲣⲓⲧ ϩⲁ ⲡⲉϥⲥⲟⲛ· ⲙ̅ⲡⲉ ⲗⲁⲁⲩ ⲅⲁⲣ",
+      "ⲉⲛⲉϩ ⲣ̅ ⲡⲁⲓ̈ ⲉ ⲧⲣⲉ ⲟⲩⲁ̅ ⲙⲟⲩ ϩⲁ ⲟⲩⲁ̅ ϩⲙ̅ ⲡⲉϥ-",
+      "ⲟⲩⲱϣ· ⲏ̅ ϩⲙ̅ ⲡⲉϥϩⲧⲟⲣ ⲙⲁⲩⲁⲁϥ·",
+      "Ⲡⲉⲭⲥ̅ ⲇⲉ ⲛ̅ⲧⲟϥ ⲁϥⲉⲓ̈ ⲙⲁⲩⲁⲁϥ ϩⲙ̅ ⲡⲉϥϩⲧⲟⲣ",
+      "ⲙⲛ̅ ⲧⲉϥⲁⲅⲁⲡⲏ̅· ⲁⲛⲟⲛ ⲛ̅ ⲣⲉϥⲣ̅ⲛⲟⲃⲉ· ⲟⲩ ⲙⲟⲛⲟⲛ ϫⲉ",
+      "ⲁϥⲡⲗⲁⲥⲥⲉ ⲙ̅|ⲙⲟⲛ ⲛ̅ ⲑⲉ ⲛ ⲁⲇⲁⲙ̅ ⲉ ⲁϥ ⲧⲣⲉ ⟦i⟧[Fol. 155a col. 2]⟦/i⟧",
+      "ⲛϣⲱⲡⲉ ⲛ̅ ⲣⲱⲙⲉ· ⲁⲗⲗⲁ ⲛ̅ⲧ ⲉⲣⲉ ⲛⲧⲁⲕⲟ̅ ϩⲙ̅",
+      "ⲡⲛⲟⲃⲉ ⲁϥⲉⲓ̈ ⲁϥϣⲡ̅ ϩⲓⲥⲉ ϩⲁ ⲣⲟⲛ· ⲁⲩⲱ ⲁϥⲧⲁⲛϩⲟⲛ",
+      "ϩⲛ̅ ⲧⲉϥⲁⲅⲁⲡⲏ̅·"
+     ]
+    }
+   ],
+   "ours": [
+    "He who sends waters to flow in the rivers, and the heat and the frost, sending them from heaven, received baptism in the Iordanēs (Jordan) from a man who dies. He from whom all things receive light was despised by the Jews. He at whose word the seven heavens and their firmament, and the earth and Amente, tremble, was hung on a cross of wood. He who took dead earth and formed it into a living man endured being despised, so that by being despised he might save man, who had gone to destruction through his sin. He gave his own soul as a ransom for the soul of men; he gave his holy flesh for the whole creature, Adam; and his blood he gave for all. He gave a man for a man, and his death for our death. For death, which men owed and of which they were afraid, has become a blessing, because Christ died for us.",
+    "This is the love that Christ showed, dying for us sinners, so that he might save us. For which righteous man ever died for a single sinner? Or what father died for his own son whom he begot? What friend has died for his friend, or a beloved brother for his brother? For no one ever did this, that one should die for another of his own will, or by his own compulsion. But Christ came of himself, by his own compulsion and his love, (for) us sinners. Not only did he form us like Adam, making us become men; but when we were perishing in sin, he came and suffered for us, and gave us life in his love."
+   ]
+  },
+  {
+   "n": "12",
+   "label": "Page 12",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲙ̅ ⲡⲉⲟⲩⲟⲉⲓϣ ⲅⲁⲣ ⲉⲛⲧ ⲁϥⲡⲗⲁⲥⲥⲉ ⲙ̅ⲙⲟⲛ ϩⲛ̅",
+      "ⲧⲉϥ ϭⲓϫ· ⲛϥ̅ϣⲡ̅ ϩⲓⲥⲉ ⲁⲛ· ⲧⲉⲛⲟⲩ ⲇⲉ ϩⲱⲱϥ",
+      "ⲁϥϫⲡⲟⲛ̅ ⲛ̅ ⲕⲉ ⲥⲟⲡ̅ ϩⲓⲧⲙ̅ ⲡϩⲓⲥⲉ ⲙ̅ ⲡⲉϥⲙⲟⲩ· ⲉϥ-",
+      "ⲙⲟⲕϩ̅ ⲛ̅ ϩⲏⲧ̅ ⲛⲙ̅ⲙⲁⲛ̅ ⲛ̅ ⲑⲉ ⲛ̅ⲧⲉⲧ ϯⲛⲁⲁⲕⲉ· |",
+      "⟦i⟧[Fol. 155b col. 1]⟦/i⟧ ⲁϥϩⲩⲡⲟⲙⲓⲛⲉ ⲅⲁⲣ ⲛⲙ̅ⲙⲁⲛ ⲉⲙⲁⲧⲉ ⲉⲙⲡϥ̅ ⲣⲉⲕϩ̅",
+      "ⲡⲕⲟⲥⲙⲟⲥ ⲉⲩⲥⲱϣ ⲙ̅ⲙⲟϥ ϩⲛ̅ ϩⲉⲛⲙⲁⲥⲧⲓⲅⲝ̅· ϩⲓⲧⲛ̅",
+      "ⲛ̅ ϭⲓϫ ⲛ ⲛ̅ ⲣⲉϥⲣ̅ⲛⲟⲃⲉ· ⲉ ⲧⲣⲉ ⲩⲙⲟⲩⲟⲩⲧ̅ ⲙ̅ⲙⲟϥ",
+      "ⲛ̅ⲥⲉⲧⲟⲙⲥϥ̅ ⲕⲁⲧⲁ ⲑⲉ ⲉⲧ ⲉⲣⲉ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ ϫⲱ ⲙ̅ⲙⲟⲥ",
+      "ϫⲉ ⲁⲕϫⲓⲧ̅ ⲉ ϩⲣⲁⲓ̈ ⲉ ⲡⲉⲭⲟⲩⲥ ⲙ̅ ⲡⲙⲟⲩ·",
+      "Ⲛⲓⲙ ⲡⲉ ⲛⲧⲁϥϫⲓⲧϥ̅· ⲡⲗⲁⲟⲥ ⲡⲉ ⲛ ⲛ̅ ⲁⲥⲉⲃⲏⲥ ⲛⲁⲓ̈",
+      "ⲉⲛⲧ ⲁϥⲙⲉⲣⲓⲧⲟⲩ ⲉ ⲁⲩⲙⲟⲟⲩⲧϥ̅· ⲁϥⲉⲓ̈ ⲉ ⲣⲁⲧⲟⲩ ⲉ",
+      "⟦i⟧[Fol. 155b col. 2]⟦/i⟧ ⲧⲟⲩϫⲟⲟⲩ ⲁⲩⲛⲟϣⲡ ⲉ ⲃⲟⲗ ⲛ̅ ⲑⲉ ⲛ ⲟⲩ|ϣϫⲉ·",
+      "Ⲁⲛⲁⲩ ϭⲉ ⲱ̅ ⲡⲣⲱⲙⲉ ⲉⲛⲧⲟⲩⲉⲓ̈ⲟ̅ ⲛ ⲛ̅ ϣⲏⲣⲉ ⲙ̅",
+      "ⲡⲓⲏ̅ⲗ̅· ⲉⲛⲧ ⲁⲩⲁⲁⲩ ⲙ̅ ⲡⲉⲛ ϫⲟⲉⲓⲥ· ⲁⲩⲕⲱⲛⲥ̅ ⲙ̅",
+      "ⲡⲉⲥⲡⲓⲣ̅ ⲙ̅ ⲡⲉ ⲛⲧ ⲁϥⲥⲟⲟⲛⲧⲟⲩ· ⲁⲩϯ ϩⲓⲥⲉ ⲙ̅ ⲡⲉ",
+      "ⲛⲧⲁϥⲣ̅ ϩⲁϩ ⲙ̅ ⲡⲉⲧ ⲛⲁⲛⲟⲩϥ ⲛⲁⲩ ⲙⲛ̅ ⲛⲉⲩⲉⲓ̈ⲟⲧⲉ·",
+      "ⲁⲩⲧⲱⲱⲃⲉ ⲛ̅ ϩⲉⲛⲡⲉⲑⲟⲟⲩ ⲉ ⲡⲙⲁ̅ ⲛ̅ ϩⲉⲛ ⲡⲉⲧ ⲛⲁⲛⲟⲩ·",
+      "ⲟⲩⲁⲩⲱⲟⲩ ⲙⲟⲥⲧⲉ ⲉ ⲡⲙⲁ̅ ⲙ̅ ⲡⲙⲉ̅ ⲉⲛⲧ ⲁϥⲙⲉⲣⲓⲧⲟⲩ |",
+      "⟦i⟧[Fol. 156a col. 1 ⲣ̅ⲉ̅]⟦/i⟧ ⲛ̅ ϩⲏⲧϥ̅· ⲁⲩⲑⲗⲓⲃⲉ ⲙ̅ ⲡⲉ ⲛⲧ ⲁϥϯ ⲡⲣⲁϣⲉ ⲛⲁⲩ·",
+      "ⲡⲉ ⲛⲧ ⲁϥⲧⲟⲩⲛⲉⲥ ⲛⲉⲧ ⲙⲟⲟⲩⲧ̅ ⲛ̅ ϩⲏⲧⲟⲩ ⲉⲩⲛⲁⲩ ⲉ",
+      "ⲣⲟϥ· ⲡⲉ ⲛⲧ ⲁϥⲧⲁⲗϭⲉ ⲛ̅ ϭⲁⲗⲉ ⲉ ⲁϥⲧⲃ̅ⲃⲉ ⲛⲉⲧ ⲥⲟⲃϩ̅·",
+      "ⲡⲉ ⲛⲧⲁϥϯ ⲡⲟⲩⲟⲉⲓⲛ ⲛ ⲛ̅ ⲃⲗ̅ⲗⲉ· ⲡⲁⲓ̈ ⲁⲩϩⲟⲧⲃⲉϥ ⲁⲩⲱ",
+      "ⲁⲩⲁϣⲧϥ̅ ⲉϫⲛ̅ ⲟⲩϣⲉ̅·",
+      "Ⲁⲛⲁⲩ ϭⲉ ⲱ̅ ⲛ̅ ⲣⲱⲙⲉ ⲉⲛ ⲧⲟⲗⲙⲏⲣⲓⲁ ⲛ ⲛ̅ ⲓ̈ⲟⲩⲇⲁⲓ̈·",
+      "⟦i⟧[Fol. 156a col. 2]⟦/i⟧ ⲁⲩⲉⲓ̈ϣⲉ ⲙ̅ ⲡⲉ ⲛⲧ ⲁϥⲉϣⲧ̅ ⲡⲕⲁϩ· | ⲁⲩⲉϥⲧ̅ ⲡⲉ ⲛⲧ",
+      "ⲁϥⲧⲁϫⲣⲉ ⲡⲕⲟⲥⲙⲟⲥ ⲉϫⲛ̅ ⲙ̅ⲙⲟⲩ ⲛ̅ ⲉⲓ̈ⲟⲟⲩⲉ· ⲁⲩⲡⲱϣ",
+      "ⲙ̅ ⲡⲉ ⲛⲧ ⲁϥϩⲱⲣϭ̅ ⲛ ⲙ̅ ⲡⲏⲩⲉ ϩⲛ̅ ⲧⲉϥⲥⲟⲫⲓⲁ· ⲁⲩ-",
+      "ⲙⲟⲩⲣ̅ ⲙ̅ ⲡⲉ ⲛⲧ ⲁϥϥⲟⲗⲟⲩ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲙⲛⲧ̅ϩⲙ̅ϩⲁⲗ",
+      "ⲙ̅ ⲫⲁⲣⲁⲱ̅· ⲁⲩⲥⲱⲛϩ̅ ⲙ̅ ⲡ ⲉⲧ ⲃⲱⲗ ⲉ ⲃⲟⲗ ⲛ",
+      "ⲛ̅ ⲣⲉϥⲣ̅ⲛⲟⲃⲉ·",
+      "Ⲡⲉ ⲛⲧⲁϥϯ ⲛⲁⲩ ⲛ̅ ⲟⲩⲡⲏⲅⲏ̅ ⲙ̅ ⲙⲟⲟⲩ ⲁϥⲧⲁⲗϭⲉ",
+      "ⲡⲉⲩⲉⲓ̈ⲃⲉ ⲁⲩⲧⲥⲟϥ ⲛ ⲟⲩϩⲙ̅ϫ ⲉϥⲟⲟⲃⲉ· ⲁⲩⲱ ⲁⲩⲧⲙⲟϥ |",
+      "⟦i⟧[Fol. 156b col. 1]⟦/i⟧ ⲛ ⲟⲩⲥⲓϣⲉ ⲉϥ ϩⲛ̅ ⲧⲁⲅⲟⲛⲓⲁ ⲙ̅ ⲡⲙⲟⲩ ϩⲓϫⲙ̅ ⲡⲉⲥ⳨ⲟ̅ⲥ̅·",
+      "ⲉⲙⲛ ⲟ̅ⲩⲣ̅ ⲡⲙⲉⲉⲩⲉ ϫⲉ ⲁϥⲧⲥⲓⲟⲟⲩ ⲛ ⲉⲃⲓⲱ̅ ⲉ ⲃⲟⲗ ϩⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "For at the time when he formed us with his hand, he did not suffer; but now he has begotten us again through the suffering of his death, being in pain with us like a woman giving birth. For he endured much for us, and did not grudge the world that despised him with scourges, at the hands of sinners, so that they killed him and buried him, as the prophet says: “You have brought me down into the dust of death.” Who was it that brought him down? It was the people of the ungodly, whom he loved, and who killed him. He came to save them, and they shattered him like a pot.",
+    "See, then, O man, the thanklessness of the children of Israēl (Israel) — what they did to our Lord. They pierced the side of the one who had made them; they caused suffering to the one who had done much good to them and to their fathers. They repaid evils in place of good things. They chose to hate in place of the truth in which he had loved them. They afflicted the one who had given them joy — the one who raised their dead while they watched him, who healed the lame and cleansed the lepers, who gave light to the blind. This one they killed, and hung him on a cross of wood.",
+    "See, then, O men, the outrage of the Jews. They hung the one who hung the earth (upon nothing); they nailed the one who made the world firm upon the waters; they divided the one who stretched out the heavens in his wisdom; they bound the one who loosed them from the slavery of Pharaō (Pharaoh); they fettered the one who looses sinners. The one who gave them a spring of water and healed their thirst, they gave to drink vinegar mixed with bitterness, and they fed him gall, while he was in the agony of death on the cross — not remembering that he had fed them with honey out of"
+   ]
+  },
+  {
+   "n": "13",
+   "label": "Page 13",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲟⲩⲡⲉⲧⲣⲁ· ⲁⲩⲙⲟⲩⲣ̅ ⲛ ⲛ̅ ϭⲓϫ ⲙⲛ̅ ⲛ̅ ⲟⲩⲉⲣⲏⲧⲉ ⲙ̅ ⲡⲉ",
+      "ⲛⲧ ⲁϥⲃⲱⲗ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉⲧ ⲥⲏϭ· ⲉⲩⲥⲟⲛϩ̅ ⲛ̅ ⲧⲟⲟⲧϥ̅",
+      "ⲙ̅ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲉ ⲃⲟⲗ ϫⲉ ⲁⲩⲉⲓⲣⲉ ⲙ̅ ⲡⲉϥⲟⲩⲱϣ·",
+      "Ⲁϥⲥⲟⲛϩⲟⲩ ϩⲁ ⲧⲟⲟⲧϥ̅ ϣⲁⲛⲧ ϥ̅ⲉⲓ̈ ⲛ̅ϭⲓ ⲡ ⲉⲧ ⲛⲁ",
+      "ⲥⲱⲧⲉ ⲛ̅ ⲧⲁⲓⲭⲙⲁⲗⲱⲥⲓⲁ ⲉ ⲁϥⲃⲱⲗ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉⲧ",
+      "ⲙⲏⲣ̅· ⲡ ⲉⲧ ϫⲟⲟⲩ ⲙ̅ | ⲡⲣⲏ̅ ⲙⲛ̅ ⲡⲟⲟϩ ⲉ ⲧⲣⲉ ⲩⲣ̅ ⟦i⟧[Fol. 156b col. 2]⟦/i⟧",
+      "ⲟⲩⲟⲉⲓⲛ ⲉ ⲣⲟⲟⲩ· ⲡⲉ ⲛⲧ ⲁϥⲟⲩⲱⲛ ⲉⲛⲃⲁⲗ ⲙ̅ ⲡⲃⲗ̅ⲗⲉ",
+      "ⲙ̅ ⲙⲓⲥⲉ· ⲁⲩϣⲧⲁⲙ̅ ⲛ̅ ⲛⲉϥⲃⲁⲗ ⲛ̅ ⲑⲉ ⲛ̅ ⲟⲩⲕⲱⲱⲛⲥ̅·",
+      "ⲡⲉ ⲛⲧⲁϥ ⲧⲟⲩⲛⲉⲥ ⲛⲉⲧ ⲙⲟⲟⲩⲧ̅ ⲁⲩⲧⲟⲙⲥϥ̅·",
+      "Ⲱ̅ ⲡⲉⲓ̈ ⲙⲏⲥⲧⲏⲣⲓⲟⲛ ⲛ ⲛ̅ ⲃⲣ̅ⲣⲉ ⲁⲩⲱ ⲛ ⲁⲧ ⲧⲁϩⲟϥ·",
+      "ⲁⲩⲕⲣⲓⲛⲉ ⲙ̅ ⲡⲉⲕⲣⲓⲧⲏⲥ· ⲁⲩⲙⲟⲩⲣ̅ ⲙ̅ ⲡⲉⲧ ⲕⲱ̅ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ ⲛⲉⲩⲛⲟⲃⲉ· ⲁⲩϯ ⲉⲓϥⲧ̅ ⲉⲛ ϭⲓϫ ⲙ̅ ⲡⲉ ⲛ | ⲧⲁϥⲡⲗⲁⲥⲥⲉ ⟦i⟧[Fol. 157a col. 1]⟦/i⟧",
+      "ⲙ̅ⲙⲟⲟⲩ· ⲁⲩⲉⲓ̈ϣⲉ ⲉ ϩⲣⲁⲓ̈ ⲙ̅ ⲡⲉ ⲛⲧ ⲁϥⲉⲓ̈ϣⲉ ⲙ̅",
+      "ⲡⲉⲩⲛⲓϥⲉ ϩⲛ̅ ⲛⲉⲩϭⲃ̅ϣⲁ· ⲁⲩⲡⲱϣ ⲙ̅ ⲡ ⲉⲧ ⲛⲁⲡⲱϣ",
+      "ⲛⲙ̅ ⲙⲉⲗⲟⲥ ⲙ̅ ⲡⲉⲩⲥⲱⲙⲁ̅· ⲡⲣⲟⲥ ⲧⲉⲭⲣⲩⲥⲓⲥ ⲡⲉ",
+      "ⲛⲧⲁϥⲧⲥⲓⲉ̅ ⲡⲕⲁϩ ⲛ ⲱⲛϩ̅· ⲁⲩⲁⲛⲁⲅⲕⲁⲍⲉ ⲙ̅ⲙⲟϥ ⲉ",
+      "ⲧⲣⲉ ϥⲟⲩⲉⲙ ⲥⲓϣⲉ̅·",
+      "Ⲡ ⲉⲧ ⲉⲣⲉ ⲡⲧⲏⲣϥ̅ ⲟⲛϩ̅ ⲉⲧⲃⲏⲏⲧϥ̅ ⲁϥⲙⲟⲩ· ⲛ̅ⲧ",
+      "ⲁⲩⲥⲟϣϥ̅ ⲅⲁⲣ ⲉⲙⲁⲧⲉ ⲁⲛ ϩⲓ ⲡⲉⲥ⳨ⲟ̅ⲥ̅· ⲁⲗⲗⲁ | ⲉⲙⲡⲁⲧ ⟦i⟧[Fol. 157a col. 2]⟦/i⟧",
+      "ϥ̅ⲙⲟⲩ ⲟⲛ ⲁⲩϫⲱ̅ ⲛ̅ ϩⲉⲛⲛⲟϭ ⲛ̅ ⲥⲱϣ ⲉ ϩⲟⲩⲛ ⲉ ϩⲣⲁϥ·",
+      "ⲉⲣⲉ ⲡⲉⲛϫⲟⲉⲓⲥ ϭⲉ ⲁϣⲉ ⲉϫⲙ̅ ⲡϣⲉ̅ ⲙ̅ ⲡⲉⲥ⳨ⲟ̅ⲥ̅·",
+      "ⲁ ⲛⲉ ⲙϩⲁⲁⲩ ⲟⲩⲱⲛ· ⲁ ⲁⲙⲛ̅ⲧⲉ ⲡⲱϩ· ⲁϥⲛⲟⲩϩⲙ̅ ⲛ̅",
+      "ⲛⲉⲯⲩⲭⲟⲟⲩⲉ· ⲁϥⲧⲟⲩⲛⲉⲥ ⲛⲉⲧ ⲙⲟⲟⲩⲧ̅· ⲁⲩⲟⲩⲟⲛϩⲟⲩ",
+      "ⲉ ⲃⲟⲗ ⲛ̅ ϩⲁϩ ⲛ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ϩⲛ̅ ⲑⲓⲗⲏⲙ̅·",
+      "Ⲁⲩⲱ ⲉⲛⲉ ⲙ̅ⲡⲁⲧⲉ ⲡⲙⲏⲥⲧⲏⲣⲓⲟⲛ ϫⲱⲕ ⲉ ⲃⲟⲗ ϩⲓ",
+      "ⲡⲉⲥ⳨ⲟ̅ⲥ̅· ⲛ̅ⲧ ⲉⲣⲉ ⲡⲉⲭ̅ⲥ̅ ⲅⲁⲣ ⲙⲟⲩ ⲁϥⲟⲩⲱⲥϥ̅ ⲙ̅ ⲡ |",
+      "ϫⲁϫⲉ· ⲁϥⲙⲟⲩⲣ̅ ⲙ̅ ⲡϫⲱⲱⲣⲉ ⲛ̅ ⲧⲩⲣⲁⲛⲛⲟⲥ· ⲁϥⲧⲁϩⲉ ⟦i⟧[Fol. 157b col. 1]⟦/i⟧",
+      "ⲡⲉϥⲥ⳨ⲟ̅ⲥ̅ ⲉ ⲣⲁⲧϥ̅· ⲉϥϫⲣⲁⲉⲓⲧ̅ ⲙ̅ ⲡⲉⲩ ⲙ̅ⲧⲟ̅ ⲉ ⲃⲟⲗ·",
+      "ⲉϥⲫⲟⲣⲉⲓ ⲙ̅ ⲡⲉϫⲣⲟ̅·",
+      "Ⲁϥϫⲓⲥⲉ ⲅⲁⲣ ⲙ̅ ⲡⲉϥⲥⲱⲙⲁ̅ ϩⲓϫⲙ̅ ⲡⲉⲥ⳨ⲟ̅ⲥ̅· ⲛ̅ϭⲓ",
+      "ⲡⲉⲛϫⲟⲉⲓⲥ ⲓⲥ̅ ⲡⲉⲭ̅ⲥ̅· ⲁⲩⲱ ⲛ̅ⲧ ⲉⲣⲉ ⲡⲙⲟⲩ ⲛⲁⲩ ⲉ ⲡⲱⲛϩ̅",
+      "ⲁϥϩⲉ ϩⲁ ⲛⲉϥⲟⲩⲉⲣⲏⲧⲉ· ⲧⲟⲧⲉ ⲛ̅ ϭⲟⲙ ⲛⲙ̅ ⲡⲏⲩⲉ",
+      "ⲁⲩⲣ̅ ϣⲡⲏⲣⲉ ⲛ̅ ⲛⲉϥⲥⲟⲫⲓⲁ·",
+      "Ⲁ ⲛⲁⲅⲅⲉⲗⲟⲥ ⲡⲱϣⲥ̅ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱϥ· ⲁ ⲛⲉⲥⲧⲟⲓ-"
+     ]
+    }
+   ],
+   "ours": [
+    "a rock. They bound the hands and the feet of the one who loosed those who were bound, being bound themselves by the hand of the devil, because they did his will. He held them bound under his hand until the one who would redeem the captivity came and loosed those who were bound. The one who sends the sun and the moon to give light — the one who opened the eyes of the man born blind — they shut his eyes like a corpse. The one who raised the dead, they buried. O this new mystery, which cannot be reached! They judged the Judge; they bound the one who forgives their sins; they drove nails into the hands of the one who formed them; they hung up the one who hung their breath in their nostrils; they divided the one who divides the members of their body. In return for his kindness (?), the one who satisfied the earth with life — they compelled him to eat gall. The one through whom all things live, died.",
+    "For they did not only despise him greatly upon the cross; but even before he died they spoke great insults to his face. When our Lord, then, was hung on the wood of the cross, the tombs opened, Amente was split, he saved the souls, he raised the dead, and they appeared to many of the saints in Ierousalēm (Jerusalem). And the mystery had not yet been completed on the cross. For when Christ died, he laid waste the enemy; he bound the strong tyrant; he set his cross upright, strong before them, wearing the victory. For our Lord Iēsous Christ lifted up his body upon the cross; and when death saw the Life, it fell at his feet. Then the powers of heaven wondered at his wisdom; the angels were amazed at him; the elements"
+   ]
+  },
+  {
+   "n": "14",
+   "label": "Page 14",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "⟦i⟧[Fol. 157b col. 2]⟦/i⟧ ⲭⲓⲟⲛ ⲣ̅ ϩⲟⲧⲉ· ⲁⲩⲱ ⲁ ⲧⲉⲕ[ⲧⲏⲥⲓⲥ] | ⲧⲏⲣⲥ̅ ϣⲧⲟⲣⲧⲣ̅",
+      "ⲛ̅ⲧ ⲉⲣ ⲟⲩⲛⲁⲩ ⲉ ⲡⲉⲓ̈ ⲙⲏⲥⲧⲏⲣⲓⲟⲛ ⲛ̅ ⲃⲣ̅ⲣⲉ ⲙⲛ̅ ⲧⲉⲓ̈",
+      "ⲑⲉⲱⲣⲓⲁ ⲛ̅ ϩⲟⲧⲉ· ⲉⲩⲛⲁⲩ ⲉ ⲡⲛⲟⲩⲧⲉ ⲉϥⲁϣⲉ ϩⲓⲧⲛ̅ ⲛ̅",
+      "ⲣⲱⲙⲉ· ⲉⲩⲧⲱⲟⲩⲛ ϩⲁⲣⲟϥ ϩⲓⲧⲛ̅ ⲟⲩϣⲉ̅· ⲛⲉϥⲟⲩⲉⲣⲏⲧⲉ",
+      "ⲇⲉ ⲉⲩⲧⲁϫⲣⲏⲩ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟϥ ϩⲛ̅ ϩⲉⲛⲉⲓ̈ϥⲧ̅·",
+      "Ⲛⲉϥϭⲓϫ ϩⲟⲙⲟⲓⲱⲥ ⲉⲩⲡⲟⲣϣ̅ ⲉ ⲃⲟⲗ· ⲉⲩⲟϥⲧ̅ ⲛⲉⲓ̈ϥⲧ̅",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲡϣⲉ̅·",
+      "⟦i⟧[Fol. 158a col. 1 ⲣ̅ⲑ̅]⟦/i⟧ Ⲛⲓ̈ⲟⲩⲇⲁⲓ̈ ⲇⲉ ϩⲱⲟⲩ ⲉⲩⲭⲗⲉⲩⲁ|ⲍⲉ ⲙ̅ⲙⲟϥ ⲉⲩ-",
+      "ⲥⲱⲃⲉ· ⲁⲩⲱ ⲉⲩϫⲏⲣ̅· ⲛⲉⲩⲟ̅ ⲇⲉ ⲛ ⲁⲧ ⲥⲟⲟⲩⲛ̅ ⲉ ⲡⲙⲏ-",
+      "ⲥⲧⲏⲣⲓⲟⲛ· ⲁ ⲡⲕⲁϩ ⲥⲧⲱⲧ̅ ⲉϥⲛⲁⲩ ⲉ ⲧⲙⲛⲧ̅ ⲁⲧ ϣⲓⲡⲉ",
+      "ⲛ̅ ⲛ ⲓ̈ⲟⲩⲇⲁⲓ̈· ⲁⲛⲧⲟⲟⲩⲥ ⲛⲟⲉⲓ ⲛ̅ ⲛ̅ ⲃⲟⲩⲛⲟⲥ ⲁⲩϣⲧⲟⲣⲧⲣ̅",
+      "ⲁⲩⲕⲓⲙ·",
+      "Ⲑⲁⲗⲁⲥⲥⲁ ⲁⲥⲧⲱⲟⲩⲛ ⲉ ϩⲣⲁⲓ̈ ⲛ̅ ⲛⲉⲥϩⲁⲉⲓⲙ· ϩⲱⲥⲧⲉ",
+      "ⲉ ϩⲉⲃⲥ̅ ⲡⲕⲟⲥⲙⲟⲥ·",
+      "Ⲁ ⲡⲛⲟⲩⲛ ϣⲧⲟⲣⲧⲣ̅ ⲁϥⲟⲩⲱⲛ̅ ⲛ̅ ⲣⲱϥ· ⲉ ⲟⲙⲕⲟⲩ",
+      "⟦i⟧[Fol. 158a col. 2]⟦/i⟧ ⲧⲏⲣⲟⲩ· ⲁ ⲡⲥⲱⲛⲧ̅ ϣⲧⲟⲣⲧⲣ̅ ϩⲛ̅ ⲟⲩ | ϭⲱⲛⲧ̅ ⲉ ϩⲣⲁⲓ̈",
+      "ⲉϫⲛ̅ ⲧ̅ⲧⲟⲗⲙⲏⲣⲓⲁ ⲛ ⲛ̅ ⲓ̈ⲟⲩⲇⲁⲓ̈ ⲉⲧ ⲥⲟⲟϥ· ⲛ̅ ⲣⲉϥ",
+      "ⲣ̅ⲟⲩⲟⲉⲓⲛ ⲛ ⲧ̅ⲡⲉ̅ ⲁⲩⲣ̅ ⲕⲁⲕⲉ· ⲁ ⲡⲣⲏ̅ ϩⲱⲧⲡ̅· ⲁ ⲡⲟⲟϩ",
+      "ϣⲧⲟⲣⲧⲣ̅ ⲁϥϩⲟⲡϥ̅· ⲁⲩⲱϫⲛ̅ ⲛ̅ϭⲓ ⲛ̅ ⲥⲓⲟⲩⲉ ⲧⲙ̅ ⲧⲣⲉ",
+      "ⲩⲣ̅ ⲟⲩⲟⲉⲓⲛ ⲉⲛⲁⲥⲉⲃⲏⲥ·",
+      "Ⲛⲉⲣⲉ ⲡⲟⲟϩ ⲙⲉϩ ⲛ̅ ⲟⲩⲟⲉⲓⲛ ⲡⲉ· ⲁⲩⲱ ⲉⲛϥ̅ⲣ̅",
+      "ⲟⲩⲟⲉⲓⲛ ⲁⲛ· ⲛ̅ⲧ ⲉⲣⲉ ⲡⲣⲏ ϭⲉ ϩⲱⲧⲡ̅· ⲁⲗⲗⲁ ⲁⲩ-",
+      "ϣⲱⲡⲉ ⲧⲏⲣⲟⲩ ϩⲛ̅ ⲟⲩⲕⲁⲕⲉ· ⲉⲩⲛⲁⲩ ⲉ ⲡⲉⲩⲛⲟⲩⲧⲉ",
+      "⟦i⟧[Fol. 158b col. 1]⟦/i⟧ ⲉⲛⲧ ⲁϥⲥⲟⲟⲛⲧⲟⲩ | ⲉϥⲁϣⲉ̅ ⲉϫⲛ̅ ⲟⲩϣⲉ ⲛ̅ ⲑⲉ ⲛ ⲟⲩ-",
+      "ⲗⲏⲥⲧⲏⲥ· ⲡⲉϩⲟⲟⲩ ⲁϥⲣ̅ ⲕⲁⲕⲉ· ⲟⲩⲁⲅⲅⲉⲗⲟⲥ ⲉϥϭⲟⲛⲧ̅",
+      "ⲁϥⲉⲓ̈ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ ⲛ̅ ⲁⲅⲅⲉⲗⲟⲥ ⲧⲏⲣⲟⲩ ⲉⲣⲉ",
+      "ⲧⲉϥⲥⲏϥⲉ ⲧⲟⲕⲙ̅ ϩⲛ̅ ⲧⲉϥϭⲓϫ ⲉ ϥⲟⲧⲟⲩ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩϣⲡ̅",
+      "ⲛ̅ ϣⲱⲡ̅ ϩⲓ ⲟⲩⲥⲟⲡ·",
+      "Ⲁⲩⲱ ⲛ̅ⲧ ⲉⲣ ⲟⲩⲕⲱⲗⲩ ⲙ̅ⲙⲟⲟⲩ ϩⲓⲧⲛ̅ ⲧⲙⲛⲧ̅ϣⲁ-",
+      "ⲛⲁϩⲧⲏϥ ⲙ̅ ⲡⲉⲭ̅ⲥ̅· ⲁϥϯ ⲧⲟⲟⲧϥ̅ ⲉ ⲡⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ",
+      "ⲙ̅ ⲡⲣ̅ⲡⲉ̅ ⲁϥⲡⲁϩ ϥ̅ ⲁϥⲁⲁϥ ⲛ̅ ⲥⲛⲁⲩ ϫⲓⲛ ⲛ ⲧ̅ⲡⲉ ⲉ",
+      "⟦i⟧[Fol. 158b col. 2]⟦/i⟧ ⲡⲉⲥⲏⲧ̅· ⲉⲣⲉ ⲛ̅ ⲁⲅⲅⲉⲗⲟⲥ | ⲧⲏⲣⲟⲩ ϭⲱϣⲧ̅ ⲉ ⲃⲟⲗ ϩⲛ̅",
+      "ⲙ̅ ⲡⲏⲩⲉ ⲉⲩϭⲟⲛⲧ̅ ⲉ ⲁⲥⲕⲱⲗⲩ ⲙ̅ⲙⲟⲟⲩ ⲧⲏⲣⲟⲩ· ⲉ ⲧⲙ̅",
+      "ⲧⲣⲉ ⲩⲧⲁⲕⲟⲟⲩ ⲛ̅ϭⲓ ⲧⲙⲛⲧ̅ϩⲁⲣϣ̅ ϩⲏⲧ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲡⲓⲱⲧ̅·"
+     ]
+    }
+   ],
+   "ours": [
+    "were afraid; and the whole creation trembled when they saw this new mystery and this fearful sight — seeing God hung by men, raised up on a piece of wood, his feet fixed to it with nails, his hands likewise stretched out, nailed to the wood with nails. The Jews, for their part, mocked him, laughing and jeering; but they did not know the mystery.",
+    "The earth trembled, seeing the shamelessness of the Jews. The peaks of the mountains shook and quaked. The sea rose up in its waves, so as to cover the world. The abyss shook and opened its mouth to swallow them all. The creation trembled in anger at the foul outrage of the Jews. The luminaries of heaven grew dark; the sun set; the moon trembled and hid itself; the stars were wiped out, so as not to give light to the ungodly. The moon was full of light, and it did not shine when the sun set; but they were all in darkness, seeing their God, who had created them, hung upon a tree like a thief. The day grew dark.",
+    "An angel full of anger came out from the midst of all the angels, his sword sharpened in his hand, to wipe them all out in the twinkling of an eye at once. But when the compassion of Christ restrained them, he put his hand to the veil of the temple and tore it, and made it two, from top to bottom, while all the angels looked down from heaven in anger, because it had restrained them all from destroying them — the long-suffering of God the Father."
+   ]
+  },
+  {
+   "n": "15",
+   "label": "Page 15",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁ ⲡⲟⲩⲟⲉⲓⲛ ⲙ̅ ⲡⲉϩⲟⲟⲩ ⲡⲱⲧ̅· ⲁϥⲕⲁⲡ ⲕⲟⲥⲙⲟⲥ ϩⲛ̅",
+      "ⲟⲩⲕⲁⲕⲉ· ⲟⲩⲕⲁⲕⲉ ⲛ̅ ϭⲟⲙϭⲙ̅· ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ ⲁⲩϣⲱⲡⲉ",
+      "ⲉⲙⲡⲁⲧⲉ ⲡⲉⲭ̅ⲥ̅ ϣⲧⲁⲙ ⲛ̅ ⲛⲉϥⲃⲁⲗ·",
+      "Ⲁⲩⲱ ⲁ ⲡⲉϥⲟⲩⲟⲉⲓⲛ ϭⲉⲡⲏ̅ ⲁϥϣⲁ̅ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ· ⲁ",
+      "ⲁⲙⲛ̅|ⲧⲉ ϣⲧⲟⲣⲧⲣ̅ ⲛ̅ⲧ ⲉⲣⲉ ⲡϫⲟⲉⲓⲥ ⲃⲱⲕ ⲉ ⲡⲉⲥⲏⲧ̅ ⲉ ⟦i⟧[Fol. 159a col. 1 ⲣ̅ⲓ̅ⲁ̅]⟦/i⟧",
+      "ⲣⲟϥ ϩⲛ̅ ⲧⲥⲁⲣⲝ̅ ⲁⲛ· ⲁⲗⲗⲁ ϩⲙ̅ ⲡⲉⲡⲛⲁ̅· ⲁϥⲁⲙⲁϩⲧⲉ",
+      "ⲅⲁⲣ ⲙ̅ ⲡⲧⲏⲣϥ̅ ϫⲉ ⲛⲉϥⲧⲁⲕⲟ̅ ϩⲁⲑⲏ̅ ⲛ̅ ⲧⲉϥⲟⲩⲛⲟⲩ·",
+      "ⲡⲉϥⲥⲛⲟϥ ⲙⲉⲛ ⲁϥⲡⲁϩⲧϥ̅ ⲉϫⲙ̅ ⲡⲕⲁϩ ⲁϥϩⲁⲣⲉϩ ⲉ",
+      "ⲡⲕⲁϩ· ⲙⲛ̅ ⲛⲉⲧ ⲛ̅ ϩⲏⲧϥ̅·",
+      "Ⲡⲉϥⲥⲱⲙⲁ̅ ⲇⲉ ⲁϥϭⲱ ⲉϥⲁϣⲉ̅ ⲉϫⲙ̅ ⲡϣⲉ̅ ⲉⲧⲃⲉ",
+      "ⲛⲉⲥⲧⲟⲓⲭⲓⲟⲛ· ⲁⲩⲱ ⲡⲉϥⲡⲛⲁ̅ ⲁϥⲃⲱⲕ ⲉ ⲡⲉⲥⲏⲧ̅ ⲉ",
+      "ⲁⲙⲛ̅ⲧⲉ ⲁϥⲧⲟⲩϫⲟ̅ ⲛ̅ ⲛⲉⲧ ϩⲙ̅ ⲡⲙⲁ̅ | ⲉⲧⲙ̅ⲙⲁⲩ ⲁϥϣⲱⲗ ⟦i⟧[Fol. 159a col. 2]⟦/i⟧",
+      "ⲛ ⲁⲙⲛ̅ⲧⲉ· ⲁϥⲁⲙⲁϩⲧⲉ ⲉϫⲙ̅ ⲡⲧⲏⲣϥ̅· ⲡⲉϥⲥⲱⲙⲁ̅",
+      "ⲙⲉⲛ ⲁϥⲧⲟⲩⲛⲉⲥ ⲛⲉⲧ ⲙⲟⲟⲩⲧ̅ ϩⲓϫⲙ̅ ⲡⲕⲁϩ· ⲡⲉϥⲡⲛⲁ̅",
+      "ⲇⲉ ⲁϥⲃⲱⲗ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲉⲧ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ·",
+      "Ⲙ̅ ⲡⲛⲁⲩ ⲅⲁⲣ ⲉⲣⲉ ⲡⲥⲱⲙⲁ̅ ⲙ̅ ⲡⲉⲛ ϫⲟⲉⲓⲥ ⲁϣⲉ",
+      "ⲉϫⲙ̅ ⲡⲉⲥ⳨ⲟ̅ⲥ̅· ⲙ̅ ⲡⲛⲁⲩ ⲉⲧⲙ̅ⲙⲁⲩ ⲡⲉ ⲛⲧⲁ ⲛⲉⲙ-",
+      "ϩⲁⲁⲩ ⲟⲩⲱⲛ̅· ⲁ ⲛⲉⲙⲛⲟⲩⲧ̅ ⲛ ⲁⲙⲛ̅ⲧⲉ ⲛⲁⲩ ⲉ ⲣⲟϥ",
+      "ⲁⲩϣⲧⲟⲣⲧⲣ̅ ⲁⲩⲡⲱⲧ̅· ⲁϥⲟⲩⲱϣϥ̅ ⲛ ⲛ̅ⲣⲟ̅ ⲛ̅ ϩⲟⲙⲛ̅ⲧ̅",
+      "ⲁϥϩⲱⲣⲃ̅ | ⲛⲙ̅ ⲙⲟⲭⲗⲟⲥ ⲙ̅ ⲡⲉⲛⲓⲡⲉ· ⲁⲩⲱ ⲁϥϫⲓ ⲛ̅ ⟦i⟧[Fol. 159b col. 1]⟦/i⟧",
+      "ⲛⲉⲩⲯⲩⲭⲟⲟⲩⲉ ⲉⲧ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ ⲉ ϩⲣⲁⲓ̈ ϣⲁⲁ ⲡⲉϥⲉⲓ̈ⲱⲧ̅·",
+      "ⲛ̅ⲧ ⲉⲣⲉ ⲡϫⲟⲉⲓⲥ ⲅⲁⲣ ⲕⲁⲧⲁⲗⲩ ⲛ ⲁⲙⲛ̅ⲧⲉ· ⲁⲩⲱ ⲛ̅ⲧ",
+      "ⲉⲣⲉ ϥϩⲱⲙ ⲉϫⲙ̅ ⲡⲙⲟⲩ ⲁϥⲣ̅ ⲡϫⲁϫⲉ ⲛ̅ ϩⲃⲁ̅· ⲛⲉⲯⲩ-",
+      "ⲭⲟⲟⲩⲉ ⲙⲉⲛ ⲁϥⲛ̅ⲧⲟⲩ ⲉ ϩⲣⲁⲓ̈ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ· ⲛ̅ ⲥⲱⲙⲁ̅",
+      "ⲇⲉ ⲁϥⲧⲟⲩⲛⲟⲥⲟⲩ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲕⲁϩ·",
+      "Ⲁⲛⲁⲩ ϭⲉ ⲉ ⲧⲙⲛ̅ⲧ̅ϫⲱⲱⲣⲉ ⲉⲧⲟ̅ ⲛ̅ ϣⲡⲏⲣⲉ ⲙ̅",
+      "ⲡⲉϥⲣⲱⲙⲉ ⲉⲧ ⲙⲟⲟⲩⲧ̅ ⲉϥⲁϣⲉ̅ ⲉϫⲙ̅ ⲡϣⲉ̅· ⲙ̅ⲡⲉ",
+      "ⲧⲉⲕⲧⲏⲥⲓⲥ ⲅⲁⲣ ⲉϣϭⲙ̅ϭⲟⲙ | ⲉϥⲓ ϩⲁ ⲡⲉϥⲥⲱⲙⲁ̅ ⲉⲧ ⟦i⟧[Fol. 159b col. 2]⟦/i⟧",
+      "ⲙⲟⲟⲩⲧ̅· ⲟⲩⲇⲉ ⲙ̅ⲡⲉ ⲛⲉⲥⲧⲟⲓⲭⲓⲟⲛ ⲉϣϥⲓ ϩⲁⲣⲟϥ·",
+      "ⲙ̅ⲡⲉ ⲁⲙⲛ̅ⲧⲉ ⲅⲁⲣ ⲉϣϥⲓ ϩⲁ ⲡⲉϥⲡⲛ̅ⲁ̅· ⲁ ⲙⲁ̅ ⲅⲁⲣ",
+      "ⲛⲓⲙ ⲙⲟⲩϩ ⲛ̅ ϣⲧⲟⲣⲧⲣ̅ ⲉϫⲛ̅ ⲛ̅ ϩⲓⲥⲉ ⲙ̅ ⲡⲉⲛⲥⲱⲧⲏⲣ·",
+      "Ⲁⲩⲱ ⲁ ⲧⲉⲕⲧⲏⲥⲓⲥ ⲧⲏⲣⲥ̅ ϣⲧⲟⲣⲧⲣ̅ ⲉϫⲙ̅ ⲡⲉϥⲙⲟⲩ·",
+      "ⲙ̅ⲡ ⲟⲩⲉϣϩⲩⲡⲟⲙⲓⲛⲉ ⲅⲁⲣ ⲉⲩⲛⲁⲩ ⲉ ⲡⲉⲩϫⲟⲉⲓⲥ ⲉⲩϣⲱⲥ",
+      "ⲙ̅ⲙⲟϥ·"
+     ]
+    }
+   ],
+   "ours": [
+    "The light of the day fled; it covered the world in darkness, a palpable darkness. All these things happened before Christ closed his eyes. And his light hastened and rose in Amente; Amente trembled when the Lord went down to it — not in the flesh, but in the spirit. For he held all things fast, because they would have perished before his hour.",
+    "His blood he poured out on the earth, and it kept the earth and what is in it; his body remained hung on the wood, for the sake of the elements; and his spirit went down to Amente and saved those who were in that place. He plundered Amente; he took hold of all things. His body raised the dead on the earth; his spirit loosed the souls that were in Amente. For at the hour when the body of our Lord was hung on the cross, at that hour the tombs opened. The gates of Amente saw him; they trembled and fled. He broke the doors of bronze, and shattered the bars of iron; and he took the souls that were in Amente up to his Father. For when the Lord broke down Amente and trod on death, he made the enemy a mockery. The souls he brought up from Amente; the bodies he raised out of the earth.",
+    "See, then, the strength of the wonder of his dead man, hanging on the wood. For the creation could not bear his dead body, nor could the elements bear it; nor could Amente bear his spirit. For every place was filled with trembling at the sufferings of our Saviour, and the whole creation trembled at his death; for they could not endure to see their Lord being despised."
+   ]
+  },
+  {
+   "n": "16",
+   "label": "Page 16",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁ ⲧⲉⲕⲧⲏⲥⲓⲥ ⲧⲏⲣⲥ̅ ⲡⲱϣⲥ̅ ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲟⲩ ⲡⲉ",
+      "⟦i⟧[Fol. 160a col. 1 ⲣ̅ⲓ̅ⲅ̅]⟦/i⟧ ⲡⲉⲓ̈ | ⲙⲏⲥⲧⲏⲣⲓⲟⲛ ⲛ̅ ⲃⲣ̅ⲣⲉ· ⲡⲉⲕⲣⲓⲧⲏⲥ ⲥⲉⲕⲣⲓⲛⲉ ⲙ̅ⲙⲟϥ",
+      "ⲉⲛϥ̅ϣⲁϫⲉ ⲁⲛ·",
+      "Ⲡⲉⲧⲉ ⲙ ⲉⲩⲛⲁⲩ ⲉ ⲣⲟϥ ⲥⲉⲛⲁⲩ ⲉ ⲣⲟϥ· ⲁⲩⲱ",
+      "ⲥⲉϣⲓⲡⲉ ⲁⲛ· ⲡⲉⲧⲉ ⲙ ⲉⲩⲉϣⲁⲙⲁϩⲧⲉ ⲙ̅ⲙⲟϥ ⲉⲩⲁ-",
+      "ⲙⲁϩⲧⲉ ⲙ̅ⲙⲟϥ ⲁⲩⲱ ϥ̅ϯ ⲁⲛ ⲛⲙ̅ⲙⲁⲩ·",
+      "Ⲡⲉⲧⲉ ⲙ ⲉⲩⲉϣⲧⲟⲛⲧⲛ̅ ⲉ ⲣⲟϥ ⲥⲉⲕⲁⲧⲁⲫⲣⲟⲛⲉⲓ ⲙ̅ⲙⲟϥ",
+      "ⲁⲩⲱ ⲉⲛϥ̅ϭⲟⲛⲧ̅ ⲁⲛ· ⲡ ⲁⲧ ϣⲡ̅ ϩⲓⲥⲉ ⲉϥϣⲡ̅ ϩⲓⲥⲉ ⲁⲩⲱ",
+      "⟦i⟧[Fol. 160a col. 2]⟦/i⟧ ⲉⲛϥ̅ⲛⲟϭⲥ̅ ⲁⲛ· ⲡⲁⲧ ⲙⲟⲩ ⲁϥⲙⲟⲩ· | ⲁⲩⲱ ⲁϥϩⲩⲡⲟ-",
+      "ⲙⲓⲛⲉ· ⲡⲉⲧ ⲟⲩⲏϩ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ ⲁⲩⲧⲟⲙⲥϥ̅ ϩⲙ̅ ⲡⲕⲁϩ·",
+      "ⲁⲩⲱ ϥ̅ⲕⲱ̅ ⲛ̅ ⲣⲱϥ·",
+      "Ⲟⲩ ⲡⲉ ⲡⲉⲓ̈ ⲙⲏⲥⲧⲏⲣⲓⲟⲛ ⲡⲉϫⲉ ⲡⲥⲱⲛⲧ̅ ⲧⲏⲣϥ̅· ⲁⲩⲣ̅",
+      "ϣⲡⲏⲣⲉ ⲅⲁⲣ ⲧⲏⲣⲟⲩ ⲛ̅ ⲛⲉϥⲙⲛⲧ̅ϣⲁⲛⲁϩⲧⲏϥ· ⲁⲩⲱ",
+      "ⲛ̅ⲧ ⲉⲣⲉ ϥⲧⲱⲟⲩⲛ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ̅ ⲛ̅ ϣⲱⲣⲡ̅",
+      "ⲛ ⲧ̅ⲕⲩⲣⲓⲁⲕⲏ· ⲛ̅ⲧ ⲉⲣⲉ ϥϩⲱⲙ ⲉϫⲙ̅ ⲡⲙⲟⲩ·",
+      "Ⲁϥⲙⲟⲩⲣ̅ ⲙ̅ ⲡⲧⲩⲣⲁⲛⲛⲟⲥ· ⲁϥⲃⲱⲗ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲣⲱⲙⲉ·",
+      "⟦i⟧[Fol. 160b col. 1 ⲣ̅ⲓ̅ⲇ̅]⟦/i⟧ ⲧⲟⲧⲉ ⲁ ⲧⲉⲕⲧⲏⲥⲓⲥ ⲧⲏⲣⲥ̅ | ⲉⲓ̈ⲙⲉ ϫⲉ ⲉⲧⲃⲉ ⲡⲟⲩϫⲁⲓ̈ ⲙ̅",
+      "ⲡⲣⲱⲙⲉ ⲛ̅ⲧⲁⲩⲕⲣⲓⲛⲉ ⲙ̅ ⲡⲉⲕⲣⲓⲧⲏⲥ· ⲁⲩⲱ ⲉⲧⲃⲏⲏⲧϥ̅",
+      "ⲛ̅ⲧⲁⲩⲛⲁⲩ ⲉ ⲡⲓ ⲁⲧ ⲛⲁⲩ ⲉ ⲣⲟϥ· ⲁⲩϣⲓ ⲙ̅ ⲡⲉⲓ̈ ⲁⲧ",
+      "ϣⲓⲧϥ̅· ⲡⲁⲧ ϣⲡ̅ ϩⲓⲥⲉ ⲁϥϣⲡ̅ ϩⲓⲥⲉ· ⲡⲁⲧ ⲙⲟⲩ",
+      "ⲁϥⲙⲟⲩ· ⲡⲁ ⲙ̅ ⲡⲏⲩⲉ ⲁⲩⲧⲟⲙⲥϥ̅·",
+      "Ⲛ̅ⲧⲁϥ ⲣ̅ ⲣⲱⲙⲉ ⲅⲁⲣ ⲁⲩⲕⲣⲓⲛⲉ ⲙ̅ⲙⲟϥ· ϫⲉ ⲕⲁⲥ",
+      "ⲉϥⲉⲛⲁ̅ ⲛⲁⲛ· ⲛ̅ⲧⲁⲩⲙⲟⲟⲩⲧϥ̅ ϫⲉ ⲕⲁⲥ ⲉϥⲉⲃⲱⲗ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ ⲛⲉⲧ ⲙⲏⲣ̅· ⲁϥϣⲡ̅ ϩⲓⲥⲉ ϫⲉ ⲕⲁⲥ ⲉϥⲉϯ ⲙ̅ⲧⲟⲛ ⲛⲁⲛ·",
+      "⟦i⟧[Fol. 160b col. 2]⟦/i⟧ ⲁϥⲙⲟⲩ | ϫⲉ ⲕⲁⲥ ⲉϥⲉⲧⲁⲛϩⲟⲛ· ⲁⲩⲧⲟⲙⲥϥ̅ ϫⲉ ⲕⲁⲥ",
+      "ⲉϥⲉⲧⲟⲩⲛⲟⲥⲛ̅· ⲉⲛⲉ ⲙ̅ ⲡⲉ ⲡϫⲟⲉⲓⲥ ϣⲡ̅ ϩⲓⲥⲉ ⲡⲉ ⲙⲛ̅",
+      "ⲧⲙⲛ̅ⲧⲣⲱⲙⲉ ⲉⲣⲉ ⲡⲣⲱⲙⲉ ⲛⲁϣⲟⲩϫⲁⲓ̈ ⲛ ⲁϣ ⲛ̅ ϩⲉ ⲡⲉ·",
+      "Ⲡⲙⲟⲩ ϭⲉ ⲁϥϩⲉ ϩⲁ ⲛ̅ ⲟⲩⲉⲣⲏⲧⲉ ⲙ̅ ⲡⲉⲭⲥ̅· ⲁⲩⲱ",
+      "ⲁϥⲥⲩⲣⲁ̅ ⲙ̅ⲙⲟϥ ⲉϥⲟ̅ ⲛⲁⲓ̈ⲭⲙⲁⲗⲱⲧⲟⲥ ⲉϥϣⲧⲣ̅ⲧⲱⲣ·",
+      "ⲁⲙⲛ̅ⲧⲉ ⲙⲛ̅ ⲧⲉϥϭⲟⲙ ⲁϥⲕⲧⲟϥ ⲉ ⲡⲁϩⲟⲩ· ⲉ ⲁϥⲥⲱⲧⲙ̅",
+      "⟦i⟧[Fol. 161a col. 1 ⲣ̅ⲓ̅ⲉ̅]⟦/i⟧ ⲉ ⲧⲉⲥⲙⲏ̅ ⲙ̅ ⲡϫⲟⲉⲓⲥ | ⲉϥⲙⲟⲩⲧⲉ ⲟⲩⲃⲉ ⲛⲉⲯⲩⲭⲏ̅",
+      "ⲧⲏⲣⲟⲩ ϫⲉ ⲁⲙⲏⲉⲓⲛ ⲉ ⲃⲟⲗ ⲛⲉⲧ ⲙⲏⲣ· ⲛⲉⲧ ϩⲙⲟⲟⲥ",
+      "ϩⲙ̅ ⲡⲕⲁⲕⲉ ⲙⲛ̅ ⲑⲁⲓⲃⲉⲥ ⲙ̅ ⲡⲙⲟⲩ ⲡⲟⲩⲟⲉⲓⲛ ⲁϥϣⲁ̅",
+      "ⲛⲏⲧⲛ̅·"
+     ]
+    }
+   ],
+   "ours": [
+    "The whole creation was astonished, saying, “What is this new mystery? The Judge is judged, and he does not speak. The one who cannot be seen is seen, and he is not ashamed. The one who cannot be seized is seized, and he does not resist them. The one who cannot be compared is despised, and he is not angry. The one who cannot suffer suffers, and he does not take vengeance. The immortal one has died, and he has endured it. The one who dwells in the heavens has been buried in the earth, and he is silent.” “What is this mystery?” said the whole creation; for they all wondered at his compassion.",
+    "And when he rose from the dead early on the Lord's day (Sunday), when he trod on death, bound the tyrant and set man free — then the whole creation understood that it was for the salvation of man that they had judged the Judge; and for his sake they saw the one who cannot be seen; they measured the one who cannot be measured; the one who cannot suffer suffered; the immortal one died; the one of heaven was buried. For he became man, and they judged him, so that he might have mercy on us. They killed him, so that he might loose those who were bound. He suffered, so that he might give us rest. He died, so that he might give us life. They buried him, so that he might raise us. If the Lord had not suffered with humanity, how would man be saved?",
+    "Death, then, fell at the feet of Christ, and he dragged it along, a captive, trembling. Amente with its power turned back, having heard the voice of the Lord calling out to all the souls, “Come out, you who are bound; you who sit in the darkness and the shadow of death, the light has risen upon you."
+   ]
+  },
+  {
+   "n": "17",
+   "label": "Page 17",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ϯⲧⲁϣⲉ ⲟⲉⲓϣ ⲛⲏⲧⲛ̅ ⲙ̅ ⲡⲱⲛϩ̅· ⲁⲛⲟⲕ ⲅⲁⲣ ⲡⲉ",
+      "ⲡⲉⲭ̅ⲥ̅ ⲡϣⲏⲣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲧⲟⲧⲉ ⲁϥⲃⲱⲗ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲛⲉⲧ ⲟⲩⲁⲁⲃ· ⲁϥⲧⲟⲩⲛⲟⲥⲟⲩ ⲛⲙ̅ⲙⲁϥ·",
+      "ⲡⲕⲁϩ ⲇⲉ ϩⲱⲱϥ ⲁϥϫⲓϣⲕⲁⲕ | ⲉ ⲃⲟⲗ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ⟦i⟧[Fol. 161a col. 2]⟦/i⟧",
+      "ϫⲉ ϯⲥⲟ̅ ⲉ ⲣⲟⲓ̈ ⲡϫⲟⲉⲓⲥ ⲛⲅ̅ ⲃⲟⲗⲧ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲥⲁϩⲟⲩ",
+      "ⲉⲧ ϩⲓ ϫⲱⲓ̈ ⲛⲅ̅ ϥⲓ ⲉ ⲃⲟⲗ ϩⲓ ϫⲱⲓ̈ ⲛ ⲧ̅ⲕⲁⲕⲓⲁ ⲙ̅",
+      "ⲡⲇⲓⲁⲃⲟⲗⲟⲥ· ϫⲉ ⲁⲕⲁⲁⲧ̅ ⲛ ⲙ̅ϣⲁ̅ ⲉ ⲧⲣⲉ ⲩⲧⲱⲙⲥ̅ ⲙ̅",
+      "ⲡⲉⲕⲥⲱⲙⲁ̅ ⲛ̅ ϩⲏⲧ̅ ⲉ ⲡⲙⲁ̅ ⲛ̅ ⲛⲉⲥⲛⲱⲱϥ· ⲉⲛⲧ ⲁⲩ-",
+      "ⲡⲁϩⲧⲟⲩ ⲉ ⲃⲟⲗ ϩⲓ ϫⲱⲓ̈· ϫⲉ ⲕⲁⲥ ⲉⲕⲉⲧⲟⲩⲛⲟⲥⲟⲩ·",
+      "Ⲧⲉⲕϩⲓⲕⲱⲛ ⲅⲁⲣ ⲉⲧ ⲧⲁⲓ̈ⲏⲩ ⲁⲩϫⲟⲟⲣⲉⲥ ⲉ ⲃⲟⲗ ϩⲙ̅",
+      "ⲙⲁ̅ ⲛⲓⲙ· ⲡⲗⲏⲛ ⲉⲛⲉ ⲛⲧⲁⲕϫⲟⲟⲥ ⲙ̅ⲙⲁⲧⲉ ϩⲙ̅ ⲡⲉⲕ|",
+      "ϣⲁϫⲉ· ⲉⲛⲉ ⲙⲛ̅ ⲗⲁⲁⲩ ⲛⲁϣϯ ⲟⲩⲃⲉ ⲡⲉⲕⲟⲩⲉϩⲥⲁϩⲛⲉ· ⟦i⟧[Fol. 161b col. 1]⟦/i⟧",
+      "ⲁⲗⲗⲁ ⲧⲉⲕⲁⲅⲁⲡⲏ ⲁⲛⲁⲅⲕⲁⲍⲉ ⲙ̅ⲙⲟⲕ ⲉ ⲧⲣⲉ ⲕⲉⲓ̈ ϣⲁⲁ",
+      "ⲡⲉⲕⲡⲗⲁⲥⲙⲁ·",
+      "Ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲅⲁⲣ ⲁⲕⲁϩⲉ ⲣⲁⲧⲕ̅ ϩⲓϫⲙ̅ ⲡⲕⲁϩ·",
+      "ⲕϣⲓⲛⲉ ⲛ̅ⲥⲁ ⲙ̅ ⲙⲉⲗⲟⲥ ⲙ̅ ⲡⲉⲕⲡⲗⲁⲥⲙⲁ·",
+      "Ϫⲓ ⲛⲁⲕ ⲙ̅ ⲡⲣⲱⲙⲉ ⲛ̅ ⲑⲉ ⲛ ⲟⲩⲡⲁⲣⲁⲑⲏⲕⲏ̅· ϫⲓ ⲛⲁⲕ",
+      "ⲛ̅ ⲧⲉⲕϩⲓⲕⲱⲛ ⲉⲛⲧ ⲁⲕϭⲁⲗⲱⲱⲥⲉ ⲉ ⲣⲟⲓ̈· ϫⲓ ⲛⲁⲕ ⲛ",
+      "ⲁⲇⲁⲙ ⲉϥⲟⲩⲟϫ ⲛ̅ ⲧⲉϥϩⲉ· ⲧⲟⲧⲉ ⲁ ⲡⲉⲭ̅ⲥ̅ ⲧⲱ|ⲟⲩⲛ ⟦i⟧[Fol. 161b col. 2]⟦/i⟧",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ̅ ϩⲙ̅ ⲡⲙⲉϩ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ ϩⲟⲟⲩ",
+      "ⲁϥϫⲓ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲉ ϩⲣⲁⲓ̈ ⲛⲙ̅ⲙⲁϥ ϣⲁⲁ ⲡⲉϥⲉⲓ̈ⲱⲧ̅·",
+      "ⲧⲙⲛ̅ⲧ̅ⲣⲱⲙⲉ ⲅⲁⲣ ⲧⲏⲣⲥ̅ ⲥⲛⲁⲟⲩϫⲁⲓ̈ ⲉⲧⲃⲉ ⲡⲙⲟⲩ ⲙ̅",
+      "ⲡⲉⲭ̅ⲥ̅·",
+      "Ⲟⲩⲁ ⲅⲁⲣ ⲡⲉ ⲛⲧ ⲁⲩⲕⲣⲓⲛⲉ ⲙ̅ⲙⲟϥ ⲁ ⲡⲙⲁ̅ ⲧⲏⲣϥ̅·",
+      "ⲟⲩϫⲁⲓ̈ ⲁⲩⲱ ⲁⲩⲛⲁ̅ ⲙ̅ ⲡⲙⲁ̅ ⲧⲏⲣϥ̅· ⲟⲩⲁ̅ ⲟⲛ ⲡⲉ",
+      "ⲛⲧ ⲁϥⲙⲟⲩ ϫⲉ ⲕⲁⲥ ⲉⲩⲉⲧⲱⲟⲩⲛ | ⲧⲏⲣⲟⲩ· ⲁⲩⲱ ⲛ̅ⲧⲁ ⟦i⟧[Fol. 162a col. 1 ⲣ̅ⲓ̅ⲍ̅]⟦/i⟧",
+      "ⲡϫⲟⲉⲓⲥ ⲙⲟⲩ ϩⲁ ⲟⲩⲟⲛ ⲛⲓⲙ ϫⲉ ⲕⲁⲥ ⲉⲣⲉ ⲟⲩⲟⲛ ⲛⲓⲙ",
+      "ⲛⲁⲧⲱⲟⲩⲛ ⲛⲙ̅ⲙⲁϥ· ⲛ̅ⲧ ⲉⲣⲉ ϥⲙⲟⲩ ⲅⲁⲣ ⲁϥϯ",
+      "ⲡⲣⲱⲙⲉ ϩⲓⲱⲱϥ ⲁⲩⲱ ⲁϥϫⲓⲧϥ̅ ⲛⲙ̅ⲙⲁϥ ⲉ ϩⲣⲁⲓ̈ ⲉ",
+      "ⲧⲡⲉ̅ ⲛ ⲙ̅ ⲡⲏⲩⲉ· ⲉϥⲟ̅ ⲛ̅ ⲟⲩⲁ̅ ⲛ ⲟⲩⲱⲧ̅ ⲛⲙ̅ⲙⲁϥ·",
+      "ⲁϥϫⲓⲧϥ̅ ⲛ̅ ⲇⲱⲣⲟⲛ ⲙ̅ ⲡⲉϥⲉⲓ̈ⲱⲧ̅·",
+      "Ⲟⲩⲛⲟⲩⲃ ⲁⲛ ⲡⲉ ⲟⲩⲇⲉ ⲟⲩϩⲁⲧ̅ ⲁⲛ ⲡⲉ· ⲁⲗⲗⲁ",
+      "ⲡⲣⲱⲙⲉ ⲡⲉ ⲛ̅ ⲧⲁϥ ⲧⲁⲙⲉⲓⲟϥ· ⲕⲁⲧⲁ | ⲡⲉϥⲉⲓ̈ⲛⲉ ⲙⲛ̅ ⟦i⟧[Fol. 162a col. 2]⟦/i⟧",
+      "ⲧⲉϥϩⲓⲕⲱⲛ· ⲡⲁⲓ̈ ϭⲉ ⲁ ⲡⲓⲱⲧ ϫⲁⲥⲧϥ̅· ⲁϥⲑⲙ̅ⲥⲟϥ ϩⲓ"
+     ]
+    }
+   ],
+   "ours": [
+    "I proclaim to you life; for I am the Christ, the Son of God.” Then he loosed the holy souls and raised them with him.",
+    "And the earth cried out, saying, “Spare me, Lord, and loose me from the curse that is upon me, and take from upon me the wickedness of the devil; for you have made me worthy that your body should be buried in me, in place of the bloods (ⲥⲛⲱⲱϥ) that were poured out upon me, so that you may raise them. For your honoured image has been scattered in every place. Yet if you had only spoken in your word, no one could have resisted your command; but your love compelled you to come to your creature. For see, you have stood upon the earth, seeking the members of your creature. Take for yourself man as a deposit; take for yourself your image which you entrusted to me; take for yourself Adam, whole as he was.”",
+    "Then Christ rose from the dead on the third day, and took the holy ones up with him to his Father. For the whole of humanity will be saved because of the death of Christ. For one was judged, and the whole place was saved and received mercy. One, again, died, so that all might rise. And the Lord died for everyone, so that everyone might rise with him. For when he died, he put man on, and took him with him up to the heaven of heavens, being one with him; he took him as a gift to his Father. It was not gold, nor silver; but it was the man whom he had made after his likeness and his image. This one the Father exalted, and seated him at"
+   ]
+  },
+  {
+   "n": "18",
+   "label": "Page 18",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲟⲩⲛⲁⲙ ⲙ̅ⲙⲟϥ· ϩⲓϫⲙ̅ ⲡⲉⲑⲣⲟⲛⲟⲥ ⲉⲧ ϫⲟⲥⲉ· ⲁⲩⲱ",
+      "ⲁϥⲕⲁⲑⲓⲥⲧⲁ ⲙ̅ⲙⲟϥ ⲛ̅ ⲕⲣⲓⲧⲏⲥ ⲛ̅ ⲛⲉⲧ ⲟⲛϩ̅ ⲙⲛ̅ ⲛⲉⲧ",
+      "ⲙⲟⲟⲩⲧ̅· ⲁⲩⲱ ⲛ̅ ⲥⲧⲣⲁⲧⲏⲅⲟⲥ ⲙ̅ ⲡⲉϥⲥⲱⲛⲧ̅ ⲧⲏⲣϥ̅·",
+      "ⲉϥϩⲙⲟⲟⲥ ϩⲓϫⲛ̅ ⲛⲉⲭⲉⲣⲟⲩⲃⲓⲛ· ⲡⲉ ⲛⲧ ⲁϥⲥⲱⲛⲧ̅ ⲛ̅",
+      "ⲑⲓⲗⲏ̅ⲙ̅ ⲛ ⲧ̅ⲡⲉ̅ ⲉⲧⲉ ⲡⲁⲓ̈ ⲡⲉ ⲡⲛⲩⲙⲫⲓⲟⲥ ⲙ̅ ⲙⲉ̅ ⲁⲩⲱ",
+      "ⲡⲣ̅ⲣⲟ̅ ⲛ ⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ· ⲡⲉⲟⲟⲩ ⲛⲁϥ ϣⲁⲁ ⲛ ⲁⲓⲱⲛ",
+      "ⲧⲏⲣⲟⲩ ⲛ ⲁⲓⲱⲛ ϩⲁⲙⲏⲛ·",
+      "— — — — — — — — — —",
+      "ⲁⲑⲁⲛⲁⲥⲓⲟⲥ ⲁⲣⲭⲏⲉⲡⲓⲥⲕⲟⲡⲟⲩ·",
+      "◈ ◈ ◈ ◈ ◈ ◈ ◈ ◈ ◈ ◈"
+     ]
+    }
+   ],
+   "ours": [
+    "his right hand, on the exalted throne; and he appointed him judge of the living and the dead, and general of his whole creation, seated upon the cherubim — he who created the Ierousalēm of heaven, that is, the true Bridegroom and the King of all the ages. To him be glory, to all the ages of ages. Amen.",
+    "[Colophon] … of Athanasios, the archbishop."
+   ]
+  }
+ ],
+ "prev": {
+  "id": "ch08",
+  "label": "A Discourse on the End of the World, attributed to Basil of Caesarea"
+ },
+ "next": {
+  "id": "ch10",
+  "label": "A Discourse on the Canaanite Woman, attributed to Eusebius of Caesarea"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Coptic text, made for this library and free to read, copy and use. It has been read a second time against the Coptic, word by word, and corrected where the first draft had strayed; the notes point out Coptic words and readings worth noticing. It has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "Source: the Coptic text printed by E. A. Wallis Budge in Coptic Homilies in the Dialect of Upper Egypt (London, 1910), from British Museum MS Oriental 5001; the electronic text is from the Marcion project. Budge’s book is in the public domain.",
+   "The heading names the holy patriarch Apa Athanasius, archbishop of Rakote (Alexandria), and the closing line names him again; the attribution is not certain.",
+   "“Amente” is the Coptic name for the underworld, here the prison where souls are bound until Christ’s descent. The “Lord’s day” (kyriakē) is Sunday.",
+   "The speech of the earth on page 17, asking Christ to take back his scattered image, and the creation’s astonished questions on page 16 belong to a long Egyptian tradition of dramatic sermons on the Passion; some passages read like a hymn.",
+   "Words or readings we are unsure of are marked “(?)”.",
+   "Second reading, corrections: on page 4 the soul is carried off onto “the roads (ϩⲓⲟⲟⲩⲉ) of the robbers” — the plural of ϩⲓⲏ, “road” — not “the waves of the thieves”; on page 8 the danger of youth is its “prime” (the Greek akmē) with its desires, where the draft had “the crowd”; and on page 17 the earth is honoured to receive Christ’s body “in place of the bloods (ⲥⲛⲱⲱϥ) that were poured out upon me” — the plural of ⲥⲛⲟϥ, “blood,” recalling Abel’s blood that cried from the ground — not “the brothers.”",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Athanasios (Athanasius), Iēsous (Jesus), Iordanēs (Jordan), Israēl (Israel), Pharaō (Pharaoh), Ierousalēm (Jerusalem). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

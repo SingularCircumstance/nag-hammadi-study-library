@@ -1,0 +1,823 @@
+{
+ "id": "ca03",
+ "title": "The Mysteries of Saint John the Apostle and Holy Virgin",
+ "copt": true,
+ "codex": "British Museum MS Oriental 7026",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Apocrypha (1913), public domain",
+ "intro": [
+  "A late Coptic apocalypse. After the resurrection John asks to see the mysteries of heaven, and a cherub carries him through the heavens and answers his questions about the workings of the world: where the dew and the waters come from, how the first wheat was given, and what happened to Adam.",
+  "In form it is the same kind of book as the heavenly journeys in this library: a named apostle is taken up and shown what is hidden. Its answers are those of ordinary Egyptian piety and not of Gnostic myth, which makes the comparison instructive.",
+  "Our own English translation is printed below, page by page. Turn on Coptic to see Budge’s Coptic beside it.",
+  "Our own English translation is printed below, page by page. Turn on Coptic to see Budge’s Coptic beside it."
+ ],
+ "questions": [
+  "Compare John’s journey here with Paul’s in the Apocalypse of Paul. What does each seer want to know?",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic.",
+  "This work comes from the same Egypt, and the same language, as the Nag Hammadi books, but from the church that rejected them. What would its writer and the writer of the Gospel of Truth agree on, and where would they part?"
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Apocrypha in the Dialect of Upper Egypt (London: British Museum, 1913), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s English translation of this work is in this library, on the shelf “English for the Coptic shelf”. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁ̅ ⁛ Ⲱ̅ ⁛ Ⲓ̅Ⲥ̅ ⁛ Ⲭ̅Ⲥ̅",
+      "ⲚⲀⲒ ⲚⲈ Ⲙ ⲘⲨⲤⲦⲎⲢⲒⲞⲚ Ⲛ̅ Ⲓ̅Ⲱ̅Ⲥ̅ ⲠⲀⲠⲞ- ⟦i⟧Fol. 1a ⲁ̅⟦/i⟧",
+      "ⲤⲦⲞⲖⲞⲤ ⲀⲨⲰ ⲠⲠⲀⲢⲐⲈⲚⲞⲤ ⲈⲦ ⲞⲨⲀⲀⲂ",
+      "Ⲛ̅ⲦⲀⲨⲤⲀⲂⲞϤ Ⲉ ⲢⲞⲞⲨ ϨⲚ̅ ⲦⲘⲈ ϨⲚ̅",
+      "ⲞⲨⲈⲒⲢⲎⲚⲎ Ⲛ̅ⲦⲈ ⲠⲚⲞⲨⲦⲈ ϨⲀⲘⲎⲚ ⁛",
+      "ⲀⲤϢⲰⲠⲈ ⲆⲈ ⲛ ⲧⲉⲣⲉ ⲡⲉⲛⲥ̅ⲏ̅ⲣ̅ ⲧⲱⲟⲩⲛ ⲉ ⲃⲟⲗ",
+      "ϩⲛ ⲛⲉⲧ ⲙⲟⲟⲩⲧ ⲁϥⲉⲓ ⲉ ϩⲣⲁⲓ ⲉϫⲙ̅ ⲡⲧⲟⲟⲩ ⲛ̅ ⲛ̅ϫⲟⲉⲓⲧ",
+      "ⲁϥϩⲙⲟⲟⲥ ⲁϥⲧⲣⲉ ⲟⲩⲕⲗⲟⲟⲗⲉ ⲕⲱⲧⲉ ⲉ ⲛⲉⲭⲱⲣⲁ ⲧⲏ-",
+      "ⲣⲟⲩ ⲉⲧ ⲉⲣⲉ ⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲛ̅ ϩⲏⲧⲟⲩ· ⲁⲥⲥⲟⲟⲩϩⲟⲩ ⲉ",
+      "ϩⲟⲩⲛ ϩⲁϩⲧⲙ̅ ⲡⲥ̅ⲏ̅ⲣ̅ ϩⲓϫⲙ̅ ⲡⲧⲟⲟⲩ ⲛ̅ ⲛ̅ϫⲟⲉⲓⲧ ⁛ ⲁϥ-",
+      "ⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲓⲱ̅ⲥ̅ ⲡⲉϫⲁϥ ⲙ̅ ⲡⲥ̅ⲏ̅ⲣ̅ ϫⲉ ⲡⲁ ϫⲥ̅· ⲉⲓⲥ",
+      "ϩⲏⲏⲧⲉ ⲕϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲓ ϫⲉ ⲛ|ⲧⲏ̅ ⲟⲩⲙⲉⲣⲓⲧ ⲛⲁⲓ ⲁⲩⲱ ⟦i⟧Fol. 1b ⲃ̅⟦/i⟧",
+      "ⲁⲕϭⲛ̅ ⲭⲁⲣⲓⲥ ⲛ̅ ⲛⲁϩⲣⲁⲓ ⁛ ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲁ ϫⲥ̅ ⲉⲓⲟⲩⲱϣ·",
+      "ⲉ ⲧⲣⲉ ⲕϫⲓⲧ ⲉ ⲙ̅ ⲡⲏⲩⲉ ⲛⲅ̅ ⲧⲁⲙⲟⲓ ⲉ ϩⲱⲃ ⲛⲓⲙ ⲛ̅ⲧⲁ-",
+      "ⲉⲓⲙⲉ ⲉ ⲣⲟⲟⲩ· ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲡⲥ̅ⲏ̅ⲣ̅· ⲡⲉϫⲁϥ ⲛⲁϥ",
+      "ϫⲉ ⲓⲱⲥ ⲁⲕϫⲛⲟⲩⲓ ϩⲛ̅ ⲟⲩⲥⲟⲟⲩⲧⲛ̅· ⲁⲛⲟⲕ ϩⲱ ⲛ̅ ϯⲛⲁϩⲡ̅",
+      "ⲗⲁⲁⲩ ⲉ ⲣⲟⲕ ⲁⲛ· ⲧⲱⲟⲩⲛ ⲛⲧⲛ̅ϣⲗⲏⲗ ⲉ ϩⲣⲁⲓ ⲉ ⲡⲁ",
+      "ⲉⲓⲱⲧ ⲉⲧ ⲥⲙⲁⲙⲁⲁⲧ ϥⲛⲁⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲛ ⁛— ⲧⲟⲧⲉ ⲁϥ-",
+      "ⲧⲱⲟⲩⲛ ⲛ̅ϭⲓ ⲡⲥ̅ⲏ̅ⲣ̅ ⲙⲛ̅ ⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲁϥϫⲱ ⲛ̅ ϯⲛⲟϭ",
+      "ⲙ̅ ⲡⲣⲟⲥⲉⲩⲭⲏ ⲉⲧ ⲥⲙⲁⲙⲁⲁⲧ· ⲛ̅ ⲧⲉⲣⲉ ϥϯ ⲇⲉ ⲙ̅ ⲡϩⲁ-",
+      "ⲙⲏⲛ ⲁ ⲙⲡⲏⲩⲉ ⲕⲓⲙ ⲉ ⲡⲉⲓ ⲥⲁ ⲙⲛ̅ ⲡⲁⲓ· ⲁⲩⲟⲩⲱⲛ",
+      "ⲛ̅ⲥⲁ ⲛⲉⲩⲉⲣⲏⲩ ϣⲁ ⲧⲙⲉϩ ⲥⲁϣϥⲉ ⲙ̅ ⲡⲉ· ⲉⲓⲥ ⲟⲩⲛⲟϭ",
+      "ⲛⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲁϥⲉⲓ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲡⲉ ⲁ ⲡⲙⲁ ⲧⲏⲣϥ̅ ⲣ"
+     ]
+    }
+   ],
+   "ours": [
+    "Alpha. Omega. Iēsous (Jesus) Christ. These are the mysteries of Iōhannēs (John), the apostle and holy virgin, which were taught to him in heaven. In the peace of God. Amen.",
+    "After our Savior had risen from the dead, he went up onto the Mount of Olives and sat down. He sent a cloud around all the lands where the apostles were, and it gathered them together beside the Savior on the Mount of Olives.",
+    "Iōhannēs spoke up and said to the Savior: “My Lord, you have said to me, ‘You are my beloved,’ and you have found favor with me. So now, my Lord, I want you to take me up to the heavens and teach me everything I wish to know.” The Savior answered him: “Iōhannēs, you have asked me with an upright heart, and I will hide nothing from you. Get up, and let us pray to my blessed Father. He will hear us.”",
+    "Then the Savior stood up with the apostles and said the great blessed prayer. When he said the Amen, the heavens moved this way and that and opened one after another, up to the seventh heaven. And look: a great cherub came out of heaven, and the whole place became"
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲟⲩⲟⲉⲓⲛ· ⲁⲩⲱ ⲛⲉⲣⲉ ⲡⲉϥⲥⲱⲙⲁ ⲧⲏⲣϥ̅ ⲙⲉϩ ⲛ ⲃⲁⲗ |",
+      "⟦i⟧Fol. 2a ⲅ̅⟦/i⟧ ⲉϥⲛⲏⲩ ⲉ ⲃⲣⲏϭⲉ ⲛ̅ ⲟⲩⲟⲉⲓⲛ ⲉ ⲃⲟⲗ·",
+      "Ⲧⲟⲧⲉ ⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲁⲩⲣ̅ ⲑⲉ ⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ· ⲁⲩϩⲉ",
+      "ⲉ ϩⲣⲁⲓ ⲉϫⲙ̅ ⲡⲕⲁϩ· ϩⲁ ⲑⲟⲧⲉ· ⲁ ⲡⲥ̅ⲏ̅ⲣ̅ ⲁⲙⲁϩⲧⲉ",
+      "ⲛ̅ ⲧⲉⲩϭⲓϫ ⲁϥⲧⲟⲩⲛⲟⲥⲟⲩ ⲁϥϥⲓ ⲛ̅ ⲑⲟⲧⲉ ⲛ̅ ⲥⲁ ⲃⲟⲗ",
+      "ⲙ̅ⲙⲟⲟⲩ ⲁ ⲡⲉⲩϩⲏⲧ ⲥⲙⲛ̅ⲧϥ̅ ⲉ ⲣⲟⲟⲩ ⁛— ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ",
+      "ⲓ̅ⲱ̅ⲥ̅ ϫⲉ ⲡⲁ ϫ̅ⲥ̅ ⲙⲁⲧⲁⲙⲟⲓ ⲉ ⲡⲧⲱϣ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ",
+      "ⲉⲧⲟ ⲛϩ̅ⲟⲧⲉ ⲉⲙⲁⲧⲉ· ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲡⲥ̅ⲏ̅ⲣ̅ ⲡⲉϫⲁϥ ⲛ̅",
+      "ⲓ̅ⲱ̅ⲥ̅· ϫⲉ ⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲓ ⲛ̅ⲧⲁⲧⲁⲙⲟⲕ ⲉ ϩⲱⲃ ⲛⲓⲙ·",
+      "ⲕⲛⲁⲩ ⲉ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ· ⲉⲣⲉ ⲛ̅ϣⲁϫⲉ ⲙ̅ ⲡⲉⲓⲱⲧ ϩⲏⲡ",
+      "ⲛ̅ ϩⲏⲧϥ̅ ϫⲓⲛ ⲧⲉⲩⲁⲣⲭⲏ ϣⲁ ⲡⲉⲩϫⲱⲕ ⲉ ⲃⲟⲗ· ⲉⲓⲥ",
+      "ϩⲏⲏⲧⲉ ⲁⲓ ⲧⲣⲉ ϥⲉⲓ ϣⲁ ⲣⲟⲕ ϫⲉ ⲕⲁⲥ ⲉϥⲉⲧⲁⲙⲟⲕ ⲉ ϩⲱⲃ",
+      "ⲛⲓⲙ ⲱ̅ ⲡⲁ ⲙⲉⲣⲓⲧ ⲓ̅ⲱ̅ⲥ̅· ⲁⲩⲱ ⲁ ⲡⲥ̅ⲏ̅ⲣ̅ ⲕⲟⲧϥ̅ ⲉ ⲡⲉⲭⲉⲓ-",
+      "ⲣⲟⲩⲃⲉⲓⲛ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲉⲓϫⲉ ⲣⲟⲕ ϫⲓ ⲙ̅ ⲡⲁ ⲙⲉⲣⲓⲧ",
+      "⟦i⟧Fol. 2b ⲇ̅⟦/i⟧ ⲓ̅ⲱ̅ⲥ̅ ⲉ ⲙ̅ ⲡⲏⲩⲉ· ⲛⲅ̅ ⲧⲁⲙⲟϥ ⲉ ϩⲱⲃ | ⲛⲓⲙ ⲉⲧ ϥ̅ϣⲓⲛⲉ",
+      "ⲛ̅ⲥⲱⲟⲩ· ⲛ̅ ⲧⲉⲩⲛⲟⲩ ϫⲉ ⲁ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲧⲁⲗⲟ ⲛ̅ ⲓ̅ⲱ̅ⲥ̅",
+      "ⲉϫⲛ̅ ⲡϥ̅ⲧⲛϩ̅ ⲛ̅ ⲟⲩⲟⲉⲓⲛ ⲁϥϫⲓⲧϥ̅ ⲉⲙ̅ ⲡⲏⲩⲉ· ⲁϥⲡⲱϩ",
+      "ⲉ ⲧϣⲟⲣⲡ̅ ⲙ̅ ⲡⲩⲗⲏ· ⲁ ⲛⲉⲙⲛⲟⲩⲧ ⲁⲛⲟⲩⲱⲛ ⲛⲁϥ ϩⲛ̅",
+      "ⲟⲩⲥⲟⲟⲩⲧⲛ̅ ⲙⲛ̅ ϩⲟⲧⲉ· ⲁⲛⲟⲕ ⲇⲉ ⲓ̅ⲱ̅ⲥ̅ ⲁⲓⲛⲁⲩ ⲉ ϩⲉⲛⲛⲟϭ",
+      "ⲙ̅ ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ϩⲛ̅ ⲧϣⲟⲣⲡ̅ ⲙ̅ ⲡⲉ· ⲁⲓⲛⲁⲩ ⲉ ⲙⲛ̅ⲧ̅-",
+      "ⲥⲛⲟⲟⲩⲥ ⲛ̅ⲣⲱⲙⲉ ⲉⲩϩⲙⲟⲟⲥ ϩⲓ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ⲑⲣⲟⲛⲟⲥ",
+      "ⲙ̅ ⲡϩⲟⲩⲛ ⲛ̅ ⲧⲛⲟϭ ⲙ̅ ⲡⲩⲗⲏ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲉⲟⲟⲩ ⲙⲛ̅",
+      "ⲟⲩⲥⲧⲱⲧ· ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲡ[ⲁ] ϫⲥ̅ ⲛⲓⲙ ⲛⲉ",
+      "ⲛⲁⲓ ⲉⲧ ϩⲙⲟⲟⲥ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲉⲡⲓⲧⲏⲙⲉⲓ· ⲡⲉϫⲉ ⲡⲉ-",
+      "ⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲛⲁⲓ ϫⲉ ⲕⲛⲁⲩ ⲉ ⲡⲉⲓ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅",
+      "ⲣⲱⲙⲉ ⲛⲁⲓ ⲛⲉ ⲡⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ ⲁⲣⲭⲱⲛ ⲛ̅ ⲛⲓⲁⲓⲱⲛ",
+      "ⲙ̅ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲣⲉ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲁⲣⲭⲉⲓ ⲉϫⲛ̅ ⲧⲉϥⲣⲟⲙⲡⲉ",
+      "⟦i⟧Fol. 3a ⲉ̅⟦/i⟧ ⲉ ⲡⲥⲟⲡ ⲁⲗⲗⲁ | ⲙⲓⲭⲁⲏⲗ ⲡⲉⲧ ⲧⲱϣ ⲙ̅ⲙⲟⲟⲩ ϫⲉ ⲕⲁⲥ",
+      "ⲉⲣⲉ ⲡⲕⲁϩ ϯⲟⲩⲱ ⲙ̅ ⲡⲉϥⲕⲁⲣⲡⲟⲥ· Ⲉⲡⲉⲓ ⲇⲏ ⲟⲩⲛ̅ ⲟⲩ-",
+      "ⲣⲟⲙⲡⲉ ⲉ ϣⲁⲣⲉ ⲡϩⲉⲃⲱⲱⲛ ϣⲱⲡⲉ ⲡⲁⲣⲁ ⲟⲩⲟⲛ· ⲁϥⲟⲩ-",
+      "ⲱϣⲃ̅ ⲛ̅ϭⲓ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲉⲓⲥ ϩⲏⲏⲧⲉ",
+      "ⲁⲓⲧⲁⲙⲟⲕ ⲉ ⲡⲉ ⲛⲧⲁⲕⲧⲁⲙⲟⲓ ⲉ ⲣⲟϥ· Ⲁⲓⲟⲩⲱϣⲃ̅",
+      "ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲡⲁ ϫⲥ̅ ⲟⲩⲛ̅ ⲟⲩⲣⲟⲙⲡⲉ",
+      "ⲛⲧⲉ ⲡⲙⲟⲟⲩ ⲥⲃⲟⲕ ⲛ̅ⲧⲉ ⲡϩⲉⲛⲟⲩϥⲉ ϣⲱⲡⲉ ⁛— ⲟⲩⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "light. His whole body was full of eyes, which flashed out lightnings of light. The apostles became like dead men and fell to the ground in fear. The Savior took them by the hand and raised them up. He took the fear away from them, and their hearts grew calm.",
+    "Iōhannēs spoke up: “My Lord, tell me the rank of this cherub, who is so very fearsome.” The Savior answered Iōhannēs: “Listen to me, and I will tell you everything. You see the cherub: the words of the Father are hidden in him, from their beginning to their end. I have brought him to you so that he can tell you everything, my beloved Iōhannēs.” And the Savior turned to the cherub and said: “Take my beloved Iōhannēs up to the heavens, and tell him everything he asks about.”",
+    "At once the cherub lifted Iōhannēs onto his wing of light and carried him to the heavens. He came to the first gate, and the gatekeepers opened to him with respect and fear.",
+    "And I, Iōhannēs, saw great mysteries in the first heaven. I saw twelve men sitting on twelve thrones inside the great gate, in great glory and trembling. I said to the cherub: “My lord, who are these, sitting in such great honor?” The cherub said to me: “You see these twelve men. They are the twelve rulers of the aeons of light. Each one rules over his own year in turn. But it is Michaēl (Michael) who appoints them, so that the earth may give its fruit.”",
+    "“Then why is there a year when famine comes, more than another?” The cherub answered: “I have told you what you asked me.” I answered the cherub: “My lord, there is a year when the water is low and famine comes. There is"
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲣⲟⲙⲡⲉ ⲟⲛ ⲛ̅ⲧⲉ ⲡⲙⲟⲟⲩ ⲣ̅ ⲛⲟϭ ⲛ̅ⲧⲉ ⲡϩⲉⲃⲱⲱⲛ ϣⲱⲡⲉ·",
+      "ⲁϥⲟⲩⲱϣⲃ̅ ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲁⲕⲛⲁⲩ ⲉ ⲡⲙⲟⲟⲩ ⲛϥ̅ϣⲟⲟⲡ",
+      "ϩⲁ ⲛⲟⲩⲣⲏⲏⲧⲉ ⲙ̅ ⲡⲉⲓⲱⲧ· ⲣ̅ϣⲁⲛ ⲡⲉⲓⲱⲧ ϥⲓ ⲛϥ̅ⲟⲩ-",
+      "ⲣⲏⲏⲧⲉ ⲉ ϩⲣⲁⲓ ϣⲁⲣⲉ ⲡⲙⲟⲟⲩ ϫⲓⲥⲉ ⲉ ϩⲣⲁⲓ· ⲉ ϣⲱⲡⲉ",
+      "ⲇⲉ ⲙ̅ ⲡⲛⲁⲩ ⲉⲧ ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲛⲁⲉⲓⲛⲉ ⲙ̅ ⲡⲙⲟⲟⲩ ⲉ",
+      "ϩⲣⲁⲓ ⲛ̅ⲧⲉ ⲛ̅ ⲣⲱⲙⲉ ⲣ̅ ⲛⲟⲃⲉ ϣⲁϥ ⲧⲣⲉ ⲡⲉϥⲕⲁⲣⲡⲟⲥ",
+      "ⲥⲃⲟⲕ ⲉⲧⲃⲉ ⲛ̅ⲛⲟⲃⲉ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ· ⲙ̅ ⲡⲛⲁⲩ ⲇⲉ",
+      "ϩⲱⲱϥ | ⲉⲧⲉ ϣⲁϥⲙⲟⲩϩ ⲛ̅ ⲟⲩⲕⲟⲩⲓ· Ⲁⲩⲱ ⲛ̅ⲧⲉ ⲛ̅ ⟦i⟧Fol. 3b ⲋ̅⟦/i⟧",
+      "ⲣⲱⲙⲉ ϩⲁⲣⲉϩ ⲉ ⲣⲟⲟⲩ ⲉ ⲧⲙ̅ ⲣ̅ ⲛⲟⲃⲉ ϣⲁⲣⲉ ⲡⲉⲓⲱⲧ",
+      "ⲥⲙⲟⲩ ⲉ ⲣⲟϥ ⲛ̅ⲧⲉ ⲛϥ̅ⲕⲁⲣⲡⲟⲥ· ⲁϣⲁⲓ ϩⲓⲧⲛ̅ ⲛ̅ ⲥⲟⲡⲥⲡ̅·",
+      "ⲙ̅ ⲙⲓⲭⲁⲏⲗ·",
+      "Ⲉⲛ ⲉⲣⲉ ⲛ̅ⲣⲱⲙⲉ ⲥⲟⲟⲩⲛ ⲛ ⲛ̅ⲥⲟⲡⲥⲡ̅ ⲙ̅ ⲙⲓⲭⲁⲏⲗ",
+      "ⲙ̅ ⲡⲛⲁⲩ ⲉⲧ ⲉⲣⲉ ⲡⲙⲟⲟⲩ ⲛⲁⲉⲓ ⲉϫⲙ̅ ⲡⲕⲁϩ· ⲛⲉⲩⲛⲁⲣ̅",
+      "ⲛⲟⲃⲉ ⲁⲛ ⲉ ⲡⲧⲏⲣ̅ϥ̅· ⲉⲡⲉⲓ ⲇⲏ ϣⲁⲣⲉ ⲙⲓⲭⲁⲏⲗ ϫⲓ ⲛⲁϥ",
+      "ⲙ̅ ⲙⲛⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ ⲧⲃⲁ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ⲥⲉⲃⲱⲕ ⲉ ϩⲟⲩⲛ",
+      "ϣⲁ ⲡⲉⲓⲱⲧ· ⲛ̅ⲥⲉⲡⲁϩⲧⲟⲩ ⲙ̅ ⲡϥ̅ ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲉⲙⲉⲩ-",
+      "ⲧⲱⲟⲩⲛ· ⲉ ϩⲣⲁⲓ ⲉ ⲡⲧⲏⲣϥ̅ ϣⲁⲛⲧⲉ ⲡⲛⲟⲩⲧⲉ ⲧⲛ̅ⲛⲟⲟⲩ",
+      "ⲙ̅ ⲡⲙⲟⲟⲩ ⲉ ϩⲣⲁⲓ ⲉϫⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ· Ⲁⲓⲟⲩⲱϣⲃ̅ ⲡⲉϫⲁⲓ",
+      "ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲁⲓⲥⲱⲧⲙ̅ ⲉ ⲣⲟϥ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ·",
+      "ϫⲉ ⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲓ ⲉ ⲧⲡⲉ ⲙⲛ̅ ⲡⲕⲁϩ· ⲁⲩⲱ ⲟⲛ ϫⲉ",
+      "ⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲓ ⲉ ⲡⲙⲟⲟⲩ ϫⲓⲛ ⲧⲁⲣⲭⲏ· ⲡⲉϫⲉ |",
+      "ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲛⲁⲓ ϫⲉ ⲥⲱⲧⲙ̅ ⲛ̅ⲧⲁⲧⲁⲙⲟⲕ ⲉ ϩⲱⲃ ⟦i⟧Fol. 4a ⲍ̅⟦/i⟧",
+      "ⲛⲓⲙ· ϩⲁⲑⲏ ⲙ̅ⲡⲁⲧⲉ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲓ ⲉⲧⲡⲉ ⲙⲛ̅ ⲡⲕⲁϩ",
+      "ⲙ̅ⲙⲟⲟⲩ ⲛⲉⲩϣⲟⲟⲡ ⲁⲩⲱ ⲙⲛ̅ ⲗⲁⲁⲩ ⲥⲟⲟⲩⲛ ⲛ̅ ⲧϭⲓⲛ-",
+      "ⲧⲁⲙⲓⲟ ⲙ̅ ⲡⲙⲟⲟⲩ ⲛ̅ⲥⲁ ⲡⲛⲟⲩⲧⲉ ⲙⲁⲩⲁⲁϥ· ⲉ ⲧⲃⲉ",
+      "ⲡⲁⲓ ⲡⲉⲧ ⲛⲁⲱⲣⲕ̅ ⲙ̅ ⲡⲣⲁⲛ ⲙ̅ ⲡⲙⲟⲟⲩ ⲛ̅ ⲛⲟⲩϫ ⲙⲛ̅",
+      "ⲕⲱ ⲉ ⲃⲟⲗ ⲛⲁϣⲱⲡⲉ ⲛⲁϥ· Ⲁⲩⲱ ⲡⲉⲧ ⲛⲁⲱⲣ̅ⲕ̅ ⲙ̅",
+      "ⲡⲉϭⲣⲟⲟϭ ⲙ̅ ⲡⲉⲥⲟⲩⲟ· ⲡⲉⲓ ⲧⲱϣ ⲛ̅ ⲟⲩⲱⲧ ⲡⲉⲧ ϣⲟⲟⲡ",
+      "ⲙ̅ ⲙⲟⲟⲩ ⲙ̅ ⲡⲉⲥⲛⲁⲩ· ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ",
+      "ϫⲉ ⲡⲁ ϫⲥ̅ ⲉⲓⲟⲩⲱϣ ⲉ ⲧⲣⲉ ⲕⲧⲁⲙⲟⲓ̈ ⲉ ⲡⲧⲱϣ ⲙ̅",
+      "ⲡⲉⲥⲟⲩⲟ ϫⲉ ⲛ̅ⲧ ⲁⲩϩⲉ ⲉ ⲣⲟϥ ⲧⲱⲛ ϫⲓⲛ ⲛ̅ ϣⲟⲣ̅ⲡ̅",
+      "ϣⲁⲛⲧⲟⲩϫⲟϥ ⲉ ⲡⲕⲁϩ· ⲛⲧⲉ ⲛ̅ⲣⲱⲙⲉ ⲱ̅ⲛϩ̅ ⲉ ⲣⲟϥ·",
+      "ⲡⲉϫⲉ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲛⲁⲓ ϫⲉ ⲥⲱⲧⲙ̅ ⲛ̅ⲧⲁⲧⲁⲙⲟⲕ ⲉ",
+      "ϩⲱⲃ ⲛⲓⲙ ⁛"
+     ]
+    }
+   ],
+   "ours": [
+    "also a year when the water is high, and famine still comes.” He answered me: “You have seen the water. It lies under the feet of the Father. When the Father lifts his feet, the water rises. But if people sin at the time when God is about to bring the water up, he makes its yield low because of their sins, and then it fills only a little. If people keep themselves from sinning, the Father blesses it and its yield grows, through the prayers of Michaēl. If people knew Michaēl’s prayers at the time the water is coming over the land, they would not sin at all. For Michaēl takes the ten thousand times ten thousand angels with him, and they go in to the Father and throw themselves down before him, and they do not get up at all until God sends the water up over the world.”",
+    "I answered the cherub: “I have heard it said that God made the heaven and the earth, and also that God made the water in the beginning.” The cherub said to me: “Listen, and I will tell you everything. Before God made the heaven and the earth, the waters already were, and no one knows how the water was made except God alone. That is why whoever swears falsely by the name of the water will have no forgiveness. And the same holds for whoever swears falsely by the grain of wheat: one and the same rank belongs to both of them.”",
+    "I said to the cherub: “My lord, I want you to tell me about the wheat. Where was it found at first, before it was given to the earth and people lived on it?” The cherub said to me: “Listen, and I will tell you everything.”"
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲓ̅ⲟ ⲛ̅ ⲁⲇⲁⲙ ⲁϥ-",
+      "ⲕⲁⲁϥ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲙ̅ ⲡⲟⲩⲛⲟϥ ⲁϥϩⲱⲛ ⲉ ⲧⲟⲟⲧϥ̅ |",
+      "⟦i⟧Fol. 4b ⲏ̅⟦/i⟧ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ⲛ̅ϯϩⲉ ϫⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ϣⲏⲛ ⲛⲓⲙ ⲉⲧ ϩⲙ̅",
+      "ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲉⲕⲉⲟⲩⲱⲙ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧⲟⲩ ϣⲁⲧ ⲙ̅",
+      "ⲡϣⲏⲛ ⲛ̅ ⲥⲟⲩⲛ̅ ⲡⲡⲉⲧⲛⲁⲛⲟⲩϥ ⲙⲛ̅ ⲡⲡⲉⲑⲟⲟⲩ ⲛ̅ⲛⲉ ⲕ-",
+      "ⲟⲩⲱⲙ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲛⲧϥ̅ ϩⲙ̅ ⲡⲉϩⲟⲟⲩ ⲇⲉ ⲉⲧ ⲕ̅ⲛⲁⲟⲩⲱⲙ",
+      "ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧϥ̅ ϩⲛ̅ ⲟⲩⲙⲟⲩ ⲕⲛⲁⲙⲟⲩ· ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲇⲉ",
+      "ⲁϥⲕⲱϩ ⲉ ⲣⲟϥ ϫⲉ ⲁϥⲛⲁⲩ ⲉ ⲡⲛⲟϭ ⲛ̅ ⲉⲟⲟⲩ ⲉⲧ ⲕⲱⲧⲉ ⲉ",
+      "ⲣⲟϥ· ⲛⲉⲣⲉ ⲡⲣⲏ ⲙⲛ̅ ⲡⲟⲟϩ ⲡⲛⲟϭ ⲥⲛⲁⲩ ⲛ̅ ⲣⲉϥⲣ̅-",
+      "ⲟⲩⲟⲉⲓⲛ ⲛⲏⲩ ⲙ̅ ⲙⲏⲏⲛⲉ ⲉⲩⲟⲩⲱϣⲧ̅ ⲛ̅ ⲁⲇⲁⲙ ⲙ̅ⲡⲁⲧ",
+      "ⲟⲩϣⲁ ⲉϫⲙ̅ ⲡⲕⲁϩ· ⲁϥⲃⲱⲕ ⲛ̅ϭⲓ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲁϥ-",
+      "ⲡⲗⲁⲛⲁ ⲛ̅ ⲁⲇⲁⲙ ⲙⲛ̅ ⲧϥ̅ⲥϩⲓⲙⲉ ϣⲁⲛⲧ ⲟⲩⲛⲟϫⲟⲩ ⲉ",
+      "ⲃⲟⲗ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲛ̅ⲥⲉⲉⲝⲟⲣⲓⲍⲉ ⲙ̅ⲙⲟϥ ⲉ ⲡⲕⲁϩ ⲛ̅",
+      "ⲉⲩⲉⲓⲗⲁⲧ· ⲁϥϣⲱⲡⲉ ϩⲛ̅ ϩⲉⲛⲣⲟⲟⲩϣ ⁛ ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ",
+      "ⲇⲉ ⲧⲏⲣⲟⲩ ⲁϥϩⲕⲟ ⲙ̅ⲡ ϥ̅ϭⲛ̅ ⲧⲣⲟⲫⲏ ⲉ ⲟⲩⲱⲙ ⲛ̅ ⲑⲉ",
+      "⟦i⟧Fol. 5a ⲑ̅⟦/i⟧ ⲛ̅ⲛⲉⲧⲉ ϣⲁⲩⲟⲩⲟⲙⲟⲩ ⲙ̅ ⲙⲏⲏⲛⲉ ϩⲙ̅ ⲡⲡⲁⲣⲁ|ⲇⲓⲥⲟⲥ :",
+      "ⲁϥⲱϣ ⲉ ϩⲣⲁⲓ ⲉ ⲡϫⲥ̅ ϩⲛ̅ ⲟⲩⲗⲩⲡⲏ ⲙ̅ⲛ ⲟⲩⲙ̅ⲕⲁϩ ⲛ̅",
+      "ϩⲏⲧ· ⲁϥϣⲛ̅ϩⲧⲏϥ ϩⲁ ⲣⲟϥ ⲛ̅ϭⲓ ⲡϣⲏⲣⲉ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲁⲅⲁ-",
+      "ⲑⲱⲥ ϫⲉ ⲛ̅ⲧⲟϥ ⲡⲉ ⲛⲧⲁϥϣⲡ̅ ⲧⲱⲱⲣⲉ ⲙ̅ⲙⲟϥ· ⲁϥϣⲁϫⲉ",
+      "ⲙⲛ̅ ⲡϥ̅ⲉⲓⲱⲧ ⲛ̅ ⲁⲅⲁⲑⲟⲥ ⲡϫⲥ̅ ⲛ̅ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲙⲛ̅ ⲛⲉ",
+      "ⲡⲛⲁ̅ ϫⲉ ⲉⲓⲥ ⲡⲣⲱⲙⲉ ⲛⲧ ⲁⲛⲧⲁⲙⲓⲟϥ ⲕⲁⲧⲁ ⲡⲉⲛ ⲉⲓⲛⲉ",
+      "ⲙⲛ̅ ⲧϥ̅ϩⲓⲕⲱⲛ ⲛⲁϥϩⲕⲟ· ⲁⲓϣⲛ̅ϩⲧⲏⲓ ϩⲁ ⲣⲟϥ ⲱ ⲡⲁ ⲉⲓⲱⲧ",
+      "ⲉϣⲱⲡⲉ ⲇⲉ ⲡⲉⲧ ⲉϩⲛⲁϩ ⲡⲉ ⲙ̅ⲡⲣ̅ ⲕⲁⲁϥ ⲉ ⲙⲟⲩ ϩⲁ",
+      "ⲡⲉⲕϩⲟ· ⲛ̅ϯϩⲉ ⲇⲉ ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲡⲉⲓⲱⲧ ⲛ̅ ⲧⲙⲛ̅ⲧ̅-",
+      "ϣⲁⲛϩⲧⲏϥ· ⲡⲉϫⲁϥ ⲙ̅ ⲡϥ̅ϣⲏⲣⲉ ⲙ̅ ⲙⲉⲣⲓⲧ ϫⲉ ⲉϣϫⲉ",
+      "ⲁⲕϣⲛ̅ϩⲧⲏⲕ ϩⲁ ⲡⲣⲱⲙⲉ ⲛ̅ⲧ ⲁⲛⲧⲁⲙⲓⲟϥ ⲉ ⲁϥⲕⲱ ⲛ̅",
+      "ⲥⲱϥ ⲛ̅ ⲧⲛ̅ⲧⲟⲗⲏ· ⲃⲱⲕ ⲛⲅ̅ϯ ⲛⲁϥ ⲛ̅ ⲧⲕ̅ⲥⲁⲣⲝ̅ ⲛϥ̅ⲟⲩⲟⲙⲥ̅",
+      "ϫⲉ ⲛ̅ⲧⲟⲕ ⲡⲉ ⲛⲧⲁⲕϣⲡ̅ ⲧⲱⲱⲣⲉ ⲙ̅ⲙⲟϥ ⁛—",
+      "Ⲁϥⲟⲩⲱϣ̅ⲃ̅ ⲛ̅ϭⲓ ⲡϣⲏⲣⲉ ⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲁⲅⲁⲑⲱⲥ ⲡⲉϫⲁϥ ⲙ̅",
+      "⟦i⟧Fol. 5b ⲓ̅⟦/i⟧ ⲡⲉϥⲉⲓⲱⲧ ϫⲉ ⲡⲉⲕϣⲁϫⲉ | ⲥⲙⲁⲙⲁⲁⲧ· ⲡⲉ ⲛⲧ ⲁⲕϫⲟⲟϥ",
+      "ⲛⲁⲓ ϯⲛⲁⲁϥ· ⲁϥⲉⲓ ⲉ ⲃⲟⲗ ⲛ̅ϭⲓ ⲡϣⲏⲣⲉ ⲙ̅ ⲙⲉⲣⲓⲧ ⲛ̅",
+      "ⲛⲁϩⲣ̅ⲙ̅ ⲡⲉϥⲉⲓⲱⲧ ⲛ̅ ⲁⲅⲁⲑⲱⲥ· ⲁϥϫⲓ ⲛ̅ ⲟⲩⲕⲟⲩⲓ ϩⲙ̅",
+      "ⲡⲉϥⲥⲡⲓⲣ ⲛ̅ ⲟⲩⲛⲁⲙ ϩⲛ̅ ⲧϥ̅ⲥⲁⲣⲝ̅ ⲛ̅ ⲛⲟⲩⲧⲉ· ⲁϥ-",
+      "ⲥⲉϩⲥⲱϩ̅ⲥ̅ ⲁϥⲉⲓⲛⲉ ⲙ̅ⲙⲟⲥ ϣⲁ ⲡⲉϥⲉⲓⲱⲧ ⲉⲧ ⲟⲩⲁⲁⲃ·"
+     ]
+    }
+   ],
+   "ours": [
+    "“When God made Adam, he put him in the paradise of joy and gave him this command: ‘From every tree in the paradise you may eat, except the tree of knowing good and evil. Do not eat from it. On the day you eat from it, you will surely die.’",
+    "“But the devil was jealous of him, because he saw the great glory around him. The sun and the moon, the two great lights, came every day to bow down to Adam before they rose over the earth. So the devil went and led Adam and his wife astray, until they were thrown out of paradise and banished to the land of Havilah, and he fell into troubles.",
+    "“After all this he was hungry, and he could not find food to eat like what they used to eat every day in paradise. He cried out to the Lord in grief and heaviness of heart. The Son of Goodness had pity on him, for he was the one who had stood surety for him. He spoke with his good Father, the Lord of the angels and the spirits: ‘The man we made after our likeness and our image is hungry. I have pity on him, my Father. If it is your will, do not let him die before your face.’",
+    "“Then the Father of compassion answered his beloved Son: ‘If you have pity on the man we made, who neglected the commandment, go and give him your flesh, and let him eat it, for you are the one who stood surety for him.’ The Son of Goodness answered his Father: ‘Your word is blessed. What you have told me, I will do.’",
+    "“The beloved Son came out from before his good Father. He took a little from his right side, from his divine flesh, rubbed it down, and brought it to his holy Father."
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉϫⲉ ⲡϥ̅ⲉⲓⲱⲧ ⲛⲁϥ ϫⲉ ⲟⲩ ⲧⲉ ⲧⲁⲓ· ⲡⲉϫⲁϥ ϫⲉ ⲧⲁⲓ",
+      "ⲧⲉ ⲧⲁ ⲥⲁⲣ̅ⲝ̅ ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧⲁⲕϫⲟⲟⲥ ⲛⲁⲓ· ⲁϥⲟⲩⲱϣⲃ̅",
+      "ⲛ̅ϭⲓ ⲡⲉϥⲉⲓⲱⲧ ϫⲉ ⲉϩⲉ ⲡⲁ ϣⲏⲣⲉ ϭⲱ ⲛ̅ⲧⲁϯ ⲛⲁⲕ ⲉ ⲃⲟⲗ",
+      "ϩⲙ̅ ⲡⲁ ⲥⲱⲙⲁ ⲛ̅ ⲁⲟⲣⲁⲧⲟⲥ·",
+      "Ⲁ ⲡⲉϥⲉⲓⲱⲧ ϩⲱⲱϥ ϫⲓ ⲛⲁϥ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲉϥⲥⲱⲙⲁ",
+      "ⲁϥⲁⲁⲥ ⲛ̅ ⲟⲩⲃⲗ̅ⲃⲓⲗⲉ ⲛ̅ ⲥⲟⲩⲟ ⲁϥⲉⲓⲛⲉ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲉ-",
+      "ⲥⲫⲣⲁⲅⲓⲥ ⲛ̅ ⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲁϥⲧⲱⲱⲃⲉ ⲛ ⲛⲓⲁⲓⲱⲛ ⲙ̅ ⲡⲟⲩⲟⲉⲓⲛ",
+      "ⲛ̅ ϩⲏⲧⲥ̅ ⲁϥⲧⲱⲱⲃⲉ ⲛ̅ ⲧⲃⲗ̅ⲃⲓⲗⲉ ⲛ̅ ⲥⲟⲩⲟ ⲉ ⲧⲉⲥⲙⲏⲏⲧⲉ·",
+      "Ⲡⲉϫⲁϥ ⲙ̅ ⲡⲉϥϣⲏⲣⲉ ⲙ̅ ⲙⲉⲣⲓⲧ ϫⲉ ϫⲓ ⲧⲁⲓ ⲛⲅ̅ | ⲧⲁⲁⲥ ⟦i⟧Fol. 6a ⲓ̅ⲁ̅⟦/i⟧",
+      "ⲙ̅ ⲙⲓⲭⲁⲏⲗ ⲡⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ⲛϥ̅ⲧⲁⲁⲥ ⲛ̅ ⲁⲇⲁⲙ ⲛϥ̅-",
+      "ϫⲟⲟⲥ ⲧⲁⲣⲉϥⲱⲛϩ̅ ⲉ ⲣⲟⲥ ⲙⲛ̅ ⲛⲉϥϣⲏⲣⲉ· ⲁⲩⲱ",
+      "ⲛϥ̅ⲧⲥⲁⲃⲟϥ ⲉⲧϭⲓⲛϫⲟⲟⲥ ⲙⲛ̅ ⲧϭⲓⲛⲟⲗⲥ̅· ⲓⲥ̅ ⲇⲉ ⲁϥ-",
+      "ⲙⲟⲩⲧⲉ ⲉ ⲙⲓⲭⲁⲏⲗ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ϫⲓ ⲧⲁⲓ ⲛⲅ̅ ⲧⲁⲁⲥ",
+      "ⲛ̅ ⲁⲇⲁⲙ ⲧⲁⲣϥ̅ⲱⲛϩ̅ ⲉ ⲣⲟⲥ ⲙⲛ̅ ⲛϥ̅ϣⲏⲣⲉ ⲧⲏⲣⲟⲩ·",
+      "ⲁϥⲉⲓ ϣⲁ ⲁⲇⲁⲙ ⲛ̅ϭⲓ ⲙⲓⲭⲁⲏⲗ ⲉϥϩⲓ̈ϫⲙ̅ ⲡⲓⲟⲣⲇⲁⲛⲏⲥ",
+      "ⲉ ⲡⲉϥϣⲙⲟⲩⲛ ⲡⲉ ⲙ̅ⲡϥ̅ ⲟⲩⲱⲙ ⲉϥⲱϣ ⲉ ϩⲣⲁⲓ ⲉ ⲡϫⲥ̅·",
+      "ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̅ϭⲓ ⲙⲓⲭⲁⲏⲗ ϫⲉ ϯⲣⲏⲛⲏ ⲛⲁⲕ· ⲁ ⲡϫⲥ̅",
+      "ⲥⲱⲧⲙ̅ ⲉ ⲡⲕ̅ϣⲗⲏⲗ ⲁϥϫⲟⲟⲩ ϣⲁ ⲣⲟⲕ ⲙ̅ ⲡⲉϭⲣⲟⲟϭ",
+      "ⲛ̅ ϫⲟ ⁛— ⲛ̅ ⲧⲉⲣⲉ ⲁⲇⲁⲙ ⲇⲉ ⲥⲱⲧⲙ̅ ⲉ ⲛⲁⲓ̈ ⲛ̅ ⲧⲟⲟⲧϥ̅ ⲙ̅",
+      "ⲙⲓⲭⲁⲏⲗ ⲁ ⲡϥ̅ⲥⲱⲙⲁ ϭⲙ̅ϭⲟⲙ ⲁϥⲉⲓ ⲉ ϩⲣⲁⲓ ϩⲙ̅",
+      "ⲡⲙⲟⲟⲩ ⲁϥⲛⲟϫϥ̅ ϩⲁ ⲛⲟⲩⲣⲏⲏⲧⲉ ⲙ ⲙⲓⲭⲁⲏⲗ ⲁⲩⲱ",
+      "ⲁϥϯ ⲛⲁϥ ⲙ̅ ⲡⲉϭⲣⲟⲟϭ ⲉϥⲧⲟⲟⲃⲉ· ⲁϥⲧⲥⲁⲃⲟϥ ⲉⲧ|ϭⲓⲛ- ⟦i⟧Fol. 6b ⲓ̅ⲃ̅⟦/i⟧",
+      "ϫⲟⲟϥ ⲙⲛ̅ ⲧϭⲓⲛⲟⲗϥ̅ ⲁϥⲃⲱⲕ ⲉ ϩⲣⲁⲓ ⲉ ⲙ̅ ⲡⲏⲩⲉ ϩⲛ̅",
+      "ⲟⲩⲉⲟⲟⲩ·",
+      "Ⲡⲙⲟⲟⲩ ϭⲉ ⲙⲛ̅ ⲡⲉⲥⲟⲩⲟ ⲙⲛ̅ ⲡⲉϭⲣⲟⲟϭ ⲁⲩⲱ ⲡⲉ-",
+      "ⲑⲣⲟⲛⲟⲥ ⲙ̅ ⲡⲉⲓⲱⲧ ⲡⲉⲓ ⲧⲱϣ ⲛ̅ ⲟⲩⲱⲧ ⲡⲉⲧ ϣⲟⲟⲡ ⲙ̅",
+      "ⲙⲟⲟⲩ ⲁⲩⲱ ϩⲉⲛϩⲓⲥⲟⲛ ⲛⲉ ⲙⲛ̅ ⲡϣⲏⲣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲁⲛⲟⲕ ⲇⲉ ⲓ̅ⲱ̅ⲥ̅ ⲁⲓⲛⲁⲩ ⲁⲩⲱ ⲁⲓⲣⲁϣⲉ ⲛ̅ ⲧⲉⲣ ⲉⲓ̅ⲥⲱⲧⲙ̅",
+      "ⲉ ⲛⲁⲓ· ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲁϥⲧⲁⲗⲟⲓ ⲉϫⲛ̅ ⲛϥ̅-",
+      "ⲧⲛϩ̅ ⲛ̅ ⲟⲩⲟⲉⲓⲛ ⲛ̅ϭⲓ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲁϥϫⲓⲧ ⲉ ⲧⲙⲉϩ",
+      "ⲥⲁϣϥ̅ ⲙ̅ ⲡⲉ· ⲁⲓⲛⲁⲩ ⲉ ϩⲉⲛⲛⲟϭ ⲛ̅ϣⲡⲏⲣⲉ ϩⲙ̅ ⲡⲙⲁ",
+      "ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲁⲓⲛⲁⲩ ⲛ̅ⲧⲁⲝⲓⲥ ⲧⲏⲣⲟⲩ ⲛ̅ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ·",
+      "ⲧϣⲟⲣⲡ̅ ⲛ̅ ⲧⲁⲝⲓⲥ ⲛ̅ⲥⲉⲣⲁⲫⲉⲓⲛ ⲛⲉⲧϩⲱⲃⲥ̅ ⲉ ⲡⲉⲓⲱⲧ ⲉⲣⲉ",
+      "ϩⲉⲛϣⲟⲩⲣⲏ ⲛ̅ ⲛⲟⲩⲃ ⲛ̅ ⲧⲟⲟⲧⲟⲩ ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "“His Father said to him: ‘What is this?’ He said: ‘This is my flesh, as you told me.’ His Father answered: ‘Yes, my son. Wait, and I will give you something from my invisible body.’ Then his Father too took from his own body and made it into a grain of wheat. He brought out the seal of light with which he had sealed the aeons of light, and sealed the grain of wheat down its middle. He said to his beloved Son: ‘Take this and give it to Michaēl the archangel. Let him give it to Adam and tell him: Live by this, you and your children. And let him teach him how to sow and how to reap.’",
+    "“Iēsous called Michaēl and said to him: ‘Take this and give it to Adam, so that he and all his children may live by it.’ Michaēl came to Adam, who was on the Iordanēs (Jordan). It was his eighth day without food, and he was crying out to the Lord. Michaēl said to him: ‘Peace to you. The Lord has heard your prayer and has sent you seed for sowing.’ When Adam heard this from Michaēl, his body grew strong. He came up out of the water and threw himself at Michaēl’s feet, and Michaēl gave him the sealed seed. He taught him how to sow it and how to reap it, and went back up to the heavens in glory.",
+    "“So the water, and the wheat, and the seed, and the throne of the Father are of one rank, and they are equal with the Son of God.”",
+    "And I, Iōhannēs, saw this, and I rejoiced when I heard it. After this the cherub lifted me onto his wing of light and carried me to the seventh heaven. I saw great wonders in that place. I saw all the ranks of the angels. The first rank are the seraphim, who cover the Father. They hold golden censers in their hands and say:"
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁⲗⲗⲏⲗⲟⲩⲓⲁ· ⲧⲙⲉϩ ⲥⲛ̅ⲧⲉ ⲛ̅ ⲧⲁⲝⲓⲥ ⲉⲣⲉ ϩⲉⲛⲫⲩⲁⲗⲏ |",
+      "⟦i⟧Fol. 7a ⲓ̅ⲅ̅⟦/i⟧ ⲛ̅ ⲛⲟⲩⲃ ⲛ̅ ⲧⲟⲟⲧⲟⲩ ⲉⲩⲙⲉϩ ⲛ̅ ⲉⲓⲱⲧⲉ ⲉⲩⲡⲱϩⲧ̅ ⲙ̅ⲙⲟⲟⲩ",
+      "ⲉϫⲛ̅ ⲛ̅ ⲥⲱϣⲉ· ⲙⲓⲭⲁⲏⲗ ⲡⲉ ⲡⲛⲟϭ ⲉⲧ ϩⲓ ϫⲱⲟⲩ ⲉϥ-",
+      "ⲧⲱϣ ⲙ̅ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲉ ⲡⲉϥϩⲱⲃ·",
+      "Ⲕⲉ ⲛⲟϭ ⲛ̅ ϣⲡⲏⲣⲉ ⲁⲓⲛⲁⲩ ⲉ ⲣⲟⲥ· ⲁⲛⲟⲕ ⲓ̅ⲱ̅ⲥ̅ ⲛ̅",
+      "ⲧⲉⲣⲉ ⲓⲛⲁⲩ ⲉ ⲛⲁⲅⲅⲉⲗⲟⲥ ⲉⲩⲧⲏϣ ⲉ ⲛⲉⲩⲧⲁⲝⲓⲥ ⲧⲏⲣⲟⲩ",
+      "ⲁⲓϩⲉ ⲉ ⲡⲣⲁⲛ ⲙ̅ ⲙⲓⲭⲁⲏⲗ ⲉϥⲥⲏϩ ⲉϫⲛ̅ ⲛⲉⲩϩⲃ̅ⲥⲟⲟⲩⲉ",
+      "ⲧⲏⲣⲟⲩ ⲉⲩⲱϣ ⲙ̅ⲙⲟϥ ⲛ̅ ⲛⲁⲩ ⲛⲓⲙ ⁛— ⲁⲓⲟⲩⲱϣⲃ̅ ⲡⲉϫⲁⲓ",
+      "ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲡⲱⲥ ⲉⲣⲉ ⲡⲣⲁⲛ ⲙ̅ ⲙⲓⲭⲁⲏⲗ",
+      "ⲥⲏϩ ⲉϫⲛ̅ ⲛⲉⲩϩⲃ̅ⲥⲟⲟⲩⲉ ⲉⲩⲱϣ ⲙ̅ⲙⲟϥ· ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ",
+      "ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲙⲉⲣⲉ ⲁⲅⲅⲉⲗⲟⲥ ⲉⲓ",
+      "ⲉϫⲙ̅ ⲡⲕⲁϩ ⲉⲓ ⲙⲏ ⲧⲉⲓ ⲉⲣⲉ ⲡⲣⲁⲛ ⲙ̅ ⲙⲓⲭⲁⲏⲗ ⲥⲏϩ",
+      "ⲉϫⲛ̅ ⲛⲉⲩϩⲃ̅ⲥⲟⲟⲩⲉ· ⲉ ⲧⲃⲉ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ϫⲉ ⲛ̅ ⲛϥ̅ⲡⲗⲁⲛⲁ",
+      "ⲙ̅ⲙⲟⲟⲩ·",
+      "⟦i⟧Fol. 7b ⲓ̅ⲇ̅⟦/i⟧ Ⲙⲛ̅ⲛ̅ⲥⲁ ⲛⲁⲓ ⲇⲉ ⲁⲓⲛⲁⲩ ⲉⲩ ⲡⲩⲅⲏ ⲙ̅ ⲙⲟⲟⲩ | ⲛⲟϭ",
+      "ⲉⲥⲟⲩⲟⲃϣ̅ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲭⲓⲱⲛ ϩⲱⲥ ⲛ̅ⲧⲁϫⲟⲟⲥ ϫⲉ ⲟⲩⲉ-",
+      "ⲣⲱⲧⲉ ⲡⲉ ⲡⲉⲥⲙⲟⲟⲩ ⲉⲣⲉ ⲟⲩⲁⲅⲅⲉⲗⲟⲥ ⲁϩ ⲉ ⲣⲁⲧϥ̅",
+      "ϩⲓ ϫⲱⲥ· ⲉⲣⲉ ⲛϥ̅ⲧⲛϩ̅ ⲟⲙⲥ̅ ϩⲙ̅ ⲡⲙⲟⲟⲩ· ⲁⲩⲱ ⲛⲉⲣⲉ",
+      "ⲡⲕⲱⲧⲉ ⲛ̅ ⲧⲡⲩⲅⲏ ⲣⲏⲧ ⲛ̅ ϣⲏⲛ ⲉⲩⲟⲧⲡ̅ ⲕⲁⲣⲡⲟⲥ ⲉⲩ",
+      "ⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲙ̅ ⲙⲓⲛⲉ ϩⲓⲱⲟⲩ· ⲉⲣⲉ ⲧⲉⲓ ⲡⲩⲅⲏ ⲧⲛ̅ⲧⲱⲛ",
+      "ⲉ ⲑⲁⲗⲁⲥⲥⲁ ⲁⲩⲱ ϣⲏⲛ ⲛⲓⲙ ⲉⲧ ϩⲓ ϫⲱⲥ ⲉⲩⲟ ⲛ̅ ⲟⲩ-",
+      "ⲕⲗⲁⲇⲟⲥ ⲛ̅ ⲟⲩⲱⲧ ϣⲁ ⲡⲉⲩϫⲱⲕ· ⲕⲉ ⲛⲟϭ ⲛ ϣⲡⲏⲣⲉ",
+      "ⲁⲓⲛⲁⲩ ⲉ ⲣⲟⲥ ⲁⲛⲟⲕ ⲓ̅ⲱ̅ⲥ̅· ⲁⲓⲛⲁⲩ ⲉ ⲧⲛⲟⲩⲛⲉ ⲛ̅ ⲛ̅ϣⲏⲛ·",
+      "ⲛ̅ⲧⲟⲥ ⲉⲧ ⲧⲁⲩⲉ ⲙⲟⲟⲩ ⲉ ⲃⲟⲗ ⲉ ⲧⲡⲩⲅⲏ· Ⲡⲉϫⲁⲓ ⲙ̅",
+      "ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲡϫⲥ̅ ⲙⲁⲧⲁⲙⲟⲓ ⲉ ⲡⲧⲱϣ ⲛ̅ ϯⲡⲩⲅⲏ",
+      "ⲙ̅ⲙⲟⲟⲩ ⲉⲧ ⲟⲩⲟⲃϣ̅ ⲛ̅ϯϩⲉ· ⲉⲣⲉ ⲡⲉⲓ ⲁⲅⲅⲉⲗⲟⲥ ϩⲓ",
+      "ϫⲱⲥ· ⲡⲉϫⲉ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲛⲁⲓ ϫⲉ ⲧⲁⲓ ⲉⲧ ⲧⲁⲩⲉ",
+      "⟦i⟧Fol. 8a ⲓ̅ⲉ̅⟦/i⟧ ⲉⲓⲱⲧ ⲉϫⲙ̅ | ⲡⲕⲁϩ· ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲡⲱⲥ ⲡⲉⲓ ⲁⲅⲅⲉⲗⲟⲥ",
+      "ⲉⲧ ϩⲓ̅ ϫⲱⲥ· ⲉⲣⲉ ⲛϥ̅ⲧⲛϩ̅ ⲟⲙⲥ̅ ⲉ ⲣⲟⲥ ⲛ̅ ⲛⲁⲩ ⲛⲓⲙ·",
+      "ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲁⲕⲛⲁⲩ ⲉ ⲡⲉⲓ ⲁⲅⲅⲉⲗⲟⲥ ⲡⲉϥϩⲱⲃ ⲡⲉ ⲡⲁⲓ",
+      "ⲛ̅ ⲛⲁⲩ ⲛⲓⲙ ⲉⲣⲉ ⲧⲥⲁⲗⲡⲓⲅⲝ̅ ⲛⲁⲥⲩⲙⲁⲛⲉ ϣⲁϥⲧⲱⲟⲩⲛ",
+      "ⲉ ϩⲣⲁⲓ ⲛϥ̅ⲕⲓⲙ ⲛ̅ ⲛⲉϥⲧⲛϩ̅ ⲉⲧ ⲙⲉϩ ⲛ̅ ⲉⲓⲱⲧⲉ ⲛϥ̅ⲛⲟϫⲟⲩ",
+      "ⲉ ⲙ̅ ⲡⲏⲩⲉ· ⲛ̅ⲧⲉ ⲙ̅ ⲡⲏⲩⲉ ⲟⲩⲱⲛ ⲛ̅ⲥⲁ ⲛⲉⲩⲉⲣⲉⲩ ⲛ̅ⲧⲉ-",
+      "ϯⲱⲧⲉ ϣⲟⲩⲟ ⲉϫⲙ̅ ⲡⲕⲁϩ ⁛— ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ"
+     ]
+    }
+   ],
+   "ours": [
+    "“Alleluia.” The second rank hold golden bowls in their hands, full of dew, which they pour out on the fields. Michaēl is the great one over them, sending each one to his work.",
+    "I, Iōhannēs, saw another great wonder. When I saw the angels drawn up in all their ranks, I found Michaēl’s name written on all their garments, and they call on it at all times. I answered the cherub: “Why is Michaēl’s name written on their garments, and why do they call on it?” The cherub answered: “No angel comes down to the earth unless Michaēl’s name is written on his garments, because of the devil, so that he cannot lead them astray.”",
+    "After this I saw a great spring of water, as white as snow. I might say its water was milk. An angel stood over it, with his wings spread over the water. Around the spring were trees, loaded with every kind of fruit. The spring was like a sea, and all the trees over it were like a single branch, right to their tips. And I, Iōhannēs, saw another great wonder: the root of the trees, which is what sends water out into the spring.",
+    "I said to the cherub: “Lord, tell me the rank of this spring of water that is so white, with this angel over it.” The cherub said to me: “This is what sends the dew upon the earth.” I said to him: “Why does this angel stand over it with his wings spread all the time?” He said to me: “You have seen this angel. This is his work. Whenever the trumpet sounds, he rises up and shakes his wings, which are full of dew, and throws it up to the heavens. The heavens open one after another, and the dew pours down on the earth.” I said to the cherub:"
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϫⲉ ⲛ̅ ⲁϣ ⲛ̅ ϩⲉ ⲉⲣⲉ ⲧⲉⲓ ⲥⲁϣϥ̅ ⲙ̅ ⲡⲉ ⲛⲁⲟⲩⲱⲛ ⲛ̅ⲥⲁ",
+      "ⲛⲉⲩⲉⲣⲏⲩ ⲛ̅ⲧⲉ ϯⲱⲧⲉ ϣⲟⲩⲟ ⲉϫⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⁛— ⲁϥ-",
+      "ⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲥⲱⲧⲙ̅ ⲛ̅ⲧⲁⲧⲁⲙⲟⲕ ⲉ",
+      "ϩⲱⲃ ⲛⲓⲙ· ⲟⲩⲛ̅ ⲥⲁϣϥⲉ ⲛ̅ ⲥⲁⲗⲡⲓⲅⲝ̅ ⲧⲏϣ ⲉϫⲛ̅ ϯⲱⲧⲉ",
+      "ⲉϣⲁⲩⲥⲏⲙⲁⲛⲉ ⲧⲏⲣⲟⲩ ⲙ̅ⲡⲁⲧ ⲉⲥⲉⲓ ⲉϫⲙ̅ ⲡⲕⲁϩ· | ⲣϣⲁⲛ ⟦i⟧Fol. 8b ⲓ̅ⲋ̅⟦/i⟧",
+      "ⲧϣⲟⲣⲡ̅ ⲛ̅ ⲥⲁⲗⲡⲓ̈ⲅⲝ̅ ⲥⲏⲙⲁⲛⲉ ⲙⲛ̅ ⲧⲙⲉϩ ⲥⲛ̅ⲧⲉ· ϣⲁ",
+      "ϩⲟⲩⲛ ⲉ ⲧⲙⲉϩ ⲥⲁϣϥⲉ· ⲉⲣⲉ ϯⲱⲧⲉ ⲡⲏⲧ ⲛ̅ⲥⲁ ⲡⲉϩⲣⲟⲟⲩ",
+      "ϩⲛ̅ ⲟⲩⲡⲉ ⲉⲩⲡⲉ· ⲧⲙⲉϩ ⲥⲁϣϥⲉ ⲛ̅ ⲥⲁⲗⲡⲓⲅⲝ̅ ⲧⲁ ⲙⲓⲭⲁⲏⲗ",
+      "ⲧⲉ ⲉϥϣⲁⲛⲥⲁⲗⲡⲓⲍⲉ ⲛ̅ϭⲓ ⲙⲓⲭⲁⲏⲗ· ϣⲁⲣⲉ ⲧⲉⲓⲱⲧⲉ",
+      "ⲡⲱⲧ ⲛ̅ⲧⲉ ⲛ̅ⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲥⲁϩⲱⲟⲩ ⲉ ⲃⲟⲗ ϣⲁⲛⲧ",
+      "ⲉⲥⲉⲓ ⲉϫⲙ̅ ⲡⲕⲁϩ ⲛ̅ⲧⲉ ⲛ̅ⲕⲁⲣⲡⲟⲥ ⲧⲏⲣⲟⲩ ⲁϣⲁⲓ· ⲉⲛ",
+      "ϩⲟⲥⲟⲛ ⲇⲉ ⲉⲓⲣ̅ ϣⲡⲏⲣⲉ ⲁⲓⲛⲁⲩ ⲉ ⲕⲉ ⲁⲅⲅⲉⲗⲟⲥ ⲉϥⲛⲏⲩ",
+      "ⲙ̅ ⲡⲟⲩⲉ ϩⲛ̅ ⲟⲩⲟⲣⲅⲏ ⲁϥⲁϩ ⲉ ⲣⲁⲧϥ̅ ϩⲓϫⲛ̅ ⲧⲡⲩⲅⲏ ⲉⲧ",
+      "ⲙⲏϩ ⲛ̅ ⲉⲓⲱⲧⲉ· ⲁϥⲣⲓⲙⲉ ⲁ ⲛϥ̅ⲃⲁⲗ ϣⲟⲩⲟ ⲥⲛⲟϥ ⲉ",
+      "ⲡⲉⲥⲏⲧ ⲉ ⲧⲡⲩⲅⲏ ⲉⲧ ⲙⲉϩ ⲛ̅ ⲉⲓⲱⲧⲉ· ⲛϥ̅ⲙⲉϩ ⲅⲁⲣ ⲛ̅",
+      "ⲟⲣⲅⲏ ⲉ ϩⲟⲩⲛ ⲉ ⲧⲙⲛ̅ⲧ̅ⲣⲱⲙⲉ ⲧⲏⲣ̅ⲥ̅· ⲁ ⲡⲙⲁ ⲧⲏⲣϥ̅",
+      "ϣⲧⲟⲣ|ⲧⲣ̅ ϩⲛ̅ ⲧϥ̅ϭⲓⲛ ⲁϩ ⲉ ⲣⲁⲧϥ̅· ⟦i⟧Fol. 9a ⲓ̅ⲍ̅⟦/i⟧",
+      "Ⲁ ⲙⲡⲏⲩⲉ ⲟⲩⲱⲛ ⲛ̅ⲥⲁ ⲡⲉⲓ ⲥⲁ· ⲙⲛ̅ ⲡⲁⲓ· ⲁⲓⲛⲁⲩ",
+      "ⲉⲩⲛⲟϭ ⲛ̅ ⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ ϫⲱⲱⲣⲉ ⲁϥⲉⲓ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲙ̅",
+      "ⲡⲏⲩⲉ ⲉⲩⲙⲟⲩⲧⲉ ⲉ ⲡϥ̅ⲣⲁⲛ ϫⲉ ⲙⲓ̅ⲭⲁⲏⲗ· ⲉϥⲙⲏⲣ ⲛ̅",
+      "ⲟⲩⲙⲟϫⲕϥ̅ ⲛ̅ ⲛⲟⲩⲃ ⲉϫⲛ̅ ⲧϥ̅ϯⲡⲉ· Ⲉⲣⲉ ⲟⲩⲥⲫⲟⲛⲅⲟⲥ",
+      "ϩⲛ̅ ⲧⲉϥϭⲓϫ ⲁϥⲱⲗ ⲛ̅ ⲛ̅ⲣⲙ̅ⲉⲓⲟⲟⲩⲉ ⲧⲏⲣⲟⲩ ⲙ̅ ⲡⲁⲅⲅⲉ-",
+      "ⲗⲟⲥ ⲛ̅ ⲧⲟⲣⲅⲏ· ⲁϥⲧⲟϭⲛϥ̅ ⲉ ⲡⲟⲩⲉ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ",
+      "ⲥⲁϩⲱⲕ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲩⲡⲩⲅⲏ· ⲡⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ ⲧⲟⲣⲅⲏ",
+      "ⲉⲕⲟⲩⲱϣ ⲉ ⲉⲓⲛⲉ ⲙ̅ ⲡϩⲉⲃⲱⲱⲛ ⲉϫⲙ̅ ⲡⲕⲁϩ· ⲡⲉϫⲁⲓ ⲙ̅",
+      "ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲡⲁ ϫⲥ̅ ⲙⲁⲧⲁⲙⲟⲓ ⲉ ⲡⲧⲱϣ ⲙ̅ ⲡⲁⲅ-",
+      "ⲅⲉⲗⲟⲥ ⲛ̅ ⲧⲟⲣⲅⲏ ⲡⲁⲓ ⲛ̅ⲧⲁ ⲛϥ̅ⲃⲁⲗ ⲧⲁⲩⲉ ⲥⲛⲟϥ ⲉ ⲃⲟⲗ",
+      "ⲉ ⲧⲡⲩⲅⲏ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲕⲛⲁⲩ ⲉ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲛ̅",
+      "ⲧⲟⲣⲅⲏ ⲛ̅ⲧⲟϥ ⲡⲉ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡϩⲉⲃⲱⲱⲛ· ⲉⲛⲉ ⲛ |",
+      "ⲧⲁ ⲙⲓ̈ⲭⲁⲏⲗ· Ⲁⲛⲉⲭⲉ ⲉϥⲱⲧⲉ ⲛ̅ ⲛϥ̅ⲣⲙ̅ⲉⲓⲟⲟⲩⲉ· ⟦i⟧Fol. 9b ⲓ̅ⲏ̅⟦/i⟧",
+      "ⲉ ⲛⲉ ⲛⲧⲁϥⲕⲁⲁⲩ ⲛ̅ⲥⲉⲃⲱⲕ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲧⲡⲩⲅⲏ ⲛ̅ⲥⲉⲧⲱϣ",
+      "ⲙⲛ̅ ϯⲱⲧⲉ ⲉⲧⲃⲏⲕ ⲉ ⲡⲉⲥⲏⲧ ⲉϫⲙ̅ ⲡⲕⲁϩ ⲛ̅ⲧⲉ ⲡϣⲟⲉⲓϣ",
+      "ⲙⲛ̅ ⲡⲡⲏⲣ̅ϣ̅ ϣⲱⲡⲉ ⲛ̅ⲧⲉ ⲡⲕⲁϩ ⲣ̅ ϩⲉⲃⲱⲱⲛ·",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲓ ⲟⲛ ϫⲉ ⲟⲩⲛ̅ ϩⲙⲉ ⲛ̅ ⲗⲉⲅⲉⲱⲛ ⲉⲩⲉⲓⲣⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "“How do these seven heavens open one after another, so that the dew pours down on the world?” The cherub answered: “Listen, and I will tell you everything. Seven trumpets are set over the dew, and all of them sound before it comes upon the earth. When the first trumpet sounds, and the second, and so on to the seventh, the dew runs down after the sound from heaven to heaven. The seventh trumpet is Michaēl’s. When Michaēl sounds it, the dew runs, and all the rulers step aside until it reaches the earth, and all the crops grow.”",
+    "While I was marveling, I saw another angel coming from far away in anger. He stood over the spring full of dew and wept, and his eyes poured blood down into the spring full of dew, for he was full of anger against the whole human race. The whole place was shaken when he stood there.",
+    "The heavens opened this way and that, and I saw a great, strong angel come out of the heavens, whose name is Michaēl, with a golden belt around his waist. He had a sponge in his hand. He wiped away all the tears of the angel of wrath and drove him far off, saying: “Get away from the spring, angel of wrath, you who want to bring famine on the earth.”",
+    "I said to the cherub: “My lord, tell me the rank of the angel of wrath, whose eyes poured blood into the spring.” He said to me: “You have seen the angel of wrath. He is the angel of famine. If Michaēl had let him pour out his tears, and had left them to go down into the spring and mix with the dew that comes down on the earth, then sickness and strife would come, and the land would suffer famine.” He also said to me: “There are forty legions, ten thousand angels to each legion,"
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ ⲟⲩⲧⲃⲁ ⲉ ⲧⲗⲉⲅⲉⲱⲛ ⲛⲉⲩϩⲩⲙⲛⲉⲩⲉ ϩⲁ ϫⲱⲥ ⲛ̅ ⲧⲉⲓⲱⲧⲉ",
+      "ϣⲁⲛⲧ ⲉⲥⲉⲓ ⲉϫⲙ̅ ⲡⲕⲁϩ· ⲉⲙⲛ̅ ϫⲃⲓⲛ ⲛ̅ ϩⲏⲧⲥ̅· ⲙⲛ̅ⲛ̅ⲥⲁ",
+      "ⲛⲁⲓ̈ Ⲁϥⲉⲓⲛⲉ ⲙ̅ⲙⲟⲓ ⲉ ⲡⲕⲁϩ ⲛ̅ ⲉⲇⲉⲙ· ⲁϥⲧⲁⲗⲟⲓ ⲉϫⲛ̅",
+      "ⲛⲉϥⲧⲛϩ̅ ⲛ̅ ⲟⲩⲟⲉⲓⲛ ⲁϥⲉⲓⲛⲉ ⲙ̅ⲙⲟⲓ ϣⲁ ⲙ̅ ⲙⲁ ⲛ̅ ϣⲁ",
+      "ⲙ̅ ⲡⲣⲏ ϩⲁϩⲧⲛ̅ ⲧⲡⲩⲅⲏ ⲉⲧ ϯ ⲙⲟⲟⲩ ⲉ ⲡϥ̅ⲧⲟⲟⲩ ⲛ̅ ⲉⲓⲉⲣⲟ·",
+      "ⲫⲓⲥⲱ̅ⲛ· ⲙⲛ̅ ϯⲅⲣⲓⲥ· ⲅⲏⲱ̅ⲛ ⲙⲛ̅ ⲡⲉⲩⲫⲣⲁⲧⲏⲥ· ⲁⲓⲛⲁⲩ",
+      "⟦i⟧Fol. 10a ⲓ̅ⲑ̅⟦/i⟧ ⲉ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲙ̅ ⲡⲟⲩ|ⲛⲟϥ ⲉϥⲙⲏϩ ⲛ̅ ϣⲏⲛ ⲛⲓⲙ ⲉⲩⲟ",
+      "ⲙ̅ ⲙⲓⲛⲉ ⲛⲓⲙ ⲛ̅ ⲕⲁⲣⲡⲟⲥ· ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ",
+      "ϫⲉ ⲡⲁ ϫⲥ̅ ⲉⲓⲟⲩⲱϣ ⲉ ⲧⲣⲉ ⲕⲧⲁⲙⲟⲓ ⲉ ⲡϣⲏⲛ ⲛ̅ⲧⲁ",
+      "ⲁⲇⲁⲙ ⲟⲩⲱⲙ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧϥ̅ ⲁϥⲕⲱⲕⲁϩⲏⲩ ϣⲁⲛⲧⲉ",
+      "ⲡⲛⲟⲩⲧⲉ ϭⲱⲛⲧ̅ ⲉ ⲣⲟϥ· ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓ ⲡⲉⲭⲉⲓⲣⲟⲩ-",
+      "ⲃⲉⲓⲛ ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲁⲕϣⲓⲛⲉ ⲛ̅ⲥⲁ ϩⲉⲛⲛⲟϭ ⲙ̅ⲙⲩⲥ-",
+      "ⲧⲏⲣⲓⲟⲛ· ⲁⲛⲟⲕ ϩⲱ ϯⲛⲁϩⲡ̅ ⲗⲁⲁⲩ ⲉ ⲣⲟⲕ ⲁⲛ· ⲧⲉⲛⲟⲩ",
+      "ϭⲉ ⲧⲱⲟⲩⲛ ⲛⲅ̅ ⲟⲩⲁϩⲕ̅ ⲛ̅ⲥⲱⲓ ⲛ̅ⲧⲁⲧⲁⲙⲟⲕ ⲉ ϩⲱⲃ ⲛⲓⲙ·",
+      "ⲁⲩⲱ ⲛ̅ⲧⲁⲧⲁⲙⲟⲕ ⲉ ⲡϣⲏⲛ ⲛ̅ⲧⲁ ⲁⲇⲁⲙ ⲟⲩⲱⲙ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ ϩⲏⲧϥ̅·",
+      "Ⲁⲓⲧⲱⲟⲩⲛ ⲇⲉ ⲁⲓⲟⲩⲁϩⲧ̅ ⲛ̅ⲥⲱϥ ⲁⲓⲧⲱⲟⲩⲛ ⲁⲓⲟⲩⲁϩⲧ̅",
+      "ⲛ̅ⲥⲱϥ ⲁⲓⲙⲟⲟϣⲉ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲁⲓϭⲱϣⲧ̅ ⲁⲓⲛⲁⲩ",
+      "ⲉ ⲡϣⲏⲛ ⲉⲧ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲙ̅ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲉϥⲟ ⲛ̅ ⲁⲧ",
+      "ⲕⲁⲣⲡⲟⲥ ⲉϥⲣⲏⲧ ⲛ̅ⲥⲟⲩⲣⲉ ⲉⲣⲉ ⲡϣⲏⲛ ϣⲟⲕϩ ⲉ ⲡⲉⲥⲏⲧ |",
+      "⟦i⟧Fol. 10b ⲕ̅⟦/i⟧ ⲉⲙⲁⲧⲉ· Ⲁⲓⲟⲩⲱϣⲃ̅ ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ",
+      "ⲙⲁⲧⲁⲙⲟⲓ ⲉ ⲡⲧⲱϣ ⲙ̅ ⲡⲉⲓ ϣⲏⲛ ⲛ̅ ⲁⲧ ⲕⲁⲣⲡⲟⲥ· ⲁⲩⲱ",
+      "ⲉⲧ ⲣⲏⲧ ⲛ̅ ⲥⲟⲩⲣⲉ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲡⲁⲓ ⲡⲉ ⲡϣⲏⲛ ⲛ̅ⲧⲁ",
+      "ⲁⲇⲁⲙ ⲟⲩⲱⲙ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧϥ̅ ⲁϥⲕⲱ ⲕⲁ ϩⲏⲩ· ⲡⲉϫⲁⲓ",
+      "ⲛⲁϥ ϫⲉ ⲙⲛ̅ ⲕⲁⲣⲡⲟⲥ ϩⲓⲱⲱϥ· ⲛ̅ⲧⲁϥϩⲉ ⲉⲟⲩⲟⲛ ⲧⲱⲛ",
+      "ⲁϥⲟⲩⲱⲙ· ⲡⲉϫⲁϥ ⲛⲁⲓ̈ ϫⲉ ⲟⲩⲥⲙⲟⲧ ⲛ̅ ⲕⲁⲣⲡⲟⲥ ⲡⲉ",
+      "ⲛⲧⲁϥϣⲱⲡⲉ ⲙ̅ⲙⲟⲛ ⲟⲩ ⲁⲧ ⲕⲁⲣⲡⲟⲥ ⲡⲉ· ⲡⲉϫⲁⲓ ⲛⲁϥ",
+      "ϫⲉ ⲟⲩ ⲡⲉ ⲡⲧⲱϣ ⲙ̅ ⲡϥ̅ⲕⲁⲣⲡⲟⲥ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ",
+      "ⲟⲩⲥⲙⲟⲧ ⲛ̅ ϫⲙ̅ⲡⲉϩ ⲡⲉ· ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ",
+      "ϫⲉ ⲟⲩ ⲁⲧ ⲕⲁⲣⲡⲟⲥ ⲡⲉ ⲉ ⲡⲧⲏⲣ̅ϥ̅ ϫⲓⲛ ⲙ̅ⲙⲟⲛ ⁛—",
+      "ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲡⲁⲓ ⲡⲉ ⲡⲧⲱϣ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲁϥ ⲉ",
+      "ⲣⲟϥ ϫⲓⲛ ⲛ̅ ϣⲟⲣⲡ̅·",
+      "⟦i⟧Fol. 11a ⲕ̅ⲁ̅⟦/i⟧ Ⲉⲛ ϩⲟⲥⲟⲛ ⲇⲉ ⲉⲓⲣ̅ϣⲡⲏⲣⲉ ⲁⲓⲛⲁⲩ ⲉ ⲁⲇⲁⲙ· ⲉⲁϥⲉⲓ",
+      "ⲙ̅ⲡⲟⲩⲉ ⲛ̅ ⲑⲉ ⲛ̅ ⲟⲩⲣⲱⲙⲉ | ⲉϥⲣ̅ ϩⲏⲃⲉ ⲁϥⲡⲱⲣϣ̅ ⲉ ⲃⲟⲗ"
+     ]
+    }
+   ],
+   "ours": [
+    "who sing hymns over the dew until it comes down on the earth, with no stain in it.”",
+    "After this he took me to the land of Eden. He lifted me onto his wings of light and carried me to the east, beside the spring that gives water to the four rivers, the Pishon and the Tigris, the Gihon and the Euphratēs (Euphrates). I saw the paradise of joy, full of every tree, bearing every kind of fruit.",
+    "I said to the cherub: “My lord, I want you to show me the tree that Adam ate from and was stripped naked, until God was angry with him.” The cherub answered: “You have asked about great mysteries. I will hide nothing from you. Now get up and follow me, and I will tell you everything and show you the tree Adam ate from.”",
+    "I got up and followed him. I walked through paradise and looked, and I saw the tree in the middle of paradise. It had no fruit and was full of thorns, and it was bent down very low. I answered the cherub: “Tell me the rank of this tree, which has no fruit and is full of thorns.” He said to me: “This is the tree Adam ate from, and he was stripped naked.” I said: “There is no fruit on it. Where did he find anything to eat?” He said: “It had a kind of fruit then. Now it is without fruit.” I said: “What was its fruit like?” He said: “It was a kind of apple.” I said to the cherub: “Will it be wholly without fruit from now on, or not?” He said: “This is the rank God gave it from the beginning.”",
+    "While I was still marveling, I saw Adam coming from far away, like a man in mourning. He spread out"
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛ̅ⲧⲉϥⲥⲧⲟⲗⲏ ⲁϥⲱⲗ ⲉ ⲃⲟⲗ ϩⲁ ⲡϣⲏⲛ ⲁϥϭⲱⲱϫⲉ ⲉ",
+      "ⲡⲕⲁϩ ⲁϥⲧⲟⲙⲥⲟⲩ· ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲡⲱⲥ",
+      "ⲁ ⲁⲇⲁⲙ ⲡⲱⲣϣ̅ ⲉ ⲃⲟⲗ ⲛ̅ⲧϥ̅ⲥⲧⲟⲗⲏ ⲁϥϯ ⲉ ⲣⲟⲥ ⲛ̅ ⲛ̅",
+      "ϭⲱⲱⲃⲉ ⲉⲧϣⲟⲟⲩⲉ ⲉⲧ ⲛⲏϫ ⲉ ⲃⲟⲗ ϩⲁ ⲡϣⲏⲛ ⲁϥϣⲓⲕⲉ",
+      "ⲉ ⲡⲕⲁϩ ⲁϥⲧⲟⲙⲥⲟⲩ· ⲡⲉϫⲉ ⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲛⲁⲓ ϫⲉ ϫⲓⲛ",
+      "ⲛ̅ⲧⲁ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲁϥⲣ̅ϩⲁⲗ",
+      "ⲛ̅ ⲁⲇⲁⲙ ⲙⲛ̅ ⲉⲩϩⲁ ⲧϥ̅ⲥϩⲓⲙⲉ ⲁⲛϣⲏⲛ ϣⲱⲗⲙ̅ ⲙ̅ ⲡ",
+      "ⲉⲩⲥⲧⲟⲓ ⲁⲛⲉⲩϭⲱⲱⲃⲉ ϩⲉ ⲉ ⲡⲉⲥⲏⲧ ⲛⲉⲣⲉ ⲁⲇⲁⲙ ϩⲱⲃⲥ̅",
+      "ⲛ̅ ⲛ̅ϭⲱⲱⲃⲉ ⲉ ⲧⲣⲉ ⲩϣⲱⲡⲉ ⲙ̅ ⲙⲛ̅ⲧ̅ⲣⲉ ⲉ ⲣⲟϥ· ϩⲙ̅",
+      "ⲡϩⲁⲡ ⲉ ⲧⲃⲉ ⲡⲉⲧ ⲁϥⲁⲁϥ· ⲁⲛⲟⲕ ⲇⲉ ⲡⲉϫⲁⲓ̈ ⲙ̅ ⲡⲉ-",
+      "ⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲡⲁ ϫⲥ̅ ⲛ̅ ⲁϣ ⲛ̅ ϩⲉ ⲁ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ",
+      "ⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲁϥⲣ̅ ϩⲁⲗ ⲛ̅ ⲁⲇⲁⲙ",
+      "ⲉϣϫⲉ ⲟⲩ ⲉ ⲃⲟⲗ ⲁⲛ ⲡⲉ ϩⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲡⲉ ⲡⲉⲓ ⲧⲱϣ",
+      "ⲛϥ̅ⲛⲁϣⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲙⲛ̅ ⲗⲁⲁⲩ | ⲛⲁϣⲱⲡⲉ ⲁϫⲙ̅ ⟦i⟧Fol. 11b ⲕ̅ⲃ̅⟦/i⟧",
+      "ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲡⲉϫⲉ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲛⲁⲓ ϫⲉ ⲟⲩⲛ̅ ϫⲟⲩⲧⲁϥⲧⲉ ⲛ̅ ⲁⲅ-",
+      "ⲅⲉⲗⲟⲥ ⲧⲏϣ ⲉ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲙ̅ ⲙⲏⲏⲛⲉ· ϣⲁⲣⲉ ⲙⲛ̅[ⲧ]",
+      "ⲥⲛⲟⲟⲩⲥ ⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲙ̅ ⲙⲏⲏⲛⲉ ⲛ̅ⲥⲉⲟⲩⲱϣⲧ̅ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ· ⲙ̅ ⲡⲛⲁⲩ ⲇⲉ ⲛ̅ⲧⲁ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲃⲱⲕ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲁϥⲣ̅ ϩⲁⲗ ⲛ̅ ⲁⲇⲁⲙ ⲛⲉ ⲙⲛ̅ ⲗⲁⲁⲩ ⲛ̅",
+      "ⲁⲅⲅⲉⲗⲟⲥ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⁛— ⲁⲗⲗⲁ ⲁⲩⲥⲩⲛⲭⲱⲣⲏⲥⲓⲥ",
+      "ϣⲱⲡⲉ ϣⲁⲛⲧⲉ ⲁⲇⲁⲙ ⲟⲩⲱⲙ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡϣⲏⲛ·",
+      "Ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲉϣϫⲉ ⲡⲉⲓ ⲧⲱϣ ⲟⲩ ⲉ ⲃⲟⲗ ϩⲓⲧⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ ⲉⲓⲉ ⲙⲛ̅ ⲛⲟⲃⲉ ⲉ ⲁⲇⲁⲙ Ⲡⲉϫⲁϥ ϫⲉ ⲙ̅ⲙⲟⲛ",
+      "ⲉⲛⲉ ⲛⲧⲁ ⲁⲇⲁⲙ ϩⲣⲟϣ ⲛ̅ ϩⲏⲧ ⲛ̅ ⲟⲩⲕⲟⲩⲓ ⲛⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ",
+      "ⲛⲁϫⲟⲟⲥ ⲛⲁϥ ⲡⲉ ϫⲉ ⲟⲩⲱⲙ ⲛⲁⲕ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡϣⲏⲛ·",
+      "Ⲁ ⲡⲛⲟⲩⲧⲉ ϥⲓ ⲙ̅ⲙⲁⲩ ⲛ̅ ⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ⲉⲧ ⲧⲟ ϩⲓⲱⲱⲕ",
+      "ⲁϥⲛⲟϫϥ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ | ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ϫⲉ ⲕⲁⲥ ⲉⲣⲉ ⲛⲉ ⟦i⟧Fol. 12a ⲕ̅ⲅ̅⟦/i⟧",
+      "ⲛⲧⲁϥϫⲟⲟⲩ ϫⲱⲕ ⲉ ⲃⲟⲗ ⲛϥ̅ϫⲟⲟⲩ ⲙ̅ ⲡⲉϥϣⲏⲣⲉ ⲉ",
+      "ⲡⲕⲟⲥⲙⲟⲥ·",
+      "Ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲡⲁ ϫⲥ̅ ⲁϣ ⲧⲉ ⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ⲉⲧ",
+      "ϭⲟⲟⲗⲉ ⲙ̅ⲙⲟϥ ⲛ̅ⲧ ⲁⲩϥⲓⲧⲥ̅ ⲛ̅ ⲧⲟⲟⲧϥ̅· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ",
+      "ϩⲙ̅ ⲡⲉϩⲟⲟⲩ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲓⲟ ⲛ̅ ⲁⲇⲁⲙ ⲉϥⲟ ⲙ",
+      "ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲙ̅ ⲙⲁϩⲉ ⲛ̅ ϣⲓⲏ· ⲁⲩⲱ ⲥⲟⲟⲩ ⲙ̅ ⲙⲁϩⲉ ⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "his robe, gathered up what lay under the tree, dug into the ground and buried it. I said to the cherub: “Why did Adam spread out his robe, put into it the dry leaves that lie fallen under the tree, dig into the ground and bury them?” The cherub said to me: “Ever since the devil came into paradise and led Adam and Heua (Eve) his wife astray, the trees have lost their fragrance and their leaves have fallen. Adam covers up the leaves so that they will not become a witness against him at the judgment, because of what he did.”",
+    "Then I said to the cherub: “My lord, how could the devil get into paradise and lead Adam astray? If this was not ordained by God, he could not get in. No one can exist apart from God.” The cherub said to me: “There are twenty-four angels set over paradise every day. Twelve go in every day and worship God. At the time the devil went into paradise and led Adam astray, there was no angel in paradise. Permission was given, until Adam ate from the tree.” I said to him: “If this was ordained by God, then Adam has no sin, does he?” He said: “No. If Adam had waited a little, God would have said to him, ‘Eat from the tree.’ God took away the righteousness he was clothed in and threw him out of paradise, so that the things he had said might be fulfilled, and he might send his Son into the world.”",
+    "I said to him: “My Lord, what was the righteousness he was clothed in, which was taken from him?” He said to me: “On the day God made Adam, he was twelve cubits tall and six cubits"
+   ]
+  },
+  {
+   "n": "10",
+   "label": "Page 10",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲟⲩⲱⲥϣ̅· ⲁⲩⲱ ϣⲟⲙⲛ̅ⲧ̅ ⲙ̅ ⲙⲁϩⲉ ⲛ̅ ⲟⲩⲙⲟⲧ ⲉϥⲟ ⲛ̅",
+      "ⲑⲉ ⲛ̅ ⲟⲩⲱⲛⲉ ⲛ ⲁⲗⲁⲃⲁⲥⲧⲣⲟⲛ ⲉ ⲙⲛ̅ ⲗⲁⲁⲩ ⲛ̅ ϫⲃⲓⲛ",
+      "ⲡ̅ ϩⲏⲧϥ̅· ⲛ̅ ⲧⲉⲣⲉ ϥⲟⲩⲱⲙ ⲇⲉ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡϣⲏⲛ ⲁ",
+      "ⲡⲉϥⲥⲱⲙⲁ ⲥⲃⲟⲕ ⲁϥⲣ̅ ⲕⲟⲩⲓ ⲁ ⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ⲉⲧ ⲧⲟ",
+      "ϩⲓⲱⲱϥ ⲃⲱⲕ ⲁⲥⲕⲁⲁϥ· ϣⲁⲧ ⲛ̅ϩⲧⲏϥ ⲛ̅ ⲛϥ̅ⲧⲏⲏⲃⲉ ⲉⲧⲉ",
+      "ⲛϥ̅ⲉⲓⲉⲓⲃ ⲛⲉ ⁛— Ⲉⲛⲉ ⲙⲉϥⲱϭⲃ̅ ϩⲛ̅ ⲧⲉⲡⲣⲱ ⲁⲩⲱ ⲙⲉϥ-",
+      "ⲥⲱϣⲙ̅· ϩⲙ̅ ⲡϣⲱⲙ· ⲁⲓⲟⲩⲱϣⲃ̅ ⲇⲉ ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓ-",
+      "⟦i⟧Fol. 12b ⲕ̅ⲇ̅⟦/i⟧ ⲣⲟⲩⲃⲉⲓⲛ | ϫⲉ ⲡⲁ ϫⲥ̅ ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲓⲟ",
+      "ⲛ̅ ⲁⲇⲁⲙ ⲁϥⲧⲁⲙⲓⲉ ⲧⲕⲉ ⲉⲩϩⲁ ⲛⲙ̅ⲙⲁϥ ϫⲓⲛ ⲙ̅ ⲡⲉ·",
+      "ⲉⲡⲉⲓ ⲇⲏ ⲁⲓⲥⲱⲧⲙ̅ ϫⲉ ⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲓⲟ ⲛ̅ ⲁⲇⲁⲙ ⲙⲛ̅",
+      "ⲉⲩϩⲁ ϫⲓⲛ ⲧⲁⲣⲭⲏ·",
+      "Ⲡⲁⲗⲓⲛ ⲟⲛ ϯⲥⲱⲧⲙ̅ ϫⲉ ⲁ ⲡⲛⲟⲩⲧⲉ ⲉⲓⲛⲉ ⲛ̅ ⲟⲩϩⲓⲛⲏⲃ",
+      "ⲉϫⲛ̅ ⲁⲇⲁⲙ ⲁϥⲱⲃϣ̅ ⲁϥϫⲓ ⲛ̅ ⲟⲩⲉⲓⲛⲉ ⲛ̅ ⲛϥ̅ⲃⲉⲧⲥⲡⲓⲣ·",
+      "ⲁϥⲧⲁⲙⲓⲟⲥ ⲉⲩ?ⲥϩⲓⲙⲉ ⲁϥⲙⲉϩ ⲧⲃⲉⲧⲥⲡⲓⲣ ⲛ̅ ⲥⲁⲣⲝ̅ ⲉ",
+      "ⲡⲉⲥⲙⲁ· ⲟⲩⲕ ⲟⲩⲛ ⲡⲇⲓⲙⲓⲟⲩⲣⲅⲟⲥ ⲁϥⲧⲁⲙⲓ̈ⲉ ⲥⲛⲁⲩ ⲛ̅",
+      "ⲥⲱⲙⲁ· ⲉⲩⲟ ⲛ̅ ⲟⲩⲥⲱⲙⲁ ⲛ̅ ⲟⲩⲱⲧ· ⲁϥⲟⲩⲱϣⲃ̅ ⲡⲉϫⲁϥ",
+      "ⲛⲁⲓ ⲛ̅ϭⲓ ⲡⲉⲭⲉⲓ[ⲣⲟⲩ]ⲃⲉⲓⲛ ϫⲉ ⲥⲱⲧⲙ̅ ⲛ̅ⲧⲁⲧⲁⲙⲟⲕ ⲉ",
+      "ϩⲱⲃ ⲛⲓⲙ· ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲓⲟ ⲛ̅ ⲁⲇⲁⲙ",
+      "ⲁϥⲧⲁⲙⲓⲟ ⲛ̅ ⲧⲕⲉ ⲉⲩϩⲁ ⲛⲙ̅ⲙⲁϥ ⲛ̅ ⲟⲩⲥⲱⲙⲁ ⲛ̅ ⲟⲩⲱⲧ·",
+      "ⲙ̅ ⲡⲛⲁⲩ ⲅⲁⲣ ⲉⲧ ⲉⲣⲉ ⲡⲇⲉⲥⲡⲟⲇⲏⲥ ⲣ̅ ϩⲱⲃ ⲉ ⲁⲇⲁⲙ",
+      "⟦i⟧Fol. 13a ⲕ̅ⲉ̅⟦/i⟧ ⲛⲉⲣⲉ ⲡ ⲕⲉ | ⲙⲉⲉⲩⲉ ⲛ̅ ⲉⲩϩⲁ ⲛⲙ̅ⲙⲁϥ· Ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲁ",
+      "ⲡⲥⲱⲙⲁ ⲥⲛⲁⲩ ϣⲱⲡⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩⲥⲱⲙⲁ ⲛ̅ ⲟⲩⲱⲧ·",
+      "ⲁⲗⲗⲁ ⲙ̅ⲡ ⲉϥⲡⲟⲣϫⲟⲩ ⲉ ⲃⲟⲗ ⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ ⲛ̅ ⲧⲉⲩⲛⲟⲩ·",
+      "ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ⲧⲁϥⲉⲓⲛⲉ ⲙ̅ ⲡϩⲓⲛⲏⲃ ⲉ ϫⲱϥ ⲁϥⲛ̅ⲕⲟⲧⲕ̅·",
+      "ⲁϥⲱⲃϣ̅ ⲁϥⲉⲓⲛⲉ ⲛ̅ ⲉⲩϩⲁ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧϥ̅ ⲁⲥϣⲱⲡⲉ",
+      "ⲛⲁϥ ⲛ̅ ⲥϩⲓⲙⲉ ⲙ̅ⲙⲟⲛ ⲛⲉⲥϩⲏⲡ ⲡⲉ ϩⲙ̅ ⲡⲉϥⲥⲡⲓⲣ ⲛ̅",
+      "ϩⲃⲟⲩⲣ ϫⲓⲛ ⲡⲉϩⲟⲟⲩ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲓⲟϥ· ϯϩⲧⲏⲕ",
+      "ⲉ ⲡⲙⲁⲉⲓⲛ ⲉϥϩⲛ̅ ⲛ̅ϣⲏⲣⲉ ⲛ̅ ⲁⲇⲁⲙ· ⲡⲉϫⲁⲓ ⲛⲁϥ",
+      "ϫⲉ ⲱ ⲡⲁ ϫⲥ̅· ⲟⲩ ⲡⲉ ⲡⲙⲁⲉⲓⲛ ⲉⲧ ϩⲛ̅ ⲛ̅ ϣⲏⲣⲉ ⲛ̅",
+      "ⲁⲇⲁⲙ·",
+      "Ⲡⲉϫⲉ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲛⲁⲓ ϫⲉ ⲙ̅ ⲡⲛⲁⲩ ⲉⲧ ⲉⲣⲉ",
+      "ⲡϫⲁϥ ⲛⲁⲉⲓ ⲉϫⲙ̅ ⲡⲕⲁϩ ⲛ̅ ϣⲟⲣⲡ̅ ⲛⲉ ⲛ̅ⲉⲓⲉⲓⲃ ⲙ̅",
+      "ⲡⲣⲱⲙⲉ ⲉⲧ ⲛⲁⲱ̅ϭⲃ̅ ϩⲙ̅ ⲡⲉϥⲥⲱⲙⲁ· Ⲉ ⲃⲟⲗ ϫⲉ ⲙ̅",
+      "⟦i⟧Fol. 13b ⲕ̅ⲋ̅⟦/i⟧ ⲡⲛⲁⲩ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲃⲉϣ ⲁⲇⲁⲙ | ⲛ̅ ⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ⲉⲧ"
+     ]
+    }
+   ],
+   "ours": [
+    "wide, and his neck was three cubits long. He was like an alabaster stone without a single flaw in it. When he ate from the tree, his body shrank and became small, and the righteousness he was clothed in went away and left him, except at the tips of his fingers, which are his nails. They do not grow cold in winter, and they do not wither in summer.”",
+    "I answered the cherub: “My lord, when God made Adam, did he make Heua with him from the beginning? I have heard that God made Adam and Heua in the beginning. But I also hear that God brought a sleep on Adam, and he lost awareness, and God took one of his ribs and made it into a woman, and filled the rib with flesh in its place. So did the Maker make two bodies, being one body?”",
+    "The cherub answered: “Listen, and I will tell you everything. When God made Adam, he made Heua with him, in one body. When the Master was working on Adam, the thought of Heua was with him. That is why the two bodies came out of one body. But he did not separate them from each other at once. When he brought the sleep on him, he slept and lost awareness, and God brought Heua out of him, and she became his wife. Otherwise she was hidden in his left side from the day God made him. I will give you a sign of it that is in the children of Adam.”",
+    "I said to him: “My lord, what is the sign in the children of Adam?” The cherub said to me: “When the frost first comes over the earth, the nails are the first part of a person’s body to grow cold. For when God stripped Adam of the righteousness"
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Page 11",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϭⲟⲟⲗⲉ ⲙ̅ⲙⲟϥ· ⲛ̅ ϣⲟⲣⲡ̅ ⲛⲉ ⲛϥ̅ⲉⲓⲉⲓⲃ ⲛ̅ⲧⲁⲩⲱϭⲃ̅ ⲁϥ-",
+      "ⲣⲓⲙⲉ ⲉ ϩⲣⲁⲓ ⲉ ⲡϫⲥ̅ ⁛— ϫⲉ ⲟⲩⲟⲓ ⲛⲁⲓ ⲡⲁ ϫⲥ̅ ⲙ̅ ⲡⲛⲁⲩ",
+      "ⲉ ϯϩⲁⲣⲉϩ ⲉⲛⲉⲛⲧⲟⲗⲏ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲙ̅ⲡⲁ ϯⲟⲩⲱⲙ ⲉ",
+      "ⲃⲟⲗ ϩⲙ̅ ⲡϣⲏⲛ· ⲛⲉⲣⲉ ⲡⲁ ⲥⲱⲙⲁ ⲧⲏⲣϥ̅ ⲟⲩⲟⲃϣ̅ ⲛ̅ ⲑⲉ ⲙ̅",
+      "ⲡⲁ[ⲉⲓ]ⲉⲓⲃ ⁛— ⲉ ⲧⲃⲉ ⲡⲁⲓ ⲥⲟⲡ ⲛⲓⲙ ⲉϣⲁⲣⲉ ⲁⲇⲁⲙ ϭⲱϣⲧ̅",
+      "ⲉϫⲛ̅ ⲛϥ̅ⲉⲓⲉⲓⲃ ϣⲁϥⲣⲓⲙⲉ ⲛϥ̅ ⲣ̅ ϩⲏⲃⲉ ⲛ̅ ⲑⲉ ⲛ̅ ⲓⲉⲍⲉⲕⲓⲁⲥ",
+      "ⲛ̅ⲧ ⲁϥϣⲱⲛⲉ ⲁϥϭⲱϣⲧ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲧϫⲟⲉ· ⲁϥⲣⲓⲙⲉ ⲏ̅",
+      "ⲛ̅ⲧⲟϥ ⲉ ⲧⲃⲉ ⲟⲩ ⲙ̅ⲡ ϥ̅ϭⲱϣⲧ̅ ⲛ̅ⲣⲱⲙⲉ ⲛϥ̅ⲣⲓⲙⲉ· ⲡⲉϫⲉ",
+      "ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲛⲁⲓ ϫⲉ ϯⲛⲁⲟⲩⲱⲛϩ̅ ⲛⲁⲕ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ϩⲱⲃ ⲛⲓⲙ· ⲱ̅ ⲡⲡⲁⲣⲑⲉⲛⲟⲥ ⲉⲧⲛ̅ϩⲟⲧ ⲁⲥϣⲱⲡⲉ ⲇⲉ ϩⲙ̅",
+      "ⲡⲉⲟⲩⲟⲉⲓϣ ⲛ̅ ⲥⲟⲗⲟⲙⲱⲛ· ⲡⲣ̅ⲣⲟ ⲁϥⲁⲛⲁⲅⲕⲁⲍⲉ ⲛ̅ | ⲛ̅ ⟦i⟧Fol. 14a ⲕ̅ⲍ̅⟦/i⟧",
+      "ⲇⲁⲓⲙⲱⲛ· ⲧⲏⲣⲟⲩ ⲉ ⲧⲣⲉ ⲩⲧⲁⲩⲟ ⲉ ⲣⲟϥ ⲛ̅ ⲧⲙⲓⲛⲉ",
+      "ⲛ̅ⲙ̅ ⲡⲁϩⲣⲉ ⲧⲏⲣⲟⲩ· ⲙⲛ̅ ⲧⲙⲓⲛⲉ ⲛ̅ ⲛ̅ ⲃⲟⲧⲁⲛⲏ ⲉϣⲁⲩ-",
+      "ⲧⲁⲁⲩ ⲉ ⲛ̅ϣⲱⲛⲉ ⲛ̅ⲥⲉⲗⲟ· ⲁ ⲥⲟ̅ⲗⲟⲙⲱⲛ ⲥϩⲁⲓ ⲥⲟⲩ",
+      "ⲧⲏⲣⲟⲩ ⲉ ⲧϫⲟ ⲙ̅ ⲡⲏⲓ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲣⲱⲙⲉ ⲛⲓⲙ ⲉϣⲁϥϣⲱⲛⲉ ϩⲛ̅ ϣⲱⲛⲉ ⲛⲓⲙ ϣⲁϥⲃⲱⲕ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲡⲣ̅ⲡⲉ ⲛϥ̅ϭⲱϣⲧ̅ ⲧϫⲟ ϣⲁϥϩⲉ ⲉ ⲡⲡⲁϩⲣⲉ",
+      "ⲉϥⲥⲏϩ ⲉ ⲧϫⲟ̅ ⲉ ⲕⲁⲧⲁ ⲡⲉϥϣⲱⲛⲉ· ⲛϥ̅ϥⲓⲧϥ̅ ⲛϥ̅ⲃⲱⲕ",
+      "ⲉ ⲡⲉϥⲏⲓ ⲉϥϯⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣ",
+      "ⲉ ⲥⲱⲗⲟⲙⲱⲛ ⲡⲣ̅ⲣⲟ ⲙⲟⲩ ⲁ ⲓ̈ⲉⲍⲉⲕⲓⲁⲥ ϫⲉϩ ⲛ̅ϫⲟ ⲙ̅",
+      "ⲡⲣ̅ⲡⲉ ⲛ ⲕⲟⲛⲓⲁ ⲙ̅ⲡ ⲟⲩϩⲉ ⲉ ⲣⲟⲟⲩ ⲛ̅ ⲕⲉ ⲥⲟⲡ· ⲓ̈ⲉⲍⲉⲕⲓⲁⲥ",
+      "ⲇⲉ ⲡⲣ̅ⲣⲟ ⲛ ⲧⲉⲣ ϥ̅ϣⲱⲛⲉ ⲁϥⲗⲟϫⲗϫ̅ ⲙ̅ⲡ ϥ̅ϩⲉ ⲉ ⲙ̅",
+      "ⲡⲁϩⲣⲉ ⲉ ⲧⲁⲗϭⲉ ⲡⲉϥϣⲱⲛⲉ· ⲉⲡⲉⲓ ⲇⲏ ⲛ̅ⲧⲟϥ ⲡⲉ ⲛⲧ ⲁϥ-",
+      "ϫⲉϩ ⲛ̅ϫⲟ ⲉⲙ̅ ⲡⲣ̅ⲡⲉ ϩⲙ̅ ⲡⲕⲱ|ⲛⲓⲁ· ⲉⲧ ⲉⲣⲉ ⲙ̅ ⲡⲁϩⲣⲉ ⟦i⟧Fol. 14b ⲕ̅ⲏ̅⟦/i⟧",
+      "ⲥⲏϩ ⲉ ⲣⲟⲟⲩ ⲙ̅ⲡ ⲉϥϩⲉ ⲉ ⲣⲟⲟⲩ ⲛ̅ ⲕⲉ ⲥⲟⲡ ⲁϥⲃⲱⲕ ⲉ",
+      "ϩⲟⲩⲛ ⲉ ⲡⲏⲓ ⲙ̅ ⲡϫⲥ̅· ⲁϥⲛ̅ⲕⲟⲧⲕ̅ ⲁϥϭⲱϣⲧ̅ ⲉϫⲟ ⲁϥⲣⲓⲙⲉ",
+      "ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡϫⲥ̅ ⲙⲏ ⲟⲩⲛⲟⲃⲉ ⲡⲉ ⲛⲧⲁϥⲁⲓⲁⲁϥ",
+      "ⲁⲓⲕⲱⲛⲓⲁⲍⲉ ⲛ̅ ⲛ̅ϫⲟⲉ ⲉⲧ ⲉⲣⲉ ⲙ̅ ⲡⲁϩⲣⲉ ⲥⲏϩ ⲉ ⲣⲟⲥ",
+      "ϩⲙ̅ ⲡⲕⲱⲛⲓⲁ ⲉⲓϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲉⲩϣⲁⲛⲥⲡ̅ⲥⲡ̅ ⲡⲛⲟⲩⲧⲉ",
+      "ϩⲛ̅ ⲟⲩϩⲗ̅ⲡⲓⲥ ⲥⲉⲛⲁⲗⲟ· ⲙ̅ⲙⲟⲛ ⲛⲉⲓⲛⲁϩⲉ ⲡⲉ ⲙ̅",
+      "ⲡⲁϩⲣⲉ ⲛ̅ⲧⲁⲧⲁⲗϭⲟ· ⲁ ⲡϫⲥ̅ ⲥⲱⲧⲙ̅ ⲁϥϣⲛ̅ϩⲧⲏϥ ϩⲁ",
+      "ⲣⲟϥ ⲁϥϫⲟⲟⲩ ϣⲁ ⲣⲟϥ ⲛ̅ ⲏⲥⲁⲓⲁⲥ ⲡⲉ ⲡⲣⲟⲫⲏⲧⲏⲥ",
+      "ⲁϥϣⲁϫⲉ ⲛⲙ̅ⲙⲁϥ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ϫⲓ ⲛ̅ ⲟⲩⲧⲁⲕ",
+      "ⲛ̅ ⲕⲛ̅ⲧⲉ ⲛⲅ̅ ⲗⲁⲗⲱⲱⲕ ⲙ̅ⲙⲟϥ ⲁⲩⲱ ⲕⲛⲁⲙ̅ⲧⲟⲛ·"
+     ]
+    }
+   ],
+   "ours": [
+    "he was clothed in, his nails were the first to grow cold. He wept to the Lord: ‘Woe is me, my Lord! When I kept the commandments of God, before I ate from the tree, my whole body was white like my nails.’ That is why, every time Adam looks at his nails, he weeps and mourns, like Ezekias (Hezekiah), who was sick and turned his face to the wall and wept.”",
+    "“Or why did Ezekias not look at people while he wept?” The cherub said to me: “I will make everything plain to you, virgin full of grace. In the time of King Solomōn (Solomon), the king made all the demons tell him every kind of medicine and every kind of herb that is given to the sick so that they get well. Solomōn wrote them all on the wall of the house of God. Anyone sick with any sickness would go into the temple and look at the wall, find the medicine written on the wall for his sickness, take it, and go home glorifying God.",
+    "“When King Solomōn died, Ezekias covered the wall of the temple with plaster, and the medicines were never found again. When King Ezekias fell sick, he grew weak, and he found no medicine to heal his sickness. Since he was the one who had plastered over the wall of the temple, where the medicines were written, and he could not find them again, he went into the house of the Lord, lay down, looked at the wall and wept, saying: ‘Lord, is it a sin that I have done, that I plastered over the wall where the medicines were written, saying: If people pray to God in hope, they will get well? Otherwise I could have found the medicine and been healed.’ The Lord heard and had pity on him, and sent Ēsaias (Isaiah) the prophet to him. Ēsaias spoke with him and said: ‘Take a cake of figs and rub yourself with it, and you will be well.’"
+   ]
+  },
+  {
+   "n": "12",
+   "label": "Page 12",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲉⲛⲟⲩ ϭⲉ ⲱ̅ ⲓ̅ⲱ̅ⲥ̅ ⲡⲉⲧ ⲛⲁⲉⲓⲣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙⲉϥⲕⲁⲁϥ",
+      "ⲛ̅ ⲥⲱϥ·",
+      "⟦i⟧Fol. 15a ⲕ̅ⲑ̅⟦/i⟧ Ⲡⲁⲗⲓⲛ ⲟⲛ ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ· ϫⲉ ⲡⲁ ϫⲥ̅",
+      "ⲉⲓⲟⲩⲱϣ ⲉ ⲧⲣ ⲕ̅ⲧⲁⲙⲟⲓ ⲉ ⲡⲧⲱϣ ⲛ̅ ⲛⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ",
+      "ⲉϣⲁⲣⲁ ⲡⲉⲩϩⲣⲟⲟⲩ ϣⲱⲡⲉ· ϩⲛ̅ ⲧⲡⲉ ⲛ̅ⲧⲉ ⲧⲙⲛ̅ⲧ̅ⲣⲱⲙⲉ",
+      "ϣⲧⲟⲣⲧⲣ̅ ϩⲓϫⲙ̅ ⲡⲕⲁϩ· ⲡⲉϫⲉ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲛⲁⲓ ϫⲉ",
+      "ⲕⲛⲁⲩ ⲉ ⲛⲉⲓ ⲛⲟϭ ⲛ̅ ⲧⲏⲩ ⲉⲩⲟⲧⲡ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲛⲉⲩⲁϩⲱⲣ",
+      "ⲉⲣⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ϩⲓ ϫⲱⲟⲩ· ⲣ̅ϣⲁⲛ ⲧⲥⲁⲗⲡⲓⲅⲝ̅ ⲥⲩ-",
+      "ⲙⲁⲛⲉ ⲙ̅ ⲡϩⲟⲩⲛ ⲙ̅ ⲡⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ ϣⲁⲣⲉ ⲛ̅ ⲧⲏⲩ",
+      "ⲉⲧ ϭⲏⲛ ⲉⲓ ⲉ ⲃⲟⲗ ⲛ̅ⲥⲉⲛⲓϥⲉ ⲛ̅ⲥⲁ ⲛ̅ⲧⲛϩ̅ ⲙ̅ ⲡⲁⲅⲅⲉⲗⲟⲥ",
+      "ⲉⲧ ϩⲓϫⲛ̅ ⲧⲡⲩⲅⲏ ⲛ̅ ⲧⲉⲓⲱⲧⲉ ⲛ̅ⲧⲉ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲕⲓⲙ ⲛ̅",
+      "ⲛⲉϥⲧⲛϩ̅ ⲛ̅ⲧⲉ ϯⲱⲧⲉ ⲉⲓ ⲉϫⲙ̅ ⲡⲕⲁϩ ⲛ̅ⲧⲉ ⲁⲩⲝⲁⲛⲉ ⲛ̅ϭⲓ",
+      "ⲛⲉϭⲣⲟⲟϭ ⲙ̅ ⲡⲕⲁϩ· ⲛ̅ϣⲏⲛ ⲙⲛ̅ ⲛ̅ⲥⲱϣⲉ ⲙⲛ̅ ⲛ̅ ⲕⲁⲣ-",
+      "ⲡⲟⲥ· ⲉϣⲱⲡⲉ ⲙ̅ⲡⲉ ⲧⲥⲁⲗⲡⲓⲅⲝ̅ ⲙⲟⲩⲧⲉ ϣⲁⲣⲉ ⲟⲩⲥⲙⲏ",
+      "⟦i⟧Fol. 15b ⲗ̅⟦/i⟧ ⲉⲥⲛⲁϣⲧ̅ ⲉⲓ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲡⲉ | ⲛ̅ⲧⲉ ⲡⲙⲟⲩ ⲛ̅ ϩⲱⲟⲩ ⲉⲓ",
+      "ⲉϫⲛ̅ ⲡⲕⲁϩ ⲉϥⲟϣ ⲛϥ̅ ⲧⲣⲉ ⲛ ⲕⲁⲣⲡⲟⲥ ⲁϣⲁⲓ ⲙⲛ̅ ⲙ̅",
+      "ⲙⲟⲟⲩ ⲙ̅ⲙⲟⲩ ⲛ ϩⲱⲟⲩ· ⲙⲛ̅ ⲛⲉϩⲣⲟⲩⲃⲃⲁⲓ ⲛⲉⲧⲉ ⲛ̅",
+      "ⲣⲱⲙⲉ ⲣ̅ ϩⲟⲧⲉ ϩⲏⲧⲟⲩ· ⲡⲉϩⲣⲟⲟⲩ ⲅⲁⲣ ⲛ̅ ⲛ̅ⲧⲛϩ̅ ⲛ̅ ⲛ̅",
+      "ⲥⲉⲣⲁⲫⲉⲓⲛ ⲡⲉⲧ ⲣ̅ ϩⲙ̅ⲙⲉ ⲛ̅ ⲙ̅ⲙⲟⲩ ⲛ ϩⲱⲟⲩ· ϣⲁⲛⲧ",
+      "ⲉϥⲉⲓ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲡⲉⲥⲧⲉⲣⲉⲱⲙⲁ ⲛϥ̅ⲉⲓ ⲉϫⲙ̅ ⲡⲕⲁϩ ϩⲛ̅",
+      "ⲟⲩϭⲛⲟⲛ· ⲝⲉ ⲛ̅ⲛϥ̅ⲉⲓ ⲉϥⲛⲁϣⲧ̅ ⲛϥⲣ̅ ⲡⲕⲁϩ ⲛ̅ ϫⲁⲓⲉ",
+      "ⲛ̅ ⲑⲉ ⲛ̅ ⲛⲉϩⲱⲟⲩ ⲛ̅ ⲛⲱϩⲉ ⲙ̅ ⲡⲉϩⲣⲟⲩⲃⲃⲁⲓ ϣⲱⲡⲉ ⲛ̅",
+      "ϩⲏⲧϥ̅ :—",
+      "Ⲉⲡⲉⲓ ⲇⲏ ⲙ̅ⲡⲉ ⲛ̅ⲥⲉⲣⲁⲫⲉⲓⲛ ⲉⲓ ⲉ ⲡⲉⲥⲏⲧ ⲛ̅ⲥⲉⲣ̅ ϩⲙ̅ⲙⲉ",
+      "ⲙ̅ ⲡⲙⲟⲩ ⲛ ϩⲱⲟⲩ· ⲉ ⲃⲟⲗ ϫⲉ ⲛⲉⲣⲉ ⲙ̅ ⲙⲟⲟⲩ ⲧⲏⲣⲟⲩ",
+      "ϩⲛ̅ ⲧⲡⲉ ⲛⲙ̅ ⲡⲏⲩⲉ· ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲓⲟⲩⲱⲛ̅ϩ̅ ⲉ ⲣⲟⲕ",
+      "ⲁⲓⲟⲩⲱⲛϩ̅ ⲉ ⲣⲟⲕ ⲛ̅ ⲙ̅ ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲧⲏⲣⲟⲩ· ⲁⲓⲟⲩⲱϣⲃ̅",
+      "⟦i⟧Fol. 16a ⲗ̅ⲁ̅⟦/i⟧ ⲡⲉϫⲁⲓ | ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲡⲁ ϫⲥ̅ ⲉⲓⲟⲩⲱϣ ⲉ ⲧⲣⲉ",
+      "ⲕⲧⲁⲙⲟⲓ ϫⲉ ⲟⲩ ⲡⲉⲧ ⲧⲱⲟⲩⲛ ⲉ ϩⲣⲁⲓ ϩⲁ ⲧⲡⲉ· ⲉⲥⲁϣⲉ",
+      "ⲛ̅ϯϩⲉ ⁛— Ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲉⲥⲁϣⲉ ϩⲛ̅ ⲟⲩⲡⲓⲥϯⲥ ⲙⲛ̅",
+      "ⲟⲩⲧⲱϣ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ· ⲡⲉϫⲁⲓ ⲛⲁϥ ⲟⲛ ϫⲉ ⲟⲩ ⲡⲉⲧ",
+      "ⲧⲱⲟⲩⲛ ϩⲁ ⲡⲕⲁϩ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ϥⲧⲟⲟⲩ ⲛ̅ⲥⲧⲩⲗⲗⲟⲥ",
+      "ⲛⲉⲧ ⲧⲱⲟⲩⲛ ϩⲁ ⲡⲕⲁϩ ⲉⲩⲧⲟⲟⲃⲉ ⲛ̅ ⲥⲁϣϥⲉ ⲛ̅ⲥⲫⲣⲁⲅⲓⲥ·",
+      "Ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲡⲁ ϫⲥ̅ ⲙ̅ⲡⲣ̅ ϭⲱⲛⲧ̅ ⲉ ⲣⲟⲓ· ϣⲁⲛϯϫ-"
+     ]
+    }
+   ],
+   "ours": [
+    "“So you see, Iōhannēs: whoever does the will of God, God does not abandon him.”",
+    "Again I said to the cherub: “My lord, I want you to tell me the rank of the cherubim, whose sound goes out in heaven so that the human race trembles on the earth.” The cherub said to me: “You see these great winds, shut up in their storehouses, with angels over them. When the trumpet sounds inside the veil, the gentle winds come out and blow on the wings of the angel who stands over the spring of dew. The angel shakes his wings, the dew comes down on the earth, and the seeds of the earth grow, and the trees and the fields and the crops. If the trumpet does not call, a harsh voice comes out of heaven, and rainwater comes down on the earth in great amounts, and makes the crops grow, together with rainstorms and the thunders that people fear. For it is the sound of the seraphim’s wings that steers the rainwater until it comes down to the firmament and falls gently on the earth, so that it does not come down harshly and turn the earth into a desert, like the rains of Nōhe (Noah), when the thunder was in them. Before that, the seraphim did not come down to steer the rainwater, because all the waters were in the heaven of the heavens. So I have revealed all the mysteries to you.”",
+    "I answered the cherub: “My lord, I want you to tell me what holds up the heaven, hanging as it does.” He said to me: “It hangs by faith, and by a decree of God.” I said to him again: “What holds up the earth?” He said to me: “Four pillars hold up the earth, sealed with seven seals.” I said to him: “My lord, do not be angry with me if I ask you"
+   ]
+  },
+  {
+   "n": "13",
+   "label": "Page 13",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲟⲩⲕ ⲉ ⲡⲉⲓ ⲕⲉ ϩⲱⲃ· ⲙⲁⲧⲁⲙⲟⲓ ϫⲉ ⲟⲩ ⲡⲉⲧ ⲧⲱⲟⲩⲛ",
+      "ϩⲁ ⲡϥ̅ⲧⲟⲟⲩ ⲛ̅ ⲥⲧⲩⲗⲗⲟⲥ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲡⲉ ⲛⲧⲁϥ-",
+      "ⲧⲁⲙⲓⲟⲟⲩ ⲡⲉⲧ ⲥⲟⲟⲩⲛ ⲙ̅ ⲡⲉⲩϩⲱⲃ· Ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ",
+      "ⲡⲁ ϫ̅ⲥ̅ ⲟⲩ ⲡⲉ ⲡⲧⲱϣ ⲛ̅ ⲛⲉⲓ ⲟⲩⲛⲟⲟⲩⲉ ⲛ̅ ⲧⲉⲩϣⲏ ⲙⲛ̅",
+      "ⲡⲉϩⲟⲟⲩ·",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲥⲱⲧⲙ̅ ⲛ̅ⲧⲁⲧⲁⲙⲟⲕ· ⲁ ⲡⲛⲟⲩⲧⲉ |",
+      "ⲕⲱ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ ⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲉⲩⲁϩ ⲉ ⲣⲁⲧⲟⲩ ⲙ̅ ⟦i⟧Fol. 16b ⲗ̅ⲃ̅⟦/i⟧",
+      "ⲡⲃⲟⲗ ⲙ̅ ⲡⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲉⲙⲉⲩϩⲓⲥⲉ ⲉ ⲡⲧⲏⲣ̅ϥ̅ ϣⲁⲩϫⲱ",
+      "ⲙ̅ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ϩⲩⲙⲛⲟⲥ ⲙ̅ ⲙⲏⲏⲛⲉ ⁛— Ⲣϣⲁⲛ ⲡϣⲟⲣ̅ⲡ̅",
+      "ϫⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉϥϩⲩⲙⲛⲟⲥ ⲉⲓⲉ ⲁ ⲧϣⲟⲣⲡ̅ ⲛ̅ ⲟⲩⲛⲟⲩ",
+      "ϫⲱⲕ ⲉ ⲃⲟⲗ· ⲣ̅ϣⲁⲛ ⲡⲙⲉϩ ⲥⲛⲁⲩ ϫⲱⲕ ⲉ ⲃⲟⲗ ⲙ̅",
+      "ⲡϥ̅ϩⲩⲙⲛⲟⲥ ϣⲁⲣⲉ ⲧⲙⲉϩ ⲥ̅ⲛ̅ⲧ̅ⲉ ⲛ̅ ⲟⲩⲛⲟⲩ ϫⲱⲕ ⲉ ⲃⲟⲗ",
+      "ϣⲁ ϩⲣⲁⲓ ⲉ ⲧⲙⲉϩ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⁛— Ⲣϣⲁⲛ ⲡⲙⲉϩ ⲙⲛ̅ⲧ̅-",
+      "ⲥⲛⲟⲟⲩⲥ ⲛ̅ⲟⲩⲛⲟⲩ ϫⲱⲕ ⲉ ⲃⲟⲗ ⲉⲓⲉ ⲁ ⲧⲙⲉϩ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ",
+      "ⲛ̅ ⲟⲩⲛⲟⲩ ϫⲱⲕ ⲉ ⲃⲟⲗ ⁛—",
+      "Ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲉⲓⲉ ⲧⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ ⲟⲩⲛⲟⲩ ⲛ̅",
+      "ⲧⲉⲩϣⲏ ⲛ̅ⲥⲉⲣⲁⲫⲉⲓⲛ ⲧⲏϣ ⲉ ⲣⲟⲟⲩ ⲟⲛ ϫⲓⲛ ⲙ̅ⲙⲟⲛ ⁛—",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲙ̅ⲙⲟⲛ ⲁⲗⲗⲁ ⲛ̅ⲧⲃ̅ⲛⲟⲟⲩⲉ ⲛⲉ ⲙⲛ̅",
+      "ⲛ̅ϩⲁⲗⲁⲁⲧⲉ ⲙⲛ̅ ⲛ̅ | ϫⲁⲧⲃⲉ · ⲉⲩϣⲁⲛϯ ⲛ̅ ⲧⲉⲩⲡⲣⲟⲥ- ⟦i⟧Fol. 17a ⲗ̅ⲅ̅⟦/i⟧",
+      "ⲉⲩⲭⲏ ϣⲁⲣⲉ ⲧϣⲟⲣⲡ̅ ⲛ̅ ⲟⲩⲛⲟⲩ ϫⲱⲕ ⲉ ⲃⲟⲗ· ⲣ̅ϣⲁⲛ",
+      "ⲧⲙⲉϩ ⲥⲛ̅ⲧⲉ ⲛ̅ ⲟⲩⲛⲟⲩ ϫⲱⲕ ⲉ ⲃⲟⲗ ϣⲁⲣⲉ ⲛⲉⲑⲏⲣⲓⲟⲛ",
+      "ϯ ⲛ̅ ⲛⲉⲩⲥⲙⲏ ϣⲁ ϩⲣⲁⲓ ⲉ ⲧⲙⲉϩ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ ⲟⲩⲛⲟⲩ",
+      "ⲛ̅ ⲧⲉⲩϣⲏ· ⲛ̅ⲍⲱⲟⲛ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛⲉⲧ ϯ ⲧⲱϣ ⲉ ⲣⲟⲟⲩ·",
+      "ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ϣⲁⲣⲉ ⲡⲣⲏ ⲉⲓⲙⲉ ⲧⲱⲛ",
+      "ϫⲉ ⲁ ⲧⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ ⲟⲩⲛⲟⲩ ϫⲱⲕ ⲉ ⲃⲟⲗ· ⲛϥ̅ⲃⲱⲕ",
+      "ⲉ ⲡⲉϥⲙⲁ ⲛ̅ ϩⲱⲧⲡ̅ ⲏ̅ ⲛϥ̅ⲉⲓ ⲉ ϩⲣⲁⲓ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ",
+      "ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲛⲉⲧ ⲉϣⲁⲩⲥⲁⲗⲡⲓⲍⲉ ⲉⲩϣⲁⲛϫⲱⲕ ⲉ ⲃⲟⲗ",
+      "ϣⲁⲣⲉ ⲙⲓⲭⲁⲏⲗ ⲉⲓⲙⲉ ϫⲉ ⲁ ⲡⲙⲉϩ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅",
+      "ϩⲩⲙⲛⲟⲥ ϫⲱⲕ ⲉ ⲃⲟⲗ ϣⲁϥϣⲁϫⲉ ⲙⲛ̅ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲙ̅",
+      "ⲡⲣⲏ ⲛϥ̅ⲙⲟⲟϣⲉ ⲛϥ̅ϫⲱⲕ ⲉ ⲃⲟⲗ ⲛ̅ ⲧϥ̅ⲧⲁⲝⲓⲥ· ⲁⲓⲟⲩⲱϣⲃ̅",
+      "ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲡⲁ ϫⲥ̅ ⲁⲣⲁ ⲡⲛⲟⲩ|ⲧⲉ ⟦i⟧Fol. 17b ⲗ̅ⲇ̅⟦/i⟧",
+      "ⲡⲉⲧ ϯ ⲧⲱϣ ⲉ ⲡⲣⲱⲙⲉ ϫⲓⲛ ⲉϥϩⲛ̅ ϩⲏⲧⲥ̅ ⲛ̅ ⲧⲉϥⲙⲁⲁⲩ",
+      "ϫⲓⲛ ⲙ̅ⲙⲟⲛ·",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲡⲛⲟⲩⲧⲉ ⲥⲟⲟⲩⲛ ϫⲉ ϣⲁⲣⲉ ⲡⲣⲱⲙⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "one more thing. Tell me what holds up the four pillars.” He said to me: “He who made them knows their work.”",
+    "I said to him: “My lord, what is the rank of the hours of the night and the day?” He said to me: “Listen, and I will tell you. God has set twelve cherubim standing outside the veil, who never grow tired. They sing twelve hymns every day. When the first finishes his hymn, the first hour is done. When the second finishes his hymn, the second hour is done, and so on up to the twelfth. When the twelfth finishes, the twelfth hour is done.”",
+    "I said to him: “Are the twelve hours of the night also given to the seraphim, or not?” He said to me: “No. They belong to the cattle and the wild animals and the creeping things. When they give their prayer, the first hour is done. When the second hour is done, the animals give their voices, and so on up to the twelfth hour of the night. They are God’s living creatures who mark them.”",
+    "I said to the cherub: “Does the sun know when the twelve hours are finished, so that it goes to its place of setting, or rises?” He said to me: “When the angels who sound the trumpets finish, Michaēl knows that the twelfth hymn is finished. He speaks with the angel of the sun, and the angel goes and completes his course.”",
+    "I answered the cherub: “My lord, is it God who settles a person’s lot while he is still in his mother’s womb, or not?” He said to me: “God knows that a person"
+   ]
+  },
+  {
+   "n": "14",
+   "label": "Page 14",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲣ̅ ⲟⲩⲏⲏⲣ ⲙ̅ ⲙⲛ̅ⲧ̅ⲡⲉⲣⲓⲟⲩⲣⲅⲟⲥ ⲏ ⲟⲩⲏⲏⲣ ⲙ̅ ⲙⲛ̅ⲧ̅-",
+      "ⲁⲅⲁⲑⲱⲥ ϫⲓⲛ ⲡⲉϥϫⲡⲟ ϣⲁ ⲡⲉϥϫⲱⲕ ⲉ ⲃⲟⲗ· ⲉⲡⲉⲓ ⲇⲏ",
+      "ⲡⲛⲟⲩⲧⲉ ϯ ⲙⲁⲉⲓⲛ ⲉ ⲡⲇⲓⲕⲁⲓⲟⲥ ⲙ̅ⲡⲁⲧ ⲟⲩⲡⲗⲁⲥⲥⲉ ⲙ̅-",
+      "ⲙⲟϥ· ⲙⲛ̅ ϭⲟⲙ ⲅⲁⲣ ⲉ ⲧⲣⲉ ⲗⲁⲁⲩ ϣⲱⲡⲉ ⲁϫⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ· ⲁⲗⲗⲁ ⲡⲛⲟⲃⲉ ⲟⲩϣⲙ̅ⲙⲟ ⲡⲉ ⲉ ⲡⲛⲟⲩⲧⲉ· ⲕⲁⲓ",
+      "ⲅⲁⲣ ⲛ̅ⲧⲁϥⲧⲁⲙⲓⲉ ⲡⲣⲱⲙⲉ ⲉϥⲟ ⲛ̅ ⲁⲧ ⲛⲟⲃⲉ· ⲡⲣⲱⲙⲉ",
+      "ϩⲱⲱϥ ⲉⲧ ⲣ̅ ⲛⲟⲃⲉ ⲕⲁⲧⲁ ⲡⲉϥⲟⲩⲱϣ· ⲁⲩⲱ ⲕⲁⲧⲁ",
+      "ⲧⲉⲡⲉⲓⲑⲩⲙⲓⲁ ⲙ̅ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ·",
+      "Ⲡⲉϫⲁⲓ ⲙ̅ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ϫⲉ ⲉⲩϫⲡⲟ ⲙ̅ ⲡⲣⲱⲙⲉ ⲉ",
+      "ⲡϩⲓⲥⲉ· ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧⲁ ⲓⲱⲃ ϫⲟⲟⲥ ϫⲉ ⲛ̅ⲧⲁ ⲧⲁ ⲙⲁⲁⲩ",
+      "⟦i⟧Fol. 18a ⲗ̅ⲉ̅⟦/i⟧ ϫⲡⲟⲓ ⲉ ⲡϩⲓⲥⲉ· Ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲟⲩϣⲁⲛ | ϩⲧⲏϥ ⲡⲉ",
+      "ⲡⲛⲟⲩⲧⲉ· ⲙⲉϥⲕⲱ ⲡⲣⲱⲙⲉ ⲛ̅ⲥⲱϥ ϣⲁ ⲃⲟⲗ· Ⲁⲗⲗⲁ",
+      "ϣⲁϥϣⲛ̅ϩⲧⲏϥ ϩⲁ ⲣⲟϥ ϫⲉ ⲡⲉϥⲉⲓⲛⲉ ⲡⲉ ⲙⲛ̅ ⲧϥ̅ϩⲓⲕⲱⲛ·",
+      "ⲁⲩⲱ ⲡϩⲱⲃ ⲛ̅ ⲛⲉϥϭⲓϫ ⲡⲉ· ⲧⲉⲛⲟⲩ ϭⲉ ⲱ̅ ⲓⲱϩⲁⲛⲛⲏⲥ",
+      "ⲡⲉⲧ ⲛⲁⲣ ⲡⲟⲩⲱϣ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙⲉϥⲕⲁⲁϥ ⲛ̅ ⲥⲱϥ ⲡⲉⲧ",
+      "ⲛⲁⲉⲓⲣⲉ ⲛ̅ ϩⲉⲛⲁⲅⲁⲑⲟⲛ ϥⲛⲁϫⲓⲧⲟⲩ ⲛ̅ ϩⲁϩ ⲛ̅ ϭⲱⲃ ϩⲙ̅",
+      "ⲡⲏⲓ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· Ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲡⲁ ϫⲟ̅ⲉⲓⲥ ⲙ̅",
+      "ⲡⲛⲁⲩ ⲉϣⲁⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲓⲉ ⲡⲣⲱⲙⲉ ϣⲁϥϯ ⲣⲁⲛ",
+      "ⲉ ⲣⲟϥ ϫⲉ ⲟⲩⲇⲓⲕⲁⲓⲟⲥ ⲡⲉ ⲏ̅ ⲟⲩⲣⲉϥⲣ̅ⲛⲟⲃⲉ ⲡⲉ ϫⲓⲛ",
+      "ⲙ̅ⲙⲟⲛ·",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲥⲱⲧⲙ̅ ⲛ̅ⲧⲁⲧⲁⲙⲟⲕ· ⲙ̅ ⲡⲛⲁⲩ ⲉⲧ",
+      "ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ⲛⲁⲧⲁⲙⲓⲟ ⲙ̅ ⲡⲣⲱⲙⲉ ⲙ̅ⲡⲁⲧ ϥ̅ⲧⲁⲁϥ· ⲉ",
+      "ⲧⲕⲁⲗⲁϩⲏ ⲛ̅ ⲧϥ̅ⲙⲁⲁⲩ ϣⲁϥⲙⲟⲩⲧⲉ ⲉ ⲛⲁⲅⲅⲉⲗⲟⲥ ⲧⲏ̅-",
+      "ⲣⲟⲩ ⲛ̅ⲥⲉⲉⲓ ⲛ̅ⲥⲉⲁϩ ⲉ ⲣⲁⲧⲟⲩ· ϣⲁⲣⲉ ⲡⲉⲓⲱⲧ ⲥⲙⲟⲩ",
+      "ⲉ ⲧⲉⲯⲩⲭⲏ ⲛⲧⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲟⲩⲱϣⲃ̅ ϫⲉ ϩⲁⲙⲏⲛ· |",
+      "⟦i⟧Fol. 18b ⲗ̅ⲋ̅⟦/i⟧ ⲣ̅ϣⲁⲛ ⲡϣⲁϫⲉ ⲉⲓ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲣⲱϥ ϫⲉ ⲧⲉⲯⲩⲭⲏ ⲛⲁϯ",
+      "ⲙ̅ⲧⲟⲛ ⲛⲁⲓ ϣⲁⲣⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲟⲩⲱϣⲃ̅ ϫⲉ ϩⲁⲙⲏⲛ·",
+      "ⲉϥϣⲁⲛϫⲟⲟⲥ ϫⲉ ⲧⲉⲯⲩⲭⲏ ⲛⲁⲉⲓⲣⲉ ⲛ̅ ϩⲉⲛⲁⲛⲟⲙⲓⲁ·",
+      "ϣⲁⲣⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲟⲩⲱϣⲃ̅ ϫⲉ ϩⲁⲙⲏⲛ· ⲡⲉⲧ ⲛⲏⲩ",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲣⲱϥ ⲙ̅ ⲡⲉⲓⲱⲧ ⲛ̅ⲧⲟϥ ⲡⲉ ⁛— Ⲡⲉϫⲁⲓ̈",
+      "ⲛⲁϥ ϫⲉ ⲡⲁ ϫⲥ̅ ⲟⲩⲉⲧⲡⲟⲟⲙⲉ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲟⲩⲉⲧⲡⲁ",
+      "ⲛ̅ⲧⲃ̅ⲛⲟⲟⲩⲉ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲉϩⲉ ⲛ̅ⲣⲱⲙⲉ ⲙⲉⲛ",
+      "ⲉⲩϣⲁⲛⲙⲟⲩ ⲉⲩⲛⲁϫⲓ ⲙ̅ ⲡⲟⲩⲁ ⲡⲟⲩⲁ· ⲉ ⲡⲙⲁ",
+      "ⲉⲧ ⲉϥⲙ̅ⲡϣⲁ ⲙ̅ⲙⲟϥ· ⲛ̅ ⲧⲃ̅ⲛⲟⲟⲩⲉ ⲇⲉ ⲛ̅ⲧⲟⲟⲩ"
+     ]
+    }
+   ],
+   "ours": [
+    "will do much evil or much good, from his birth to his end. God gives a sign to the righteous before he is formed, for no one can exist apart from God. But sin is foreign to God. He made the human being without sin. It is the person himself who sins, by his own will and by the desire of the devil.”",
+    "I said to the cherub: “Then a person is born to suffering, as Iōb (Job) said: My mother bore me to suffering.” He said to me: “God is compassionate. He never abandons a person completely. He has pity on him, because he is his likeness and his image, and the work of his hands. So you see, Iōhannēs: whoever does the will of God, God does not abandon him. Whoever does good will receive it many times over in the house of God.”",
+    "I said to him: “My lord, when God makes a person, does he name him righteous or a sinner, or not?” He said to me: “Listen, and I will tell you. When God is about to make a person, before he puts him into his mother’s womb, he calls all the angels to come and stand there. The Father blesses the soul, and the angels answer, ‘Amen.’ If the word comes out of his mouth, ‘This soul will give me rest,’ the angels answer, ‘Amen.’ If he says, ‘This soul will do lawless things,’ the angels answer, ‘Amen.’ What comes out of the Father’s mouth is what happens.”",
+    "I said to him: “My lord, is the lot of people one thing, and the lot of animals another?” He said to me: “Yes. When people die, each one will be taken to the place he deserves. But animals,"
+   ]
+  },
+  {
+   "n": "15",
+   "label": "Page 15",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲕⲁⲛ ⲉⲩϣⲁⲛⲙⲟⲩ· ⲕⲁⲛ ⲉⲩϣⲁⲛⲱⲛϩ̅· ⲡⲉⲩⲙⲁ ⲡⲉ",
+      "ⲡⲕⲁϩ·",
+      "Ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲟⲩⲛ̅ ⲯⲩⲭⲏ ⲙ̅ⲙⲟⲟⲩ· ⲡⲉϫⲁϥ ⲛⲁⲓ",
+      "ϫⲉ ⲥⲱⲛ̅ⲧ̅ ⲛⲓⲙ ⲟⲩⲛ̅ ⲯⲩⲭⲏ ⲙ̅ⲙⲟⲟⲩ· ⲧⲉⲛⲟⲩ ϭⲉ",
+      "ⲧⲉⲯⲩⲭⲏ ⲛ̅ ⲥⲱⲛ̅ⲧ̅ ⲛⲓⲙ ⲡⲉ ⲡϥ̅ⲥⲛⲟϥ· ⲡⲉϫⲁⲓ̈ ⲛⲁϥ ϫⲉ",
+      "ⲁⲣⲁ ⲥⲉⲛⲁⲕⲟⲗⲁⲍⲉ ⲙ̅ⲙⲟ|ⲟⲩ· ⲏ ⲥⲉⲛⲁϯ ⲙ̅ⲧⲟⲛ ⲛⲁⲩ· ⟦i⟧Fol. 19a ⲗ̅ⲍ̅⟦/i⟧",
+      "ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲙⲏ ⲅⲉⲛⲟⲓⲧⲟ ⲛ̅ⲛⲉ ⲥϣⲱⲡⲉ ⲛ̅ⲥⲉⲛⲁϯ",
+      "ⲙ̅ⲧⲟⲛ ⲛⲁⲩ ⲁⲛ· ⲟⲩⲇⲉ ϩⲓ̈ⲥⲉ ⁛— ⲁⲗⲗⲁ ⲡⲣⲱⲙⲉ ⲛ̅ⲧⲟϥ",
+      "ⲡⲉⲧ ⲉϣⲁϥϩⲓⲥⲉ ⲁⲩⲱ ⲛϥ̅ⲙ̅ⲧⲟⲛ Ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣⲉ",
+      "ⲓⲥⲱⲧⲙ̅ ⲉ ⲛⲁⲓ ⲧⲏⲣⲟⲩ ⲁⲓⲣ̅ϣⲡⲏⲣⲉ ⲛ̅ ⲛⲉϩⲃⲏⲩⲉ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ ⲉⲧ ϥ̅ⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ ⲙⲛ̅ ⲛ̅ⲣⲱⲙⲉ· ⲡⲉϫⲁⲓ ⲛⲁϥ",
+      "ϫⲉ ⲙ̅ⲡⲣ̅ ϭⲱⲛⲧ̅ ⲉ ⲣⲟⲓ ⲛ̅ⲧⲁϫⲛⲟⲩⲕ ⲉ ⲡⲉⲓ ⲕⲉ ϩⲱⲃ·",
+      "ⲉⲓⲟⲩⲱϣ ⲉ ⲧⲣⲉ ⲕⲧⲁⲙⲟⲓ ⲉ ⲧⲃⲉ ⲛ̅ⲥⲓⲟⲩ ⲉⲧ ⲛ̅ⲛⲁⲩ ⲉ ⲣⲟⲟⲩ",
+      "ϩⲙ̅ ⲡⲉⲥⲧⲉⲣⲉⲱⲙⲁ ϫⲉ ⲣ̅ϣⲁⲛ ⲡⲣⲏ ϣⲁϣⲁ ⲛⲗⲟ ⲉⲛⲛⲁⲩ",
+      "ⲉ ⲣⲟⲟⲩ· Ⲉⲓⲟⲩⲱϣ ⲉ ⲧⲣⲉ ⲕⲧⲁⲙⲟⲓ ϫⲉ ⲉⲩⲃⲏⲕ ⲉ ⲧⲱⲛ",
+      "ϣⲁ ⲡⲛⲁⲩ ⲛ̅ ⲧⲉⲩⲗⲩⲧⲟⲣⲅⲓⲁ ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲉⲣⲉ ⲛ̅",
+      "ⲥⲓⲟⲩⲟ ⲛ̅ ⲧⲁⲝⲓⲥ ⲧⲁⲝⲓⲥ· ⲟⲩⲛ̅ ⲥⲓⲟⲩ ⲉϣⲁϥϭⲱ ϩⲛ̅ ⲧⲡⲉ",
+      "ϣⲁ ⲡⲛⲁⲩ ⲙ̅ ⲙⲉⲉⲣⲉ· ⲁⲗⲗⲁ ⲛ̅ⲥⲉⲛⲁⲩ ⲉ ⲣⲟⲟⲩ ⲁⲛ ⲉ ⲧⲃⲉ",
+      "ⲡⲟⲩⲟⲉⲓⲛ ⲙ̅ ⲡⲣⲏ· | ⲟⲩⲛ̅ ⲥⲁϣϥ̅ ⲛ̅ ⲥⲓⲟⲩ ⲛⲏⲩ ⲉ ϩⲣⲁⲓ ⟦i⟧Fol. 19b ⲗ̅ⲏ̅⟦/i⟧",
+      "ϩⲙ̅ ⲡⲙ̅ϩⲧ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲛⲉⲧ ⲙ̅ⲙⲁⲩ ⲅⲁⲣ ⲥⲉ ϩⲛ̅ ⲧⲡⲉ",
+      "ⲛ̅ⲛⲁⲩ ⲛⲓⲙ· ⲟⲩⲛ̅ ⲥⲁϣϥ̅ ⲥⲓⲟⲩ ϩⲛ̅ ⲧⲡⲉ ⲉⲩⲙⲟⲩⲧⲉ",
+      "ⲉ ⲣⲟⲟⲩ ϫⲉ ⲛⲉ ⲉⲛⲧⲏⲣ ⲙⲉⲩⲕⲱ ⲛⲉⲧ ⲙ̅ⲙⲁⲩ· ⲉ ⲉⲓ̈ ⲉ",
+      "ⲃⲟⲗ ϩⲛ̅ ⲛⲉⲩⲧⲁⲙⲓⲟⲛ· ⲉⲓ ⲙⲏ ⲧⲉⲓ ⲛ̅ⲧⲉ ⲡⲙⲟⲩ ⲉⲓ ⲉϫⲙ̅",
+      "ⲡⲕⲁϩ·",
+      "Ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲡⲁ ϫⲥ̅ ⲉ ⲧⲃⲉ ⲟⲩ ⲟⲩⲛ̅ ⲥⲓⲟⲩ ϣⲟⲃⲉ ⲉ",
+      "ⲥⲓⲟⲩ· ⲟⲩⲛ̅ ⲥⲓⲟⲩ ⲉϣⲁϥⲡⲱⲱⲛⲉ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲉϥⲙⲁ ⲛ̅",
+      "ϣⲟⲣⲡ̅· ⲡⲉϫⲉ ⲡⲉⲭⲉⲓⲣⲟⲩⲃⲉⲓⲛ ⲛⲁⲓ ϫⲉ ⲥⲱⲧⲙ̅ ⲛ̅ⲧⲁⲧⲁ-",
+      "ⲙⲟⲕ ⲉ ϩⲱⲃ ⲛⲓⲙ· Ⲟⲩⲛ̅ ϩⲁϩ ⲛ̅ ⲧⲁⲝⲓⲥ ϩⲛ̅ ⲛ̅ⲥⲓ̅ⲟⲩ",
+      "ⲉⲩⲡⲱⲱⲛⲉ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲉⲩⲙⲁ ⲛ̅ ϣⲟⲣⲡ̅· ⲡⲗⲏⲛ ⲡⲧⲱϣ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙⲏⲛ ⲉ ⲃⲟⲗ ϣⲁ ⲉⲛⲉϩ· ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲓⲟⲩⲱⲛϩ̅",
+      "ⲕⲁⲕ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲱⲃ ⲛⲓⲙ ⲱ ⲡⲙⲉⲣⲓⲧ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲧⲱⲟⲩⲛ",
+      "ⲛⲅ̅ ⲃⲱⲕ ⲉ ⲡⲕⲟⲥⲙⲟⲥ ⲛⲅ̅ ϫⲱ ⲛ̅ ⲛⲉ ⲛⲧⲁⲕⲛⲁⲩ ⲉ ⲣⲟⲟⲩ",
+      "ⲧⲏⲣⲟⲩ· | Ⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲁϥⲉⲓⲛⲉ ⲙ̅ⲙⲟⲓ ⲉϫⲙ̅ ⲡⲧⲟⲟⲩ ⲛ̅ ⟦i⟧Fol. 20a ⲗ̅ⲑ̅⟦/i⟧",
+      "ⲛ̅ ϫⲟⲉⲓⲧ ⲁⲓ̈ϩⲉ ⲉⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲩⲥⲟⲟⲩϩ ⲉ ⲛⲉⲩⲉⲣⲏⲩ"
+     ]
+    }
+   ],
+   "ours": [
+    "whether they die or live, their place is the earth.” I said to him: “Do they have a soul?” He said to me: “Every creature has a soul, and the soul of every creature is its blood.” I said to him: “Will they be punished, or given rest?” He said to me: “Not at all. They will be given neither rest nor suffering. It is the human being who suffers, and who rests.”",
+    "When I had heard all these things, I marveled at the works of God that he does with people. I said to him: “Do not be angry with me if I ask you about one more thing. I want you to tell me about the stars we see in the firmament. When the sun rises we stop seeing them. Tell me where they go until the time of their service.”",
+    "He said to me: “The stars are in ranks. There are stars that stay in the sky until noon, but they are not seen because of the light of the sun. There are seven stars that move in the north of the world, for they are in the sky at all times. And there are seven stars in the sky that are called ‘the gods’. They are not allowed to come out of their storehouses unless death is coming on the earth.”",
+    "I said to him: “My lord, why are some stars different from other stars? There are stars that move from their first place.” The cherub said to me: “Listen, and I will tell you everything. There are many ranks among the stars that move from their first place. But the decree of God endures forever. So I have revealed everything to you, beloved of God. Get up, go into the world, and tell everything you have seen.”",
+    "At once he brought me down onto the Mount of Olives. I found the apostles gathered together,"
+   ]
+  },
+  {
+   "n": "16",
+   "label": "Page 16",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲁⲓϫⲱ ⲉ ⲣⲟⲟⲩ ⲛ̅ ⲛⲉ ⲛⲧ ⲁⲓⲛⲁⲩ ⲉ ⲣⲟⲟⲩ ⲁⲩⲱ ⲁⲛⲁ-",
+      "ⲥⲡⲁⲍⲉ ⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ⲁ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲃⲱⲕ ⲉ ⲧϥ̅ⲭⲱⲣⲁ",
+      "ⲉⲩϯ ⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· Ⲁⲩⲱ ⲁⲩⲧⲁϣⲉⲟⲉⲓϣ ⲙ̅",
+      "ⲡⲣⲁⲛ ⲙ̅ ⲡⲉⲭ̅ⲥ̅ ⲡⲁⲓ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧϥ̅ ⲡⲉⲟⲟⲩ ⲛⲁϥ ⲙⲛ̅",
+      "ⲡⲉϥⲉⲓⲱⲧ ⲛ̅ ⲁⲅⲁⲑⲟⲥ ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ϣⲁ",
+      "ⲉⲛⲉϩ ϩⲁⲙⲏⲛ·"
+     ]
+    }
+   ],
+   "ours": [
+    "and I told them what I had seen. We greeted one another, and each one went to his own land, glorifying God. And they preached the name of Christ, through whom be glory to him and to his good Father and the Holy Spirit forever. Amen."
+   ]
+  }
+ ],
+ "prev": {
+  "id": "ca02",
+  "label": "The Repose of Saint John the Evangelist and Apostle"
+ },
+ "next": {
+  "id": "ca04",
+  "label": "The Life of Bishop Pisentius, by John the Elder"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "17 December 2026",
+  "note": "Our own translation from Budge’s Coptic text, made for this library and free to read, copy and use. It is a first draft: it has been read against the Coptic page by page, and compared with Budge’s English of 1913 in the hard places, but it has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "“The water” on pages 2 and 3 is the Nile and its yearly flood, which decided whether Egypt had a good harvest or a famine.",
+   "On page 4, “stood surety for him” translates a phrase meaning to make oneself someone’s guarantor: the Son had pledged himself for Adam.",
+   "On page 4, “the land of Havilah” translates the Coptic Euilat, the land named in Genesis 2.",
+   "On page 8, the fruit of the tree is called by a Coptic word that Budge read as “apple”. Its exact meaning is not certain.",
+   "On page 12, the Coptic reads “whoever does God”; a word has dropped out, and we have filled it from the same saying on page 14, “whoever does the will of God”.",
+   "On page 15, the seven stars “called the gods” translate a Coptic phrase Budge left untranslated. Our reading is a guess.",
+   "On page 15, the Coptic says the seven stars move in the north of the world, where the stars that never set are found.",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Iēsous (Jesus), Iōhannēs (John), Michaēl (Michael), Iordanēs (Jordan), Euphratēs (Euphrates), Heua (Eve), Ezekias (Hezekiah), Solomōn (Solomon), Ēsaias (Isaiah), Nōhe (Noah), Iōb (Job). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

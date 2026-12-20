@@ -1,0 +1,552 @@
+{
+ "title": "The Coptic Old Testament: what reads differently",
+ "lead": [
+  "These are the places in our ten Old Testament translations where the Coptic says something different from the Hebrew Bible behind most English Bibles, or keeps a wording of its own. Each entry links to the chapter. The details are in each book’s translation notes.",
+  "All are first drafts that a second Coptic reader has not yet checked.",
+  "Names are given as the Coptic spells them, with the usual English form in parentheses the first time each appears on this page. Book titles and chapter references stay in English so they are easy to find."
+ ],
+ "groups": [
+  {
+   "name": "Names that read differently",
+   "items": [
+    {
+     "t": "Iēsous (Joshua) is spelled exactly like Iēsous (Jesus)",
+     "d": "All through Joshua and the start of Judges, the hero’s name is ⲓⲏⲥⲟⲩⲥ, Iēsous: the same name, spelled the same way, as Iēsous in the Coptic Gospels. Both are the Greek form of Hebrew Yehoshua. An English Bible hides this by writing “Joshua” in one place and “Jesus” in the other.",
+     "see": [
+      [
+       "co01-1",
+       "Joshua 1"
+      ],
+      [
+       "co01-24",
+       "Joshua 24 (his death)"
+      ],
+      [
+       "co02-2",
+       "Judges 2"
+      ]
+     ]
+    },
+    {
+     "t": "Noemin’s (Naomi’s) husband is “Abimelech”",
+     "d": "In Ruth 1 the Coptic names Noemin’s husband Abimelech, where the Hebrew and most Greek copies have Elimelech.",
+     "see": [
+      [
+       "co03-1",
+       "Ruth 1"
+      ]
+     ]
+    },
+    {
+     "t": "The king of Esther is Ardaxerxēs (Artaxerxes)",
+     "d": "The Coptic follows the Greek and calls the king Ardaxerxēs, where the Hebrew has Ahasuerus (Xerxes). Mardouchaios is Mordecai, Astin is Vashti, Aman is Haman.",
+     "see": [
+      [
+       "co04-1",
+       "Esther 1"
+      ]
+     ]
+    },
+    {
+     "t": "The Shulammite becomes “Todollamitēs”",
+     "d": "Song 7:1 spells the woman’s title Todollamitēs, a Coptic rendering of the Shulammite.",
+     "see": [
+      [
+       "co08-7",
+       "Song of Songs 7"
+      ]
+     ]
+    },
+    {
+     "t": "Philistines are often “the foreigners”",
+     "d": "Judges often calls the Philistines ⲛ̅ⲁⲗⲗⲟⲫⲩⲗⲟⲥ, allophylos, “people of another tribe,” the word the Greek Bible uses for them. Elsewhere it spells their name Phylistieim (Philistines).",
+     "see": [
+      [
+       "co02-14",
+       "Judges 14"
+      ],
+      [
+       "co02-15",
+       "Judges 15"
+      ],
+      [
+       "co02-16",
+       "Judges 16"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Words for God and the holy",
+   "items": [
+    {
+     "t": "“The Sufficient One” and “the Mighty”",
+     "d": "In Ruth 1:20 Noemin calls God ⲡϩⲓⲕⲁⲛⲟⲥ, “the Sufficient One” (Greek hikanos, the Greek Bible’s word for the Hebrew Shaddai), and ⲡⲇⲩⲛⲁⲧⲟⲥ, “the Mighty.” She asks to be called “the bitter one” where the Hebrew has the single name Mara.",
+     "see": [
+      [
+       "co03-1",
+       "Ruth 1"
+      ]
+     ]
+    },
+    {
+     "t": "Godliness is “the love of God”",
+     "d": "Where the Greek Proverbs says eusebeia, “godliness,” the Coptic says ⲙⲛⲧⲙⲁⲓⲛⲟⲩⲧⲉ, literally “the love of God.” It runs through the whole book, from chapter 1 on.",
+     "see": [
+      [
+       "co06-1",
+       "Proverbs 1"
+      ],
+      [
+       "co06-2",
+       "Proverbs 2"
+      ],
+      [
+       "co06-9",
+       "Proverbs 9"
+      ]
+     ]
+    },
+    {
+     "t": "Wisdom was “created” in the beginning",
+     "d": "Proverbs 8:22 has Wisdom say “God created (ⲥⲟⲛⲧ) me in the beginning of his ways,” as in the Greek; the Hebrew says “the Lord possessed me.” In 8:12 the Coptic has Wisdom say “I created counsel.” This verse was argued over in the early church.",
+     "see": [
+      [
+       "co06-8",
+       "Proverbs 8"
+      ]
+     ]
+    },
+    {
+     "t": "“The holy spirit of wisdom”",
+     "d": "Wisdom 1:5 reads “the holy spirit of wisdom,” where the Greek has “the holy spirit of discipline,” and 1:6 calls the spirit of wisdom “a lover of men.”",
+     "see": [
+      [
+       "co09-1",
+       "Wisdom 1"
+      ]
+     ]
+    },
+    {
+     "t": "Made “in the image of his likeness”",
+     "d": "Wisdom 2:22 says God made man “in the image of his likeness” (ⲉⲓⲛⲉ), where the Greek speaks of the image of his own eternity.",
+     "see": [
+      [
+       "co09-2",
+       "Wisdom 2"
+      ]
+     ]
+    },
+    {
+     "t": "Wisdom as “a likeness of the eternal light”",
+     "d": "In the great praise of Wisdom (7:22–26) the Coptic has her “come forth from the power of God” (Greek: “a breath of the power of God”), and calls her “a likeness of the eternal light” and “a holy mirror” (Greek: “a radiance” and “a spotless mirror”).",
+     "see": [
+      [
+       "co09-7",
+       "Wisdom 7"
+      ]
+     ]
+    },
+    {
+     "t": "“The blessings of the Father”",
+     "d": "Wisdom 18:9 reads “the blessings of the Father,” where the Greek has “the praises of the fathers”: one letter’s difference that turns the ancestors into God.",
+     "see": [
+      [
+       "co09-18",
+       "Wisdom 18"
+      ]
+     ]
+    },
+    {
+     "t": "“The Lord Christ”",
+     "d": "Lamentations 4:20 reads “the spirit of our face is the Lord Christ.” ⲡⲉⲭⲥ is the Greek christos, “anointed,” meaning the anointed king of Iouda (Judah); Christian readers heard the name of Christ in it.",
+     "see": [
+      [
+       "co10-4",
+       "Lamentations 4"
+      ]
+     ]
+    },
+    {
+     "t": "Aman is called “the slanderer” (diabolos)",
+     "d": "Esther 7:4 and 8:1 call Aman ⲡⲇⲓⲁⲃⲟⲗⲟⲥ, the Greek word that Christians use for the devil. The Coptic also calls him “the Bougaean” and “the Macedonian.”",
+     "see": [
+      [
+       "co04-7",
+       "Esther 7"
+      ],
+      [
+       "co04-8",
+       "Esther 8"
+      ]
+     ]
+    },
+    {
+     "t": "Esthēr (Esther) speaks of God",
+     "d": "The Hebrew Esther never names God. The Coptic follows the longer Greek book, which adds Mardouchaios’ dream, two royal letters, and the prayers of Mardouchaios and Esthēr, and speaks of God often.",
+     "see": [
+      [
+       "co04-0",
+       "Esther 0 (the dream)"
+      ],
+      [
+       "co04-4",
+       "Esther 4"
+      ],
+      [
+       "co04-5",
+       "Esther 5"
+      ]
+     ]
+    },
+    {
+     "t": "“Who is God, except Nabouchodonosor?”",
+     "d": "Judith turns on Olophernēs’ (Holofernes’) question in 6:2, which Ioudeith’s (Judith’s) song answers at the end (16:13–17). Nabouchodonosor is Nebuchadnezzar.",
+     "see": [
+      [
+       "co05-6",
+       "Judith 6"
+      ],
+      [
+       "co05-16",
+       "Judith 16"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Where the Coptic follows the Greek Bible against the Hebrew",
+   "items": [
+    {
+     "t": "“Your breasts are better than wine”",
+     "d": "Song 1:2 and 4:10 follow the Greek mastoi, “breasts,” where the Hebrew has “your love.” Song 4:1, 4:3 and 6:7 have “apart from your silence” (Greek siōpēsis), where the Hebrew speaks of a veil.",
+     "see": [
+      [
+       "co08-1",
+       "Song of Songs 1"
+      ],
+      [
+       "co08-4",
+       "Song of Songs 4"
+      ]
+     ]
+    },
+    {
+     "t": "“From the beginning of faith”",
+     "d": "Song 4:8 reads ⲧⲁⲣⲭⲏ ⲛ̅ⲧⲡⲓⲥⲧⲏⲥ, “the beginning of faith,” because the Greek took the mountain name Amana as the Hebrew word for faith. Song 6:11 turns the “garden of nuts” into a place, “the garden of Karoia.”",
+     "see": [
+      [
+       "co08-4",
+       "Song of Songs 4"
+      ],
+      [
+       "co08-6",
+       "Song of Songs 6"
+      ]
+     ]
+    },
+    {
+     "t": "Proverbs in the Greek order",
+     "d": "The Coptic Proverbs follows the Greek arrangement: the sayings of Agur and the words to King Lemuel sit inside chapter 24, and the poem of the strong woman closes chapter 29.",
+     "see": [
+      [
+       "co06-24",
+       "Proverbs 24"
+      ],
+      [
+       "co06-29",
+       "Proverbs 29"
+      ]
+     ]
+    },
+    {
+     "t": "Lamentations begins with Ieremias (Jeremiah) weeping",
+     "d": "The book opens with a sentence not in the Hebrew: Ieremias sat down and wept after Israēl (Israel) was taken captive. The Hebrew alphabet poems (acrostics) cannot be seen in Coptic.",
+     "see": [
+      [
+       "co10-1",
+       "Lamentations 1"
+      ]
+     ]
+    },
+    {
+     "t": "Iēsous’ assembly at Sēlō (Shiloh), and twelve kings",
+     "d": "In Joshua 24 the last assembly meets at Sēlō, not Sychem (Shechem), and the hornet drives out “twelve” kings of the Amorrhaios (Amorites), not two.",
+     "see": [
+      [
+       "co01-24",
+       "Joshua 24"
+      ]
+     ]
+    },
+    {
+     "t": "The altar on Mount Gaibal (Ebal) comes later",
+     "d": "The building of the altar on Mount Gaibal and the reading of the law stand at the start of Joshua 9, not at the end of chapter 8.",
+     "see": [
+      [
+       "co01-9",
+       "Joshua 9"
+      ]
+     ]
+    },
+    {
+     "t": "Dan’s priest is a grandson of “Manassē” (Manasseh)",
+     "d": "Judges 18:30 names the priest of Dan as “Iōnathan (Jonathan) son of Gērsam (Gershom), son of Manassē,” as many Greek copies do; the Hebrew points to Mōusēs (Moses).",
+     "see": [
+      [
+       "co02-18",
+       "Judges 18"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Words the Coptic chose for itself",
+   "items": [
+    {
+     "t": "“Shibboleth” becomes “Tachy”",
+     "d": "At the fords of the Iordanēs (Jordan) (Judges 12:6) the men of Galaad (Gilead) tell Ephraim to say the Greek word “Tachy,” “quickly,” not “Shibboleth,” and the Ephraimites “could not get it right to say it so.”",
+     "see": [
+      [
+       "co02-12",
+       "Judges 12"
+      ]
+     ]
+    },
+    {
+     "t": "Aōth (Ehud) is “right-handed with both hands”",
+     "d": "Judges 3:15 describes Aōth as “right-handed with both hands,” where the Hebrew says left-handed; 20:16 uses the same phrase for the 700 slingers of Beniamin (Benjamin).",
+     "see": [
+      [
+       "co02-3",
+       "Judges 3"
+      ],
+      [
+       "co02-20",
+       "Judges 20"
+      ]
+     ]
+    },
+    {
+     "t": "Amente, the Coptic underworld",
+     "d": "The Greek Hades and the Hebrew Sheol become Amente, the old Egyptian name for the land of the dead (“the west”), in Proverbs, Ecclesiastes 9:10, the Song of Songs 8:6 (“jealousy is hard as Amente”) and Wisdom 1:14 and 2:1.",
+     "see": [
+      [
+       "co07-9",
+       "Ecclesiastes 9"
+      ],
+      [
+       "co08-8",
+       "Song of Songs 8"
+      ],
+      [
+       "co09-1",
+       "Wisdom 1"
+      ],
+      [
+       "co06-7",
+       "Proverbs 7"
+      ]
+     ]
+    },
+    {
+     "t": "“An emptiness of emptinesses”",
+     "d": "The Ecclesiast’s refrain is ⲟⲩⲡⲉⲧϣⲟⲩⲉⲓⲧ ⲛ̅ⲙ̅ⲡⲉⲧϣⲟⲩⲉⲓⲧ, “an empty thing of empty things.” His other refrain, “chasing after wind,” is in Coptic “a desire of the spirit,” since ⲡⲛ̅ⲁ̅ means both spirit and wind.",
+     "see": [
+      [
+       "co07-1",
+       "Ecclesiastes 1"
+      ],
+      [
+       "co07-2",
+       "Ecclesiastes 2"
+      ]
+     ]
+    },
+    {
+     "t": "“My brother” and “my sister, my bride”",
+     "d": "In the Song the woman calls her beloved ⲡⲁⲥⲟⲛ, “my brother,” and he calls her “my sister, my bride.” These are words of love, following the Greek, not family terms.",
+     "see": [
+      [
+       "co08-1",
+       "Song of Songs 1"
+      ],
+      [
+       "co08-4",
+       "Song of Songs 4"
+      ]
+     ]
+    },
+    {
+     "t": "“Pray toward the east”",
+     "d": "Wisdom 16:28 says one must “pray toward the east,” where the Greek has “at the dawning of the light”.",
+     "see": [
+      [
+       "co09-16",
+       "Wisdom 16"
+      ]
+     ]
+    },
+    {
+     "t": "God “forgives” rather than “overlooks”",
+     "d": "Wisdom 11:24 says God forgives people’s sins so that they may repent; the Greek says he overlooks them.",
+     "see": [
+      [
+       "co09-11",
+       "Wisdom 11"
+      ]
+     ]
+    },
+    {
+     "t": "“The assembly” (ekklēsia) in Lamentations",
+     "d": "Lamentations 1:10 keeps the Greek ⲉⲕⲕⲗⲏⲥⲓⲁ for the gathered people whom the nations were forbidden to join: the same word the New Testament uses for the church.",
+     "see": [
+      [
+       "co10-1",
+       "Lamentations 1"
+      ]
+     ]
+    },
+    {
+     "t": "“A spring of life in the ways of wisdom”",
+     "d": "Proverbs 13:14 reads “There is a spring of life in the ways of wisdom (sophia),” where the Greek and Hebrew have “The law of the wise is a fountain of life.”",
+     "see": [
+      [
+       "co06-13",
+       "Proverbs 13"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additions to the story",
+   "items": [
+    {
+     "t": "Iēsous’ stone knives",
+     "d": "As in the Greek, the end of Joshua 21 and 24 says that Iēsous kept the stone knives with which he circumcised Israēl, and that they were buried with him at Thamnasachar.",
+     "see": [
+      [
+       "co01-21",
+       "Joshua 21"
+      ],
+      [
+       "co01-24",
+       "Joshua 24"
+      ]
+     ]
+    },
+    {
+     "t": "From Joshua straight into Judges",
+     "d": "Joshua ends, as the Greek does, with Israēl carrying the ark around, serving Astartē and Astarōth, and being handed over to Eglōm (Eglon) king of Mōab (Moab), which is where Judges picks up.",
+     "see": [
+      [
+       "co01-24",
+       "Joshua 24"
+      ],
+      [
+       "co02-3",
+       "Judges 3"
+      ]
+     ]
+    },
+    {
+     "t": "Who rebuilt Hierichō (Jericho)",
+     "d": "After the curse on Hierichō (Joshua 6) the Coptic adds that Ōza of Baithēl (Bethel) rebuilt the city.",
+     "see": [
+      [
+       "co01-6",
+       "Joshua 6"
+      ]
+     ]
+    },
+    {
+     "t": "The bee, and the herder of winds",
+     "d": "Proverbs has passages the Hebrew lacks: the praise of the bee (6:8), “Honour God and you will be strong” (7:1), the man who herds the winds (9:4), and “If the righteous is barely saved, where will the sinner appear?”, which 1 Peter 4:18 quotes.",
+     "see": [
+      [
+       "co06-6",
+       "Proverbs 6"
+      ],
+      [
+       "co06-7",
+       "Proverbs 7"
+      ],
+      [
+       "co06-9",
+       "Proverbs 9"
+      ],
+      [
+       "co06-11",
+       "Proverbs 11"
+      ]
+     ]
+    },
+    {
+     "t": "Achiōr (Achior) becomes a Jew",
+     "d": "Judith 14:10: Achiōr the Ammonite believes, is circumcised and joins the house of Israēl, one of the few conversion stories in the Old Testament.",
+     "see": [
+      [
+       "co05-14",
+       "Judith 14"
+      ]
+     ]
+    },
+    {
+     "t": "“Fire and worms in their flesh”",
+     "d": "Judith 16:17 describes the judgement of the nations with the phrase later taken up in Mark 9:48.",
+     "see": [
+      [
+       "co05-16",
+       "Judith 16"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Copying slips, kept as written",
+   "items": [
+    {
+     "t": "“The sons of Daueid (David)” for Dan",
+     "d": "Joshua 19:48 writes Daueid where the sense needs Dan. Judges has Samaria for Samir (10:1), Iōnathan for Iōtam (Jotham) (9:21, 9:57) and Hermōn for Selmōn (Zalmon) (9:48). We print them as the scribe wrote them and mark them “(sic).”",
+     "see": [
+      [
+       "co01-19",
+       "Joshua 19"
+      ],
+      [
+       "co02-9",
+       "Judges 9"
+      ],
+      [
+       "co02-10",
+       "Judges 10"
+      ]
+     ]
+    },
+    {
+     "t": "Gaps in damaged pages",
+     "d": "Where the Coptic page is damaged (the end of Joshua 9, Wisdom 14–19, Song 3:6, a few names in Joshua 12–21) we mark “[words are lost]” and do not fill the gap from the Greek.",
+     "see": [
+      [
+       "co01-9",
+       "Joshua 9"
+      ],
+      [
+       "co09-14",
+       "Wisdom 14"
+      ],
+      [
+       "co08-3",
+       "Song of Songs 3"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

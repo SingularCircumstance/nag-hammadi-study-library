@@ -1,0 +1,1025 @@
+{
+ "id": "cm09",
+ "title": "The Life of Apa Onnophrios, the Anchorite",
+ "copt": true,
+ "codex": "British Museum MS Oriental 7027",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Martyrdoms (1914), public domain",
+ "intro": [
+  "The monk Paphnutius walks into the deep desert to see whether anyone lives there, and meets Onnophrios (Onuphrius), who has lived alone for decades, clothed only in his hair. It is one of the classic stories of the desert.",
+  "On the way Paphnutius finds a monk long dead in his cave and meets Timothy, who fell into sin and was healed by an angel. After Onnophrios dies and is buried, Paphnutius meets four young men from Oxyrhynchus who have lived for sixty years on the fruit of a hidden garden.",
+  "Our own English translation is printed below, section by section. Turn on Coptic to see the Coptic beside it. The last pages are the scribe’s notes at the end of the manuscript."
+ ],
+ "questions": [
+  "Onnophrios’s brothers in the monastery ask how anyone could survive alone in the desert (page 7). How does the story answer them, and what does it think the desert gives that the community cannot?",
+  "Timothy’s story (pages 3–5) is the only one about a fall into sin. Why do you think it is placed first?",
+  "Onnophrios promises a place at the “first hour of the thousand years” to anyone who honours his memory, even with only a prayer (page 12). What does this show about the cult of saints in Coptic Egypt?",
+  "The desert fathers here are fed by angels and given communion by angels (pages 10 and 17). Compare the heavenly visits and ascents in Gnostic texts such as Zostrianos or the Apocalypse of Paul. What is alike, and what is different?",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic."
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Martyrdoms etc. in the Dialect of Upper Egypt (London: British Museum, 1914), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s volume also has an English translation; the English here is our own. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲠⲂⲒⲞⲤ ⲀⲨⲰ ⲦⲠⲞⲖⲨϮⲀ Ⲙ ⲠⲚ̅ⲠⲈⲦ- ⟦i⟧[Fol. 1a ⲁ̅]⟦/i⟧",
+      "ⲞⲨⲀⲀⲂ Ⲛ̅ ⲈⲒⲰⲦ ⲈⲦ ⲦⲀⲒⲎⲨ ⲔⲀⲦⲀ",
+      "ⲤⲘⲞⲦ ⲚⲒⲘ ⲀⲠⲀ ⲞⲚⲚⲞⲪⲢⲒⲞⲤ ⲠⲀⲚⲀⲬⲰ-",
+      "ⲢⲒⲦⲎⲤ Ⲛ̅ⲦⲀϤϪⲰⲔ Ⲉ ⲂⲞⲖ Ⲙ̅ ⲠⲈϤⲂⲒⲞⲤ",
+      "Ⲛ ⲤⲞⲨ ⲘⲚ̅Ⲧ̅ⲦⲀⲤⲈ Ⲙ̅ ⲠⲈⲂⲞⲦ ⲠⲀⲰⲚⲈ ϨⲚ̅",
+      "ⲞⲨⲈⲒⲢⲎⲚⲎ Ⲛ̅ⲦⲈ ⲠⲚⲞⲨⲦⲈ ⲤⲘⲞⲨ Ⲉ ⲢⲞⲚ",
+      "ϨⲀⲘⲎⲚ:",
+      "—",
+      "Ⲁⲩⲥⲟⲛ ⲛ̅ⲁⲛⲁⲛⲁⲭⲱⲣⲓⲧⲏⲥ ⲉ ⲡϥ̅ⲣⲁⲛ ⲡⲉ ⲁⲡⲁ ⲡⲁ-",
+      "ⲛⲟⲩⲧⲉ ⲉⲝⲏⲅⲓⲥⲑⲁⲓ· ⲉ ϩⲉⲛⲥⲛⲏⲩ ⲙ̅ ⲙⲁⲓⲛⲟⲩⲧⲉ· ⲛⲁⲓ",
+      "ⲇⲉ ⲛⲉ ⲛ̅ϣⲁϫⲉ ⲛ̅ⲧⲁϥϫⲟⲟⲩ· ϫⲉ ⲁⲛⲟⲕ ⲡⲥⲟⲛ ⲁⲓⲙⲉⲉⲩⲉ",
+      "ⲛ̅ ⲟⲩϩⲟⲟⲩ ⲉ ⲧⲣⲁⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲉ ⲡϫⲁⲓⲉ ⲉⲧ ϩⲓ ϩⲟⲩⲛ·",
+      "ⲉ ⲧⲣⲁⲛⲁⲩ ϫⲉ ⲟⲩⲛ̅ ⲥⲟⲛ ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ· ⲙ̅ ⲡⲁϩⲟⲩ·",
+      "ⲁⲓⲙⲟⲟϣⲉ ⲇⲉ ⲛ̅ϥⲧⲟⲟⲩ ⲛ ϩⲟⲟⲩ ⲙⲛ̅ ϥⲧⲟⲉ ⲛ̅ ⲟⲩϣⲏ",
+      "ⲙⲡ ⲉⲓⲟⲩⲉⲙ ⲟⲉⲓⲕ· ⲟⲩⲇⲉ ⲙ̅ⲡ ⲉⲓⲥⲉ ⲙⲟⲟⲩ· ⲉⲓ-",
+      "ⲙⲟⲟϣⲉ ϩⲓ ⲡϫⲁⲓⲉ ⲉⲧ ϩⲓ ϩⲟⲩⲛ· ϩⲣⲁⲓ ⲇⲉ ϩⲙ̅ ⲡϩⲁⲏ",
+      "ⲛ̅ϩⲟⲟⲩ· ⲁⲓⲉⲓ ⲉϫⲛ̅ ⲟⲩⲥⲡⲏ|ⲗⲁⲓⲟⲛ· ⲁⲩⲱ ⲛ̅ ⲧⲉⲣⲓ ϩⲱⲛ ⟦i⟧[Fol. 1b ⲃ̅]⟦/i⟧",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟϥ· ⲁⲓⲕⲱⲗϩ̅ ⲉⲡⲣⲟ ⲛ̅ ⲁⲡϣⲉ · ⲛ̅ ⲟⲩⲡⲁϣⲉ",
+      "ⲛ̅ϩⲟⲟⲩ· ⲁⲩⲱ ⲙ̅ⲡⲉ ⲗⲁⲁⲩ ⲣ̅ ⲟⲩⲱ ⲛⲁⲓ· ⲁⲓⲙⲉⲉⲩⲉ",
+      "ⲇⲉ ϩⲙ̅ ⲡⲁ ϩⲏⲧ ϫⲉ ⲙⲛ̅ ⲥⲟⲛ ⲙ̅ ⲡⲉⲓ ⲙⲁ· ⲁⲛⲟⲕ ⲇⲉ",
+      "ⲁⲓⲛⲁⲩ ⲉⲩⲥⲟⲛ· ⲉϥϩⲙⲟⲟⲥ ⲉ ϩⲣⲁⲓ ⲉϥⲕⲱ ⲛ̅ ⲣⲱϥ·",
+      "ⲁⲓⲁⲙⲁϩⲧⲉ ⲇⲉ ⲙ̅ ⲡⲉϥϭⲃⲟⲓ· ⲁⲩⲱ ⲁ̅ ⲡⲉϥϭⲃⲟⲓ ⲃⲱⲗ",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲁϭⲓϫ· ⲁϥⲣ̅ⲑⲉ ⲛ̅ ⲛⲉⲓ ⲙⲓⲥⲗⲏⲥ ⲛ̅ ⲕⲁϩ·",
+      "ⲁⲓϭⲟⲙϭⲙ̅ ⲉ ⲡϥ̅ⲥⲱⲙⲁ ⲧⲏⲣϥ̅ ⲁⲓϩⲉ ⲉ ⲣⲟϥ· ⲉⲁϥⲟⲩⲱ",
+      "ⲉϥⲙⲟⲩ· ⲉⲣⲉ ⲡϩⲱⲃ ⲟ̅ⲥ̅ⲕ̅ ⲁⲓϭⲱϣⲧ̅ ⲇⲉ ⲁⲓⲛⲁⲩ· ⲉⲩ-"
+     ]
+    }
+   ],
+   "ours": [
+    "The life and way of life of our holy father, honoured in every way, Apa Onnophrios the anchorite, who completed his life on the sixteenth of the month Paoni, in the peace of God. Bless us. Amen.",
+    "A brother among the anchorites, whose name was Apa Papnoute (Paphnutius), told this to some God-loving brothers. These are the words he spoke:",
+    "“I, the brother, thought one day of going into the inner desert, to see whether there was any brother, a monk, living further in than I. I walked four days and four nights without eating bread or drinking water, walking in the inner desert. At the end of those days I came upon a cave. When I drew near it, I knocked at the door for half a day, and no one answered me. I thought in my heart that there was no brother in this place. Then I saw a brother sitting there in silence. I took hold of his arm, and the arm came away in my hands and turned to dust. I felt his whole body and found that he had died long ago. I looked and saw a"
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲕⲟⲗⲟⲃⲓ̅ⲟⲛ· ⲉϥⲁϣⲉ ⲉ ϩⲣⲁⲓ· ⲁⲩⲱ ⲛ̅ ⲧⲉⲣ ⲉⲓϭⲟⲙϭⲙ̅",
+      "ⲉ ⲡⲉⲓ ⲕⲉⲧ ⲁϥⲃⲱⲗ ⲉ ⲃⲟⲗ ⲁϥⲣ̅ ⲕⲁϩ· ⲁⲛⲟⲕ ⲇⲉ ⲁⲓⲁϩⲉ",
+      "ⲣⲁⲧ ⲁⲓϣⲗⲏⲗ· ⲁⲩⲱ ⲁⲓϥⲓ ⲛ̅ⲧⲁⲥⲧⲟⲗⲏ· ⲁⲓⲥⲟⲩⲉⲗⲟⲩⲱⲗ̅ⲥ̅",
+      "ⲉ ⲣⲟϥ· ⲁⲓϭⲱϫⲉ ⲛ̅ ⲛⲁϭⲓϫ ϩⲙ̅ ⲡⲕⲁϩ· ⲁⲓⲧⲱⲙⲥϥ̅·",
+      "⟦i⟧[Fol. 2a ⲅ̅]⟦/i⟧ ⲁⲩⲱ ⲁⲓⲉⲓ ⲉ ⲃⲟⲗ | ϩⲙ̅ ⲡⲙⲁ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲁⲓⲙⲟⲟϣⲉ",
+      "ⲇⲉ ⲉ ϩⲟⲩⲛ ϩⲛ̅ ⲧⲉⲣⲏⲙⲟⲥ· ⲁⲓϭⲓⲛⲉ ⲛ̅ ⲕⲉ ⲥⲡⲏⲗⲁⲓⲟⲛ·",
+      "ⲁ ⲡⲁ ϩⲏⲧ ⲉⲓ ⲉ ⲣⲟⲓ ⲁⲓⲧⲱϩⲙ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲣⲟ ⲁⲩⲱ̅ ⲙ̅ⲡⲉ",
+      "ⲗⲁⲁⲩ ⲣ̅ ⲟⲩⲱ ⲛⲁⲓ· ⲁⲓⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲙ̅ⲡ ⲉⲓϩⲉ ⲉ ⲣⲱⲙⲉ·",
+      "ⲁⲓⲉⲓ ⲉ ⲃⲟⲗ ⲉⲓϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡⲙⲁ ⲉⲧ ⲉⲣⲉ ⲡϩⲙ̅ϩⲁⲗ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅ ϩⲏⲧϥ̅ ϥⲛⲁϫⲡⲉⲉⲓ ⲉ ⲡⲉⲓ ⲙⲁ· ⲁⲛⲟⲕ",
+      "ⲇⲉ ⲁⲓϭⲱ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲉⲓϣⲗⲏⲗ ϣⲁⲛⲧⲉ",
+      "ⲡⲉϩⲟⲟⲩ ⲡⲣⲟⲕⲟⲡⲧⲉⲓ· ⲁⲩⲱ ⲛⲉⲓⲧⲁⲩⲟ ⲡⲉ ⲛ̅ ⲛⲁⲁⲡⲟⲥ-",
+      "ⲧⲏⲑⲟⲥ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲇⲉ ⲉⲣⲉ ⲡⲣⲏ ⲛⲁϩⲱⲧⲡ̅ ⲁⲓϭⲱϣⲧ̅",
+      "ⲁⲓⲛⲁⲩ ⲉⲩⲁⲅⲉⲗⲉⲓ ⲛ̅ϣⲟϣ ⲉ ⲁⲥⲉⲓ ⲙ̅ ⲡⲟⲩⲉ· ⲉⲣⲉ",
+      "ⲡⲥⲟⲛ ⲉⲧ ⲙ̅ⲙⲁⲩ ϩⲛ̅ ⲧⲉⲩⲙⲏⲏⲧⲉ· ⲛ̅ ⲧⲉⲣ̅ ϥ̅ϩⲱⲛ ⲇⲉ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲓ ⲛϥ̅ⲕⲏ ⲕⲁ ϩⲏⲩ ⲡⲉ· ⲁⲩⲱ ⲉⲣⲉ ⲡⲉϥⲃⲱ",
+      "ϩⲱⲃⲥ̅ ⲛ̅ⲧⲉϥ̅ⲁⲥⲭⲏⲙⲟⲥⲩⲛⲏ· ⲁⲩⲱ ⲉϥⲟ ⲛ̅ ϩⲃ̅ⲥⲱ ⲉϥ-",
+      "ϭⲟⲟⲗⲉ ⲙ̅ⲙⲟϥ· ⲛ̅ ⲧⲉⲣⲉ ϥⲡⲱϩ ⲉ ⲣⲟⲓ· ⲁϥⲣ̅ϩⲟⲧⲉ",
+      "⟦i⟧[Fol. 2b ⲇ̅]⟦/i⟧ ⲉⲙⲁⲧⲉ· ⲉϥⲙⲉⲉⲩⲉ ϫⲉ ⲁⲛⲅ̅ ⲟⲩ ⲡⲛⲁ̅· | ⲁϥⲁϩⲉ ⲣⲁⲧϥ̅",
+      "ⲁϥϣⲗⲏⲗ· ⲕⲁⲓ ⲅⲁⲣ ⲁϩⲁϩ ⲙ̅ ⲡⲛⲁ̅ ⲡⲓⲣⲁⲍⲉ ⲙ̅ⲙⲟϥ·",
+      "ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧ ⲁϥϫⲟⲟⲥ ⲉ ⲡϩⲁⲏ· ⲁⲛⲟⲕ ⲇⲉ ⲁⲓⲁⲥⲑⲉ·",
+      "ϫⲉ ⲁϥⲣ̅ ϩⲟⲧⲉ ⲁⲓⲙⲟⲟϣⲉ ⲉ ⲣⲟϥ ⲡⲉϫⲁⲓ ⲛⲁϥ· ϫⲉ",
+      "ⲁϩⲣⲟⲕ ⲉⲕⲣ̅ ϩⲟⲧⲉ· ⲱ ⲡϩⲙ̅ϩⲁⲗ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ϭⲱϣⲧ̅",
+      "ⲛⲅ̅ ⲛⲁⲩ ⲉ ⲛⲁⲧⲁϭⲥⲉ· ϫⲉ ⲁⲛⲅ̅ ⲟⲩⲣⲱⲙⲉ· ⲁⲩⲱ ⲛⲅ̅",
+      "ϭⲟⲙϭⲙ̅ ⲉ ⲣⲟⲓ ϫⲉ ⲁⲛⲅ̅ ⲟⲩⲥⲁⲣⲝ̅ ϩⲓ ⲥⲛⲟϥ·",
+      "Ⲛ̅ⲧⲟϥ ⲇⲉ ⲛ ⲧⲉⲣ ⲉϥϭⲱϣⲧ̅ ⲉ ϩⲟⲩⲛ ⲉ ϩⲣⲁⲓ· ⲁϥⲧⲁⲩⲟ ⲙ̅",
+      "ⲡⲉϣⲗⲏⲗ ⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ· ⲁⲛⲟⲕ ⲇⲉ ⲁⲓϭⲱⲣϣ̅",
+      "ⲉ ⲣⲟϥ· ⲉ ⲧⲣϥ̅ϫⲓⲧ ⲉ ⲡⲉⲥⲏⲧ ⲉ ⲡⲉⲥⲡⲏⲗⲁⲓⲟⲛ· ⲁϥϫⲛⲟⲓ",
+      "ϫⲉ ⲛ̅ⲧⲁⲕⲉⲓ ⲉ ⲡⲉⲓ̈ ⲙⲁ· ⲛ̅ ⲁϣ ⲛ ϩⲉ· ⲁⲛⲟⲕ ⲇⲉ",
+      "ⲡⲉϫⲁⲓ ϫⲉ ⲛ̅ⲧⲁⲓⲉⲓ ⲉ ⲡⲉⲓ ⲙⲁ· ⲉⲓⲟⲩⲉϣ ⲛⲁⲩ ⲛ̅",
+      "ϩⲙ̅ϩⲁⲗ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲉⲧ ϣⲟⲟⲡ ϩⲙ̅ ⲡⲉⲓ ϫⲁⲓⲉ· ⲁⲩⲱ",
+      "ⲙ̅ⲡⲉ ⲡⲛⲟⲩⲧⲉ· ϥⲟϭⲧ̅ ⲙ̅ⲡⲉ ϯϣⲓⲛⲉ ⲛ̅ⲥⲱϥ· ⲁⲓϫⲛⲟⲩϥ",
+      "ϫⲉ ⲛ̅ⲧⲁⲕ ⲉⲓ ⲉ ⲡⲉⲓ ⲙⲁ ⲛ ⲁϣ ⲛ̅ ϩⲉ· ⲁⲩⲱ ⲉⲓⲥ",
+      "ⲟⲩⲏⲏⲣ· ⲛ̅ ⲟⲩⲟⲉⲓϣ ϫⲓⲛⲧ ⲁⲕⲉⲓ ⲉ ⲡⲉⲓ ⲙⲁ· ⲁⲩⲱ"
+     ]
+    }
+   ],
+   "ours": [
+    "tunic hanging up; and when I touched it, it fell apart and turned to dust. I stood up and prayed, took my cloak and wrapped him in it, dug in the earth with my hands, buried him, and left that place.",
+    "“I walked further into the desert and found another cave. My heart took courage; I knocked at the door, and no one answered me. I went in and found no one. I came out, saying, ‘The servant of God whose place this is will come back here.’ So I stayed there, praying, until the day wore on, reciting the Apostle. Afterwards, as the sun was setting, I looked and saw a herd of antelopes coming from far off, with that brother in the middle of them. When he came near me, he was naked; his hair covered his shame and was a garment wrapping him.",
+    "“When he reached me, he was very afraid, thinking that I was a spirit. He stood still and prayed, for many spirits had tempted him, as he said afterwards. But I saw that he was afraid, and I walked up to him and said, ‘Why are you afraid, O servant of God? Look at my footprints, and see that I am a man; and touch me, for I am flesh and blood.’ When he had looked, he finished the prayer of the Gospel. I pressed him to take me down into the cave. He asked me, ‘How did you come to this place?’ I said, ‘I came here wanting to see the servants of God who live in this desert, and God has not kept from me what I was seeking.’ I asked him, ‘How did you come to this place? How long is it since you came here? And"
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲉ ϣⲁⲕⲟⲩⲙ̅ ⲟⲩ· ⲁⲩⲱ | ⲉ ⲧⲃⲉ ⲟⲩ ⲉⲕⲕⲏ ⲕⲁ ϩⲏⲩ ⟦i⟧[Fol. 3a ⲉ̅]⟦/i⟧",
+      "ⲉⲙⲛ̅ ϩⲃ̅ⲥⲱ ⲧⲱ̅ ϩⲓⲱⲱⲕ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲁϥⲁⲣⲭⲉⲓ ⲛ̅ ϣⲁϫⲉ",
+      "ⲛⲙ̅ⲙⲁⲓ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲁⲛⲅ̅ ⲟⲩⲣⲱⲙⲉ ⲙ̅ ⲙⲟⲛⲟ-",
+      "ⲭⲟⲥ· ⲉⲓⲟⲩⲏⲏϩ ϩⲛ̅ ⲟⲩⲥⲟⲟϩⲥ̅· ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ ⲛ̅ⲁⲩⲏⲧ",
+      "ϩⲛ̅ ⲑⲏⲃⲁⲉⲓⲥ· ⲁⲩⲙⲉⲉⲩⲉ ⲉⲓ ⲉ ⲡⲁϩⲏⲧ· ⲛ̅ⲧⲉⲓ ϩⲉ ϫⲉ",
+      "ⲧⲱⲟⲩⲛ ⲁⲙⲟⲩ ⲉ ⲃⲟⲗ· ⲛⲅ̅ ϭⲱϩⲙ̅ ⲡⲉⲕⲙⲁ ⲙⲁⲩⲁⲁⲕ·",
+      "ⲁⲩⲱ ⲕⲛⲁⲉⲥⲩⲭⲁⲍⲉ ⲙ̅ⲙⲟⲕ ⲛⲅ̅ ⲁⲛⲁⲭⲱⲣⲉⲓ· ⲛⲅ̅",
+      "ϣⲡ̅ ⲛⲉⲥⲛⲏⲩ ⲉ ⲣⲟⲕ· ⲛⲅ̅ ⲣ̅ ⲙⲁⲓ ϣⲙ̅ⲙⲟ· ⲉⲙⲁⲧⲉ·",
+      "ⲁⲩⲱ ⲕⲛⲁϭⲓⲛⲉ· ⲛ̅ ⲟⲩϩⲟⲩⲟ ⲃⲉⲉⲕⲉ· ϩⲙ̅ ⲡϩⲱⲃ ⲛ̅",
+      "ⲛⲉⲕϭⲓϫ· Ⲡⲉ ⲛⲧ ⲁⲓⲙⲉⲉⲩⲉ ⲇⲉ ⲉ ⲣⲟϥ ⲁⲓⲁⲁϥ· ⲁⲓⲉⲓ",
+      "ⲇⲉ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲁⲩⲏⲧ ⲙ̅ ⲙⲟⲛⲟⲭⲟⲥ· ⲁⲓⲕⲱⲧ ⲛⲁⲓ ⲛ̅",
+      "ⲟⲩⲙⲁ ⲛ̅ ϣⲱⲡⲉ ⲙⲁⲩⲁⲁⲧ ⲁⲓⲟⲩⲱϩ ⲛ̅ ϩⲏⲧϥ̅· ⲁⲩⲁⲡⲥ̅",
+      "ⲛ̅ⲣⲱⲙⲉ· ⲉⲡⲉⲓⲧⲁⲥⲥⲉ ⲛⲁⲓ ⲛ̅ ϩⲱⲃ ⲛ̅ ϭⲓϫ ϣⲁⲓⲧⲁⲁⲩ",
+      "ⲙ̅ ⲙⲛ̅ⲧ̅ⲛⲁ ⲛ̅ ⲛ̅ϣⲙ̅ⲙⲟ· ⲡⲇⲓⲁⲃⲟⲩⲗⲟⲥ ⲁϥⲕⲱϩ ⲙ̅",
+      "ⲡⲉⲟⲩⲟⲉⲓϣ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲉ ⲡⲃⲉⲉⲕⲉ ϯϫⲡⲟ ⲙ̅ⲙⲟϥ·",
+      "ⲙ̅ ⲡⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲙ̅ ⲡϫⲥ̅ | ϩⲁ ⲡⲉⲧ ⲉⲓⲣⲉ ⲙ̅ⲙⲟϥ ⲛ̅ ⟦i⟧[Fol. 3b ⲋ̅]⟦/i⟧",
+      "ⲛ̅ϣⲙ̅ⲙⲟ· ⲙⲛ̅ ⲛ̅ ⲕⲟⲟⲩⲉ· ⲉⲧⲣ̅ ϭⲣⲱⲱϩ· ⲉϥⲛⲁⲩ ⲉ ⲑⲉ",
+      "ⲉ ϯⲥⲡⲟⲩⲇⲁⲍⲉ ⲉ ⲡⲁ ϩⲱⲃ ⲛ̅ ϭⲓϫ· ⲁϥⲕⲱϩ ⲉ ⲣⲟⲓ",
+      "ⲉⲙⲁⲧⲉ· ϩⲁ ⲡⲉⲧ ⲉⲓⲣⲉ ⲙ̅ⲙⲟϥ· ⲁϥⲃⲱⲕ ⲉϩⲟⲩⲛ ⲉⲩ-",
+      "ⲥϩⲓⲙⲉ· ⲙ̅ ⲙⲟⲛⲁⲭⲏ ⲉⲥⲛⲏⲩ ϣⲁ ⲣⲟⲓ ⲉⲁⲥⲧⲁⲥⲥⲉ ⲛⲁⲓ",
+      "ⲛ ϩⲉⲛϩⲱⲃ ⲛ̅ϭⲓϫ· ⲁⲩⲱ ⲛ̅ ⲧⲉⲣ ⲉⲓⲟⲩⲱ̅ ⲙ̅ⲙⲟⲟⲩ·",
+      "ⲁⲓⲧⲁⲁⲩ ⲛⲁⲥ· ⲁⲥϫⲟⲟⲥ ⲛⲁⲓ ⲟⲛ ⲉ ⲧⲃⲉ ϩⲉⲛⲕⲟⲟⲩⲉ·",
+      "ⲁⲩⲱ ⲛ̅ ⲧⲉⲣⲉ ⲧⲥⲩⲛⲏⲑⲓⲁ ϣⲱⲡⲉ· ⲉ ⲧⲣ ⲛ̅ⲁⲡⲁⲛⲧⲁ",
+      "ⲉⲛⲉⲛⲉⲣⲏⲩ· ⲁ ⲡϫⲁϫⲉ ⲧⲁⲁⲥ ⲉ ⲡⲁ ϩⲏⲧ· ⲉ ⲧⲣⲁϫⲓ ϩⲱⲃ",
+      "ⲛ̅ϭⲓϫ ⲛ̅ ⲧⲟⲟⲧⲥ̅· ⲛ̅ ⲧⲉⲣⲉ ⲧⲡⲁⲣϩⲏⲥⲓⲁ ⲇⲉ ϣⲱⲡⲉ·",
+      "ⲁⲛⲟⲩⲉⲙ ⲟ̅ⲉⲓⲕ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· ⲁⲩⲱ Ⲁⲩϩⲱⲃ ⲟⲩⲱⲛϩ̅",
+      "ⲉ ⲣⲟⲛ· ⲉ ⲡϩⲁⲉ ⲇⲉ ⲁⲛϯ ⲛⲁⲁⲕⲉ ⲙ̅ ⲡⲙⲟⲩ ⲁⲛϫⲡⲟ·",
+      "ⲛ̅ ⲧⲁⲛⲟⲙⲓⲁ· ⲛ̅ ⲧⲉⲣ ⲉⲓϩⲉ ⲇⲉ ⲉ ⲃⲟⲗ ⲛⲙ̅ⲙⲁⲥ· ϩⲛ̅ ⲟⲩ-",
+      "ⲙⲛ̅ⲧⲁⲑⲏⲧ· ⲁⲛϭⲱ ϩⲛ̅ ϯⲁⲛⲟⲙⲓⲁ ⲛ̅ ⲥⲟⲟⲩ ⲛ ⲉⲃⲟⲧ·",
+      "Ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁⲓⲙⲉⲉⲩⲉ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲁ ϩⲏⲧ· ⲉ ⲡⲉ ⲛⲧ ⲁⲓⲁⲁϥ",
+      "ⲁⲓⲣ̅ ϩⲧⲏⲓ· ⲁⲓⲣⲓⲙⲉ ⲉⲙⲁⲧⲉ ⲁⲩⲱ | ⲁⲓϣⲱⲡⲉ· ϩⲛ̅ ⟦i⟧[Fol. 4a ⲍ̅]⟦/i⟧",
+      "ⲟⲩⲁϣⲁϩⲟⲙ ⲁⲓⲙⲉⲉⲩⲉ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲁ ϩⲏⲧ ⲉ ⲡⲉ ⲛⲧ",
+      "ⲁⲓⲁⲁϥ ⲁⲓⲣ̅ ϩⲧⲏⲓ· ⲁⲓⲣⲓⲙⲉ ⲉⲙⲁⲧⲉ· ⲁⲩⲱ ⲁⲓϣⲱⲡⲉ",
+      "ⲉⲓϣⲟⲟⲡ ϩⲛ̅ ⲟⲩⲁϣⲁϩⲟⲙ· ⲁⲓⲙⲉⲉⲩⲉ ⲉ ⲃⲟⲗ ϩⲙ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "what do you eat? And why are you naked, with no garment on you?’",
+    "“He began to speak with me, saying, ‘I am a monk. I lived in a community of monks, a monastery in the Thēbaeis (Thebaid). A thought came into my heart, like this: “Get up and go out, and live in a place of your own. You will be quiet and withdrawn; you will receive the brothers and be very hospitable to strangers; and you will find a greater reward in the work of your hands.” What I thought, I did. I left the community of monks, built myself a dwelling of my own, and lived in it. People brought me handwork, and I gave the pay as alms to strangers.",
+    "“‘At that time the devil envied the reward I was earning before the Lord for what I was doing for strangers and others in need. Seeing how eagerly I worked with my hands, he was very jealous of me for what I was doing. He entered into a woman, a nun, who came to me and ordered handwork from me; and when I had finished it, I gave it to her. She spoke to me again about other work. And as it became our habit to meet each other, the enemy put it into my heart to take handwork from her. When familiarity grew, we ate bread together; and things came out into the open between us. In the end we brought forth death and gave birth to lawlessness. When I had fallen with her in folly, we remained in that lawlessness for six months.",
+    "“‘After that I took thought in my heart about what I had done. I repented; I wept greatly and was in sighing. I thought in my heart"
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲁ ϩⲏⲧ· ⲙⲁⲩⲁⲁⲧ ϫⲉ ⲕⲁⲛ ⲡⲟⲟⲩ ⲕⲁⲛ ⲣⲁⲥⲧⲉ ⲧⲛⲁ-",
+      "ⲙⲟⲩ ⲁⲩⲱ ⲥⲉⲛⲁⲕⲟⲗⲁⲍⲉ ⲙ̅ⲙⲟⲛ ϩⲛ̅ ⲕⲟⲗⲁⲥⲓⲥ ⲉⲩ-",
+      "ⲛⲁϣⲧ̅· ⲡϭⲁϩϭϩ̅ ⲛ̅ ⲛ̅ⲟⲃϩⲉ ⲁⲩⲱ ⲡⲕⲁⲕⲉ ⲉⲧ ϩⲓ ⲃⲟⲗ·",
+      "ⲡⲕⲱϩⲧ̅ ⲛ̅ ⲁⲧ ⲱϣⲙ̅· ⲙⲛ̅ ⲡϥⲛ̅ⲧ̅ ⲛ̅ ⲁⲧ ⲛ̅ ⲕⲟⲧ̅ⲕ̅· ⲉⲧ",
+      "ⲟⲩⲱⲙ ⲛ̅ⲥⲁ ⲧⲉⲯⲩⲭⲏ· ⲧⲱⲟⲩⲛ ⲙⲁⲣⲟⲛ ⲉ ⲃⲟⲗ ϩⲙ̅",
+      "ⲡⲉⲓ ⲙⲁ· ⲙⲁⲣⲟⲛ ⲉ ⲡϫⲁⲓⲉ·",
+      "Ⲁⲛⲟⲕ ⲇⲉ ⲁⲓⲣ̅ϩⲛⲁⲓ ⲙ ⲡⲱⲧ ⲛ̅ ⲧⲟⲟⲧϥ̅ ⲙ ⲡⲛⲟⲃⲉ·",
+      "ⲁⲓⲧⲱⲟⲩⲛ ⲁⲓⲉⲓ ⲉ ⲃⲟⲗ· ⲁⲓⲃⲱⲕ ⲉϯⲉⲣⲏⲙⲓⲁ· ⲁⲩⲱ",
+      "ⲁⲓⲗⲟ ϩⲁϩ ⲛⲁⲩ ⲛⲓⲙ· ⲛ̅ⲧⲉ ⲧⲉⲥϩⲓⲙⲉ ⲉⲧ ⲙ̅ⲙⲁⲩ·",
+      "ⲁⲓϭⲓⲛⲉ ⲛ̅ ⲧⲓⲡⲩⲅⲏ ⲙ̅ⲙⲟⲟⲩ ⲙⲛ̅ ⲧⲉⲓ ⲃⲛ̅ⲛⲉ ⲙⲛ̅ ⲡⲉⲓ",
+      "ⲥⲡⲩⲗⲁⲓⲟⲛ· ϣⲁⲣⲉ ⲧⲉⲓ ⲃⲛ̅ⲛⲉ ⲧⲁⲩⲉ ⲙⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅",
+      "ⲗⲟⲟⲩ ⲛⲃⲛ̅ⲛⲉ· ⲕⲁⲧⲁ ⲣⲟⲙⲡⲉ· ⲟⲩⲗⲟⲟⲩ ⲕⲁⲧⲁ",
+      "⟦i⟧[Fol. 4b ⲏ̅]⟦/i⟧ ⲉⲃⲟⲧ· ⲡⲉⲓ ⲗⲟⲟⲩ ϭⲉ | ⲛ̅ⲃⲛ̅ⲛⲉ ϣⲁϥⲣⲱϣⲉ ⲉ ⲣⲟⲓ",
+      "ⲕⲁⲧⲁ ⲉⲃⲟⲧ· ⲙⲛ̅ ⲗⲁⲁⲩ ϭⲉ ϣⲟⲟⲡ ⲛⲁⲓ ⲟⲩⲇⲉ ϩⲃ̅ⲥⲱ·",
+      "ⲟⲩⲇⲉ ⲧⲣⲟⲫⲏ ⲛⲟⲉⲓⲕ· ⲡⲁϥⲱ ⲇⲉ ⲁϥⲁⲩⲝⲁⲛⲉ· ⲁⲩⲱ",
+      "ⲛⲁϩⲟⲓⲧⲉ ⲁⲩⲧⲁⲕⲟ ⲉ ⲡⲧⲏⲣϥ̅· ⲁⲓϩⲱⲃⲥ̅ ϭⲉ ⲙ̅ ⲡⲙⲁ ⲉⲧ",
+      "ⲉϣϣⲉ· ⲉ ϩⲟⲃⲥϥ̅ ϩⲙ̅ ⲡⲁϥⲱ· ⲁⲩⲱ ⲉⲓⲥ ⲙⲁⲁⲃⲉ ⲛ̅",
+      "ⲣⲟⲙⲡⲉ· ϫⲓⲛ ⲧⲁⲓⲉⲓ ⲉ ⲡⲉⲓ ⲙⲁ· ⲉⲣⲉ ⲡⲁⲏⲣ ϯ ⲛⲁⲓ",
+      "ⲛ̅ ⲟⲩⲕⲣⲁⲥⲓⲥ· ⲉⲥϣⲏϣ ⲁⲩⲱ ⲙ̅ⲡ ⲉⲓⲟⲩⲉⲙ ⲟ̅ⲉⲓⲕ ⲉ",
+      "ⲡⲧⲏⲣϥ̅· ⲁⲓϫⲛⲟⲩϥ ϫⲉ ⲁⲣⲁ ⲧⲁⲣⲭⲏ· ⲛ̅ⲧⲁⲕⲉⲓ ⲉ ⲡⲉⲓ",
+      "ⲙⲁ ⲁⲕϩⲓⲥⲉ ⲧⲱⲛⲟⲩ· ⲡⲉϫⲁϥ ⲛⲁⲓ· ϫⲉ ⲁϩⲉ ⲁⲓϩⲓⲥⲉ",
+      "ⲧⲱⲛⲟⲩ· ⲱ ⲡⲁ ϣⲏⲣⲉ· ϩⲱⲥ ⲧⲉ ⲛ̅ⲛⲁϣⲛⲟϫⲧ̅· ⲉ ⲡⲕⲁϩ",
+      "ⲉ ⲧⲃⲉ ⲡⲙ̅ⲕⲁϩ ⲛ̅ ϩⲏⲧ· ϩⲱⲥ ⲧⲉ ⲛ̅ⲛⲁⲉϣⲛⲟϫⲧ̅· ⲉ ⲡⲕⲁϩ",
+      "ⲉ ⲧⲃⲉ ⲡⲙ̅ⲕⲁϩ ⲛ̅ ϩⲏⲧ· ⲉⲓⲱϣ ⲉ ϩⲣⲁⲓ ⲉ ⲡϫ̅ⲥ̅ ⲉ ⲧⲃⲉ",
+      "ⲛⲁⲛⲟⲃⲉ ⲉⲧ ⲟϣ·",
+      "Ⲁⲓϩⲓⲥⲉ ⲇⲉ ⲟⲛ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲙ̅ⲙⲟⲕϩ̅ⲥ̅· ⲉ ⲧⲃⲉ ⲡⲉⲧⲕⲁⲥ ⲉⲧ",
+      "ϩⲓ ϫⲱⲓ ⲁⲓϭⲱϣⲧ̅ ⲇⲉ ⲁⲓⲛⲁⲩ ⲉⲩⲣⲱⲙⲉ ⲉϥϩⲁⲉⲟⲟⲩ",
+      "⟦i⟧[Fol. 5a ⲑ̅]⟦/i⟧ ⲉⲙⲁⲧⲉ ⲁϥⲁϩⲉ ⲣⲁⲧϥ̅ ϩⲁ ϩⲧⲏⲓ ⲡⲉϫⲁϥ ⲛⲁⲓ | ϫⲉ ⲉⲕ-",
+      "ϣⲱⲛⲉ ⲉ ⲟⲩ· ⲁⲛⲟⲕ ⲇⲉ ⲁ ⲧⲁ ϭⲟⲙ ⲉⲓ ⲉ ⲣⲟⲓ ⲛ̅ ⲟⲩⲕⲟⲩⲓ",
+      "ⲡⲉϫⲁⲓ ⲛⲁϥ· ϫⲉ ⲡϫ̅ⲥ̅ ⲉⲓϣⲓⲛⲉ ⲉ ⲡⲁ ϩⲏⲡⲁⲣ· ⲡⲉϫⲁϥ",
+      "ⲛⲁⲓ ϫⲉ ⲙⲁⲧⲥⲁⲃⲟⲓ ⲉ ⲡⲙⲁ ⲉⲧⲕ̅ϣⲱⲛⲉ ⲉ ⲣⲟϥ· ⲁⲓⲧⲥⲁ-",
+      "ⲃⲟϥ ⲇⲉ ⲉ ⲡⲁ ϩⲏⲡⲁⲣ ⲉⲧ ϣⲱⲛⲉ· ⲁϥⲥⲟⲃⲧⲛ̅ ⲛ̅ ⲧϥ̅ϭⲓϫ",
+      "ⲉ ⲃⲟⲗ ⲉ ⲣⲟⲓ ⲉⲣⲉ ⲛϥ̅ⲧⲏⲏⲃⲉ ⲧⲁⲗⲏⲩ ⲉϫⲛ̅ ⲛⲉⲩⲉⲣⲏⲩ",
+      "ⲁϥⲡⲉϩ ⲡⲁ ⲥⲡⲓⲣ ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲥⲏϥⲉ· ⲁⲩⲱ ⲁϥⲉⲓⲛⲉ ⲉ ⲃⲟⲗ"
+     ]
+    }
+   ],
+   "ours": [
+    "alone: “Whether today or tomorrow, I will die, and they will punish us with hard punishments: the gnashing of teeth and the outer darkness, the fire that is not quenched and the worm that does not sleep, which devours the soul. Get up, let us go out of this place; let us go into the desert.” I wanted to flee from sin. I got up and left and went into the desert, and I was through with that woman for good.",
+    "“‘I found this spring of water, and this palm tree, and this cave. This palm tree gives twelve bunches of dates a year, one bunch a month; and one bunch of dates is enough for me for a month. I have nothing else, neither clothing nor bread to eat. My hair grew, and my clothes wore out entirely, so I covered with my hair the places that needed covering. And see, it is thirty years since I came to this place. The air gives me a mild climate, and I have not eaten bread at all.’",
+    "“I asked him, ‘At the beginning, when you came here, did you suffer much?’ He said to me, ‘Yes, I suffered much, my son, so that I would throw myself on the ground in grief of heart, crying out to God because of my many sins. And I suffered too from great pain, because of an illness that was on me. Then I looked and saw a man, very glorious, standing before me. He said to me, “What are you suffering from?” A little strength came back to me, and I said to him, “Lord, it is my liver that hurts.” He said to me, “Show me the place where you are in pain.” I showed him my liver, where I was in pain. He stretched out his hand toward me, with his fingers laid one on another, and he split open my side like a sword, and brought out"
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙ̅ ⲡⲁ ϩⲏⲡⲁⲣ ⲁϥⲧⲥⲁⲃⲟⲓ ⲉ ⲛⲉ ⲡⲗⲩⲅⲏ· ⲉⲩϩⲓⲱⲱϥ·",
+      "ⲁϥϩⲟⲕⲟⲩ ⲁϥϯ ⲛ̅ⲛⲉⲩⲟⲩⲁⲙⲟⲙⲉ ⲉⲩⲧⲟⲉⲓⲥ· ⲁϥϯ ⲟⲛ",
+      "ⲙ̅ ⲡⲁ ϩⲏⲡⲁⲣ· ⲉ ⲡⲉϥⲙⲁ ⲛ̅ ⲕⲉ ⲥⲟⲡ· ⲁⲩⲱ ⲁϥ-",
+      "ⲥⲗⲟϭⲗϭ̅ ⲉϫⲙ̅ ⲡⲁ ⲥⲱⲙⲁ ϩⲛ̅ ⲛϥ̅ϭⲓϫ· ⲁϥⲧⲱϭⲉ ⲙ̅",
+      "ⲡⲙⲁ ⲛ̅ⲧⲁϥⲡⲁϩϥ̅ ⲉϫⲛ̅ ⲛϥ̅ⲉⲣⲏⲩ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ",
+      "ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲕⲟⲩϫⲁⲓ ⲙ̅ⲡⲣ̅ ⲕⲟⲧⲕ̅ ⲉ ⲣ̅ ⲛⲟⲃⲉ ϫⲉ ⲛ̅",
+      "ⲛⲉⲡⲉⲑⲟⲟⲩ ⲉ ⲡⲁⲓ ϣⲱⲡⲉ ⲙ̅ⲙⲟⲕ· ⲁⲗⲗⲁ ⲁⲣⲓ ϩⲙ̅ϩⲁⲗ",
+      "ⲙ̅ ⲡϫ̅ⲥ̅· ϫⲓⲛ ⲧⲉⲛⲟⲩ ϣⲁ ⲉⲛⲉϩ· ϫⲓⲛ ⲡⲉϩⲟⲟⲩ ⲉⲧⲙ̅-",
+      "ⲙⲁⲩ ⲁ ⲛⲉ|ⲧ ⲙ̅ ⲡⲁ ⲥⲁ ⲛ ϩⲟⲩⲛ ⲧⲏⲣⲟⲩ· ⲟⲩϫⲁⲓ ⲁⲩⲱ ⟦i⟧[Fol. 5b ⲓ̅]⟦/i⟧",
+      "ⲁⲓⲗⲟ ⲉⲓϣⲱⲛⲉ ⲉ ⲡⲁ ϩⲏⲡⲁⲣ· ϯϣⲟⲟⲡ ϩⲙ̅ ⲡⲉⲓ ⲙⲁ ⲛ̅",
+      "ϫⲁⲓⲉ ⲭⲱⲣⲓⲥ ϩⲓⲥⲉ· ⲁϥⲧⲥⲁⲃⲟⲓ ⲇⲉ ⲉ ⲧⲧⲟⲉⲓⲥ ⲉⲧ ⲉⲣⲉ",
+      "ⲛ̅ⲟⲩⲁⲙⲟⲙⲉ ϩⲓⲱⲱⲥ· ⲁⲓⲕⲱⲣϣ̅ ⲇⲉ ⲉ ⲣⲟϥ ⲉ ⲧⲣⲉ",
+      "ϥⲕⲁⲁⲧ ϩⲙ̅ ⲡⲉ[ⲥ]ⲡⲩⲗⲁⲓⲟⲛ· ⲛ̅ⲧ ⲁⲓⲛⲁⲩ ⲉ ⲣⲟϥ ⲛ̅ ϣⲟⲣⲡ̅·",
+      "ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲛ̅ⲧⲕ̅ϭⲟⲙ ⲁⲛ ⲧⲉ ⲉⲧⲱⲟⲩⲛ ϩⲁ ⲑⲟⲣⲙⲏ",
+      "ⲛ̅ ⲛ̅ⲇⲁⲓⲙⲱⲛ ⲁⲩⲱ ⲁⲓϭⲱⲣϣ̅ ⲉ ⲣⲟϥ ⲉ ⲧⲣⲉ ϥϫⲱ ⲉ ⲣⲟⲓ̅",
+      "ⲙ̅ ⲡⲉϥⲣⲁⲛ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ϯⲙⲟⲑⲉⲟⲥ",
+      "ⲡⲉ ⲡⲣⲁⲛ Ⲁⲣⲓ ⲡⲁⲙⲉⲉⲩⲉ ϭⲉ ⲱ̅ ⲡⲁ ⲥⲟⲛ ⲙ̅ ⲙⲉⲣⲓⲧ",
+      "ⲛ̅ⲧⲉ ⲡϫ̅ⲥ̅ ϫⲟⲕ̅ⲧ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲁⲅⲱⲛ ⲉⲧ ⲛⲁⲛⲟⲩϥ ⲛ̅ⲧⲁϥ-",
+      "ⲧⲁϩⲙⲉⲧ ⲉ ⲣⲟϥ·",
+      "Ⲁⲛⲟⲕ ⲇⲉ ⲁⲓⲡⲁϩⲧ̅ ϩⲁ ⲛⲉϥⲟⲩⲣⲏⲏⲧⲉ ϫⲉ ⲉϥⲛⲁⲣ̅ ⲡⲁ-",
+      "ⲙⲉⲉⲩⲉ ⲛϥ̅ⲥⲙⲟⲩ ⲉ ⲣⲟⲓ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲁϥⲥⲙⲟⲩ ⲉ ⲣⲟⲓ",
+      "ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲉⲣⲉ ⲡϫ̅ⲥ̅ ⲥⲙⲟⲩ ⲉ ⲣⲟⲕ· ⲛϥ̅ⲛⲁϩ-",
+      "ⲙⲉⲕ ⲛ̅ϭⲟⲣϭⲥ̅ ⲙ̅ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲁⲩⲱ ⲛϥ̅ⲕⲁⲁⲕ ϩⲛ̅",
+      "ⲛⲉϥϩⲓⲟⲟⲩⲉ ⲧⲏⲣⲟⲩ ⲉⲧ ⲛⲁⲛⲱⲟⲩ | ⲛ ⲟⲩⲟⲉⲓϣ ⲛⲓⲙ· ⟦i⟧[Fol. 6a ⲓ̅ⲁ̅]⟦/i⟧",
+      "ⲉⲕⲡⲏⲧ ⲉ ⲣⲁⲧⲟⲩ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ· ⲛ̅ ⲧⲉⲣ ϥ̅ⲟⲩⲱ ⲇⲉ",
+      "ⲉϥⲥⲙⲟⲩ ⲉ ⲣⲟⲓ ⲁ ⲧⲁ ϭⲟⲙ ⲉⲓ ⲉ ⲣⲟⲓ· ϩⲱⲥ ⲧⲉ ⲉⲧⲙ̅ ⲧⲣⲁ",
+      "ⲁⲓⲥⲑⲁⲛⲉ· ⲉ ⲡⲧⲏⲣ̅ϥ̅ ϫⲉ ϯϩⲕⲟⲉⲓⲧ· ⲏ ϯⲟⲃⲉ· ⲛ̅ ⲧⲉⲣ",
+      "ⲓⲛⲁⲩ ⲇⲉ ⲉ ϯⲛⲟϭ ⲛ̅ ϣⲡⲏⲣⲉ ⲛ̅ⲧⲁⲥⲧⲁϩⲟⲓ· ⲁⲓⲧⲱⲟⲩⲛ",
+      "ⲁⲓⲙⲟⲟϣⲉ· ⲉ ϩⲟⲩⲛ ϩⲙ̅ ⲡⲧⲟⲟⲩ·",
+      "Ⲛ̅ ⲧⲉⲣⲉ ϥⲧⲟⲟⲩ ⲇⲉ ⲛ̅ϩⲟⲟⲩ ⲟⲩⲉⲓⲛⲉ ⲁⲓϩⲓⲥⲉ ⲁⲩⲱ",
+      "ⲁⲓⲡⲱⲣϣ̅ ⲛ̅ ⲛⲁϭⲓϫ ⲉ ϩⲣⲁⲓ ⲉ ⲧⲡⲉ· ⲁⲓϣⲗⲏⲗ· ⲁⲩⲱ",
+      "ⲉⲓⲥ ⲡⲣⲱⲙⲉ ⲛ̅ⲧ ⲁϥⲉⲓ ϣⲁ ⲣⲟⲓ ⲛ̅ ϣⲟⲣⲡ̅· ⲁϥⲉⲓ ϣⲁ ⲣⲟⲓ",
+      "ⲟⲛ ⲁϥϯϭⲟⲙ ⲛⲁⲓ̅ ⲛ̅ⲑⲉ ⲛ̅ ⲧⲉϩⲟⲩⲉⲓⲧⲉ· ϩⲁⲡⲗⲱⲥ ⲁ",
+      "ⲡⲙⲉϩ ϥⲧⲟⲟⲩ· ⲛ̅ϩⲟⲟⲩ ⲟⲩⲉⲓⲛⲉ· ⲉⲓⲙⲟⲟϣⲉ ⲉ ϩⲟⲩⲛ ⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "my liver. He showed me the sores that were on it, cut them away, and put the sores in a cloth. He put my liver back in its place again, smoothed my body with his hands, and joined together the place he had split open. He said to me, “See, you are made well. Do not sin again, lest something worse happen to you; but serve the Lord from now on for ever.” From that day all my inward parts have been healthy, and I have been free of the pain in my liver; and I live in this desert place without suffering.’",
+    "“He showed me the cloth that held the sores. I begged him to let me stay in the cave where I had first seen him. He said to me, ‘You do not have the strength to stand against the assaults of the demons.’ And I pressed him to tell me his name. He said to me, ‘My name is Timotheos (Timothy). Remember me, O my beloved brother, so that Christ may bring me to the end of the good contest to which he has called me.’ I threw myself at his feet, asking him to remember me and bless me. He blessed me, saying, ‘May the Lord bless you, and keep you from the snares of the devil, and set you in all his good ways at all times, as you run to the feet of the saints.’",
+    "“When he had finished blessing me, strength came into me, so that I did not feel at all that I was hungry or thirsty. When I saw the great wonder that had happened to me, I rose and walked further into the mountain. When four days had passed, I grew weak; I spread out my hands to heaven and prayed. And see, the man who had come to me at first came to me again and gave me strength as before. In short, when another four days had passed, as I was walking on inward,"
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲉⲩⲛⲟⲩ ⲇⲉ· ⲁⲓϭⲱϣⲧ̅ ⲁⲓⲛⲁⲩ ⲉⲩⲣⲱⲙⲉ· ⲙ̅ ⲡⲟⲩⲉ",
+      "ⲉϥⲟ ⲛ̅ϩⲟⲧⲉ ⲉⲙⲁⲧⲉ· ⲉⲣⲉ ⲡⲉϥϥⲱ ⲡⲟⲣϣ̅ ⲉ ⲃⲟⲗ· ⲉϫⲙ̅",
+      "ⲡⲉϥⲥⲱⲙⲁ· ⲛ̅ⲑⲉ ⲙ̅ ⲡⲁ ⲛⲉⲓ ⲡⲁⲣⲧⲁⲗⲏⲥ· ⲛ̅ϥⲕⲏ ⲕⲁ",
+      "⟦i⟧[Fol. 6b ⲓ̅ⲃ̅]⟦/i⟧ ϩⲏⲩ ⲅⲁⲣ ⲡⲉ· ⲉⲣⲉ ϩⲉⲛϭⲱⲱⲃⲉ ϩⲱⲃⲥ̅ ⲙ̅ ⲡϥ̅|ⲥⲙⲟⲧ",
+      "ⲛ̅ϩⲟⲟⲩⲧ· ⲛ̅ ⲧⲉⲣⲉ ϥϩⲱⲛ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲓ ⲁⲓⲣ̅ϩⲟⲧⲉ· ⲁⲓⲁⲗⲉ",
+      "ⲉ ϩⲣⲁⲓ ⲉϫⲛ̅ ⲟⲩⲕⲱϩ ⲛ̅ ⲧⲟⲟⲩ· ϫⲉ ⲙⲉϣⲁⲕ ⲟⲩⲉⲓⲁ ⲛ̅",
+      "ⲧⲟⲟⲩ ⲡⲉ· ⲛ̅ ⲧⲉⲣⲉ ϥⲉⲓ ⲇⲉ ⲁϥⲛⲟϫϥ̅ ⲛ̅ ⲟⲩⲕⲟⲩⲓ· ϩⲁ",
+      "ⲧϩⲁⲓⲃⲥ̅ ⲛ̅ ⲟⲩⲕⲱϩ ⲛ̅ ⲧⲟⲟⲩ· ⲛϥ̅ⲑⲗⲓⲃⲉ ⲉⲙⲁⲧⲉ ⲉ ⲧⲃⲉ",
+      "ⲛ̅ϩⲓⲥⲉ ⲉⲧ ϥ̅ϣⲟⲟⲡ ⲛ̅ ϩⲏⲧⲟⲩ· ⲡⲉϩⲕⲟ· ⲙⲛ̅ ⲡⲉⲓⲃⲉ·",
+      "ⲛϥ̅ⲕⲩⲛⲇⲩⲛⲉⲩⲉ ⲉⲙⲁⲧⲉ· Ⲁϥϥⲓ ⲇⲉ ⲛ̅ ⲛϥ̅ⲃⲁⲗ",
+      "ⲉ ϩⲣⲁⲓ ⲉ ⲡⲕⲟⲟϩ· ⲛ̅ ⲧⲟⲟⲩ· ⲁϥⲛⲁⲩ ⲉ ⲣⲟⲓ· ⲁϥⲙⲟⲩⲧⲉ",
+      "ϫⲉ ⲁⲙⲟⲩ ⲉ ⲡⲉⲥⲏⲧ ϣⲁ ⲣⲟⲓ ⲡⲣⲱⲙⲉ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "Ⲁⲛⲟⲕ ⲇⲉ ϩⲱ ⲁⲛⲅ̅ ⲟⲩⲣⲙ̅ ⲛ ⲧⲟⲟⲩ ⲛ̅ⲧⲕ̅ϩⲉ· ⲉⲓϣⲟⲟⲡ ϩⲙ̅",
+      "ⲡⲉⲓ ϫⲁⲓⲉ· ⲉ ⲧⲃⲉ ⲛⲁⲛⲟⲃⲉ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ",
+      "ⲛ̅ⲧⲕⲟⲩϣⲃⲏⲣ· ϩⲱⲱⲕ ⲟⲛ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ· ⲁⲓϩⲙⲟⲟⲥ",
+      "ⲟⲛ ⲙ̅ ⲡⲉϥⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ· ⲁⲩⲱ ⲁⲓⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟϥ·",
+      "ⲉ ⲧⲣϥ̅ ϫⲱ ⲉ ⲣⲟⲓ ⲙ̅ ⲡⲉϥⲣⲁⲛ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ",
+      "⟦i⟧[Fol. 7a ⲓ̅ⲅ̅]⟦/i⟧ ⲛⲁⲓ ϫⲉ ⲟⲛⲛⲟⲫⲣⲓⲟⲥ | ⲡⲉ ⲡⲁⲣⲁⲛ· ⲁⲩⲱ ⲉⲓⲥ ⲥⲉ ⲛ̅",
+      "ⲣⲟⲙⲡⲉ ϯϣⲟⲟⲡ ϩⲛ̅ ⲧⲓⲉⲣⲏⲙⲓⲁ· ⲉⲓⲙⲟⲟϣⲉ ϩⲛ̅ ⲛ̅",
+      "ⲧⲟⲟⲩ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉⲑⲏⲣⲓⲟⲛ· ⲁⲩⲱ ⲙ̅ⲡ ⲉⲓⲛⲁⲩ ⲉ ⲣⲱⲙⲉ",
+      "ⲉⲓⲥⲟⲟⲩⲛ ⲙ̅ⲙⲟϥ· Ⲉⲓϣⲟⲟⲡ ⲇⲉ ϩⲛ̅ ⲟⲩⲥⲟⲟⲩϩⲥ̅ ⲙ̅",
+      "ⲙⲟⲛⲟⲭⲟⲥ ϩⲙ̅ ⲡⲧⲟⲟⲩ ⲛ̅ ϣⲙⲟⲩⲛ ⲛ̅ⲧⲉ ⲑⲏⲃⲁⲉⲓⲥ·",
+      "Ⲡⲣⲁⲛ ⲇⲉ ⲛ̅ⲑⲉⲛⲉⲉⲧⲉ ⲉⲧ ⲙ̅ⲙⲁⲁⲩ ⲡⲉ ⲉⲣⲏⲧⲉ· ⲉⲛⲟ",
+      "ⲛ̅ ⲟⲩϩⲏⲧ ⲛ̅ ⲟⲩⲱⲧ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ϩⲓ ⲟⲩⲥⲟⲡ· ⲉⲣⲉ",
+      "ϯⲣⲏⲛⲏ ϣⲟⲟⲡ ϩⲛ̅ ⲧⲛ̅ⲙⲏⲏⲧⲉ· ⲉⲛϣⲟⲟⲡ ϩⲛ̅ ⲟⲩⲉ-",
+      "ⲥⲩⲭⲓⲁ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· ⲉⲛϯ ⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲁⲛⲟⲕ ⲇⲉ ⲛⲉⲓⲟ ⲛ̅ ⲟⲩϣⲏ ⲛ̅ ⲣⲟⲉⲓⲥ ⲛⲙ̅ⲙⲁⲩ· ⲉⲓϫⲓⲥⲃⲱ",
+      "ⲛ̅ⲕⲱⲧ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧⲟⲩ· ⲛ̅ ϩⲉⲛⲛⲟϭ ⲛ̅",
+      "ⲧⲉⲗⲓⲟⲥ· ⲛⲉ ⲛ̅ⲑⲉ ⲛ̅ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡϫⲥ̅· ⲁⲓⲥⲱⲧⲙ̅",
+      "ⲉⲩϣⲁϫⲉ ⲉ ⲧⲃⲉ ⲡⲉⲛⲉⲓⲱⲧ ϩⲏⲗⲓⲁⲥ ⲡⲉ ⲑⲉⲥⲃⲓⲧⲏⲥ· ϫⲉ",
+      "ⲛ̅ⲧⲁϥϭⲙ̅ϭⲟⲙ ϩⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲛ̅ϯϩⲉ ⲧⲏⲣⲥ̅· ⲉϥϣⲟⲟⲡ",
+      "⟦i⟧[Fol. 7b ⲓ̅ⲇ̅]⟦/i⟧ ϩⲙ̅ ⲡⲉⲓ̅ | ϫⲁⲓⲉ· ⲁⲩⲱ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡϯⲥⲧⲏⲥ·",
+      "ⲡⲉⲧⲉ ⲙ̅ⲡϥ̅ⲧⲱⲟⲩⲛ ϩⲙ̅ ⲡⲉϫⲡⲟ ⲛ̅ ⲛⲉϩⲓⲟⲟⲙⲉ· ⲛ̅ϭⲓ",
+      "ⲡⲉⲧⲟ ⲛ̅ ⲛⲟϭ ⲉ ⲣⲟϥ· ⲉϥϣⲟⲟⲡ ϩⲛ̅ ⲛ̅ϫⲁⲓⲉ· ϣⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "all at once I looked and saw a man far off, very fearful to see. His hair was spread out over his body like a leopard’s; for he was naked, with leaves covering his private parts. When he came near me, I was afraid and climbed up onto a rock of the mountain, thinking that he might be a wild ass of the mountain. When he arrived, he threw himself down for a little while in the shade of a rock of the mountain, for he was greatly distressed by the hardships he was in, hunger and thirst, and was in great danger. He lifted up his eyes to the top of the mountain, saw me, and called out, ‘Come down to me, O holy man. I too am a man of the mountain like you, living in this desert because of my sins.’ And he said to me, ‘You too are a companion of God.’",
+    "“I sat down before him and begged him to tell me his name. He said to me, ‘My name is Onnophrios. And see, for sixty years I have been in this desert, walking in the mountains like the wild beasts, and I have not seen a man I knew.",
+    "“‘I used to live in a community of monks in the mountain of Shmoun in the Thēbaeis. The name of that monastery was Erete (?). We were of one heart with one another; peace was among us; we lived in quietness together, glorifying God. I kept the night watches with them, learning the building up of God’s ways from them, for they were great and perfect men, like the angels of the Lord. I heard them speak of our father Hēlias (Elijah) the Tishbite, how strong he was in God in every way while he lived in the desert; and of Iōhannēs (John) the Baptist — none greater than he has arisen among those born of women — who lived in the deserts until"
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡⲉϥⲟⲩⲱⲛϩ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲓ̅ⲏ̅ⲗ̅· ⲡⲉϫⲁⲓ",
+      "ⲛⲁⲩ ϫⲉ ⲛⲁⲉⲓⲟⲟⲧⲉ· ⲟⲩⲕ ⲟⲩⲛ ⲛⲉⲧ ϩⲙ̅ ⲡϫⲁⲓⲉ·",
+      "ⲥⲉⲥⲟⲧⲡ̅ ⲛ̅ ϩⲟⲩⲟ ⲉ ⲣⲟⲛ· ⲁⲛⲟⲛ ⲅⲁⲣ ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲧⲛ̅-",
+      "ⲛⲁⲩ ⲉⲛⲉⲛⲉⲣⲏⲩ ⲙ̅ ⲙⲏⲏⲛⲉ· ⲁⲩⲱ ⲧⲛ̅ⲥⲟⲟⲩϩ ⲛ̅",
+      "ⲥⲩⲛⲁⲝⲓⲥ ϩⲓ ⲟⲩⲥⲟⲡ· ⲉⲛϣⲁⲛϩⲕⲟ· ⲧⲛ̅ϩⲏⲩ ⲉ ϩⲣⲉ",
+      "ⲉϥⲥⲃ̅ⲧⲱⲧ ⲛⲁⲛ· ⲛ̅ϣⲁⲛⲉⲓⲃⲉ· ⲧⲛ̅ϩⲏⲩ ⲉ ⲙⲟⲟⲩ ⲉⲥⲱ·",
+      "ⲛ̅ ϣⲁⲛⲣ̅ ⲁⲧ ϭⲟⲙ ϣⲁⲩϯ ⲧⲟⲟⲧⲛ̅· ϩⲓⲧⲛ̅ ⲛⲉⲛⲥⲛⲏⲩ·",
+      "ⲁⲩⲱ ⲛ̅ϣⲁⲛⲉⲡⲉⲓⲑⲩⲙⲉⲓ ⲉⲩⲥⲕⲉⲩⲟⲥ ⲉⲟⲩⲟⲙϥ̅· ⲧⲛ̅-",
+      "ⲇⲓⲁⲕⲱⲛⲉⲓ ⲙ̅ⲙⲟϥ ⲛ̅ⲛⲉⲛⲉⲣⲏⲩ ⲉ ⲧⲃⲉ ⲟⲩⲁⲅⲁⲡⲏ· ⲛ̅ⲧⲉ",
+      "ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲉⲣⲉ ⲛⲉⲧ ϣⲟⲟⲡ ϩⲙ̅ ⲡϫⲁⲓⲉ ⲉ ⲧⲃⲉ ⲡⲛⲟⲩⲧⲉ ⲛⲁϩⲉ ⲉ ⲣⲱⲙⲉ",
+      "ⲧⲱⲛ· ⲣ̅ϣⲁⲛ ⲟⲩⲑⲗⲓ|ⲯⲓⲥ ⲧⲁϩⲟⲟⲩ· ⲏ̅ ⲉⲩϣⲁⲛϩⲕⲟ ⟦i⟧[Fol. 8a ⲓ̅ⲉ̅]⟦/i⟧",
+      "ⲉⲩⲛⲁϩⲉ ⲉ ⲧⲣⲟⲫⲏ ⲧⲱⲛ· ⲉⲩϣⲁⲛ ⲉⲓⲃⲉ ⲉⲩⲛⲁϩⲉ ⲉ ⲙⲟⲟⲩ",
+      "ⲧⲱⲛ ⲉⲥⲱ· Ⲧⲁⲣⲭⲏ ⲅⲁⲣ ⲉⲩⲛⲁⲃⲱⲕ· ⲉ ⲧⲁⲛⲁⲭⲱ-",
+      "ⲣⲓⲥⲓⲥ· ϣⲁⲩⲣⲁϣⲉ ⲉⲙⲁⲧⲉ· ⲉ ⲧⲃⲉ ⲡⲉϩⲕⲟ ⲙⲛ̅ ⲡⲉⲓⲃⲉ·",
+      "ⲙⲛ̅ ⲙ̅ ⲡⲟⲗⲩϯⲁ· ⲉⲧ ⲑⲏⲧ· ⲛ̅ⲧⲉ ⲡⲡⲁⲛⲧⲩⲕⲓⲙⲉⲛⲟⲥ·",
+      "ⲉⲧ ϯ ⲛⲙ̅ⲙⲁⲩ· ⲉ ⲧⲣⲉ ϥⲡⲩⲣⲁⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲛ̅ ϩⲏⲧⲟⲩ·",
+      "ⲉⲛϥ̅ⲟⲩⲱϣ ⲁⲛ ⲉ ⲧⲣⲉ ⲩϭⲱ ϩⲛ̅ ⲧⲁⲛⲁⲭⲱⲣⲓⲥⲓⲥ· ⲉϥ-",
+      "ⲥⲟⲟⲩⲛ ϫⲉ ⲟⲩⲛⲟϭ ⲡⲉ ⲡⲃⲉⲉⲕⲉ· ⲉⲧ ⲟⲩⲛⲁϫⲓⲧϥ̅ ⲛ̅",
+      "ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲉⲩϣⲁⲛⲉⲓ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲥⲱⲙⲁ· ⲙ̅",
+      "ⲡⲛⲁⲩ ⲙ̅ⲙⲁⲧⲉ ⲉⲧ ⲟⲩⲛⲁϩⲩⲡⲟⲙⲉⲓⲛⲉ· ϣⲁⲣⲉ ⲙ̅ ⲙⲛⲧ̅-",
+      "ϣⲁⲛϩⲧⲏϥ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲧⲁϩⲟⲟⲩ· ϣⲁϥⲧⲣⲉ ⲛ̅ⲁⲅⲅⲉ-",
+      "ⲗⲟⲥ· ⲇⲓⲁⲕⲱⲛⲉⲓ ⲛⲁⲩ ⲛ̅ ⲧⲉⲩⲧⲣⲟⲫⲏ· ⲛϥ̅ⲉⲓⲛⲉ ⲛⲁⲩ",
+      "ⲙ̅ ⲡⲙⲟⲟⲩ ⲉ ⲃⲟⲗ· ϩⲛ̅ ⲟⲩⲡⲉⲧⲣⲁ ⁛",
+      "Ϥⲥⲏϩ ⲅⲁⲣ ϩⲛ̅ ⲏ̅ⲥⲁⲓⲁⲥ· ϫⲉ ⲛⲉⲧ ϩⲩⲡⲟⲙⲉⲓⲛⲉ· ⲉ ⲡϫⲥ̅",
+      "ⲛⲁϣⲓⲃⲉ ⲛ̅ ⲧⲉⲩϭⲟⲙ· ⲥⲉⲛⲁⲣⲉⲧⲧⲛ̅ϩ̅ ⲛ̅ⲑⲉ | ⲛ̅ ⲛ̅ⲓⲁⲓ- ⟦i⟧[Fol. 8b ⲓ̅ⲋ̅]⟦/i⟧",
+      "ⲧⲟⲥ· ⲥⲉⲛⲁⲡⲱⲧ ⲛ̅ⲥⲉⲧⲙ̅ ϩⲉ· ⲥⲉⲛⲁⲙⲟⲟϣⲉ ⲛ̅ⲥⲉⲧⲙ̅",
+      "ϩⲕⲟ· ⲁϥϫⲟⲟⲥ ϫⲉ ⲥⲉⲛⲁⲛ̅ ⲡⲙⲟⲟⲩ ⲛⲁⲩ ⲉ ⲃⲟⲗ ϩⲛ̅",
+      "ⲟⲩⲡⲉⲧⲣⲁ· ⲉⲩϣⲁⲛϩⲕⲟ· Ⲇⲉ ⲟⲛ ϣⲁϥⲧⲣⲉ ⲛ̅ⲃⲟⲧⲁⲛⲏ",
+      "ⲉⲧ ϩⲛ̅ ⲧⲥⲱϣⲉ· ϩⲗⲟϭ ϩⲛ̅ ⲧⲉⲩⲧⲁⲡⲣⲟ· ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲉⲃⲓⲱ·",
+      "ⲉϥϩⲟⲗϭ̅ ⲣ̅ϣⲁⲛ ⲟⲩⲑⲗⲓⲯⲓⲥ· ⲧⲁϩⲟⲟⲩ ⲏ̅ ⲛ̅ⲧⲉ ⲟⲩⲕⲓⲛ-",
+      "ⲇⲩⲛⲟⲥ· ⲧⲱⲟⲩⲛ ⲉ ϫⲱⲟⲩ· ⲛ̅ⲧⲉⲩⲛⲟⲩ ϣⲁⲩⲡⲱⲣϣ̅ ⲛ̅",
+      "ⲛⲉⲩϭⲓϫ ⲉ ⲃⲟⲗ ⲛ̅ⲥⲉϣⲗⲏⲗ· ⲉ ⲡⲣ̅ⲣⲟ ⲓ̅ⲥ̅· ϣⲁⲛⲧⲉ ⲧⲉϥ-",
+      "ⲃⲟⲏⲑⲓⲁ ⲧⲁϩⲟⲟⲩ ϩⲛ̅ ⲟⲩϭⲉⲡⲏ· ⲛϥ̅ϫⲟⲟⲩ ⲉ ⲃⲟⲗ ⲛ̅ⲧⲉⲩ-"
+     ]
+    }
+   ],
+   "ours": [
+    "the day of his showing to Israēl (Israel). I said to them, “My fathers, are not those in the desert more chosen than we are? For see, we see one another every day and gather for the synaxis together. When we are hungry, we find food ready for us; when we are thirsty, we find water to drink; when we are weak, our brothers help us; and when we want a dish to eat from, we serve one another for the love of God. But those who live in the desert for God’s sake — where will they find anyone? If affliction comes upon them, or if they are hungry, where will they find food? If they are thirsty, where will they find water to drink?”",
+    "“‘They said: “At the beginning, when they go out to the solitary life, they rejoice greatly in the hunger and the thirst and the way of life that is fitting, while the adversary fights with them, to tempt them in these things, for he does not want them to remain in the solitary life, knowing how great is the reward they will receive from God when they leave the body. Only at the time when they endure, the compassion of God comes to them. He has the angels serve them their food, and brings them water out of a rock. For it is written in Ēsaias (Isaiah): ‘Those who wait on the Lord will renew their strength; they will grow wings like eagles; they will run and not weary; they will walk and not hunger.’ He said that they will bring water out of a rock for them. Again, when they are hungry, he makes the plants of the field sweet in their mouths, like sweet honey. If affliction comes upon them, or danger rises against them, at once they spread out their hands and pray to Iēsous (Jesus) the King, until his help reaches them quickly; and he sends it out at once"
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲟⲩ ⲛϥ̅ϫⲟⲟⲣⲟⲩ ⲉ ⲃⲟⲗ ⲉ ⲧⲃⲉ ⲡⲥⲟⲟⲩⲧⲛ̅ ⲙ̅ ⲡⲉⲩϩⲏⲧ·",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟϥ·",
+      "Ⲙ̅ⲡⲉⲕⲥⲱⲧⲙ̅ ⲛ̅ⲧⲟⲕ ⲉ ⲡⲉⲧ ⲥⲏϩ· ϫⲉ ⲡϫⲥ̅ ⲛⲁⲕⲱ ⲛ̅ⲥⲱϥ",
+      "ⲁⲛ· ⲙ̅ ⲡϥ̅ⲗⲁⲟⲥ· ⲁⲩⲱ ϫⲉ ⲧϩⲩⲡⲟⲙⲟⲛⲏ· ⲙ̅ ⲡⲉ-",
+      "ⲃⲓ̅ⲏⲛ ⲛⲁϩⲉ ⲉⲃⲟⲗ ⲁⲛ ϣⲁ ⲡⲧⲏⲣϥ̅· ⲁⲩⲱ ⲟⲛ ϫⲉ ⲁ",
+      "ⲡϩⲏⲕⲉ ⲱϣ ⲉ ⲃⲟⲗ· ⲁ ⲡϫⲥ̅ ⲥⲱⲧⲙ̅ ⲉ ⲣⲟϥ ⲁϥⲧⲟⲩϫⲟϥ",
+      "⟦i⟧[Fol. 9a ⲓ̅ⲍ̅]⟦/i⟧ ⲉⲃⲟⲗ ϩⲛ̅ | ⲛϥ̅ⲑⲗⲓⲯⲓⲥ ⲧⲏⲣⲟⲩ· ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ· ϯ ⲙ̅",
+      "ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲕⲁⲧⲁ ⲡϩⲓⲥⲉ· ⲉⲧ ⲉϥⲛⲁϣⲟⲡϥ̅· ⲛⲁⲓⲁⲧϥ̅",
+      "ⲙ̅ ⲡⲉⲧ ⲛⲁⲉⲓⲣⲉ ⲙ̅ ⲡⲟⲩⲱϣ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ϩⲓϫⲙ̅ ⲡⲕⲁϩ·",
+      "ϯϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲕ ϫⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲛⲁⲇⲓⲁⲕⲱⲛⲉⲓ",
+      "ⲉ ⲣⲟϥ· ϫⲓⲛ ⲉϥϩⲙ̅ ⲡⲥⲱⲙⲁ· ⲛⲥⲉϭⲱ ⲉⲩⲥⲟⲗⲥⲗ̅ ⲙ̅-",
+      "ⲙⲟϥ· ⲛ̅ ⲛⲁⲩ ⲛⲓⲙ· ϩⲛ̅ ⲛϥ̅ⲁⲛⲁⲅⲕⲏ· ⲁⲛⲟⲕ ⲇⲉ",
+      "ⲡⲥⲟⲛ ⲛ̅ ⲧⲉⲣⲉ ⲓⲥⲱⲧⲙ̅ ⲉ ⲛⲁⲓ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧⲟⲩ ⲛ̅ ⲛⲉⲓ",
+      "ⲧⲉⲗⲓⲟⲥ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ· ⲁⲩⲣ̅ ⲑⲉ ⲛ̅ ⲟⲩⲉⲃⲓⲱ· ⲉϥϩⲟⲗϭ̅",
+      "ϩⲙ̅ ⲡⲁ ϩⲏⲧ· ⲁⲩⲱ ⲁⲩⲛⲟϭ ⲛ̅ ⲁⲓⲥⲑⲏⲥⲓⲥ· ϣⲱⲡⲉ ϩⲙ̅",
+      "ⲡⲁⲥⲁ ⲛ ϩⲟⲩⲛ· ⲁⲓⲣ̅ ⲑⲉ ⲛ̅ ⲛⲉ ⲛⲧⲁ ⲡⲉⲩⲛⲟⲩⲥ· ⲡⲱⲱⲛⲉ",
+      "ⲉ ⲡ ⲕⲉ ⲁⲓⲱⲛ· ⲁⲓⲧⲱⲟⲩⲛ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁⲓϥⲓ ⲛ̅ ϩⲉⲛⲕⲟⲩⲓ",
+      "ⲛ̅ ⲟⲉⲓⲕ· ⲛⲙ̅ⲙⲁⲓ ⲛⲁⲡϣⲁⲩ ⲛ̅ ϥⲧⲟⲟⲩ ⲛ̅ϩⲟⲟⲩ ⲙ̅",
+      "ⲙⲟⲟϣⲉ· ⲉ ⲧⲣⲁ ⲟⲩⲱⲙ ⲛ̅ ϩⲏⲧⲟⲩ· ϣⲁ ⲡⲙⲁ ⲉⲧ ⲉⲣⲉ",
+      "ⲡϫⲟⲉⲓⲥ ⲛⲁⲧⲟϣⲧ̅ ⲉ ⲣⲟϥ·",
+      "Ⲛ̅ ⲧⲉⲣ ⲓ̈ⲉⲓ ⲇⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲁϩⲉⲛⲉⲉⲧⲉ· ⲁⲓϭⲱϣⲧ̅ ⲁⲓⲛⲁⲩ",
+      "⟦i⟧[Fol. 9b ⲓ̅ⲏ̅]⟦/i⟧ ⲉⲩⲟⲩⲟⲉⲓⲛ ⲙ̅ⲡⲁ|ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ· ⲁⲓⲣ̅ ϩⲟⲧⲉ ⲁⲓ̈ⲙⲉⲉⲩⲉ ϩⲙ̅",
+      "ⲡⲁ ϩⲏⲧ· ⲉ ⲧⲣⲁ ⲕⲁⲁⲧ ⲉ ⲡⲁϩⲟⲩ· ⲉ ⲡⲧⲟⲡⲟⲥ ⲉⲛⲉⲓ ⲛ̅",
+      "ϩⲏⲧϥ̅ ⲛ̅ ϣⲟⲣⲡ̅· ⲧⲁϭⲱ ⲛ̅ⲑⲉ ⲉⲛⲉⲓⲟ ⲙ̅ⲙⲟⲥ· ⲛ̅ ⲧⲉⲣ",
+      "ϥ̅ⲉⲓⲙⲉ ⲇⲉ ϫⲉ ⲁⲓⲣ̅ ϩⲟⲧⲉ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲙ̅ⲡⲣ̅ ϩⲟⲧⲉ·",
+      "ⲁⲛⲟⲕ ⲡⲉ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲉⲧ ϭⲁⲗⲏⲩ ⲉ ⲣⲟⲕ· ⲉⲧ ⲙⲟⲟϣⲉ",
+      "ⲛⲙ̅ⲙⲁⲕ· ϫⲓⲛ ⲧⲉⲕⲙⲛⲧ̅ⲕⲟⲩⲓ· ϯⲟⲓⲕⲟⲛⲟⲙⲓⲁ ⲧⲁⲓ",
+      "ⲛ̅ⲧⲁ ⲡϫⲥ̅· ⲧⲟϣⲥ̅ ⲉ ⲣⲟⲕ· ⲕⲛⲁϫⲡⲉ ϫⲟⲕⲥ̅ ⲉ ⲃⲟⲗ· ⲛ̅",
+      "ⲧⲉⲣ ⲓⲉⲓ ⲇⲉ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲧⲟⲟⲩ· ⲁⲓⲙⲟⲟϣⲉ ϩⲙ̅ ⲡϫⲁⲓⲉ",
+      "ⲉⲛⲁⲥⲟⲟⲩ ⲙ̅ ⲙⲏⲗⲓⲟⲛ ⲛ̅ ⲥⲁϣϥ̅ ⲁⲓⲛⲁⲩ ⲉⲩⲥⲡⲩⲗⲁⲓⲟⲛ",
+      "ⲁⲓⲣⲁⲕⲧ̅ ⲉ ϫⲱϥ· ϫⲉ ⲉⲓⲉⲛⲁⲩ ϫⲉ ⲟⲩⲛ̅ ⲣⲱⲙⲉ ⲛ̅",
+      "ϩⲏⲧϥ̅· ⲁϥⲉⲓ ⲛⲁⲓ ⲉ ⲃⲟⲗ ⲛ̅ϭⲓ ⲟⲩⲛⲟϭ ⲛ̅ ϩⲁⲅⲓⲟⲥ· ⲛ̅ⲧⲉ",
+      "ⲡⲛⲟⲩⲧⲉ· ⲉⲛⲉⲥⲱϥ ϩⲙ̅ ⲡϥ̅ⲥⲙⲟⲧ· ⲉⲣⲉ ⲟⲩⲛⲟϭ ⲛ̅",
+      "ⲭⲁⲣⲓⲥ ϩⲓⲣⲙ̅ ⲡⲉϥϩⲟ·"
+     ]
+    }
+   ],
+   "ours": [
+    "and strengthens them, because of the uprightness of their heart toward him. Have you not heard what is written: ‘The Lord will not forsake his people,’ and ‘The endurance of the poor will not perish for ever,’ and again, ‘The poor man cried out, and the Lord heard him and saved him from all his afflictions’? God gives to each one according to the toil he takes on. Blessed is the one who does the will of God on earth; I tell you that the angels will serve him while he is in the body and comfort him at all times in his needs.”",
+    "“‘When I, the brother, heard these things from these perfect men of God, they were like sweet honey in my heart, and a great awakening came about within me; I became like those whose mind has turned toward the other age. At once I rose and took a few loaves with me, enough for four days of walking, to eat on the way to the place the Lord would appoint for me. When I had left my monastery, I looked and saw a light before me. I was afraid, and thought in my heart of turning back to the place where I had been before and staying as I had been. When he knew that I was afraid, he said to me, “Do not be afraid. I am the angel who was appointed for you, who has walked with you since you were a child. You will complete this charge that Christ has appointed for you.”",
+    "“‘When I came into the mountain, I walked in the desert some six or seven miles and saw a cave. I turned aside to it, to see whether anyone was in it. There came out to me a great saint of God, beautiful in form, with a great grace upon his face."
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲛ̅ ⲧⲉⲣⲉ ⲓⲛⲁⲩ ⲇⲉ ⲉ ⲣⲟϥ ⲁⲓⲟⲩⲱϣⲧ̅ ⲛⲁϥ· ⲛ̅ⲧⲟϥ ⲇⲉ",
+      "ⲁϥⲧⲟⲩⲛⲟⲥⲧ̅ ⲁϥⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟⲓ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ",
+      "ⲛ̅ⲧⲟⲕ ⲡⲉ ⲟⲛⲛⲟⲫⲣⲓⲟⲥ ⲡⲁ|ϣⲃⲏⲣ ⲣ̅ ϩⲱⲃ ϩⲙ̅ ⲡϫⲥ̅· ⟦i⟧[Fol. 10a ⲓ̅ⲑ̅]⟦/i⟧",
+      "ⲁⲙⲟⲩ ⲉ ϩⲟⲩⲛ ⲡϫⲥ̅ ⲛⲙ̅ⲙⲁⲕ· ⲛⲅ̅ ⲙⲁⲁⲧⲉ ⲙ̅ ⲫⲱⲃ",
+      "ⲉⲧ ⲛⲁⲛⲟⲩϥ· ⲛⲧ ⲁϥⲧⲁϩⲙⲕ̅ ⲉ ⲣⲟϥ· ⲁⲓⲃⲱⲕ ⲇⲉ",
+      "ⲉ ϩⲟⲩⲛ ⲁⲓϩⲙⲟⲟⲥ ϩⲁ ϩⲧⲏϥ· ⲛ̅ ϩⲉⲛⲕⲟⲩⲓ ⲛ̅ϩⲟⲟⲩ·",
+      "ⲁⲓϫⲓⲥⲃⲱ ⲛ̅ⲕⲱⲧ ⲛ̅ⲧ ⲙⲛⲧ̅ⲛⲟⲩⲧⲉ· ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧϥ̅·",
+      "Ⲁⲩⲱ ⲁϥⲧⲥⲁⲃⲟⲓ ⲉ ⲧϭⲓⲛⲣ̅ ϩⲱⲃ ⲉ ⲡϫⲁⲓⲉ· ⲛ̅ ⲧⲉⲣⲉ",
+      "ϥⲛⲁⲩ ⲇⲉ ϫⲉ ⲁⲓⲉⲓⲙⲉ ⲉ ⲡⲡⲟⲗⲩⲙⲟⲥ ⲉⲧ ϩⲏⲡ ⲙⲛ̅",
+      "ⲛ̅ ϩⲟⲧⲉ ⲉⲧ ϣⲟⲟⲡ ϩⲙ̅ ⲡϫⲁⲓⲉ· ⲁϥϫⲟⲟⲥ ⲛⲁⲓ ϫⲉ",
+      "ⲧⲱⲟⲩⲛ ⲙⲁⲣⲟⲛ ⲡⲁ ϣⲏⲣⲉ· ⲧⲁϫⲓⲧⲕ̅· ⲉⲩⲙⲁ ⲛ̅",
+      "ϫⲁⲓⲉ· ϩⲛ̅ ⲧⲉⲣⲏⲙⲟⲥ ⲉⲧ ϩⲓ ϩⲟⲩⲛ· ⲛⲅ̅ ϣⲱⲡⲉ ⲛ̅",
+      "ϩⲏⲧϥ̅ ⲙⲁⲩⲁⲁⲕ ⲉ ⲧⲃⲉ ⲡⲛⲟⲩⲧⲉ· ⲉⲡⲉⲓ ⲇⲏ ⲛ̅ⲧⲁ ⲡϫⲥ̅",
+      "ⲡⲛⲟⲩⲧⲉ ⲧⲟϣⲕ̅ ⲉ ⲡⲉⲓ ϩⲱⲃ ⲉ ⲧⲣⲉ ⲕϣⲱⲡⲉ ϩⲙ̅ ⲡϫⲁⲓⲉ·",
+      "Ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁϥⲧⲱⲟⲩⲛ ⲁϥⲙⲟⲟϣⲉ ⲛⲙ̅ⲙⲁⲓ ⲉ ϩⲟⲩⲛ ⲉ",
+      "ⲡϫⲁⲓⲉ ⲛ̅ ⲁϥⲧⲟⲟⲩ ⲛ̅ϩⲟⲟⲩ ⲙ̅ ⲙⲟⲟϣⲉ· ϩⲙ̅ ⲡϫⲱⲕ",
+      "ⲇⲉ ⲛ̅ ϥⲧⲟⲟⲩ ⲛ̅ϩⲟⲟⲩ· ⲁⲛⲉⲓ ⲉϫⲛ̅ ⲟⲩⲕⲟⲩⲓ ⲛ̅ ⲕⲁ-",
+      "ⲗⲩⲃⲏ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲡⲁⲓ ⲡⲉ ⲡⲙⲁ ⲛ̅ⲧ ⲁ ⲡϫⲥ̅",
+      "ⲧⲟϣϥ̅ ⲛⲁⲕ· ⲉ ⲧⲣⲉ ⲕϣⲱⲡⲉ ⲛ̅ ϩⲏⲧϥ̅ ⲁϥϩⲙⲟⲟⲥ | ⲇⲉ ⟦i⟧[Fol. 10b ⲕ̅]⟦/i⟧",
+      "ϩⲁ ϩⲧⲏⲓ ⲛ̅ ⲟⲩⲉⲃⲟⲧ ⲛ̅ϩⲟⲟⲩ ϣⲁⲛⲧ ⲉⲓⲛⲟⲓ ⲙ̅ ⲡϩⲱⲃ ⲉⲧ",
+      "ⲛⲁⲛⲟⲩϥ ⲉⲧ ⲉϣϣⲉ ⲉ ⲣⲟⲓ ⲉ ⲁⲁϥ·",
+      "Ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁϥⲙⲟⲟϣⲉ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧ· ⲁⲩⲱ ⲛ̅ⲛⲁⲩ ⲉ",
+      "ⲛⲉⲛⲉⲣⲏⲩ· ⲛ̅ ⲟⲩⲥⲟⲡ ⲧⲉ ⲣⲟⲙⲡⲉ· ϣⲁ ⲡⲉϩⲟⲟⲩ·",
+      "ⲛ̅ⲧⲁϥⲕⲁ ⲥⲱⲙⲁ ⲉ ϩⲣⲁⲓ̅· ⲁⲩⲱ ⲁⲓⲧⲱⲙⲥ̅ ⲙ̅ⲙⲟϥ ϩⲙ̅",
+      "ⲡⲧⲟⲡⲟⲥ ⲉⲧ ϥ̅ ⲛ̅ ϩⲏⲧϥ̅· ⲡⲉϫⲁⲓ̅ ⲇⲉ ⲛⲁϥ ϫⲉ ⲡⲁ ⲙⲉⲣⲓⲧ",
+      "ⲛ̅ ⲉⲓⲱⲧ ⲉⲧ ⲛⲁⲛⲟⲩϥ· ⲁⲣⲁ ⲛ̅ ⲧⲁⲣⲭⲏ· ⲛ̅ⲧⲁⲕⲉⲓ ⲉ ⲡⲉⲓ",
+      "ⲙⲁ· ⲁⲕϩⲓⲥⲉ ϫⲓⲛ ⲙ̅ ⲡⲉ· ⲡⲉϫⲁϥ ⲛⲁⲓ ⲛ̅ϭⲓ ⲡϩⲗ̅ⲗⲟ",
+      "ⲙ̅ ⲙⲁⲕⲁⲣⲓⲟⲥ· ϫⲉ ⲁⲓϩⲓⲥⲉ ⲧⲱⲛⲟⲩ· ⲛ̅ ⲟⲩⲙⲏⲏϣⲉ",
+      "ⲛ̅ ⲥⲟⲡ ⲉ ⲧⲃⲉ ⲡⲉϩⲕⲟ· ⲙⲛ̅ ⲡⲉⲓⲃⲉ· ⲁⲩⲱ ⲉ ⲧⲃⲉ ⲡⲕⲱϩⲧ̅",
+      "ⲉⲧ ⲛ̅ ⲃⲟⲗ ⲙ̅ ⲡⲉϩⲟⲟⲩ· ⲙⲛ̅ ⲡⲛⲟϭ ⲛ̅ ϫⲁϥ ⲛ̅ ⲧⲉⲩϣⲏ·",
+      "ⲁ ⲛⲁⲥⲁⲣⲝ̅ ϭⲱϭ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲉⲓⲱⲧⲉ ⲛ̅ ⲧⲡⲉ· ⲛ̅ ⲧⲉⲣⲉ",
+      "ⲡⲛⲟⲩⲧⲉ ⲇⲉ ϫⲉ ⲁⲓϩⲩⲡⲟⲙⲉⲓⲛⲉ ϩⲙ̅ ⲡⲁⲅⲱⲛ· ⲉⲧ",
+      "ⲛⲁⲛⲟⲩϥ· ⲛ̅ ⲧⲛⲏⲥϯⲁ· ⲁⲩⲱ ϫⲉ ⲁⲓϯ ⲙ̅ ⲡⲁϩⲏⲧ· ⲉ",
+      "ⲧⲁⲥⲕⲏⲥⲓⲥ· ⲁϥⲧⲣⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ ⲇⲓⲁ|ⲕⲱⲛⲉⲓ ⟦i⟧[Fol. 11a ⲕ̅ⲁ̅]⟦/i⟧"
+     ]
+    }
+   ],
+   "ours": [
+    "“‘When I saw him, I bowed down before him. He raised me up and greeted me, and said to me, “You are Onnophrios, my fellow worker in the Lord. Come in; the Lord is with you, and you will complete the good work to which he has called you.” I went in and sat with him for some days, learning the building up of divine things from him, and he taught me the craft of working in the desert. When he saw that I had come to understand the hidden war and the terrors there are in the desert, he said to me, “Get up, let us go, my son. I will take you to a desert place in the inner desert, and you will live in it alone for God’s sake; for the Lord God has appointed you to this work, to live in the desert.”",
+    "“‘At once he rose and walked with me into the desert for four days. At the end of the four days we came upon a little hut. He said to me, “This is the place the Lord has appointed for you to live in.” He stayed with me a month, until I understood the good work I must do. After that he went away from me, and we saw each other once a year, until the day he laid down his body; and I buried him in the place where he was.’",
+    "“I said to him, ‘My beloved, good father, at the beginning, when you came to this place, did you suffer much?’ The blessed old man said to me, ‘I suffered greatly, many times, from hunger and thirst, and from the heat outside by day and the great cold of the night. My flesh wasted away with the dew of heaven. But when God saw that I endured in the good contest of fasting and gave my heart to the ascetic life, he had the holy angels serve"
+   ]
+  },
+  {
+   "n": "10",
+   "label": "Page 10",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲁⲓ· ⲛ̅ ⲧⲁ ⲧⲣⲟⲫⲏ ⲙ̅ ⲙⲏⲏⲛⲉ· ⲉϥϯ ⲙ̅ⲙⲟⲥ ⲛⲁⲓ ⲛ̅",
+      "ⲧⲉⲩϣⲏ· ⲉϥⲧⲁϩⲟ ⲉ ⲣⲁⲧϥ̅ ⲙ̅ ⲡⲁ ⲥⲱⲙⲁ· ⲁⲩⲱ ⲛⲉⲣⲉ",
+      "ϯⲃⲛ̅ⲛⲉ· ⲧⲁⲩⲟ ⲉ ⲃⲟⲗ· ⲛⲁⲓ ⲙ̅ ⲙⲛⲧ̅ⲥⲛⲟⲟⲩⲥ· ⲛ̅ ⲗⲟⲟⲩ",
+      "ⲧⲉ ⲣⲟⲙⲡⲉ ⲕⲁⲧⲁ ⲉⲃⲟⲧ ⲇⲉ ⲛⲉⲓⲟⲩⲱⲙ ⲛ̅ ⲟⲩⲗⲟⲟⲩ·",
+      "ⲁⲩⲱ ⲟⲛ ⲛ̅ ⲕⲉ ⲃⲟⲧⲁⲛⲏ ⲉⲧ ⲣⲏⲧ ϩⲓ ⲡⲧⲟⲟⲩ· ⲁϥⲧⲣⲉⲩ",
+      "ϩⲗⲟϭ ϩⲛ̅ ⲧⲁ ⲧⲁⲡⲣⲟ· ⲛ̅ⲑⲉ ⲛ̅ ⲟⲩⲉⲓⲃⲓⲱ ·",
+      "Ϥⲥⲏϩ ⲅⲁⲣ ϫⲉ ⲛⲉⲣⲉ ⲡⲣⲱⲙⲉ ⲛⲁⲱⲛϩ̅ ⲁⲛ ⲉⲟⲉⲓⲕ",
+      "ⲙⲁⲩⲁⲁϥ ⲁⲗⲗⲁ ⲉ ϣⲁϫⲉ ⲛⲓⲙ ⲉⲧ ⲛⲏⲩ ⲉ ⲃⲟⲗ ϩⲛ̅",
+      "ⲧⲧⲁⲡⲣⲟ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲉⲣⲉ ⲡⲣⲱⲙⲉ ⲛⲁⲱⲛϩ̅ ⲉ ⲣⲟⲟⲩ·",
+      "ⲉⲕϣⲁⲛⲣ̅ ⲡⲟⲩⲱϣ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϥⲛⲁϥⲓ ⲙ̅ ⲡⲉⲕⲣⲟⲟⲩϣ·",
+      "ϩⲙ̅ ⲙⲁ ⲛⲓⲙ· ⲡⲉϫⲁϥ ⲅⲁⲣ ϩⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ",
+      "ⲉⲧ ⲟⲩⲁⲁⲃ· ϫⲉ ⲙ̅ⲡⲣ̅ ϥⲓⲣⲟⲟⲩϣ ϫⲉ ⲟⲩ ⲡⲉ ⲡⲉⲧ ⲉⲧ-",
+      "ⲛⲉⲟⲩⲟⲙϥ̅· ⲏ̅ ⲟⲩ ⲡⲉ ⲡⲉⲧ ⲉⲧⲛⲉⲥⲟⲟϥ· ⲏ̅ ⲟⲩ ⲡⲉ",
+      "ⲡⲉⲧ ⲉⲧⲛⲉⲧⲁⲁϥ ϩⲓⲱⲧ ⲧⲏⲩⲧⲛ̅· ⲡⲉⲧⲛ̅ⲉⲓⲱⲧ ⲉⲧ ϩⲛ̅",
+      "⟦i⟧[Fol. 11b ⲕ̅ⲃ̅]⟦/i⟧ ⲙ̅ ⲡⲏⲩⲉ· ⲥⲟⲟⲩⲛ ⲙ̅ ⲡⲉⲧ ⲉⲧⲛ̅ ⲣ̅ ⲭⲣⲓⲁ ⲙ̅ⲙⲟϥ | ⲙ̅ⲡ",
+      "ⲁⲧⲉⲧⲛ̅ⲁⲓⲧⲉⲓ ⲙ̅ⲙⲟϥ· ϣⲓⲛⲉ ⲛ̅ⲧⲟϥ ⲛ̅ⲥⲁ ⲧϥ̅ⲙⲛⲧ̅ⲉⲣⲟ",
+      "ⲙⲛ̅ ⲧϥ̅ⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ· ⲁⲩⲱ ⲛⲁⲓ ⲥⲉⲛⲁⲟⲩⲟϩⲟⲩ ⲉ",
+      "ⲣⲱⲧⲉⲛ· Ⲛⲁⲓ ⲇⲉ ⲛ̅ ⲧⲉⲣ ⲉⲓⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲟⲩ· ⲁⲓⲣ̅ϣⲡⲏⲣⲉ",
+      "ⲉⲙⲁⲧⲉ· ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲱ̅ ⲡⲁ ⲉⲓⲱⲧ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ⲉϣⲁⲕⲥⲩⲛⲁⲅⲉ ⲧⲱⲛ ⲙ̅ ⲡⲥⲁⲃⲃⲁⲧⲟⲛ ⲙⲛ̅ ⲧⲕⲩⲣⲓⲁⲕⲏ·",
+      "ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲱ̅ ⲡⲁ ⲉⲓⲱⲧ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ϥⲛⲏⲩ ⲛ̅ϭⲓ ⲟⲩⲁⲅⲅⲉⲗⲟⲥ· ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ· ⲉϥⲥⲩ-",
+      "ⲛⲁⲅⲉ ⲙ̅ⲙⲟⲓ ⲙ̅ ⲡⲥⲁⲃⲃⲁⲧⲟⲛ ⲙⲛ̅ ⲧⲕⲩⲣⲓⲁⲕⲏ· ⲁⲩⲱ",
+      "ⲟⲩⲟⲛ ⲛⲓⲙ ⲉϥϩⲙ̅ ⲡϫⲁⲓⲉ· ⲉⲧ ⲡⲟⲗⲩⲧⲉⲩⲉ ⲉ ⲧⲃⲉ",
+      "ⲡⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲉⲧⲙ̅ ⲛⲁⲩ ⲉ ⲣⲱⲙⲉ· ϥⲛⲏⲩ ⲛ̅ϭⲓ",
+      "ⲟⲩⲁⲅⲅⲉⲗⲟⲥ· ⲛϥ̅ⲥⲩⲛⲁⲅⲉ ⲙ̅ⲙⲟⲩ· ⲁⲩⲱ ⲛϥ̅ⲥⲗ̅-",
+      "ⲥⲱⲗⲟⲩ·",
+      "Ⲉⲩϣⲁⲛ ⲉⲡⲉⲓⲑⲩⲙⲉⲓ ⲇⲉ ⲟⲛ ⲉ ⲛⲁⲩ ⲉ ⲣⲱⲙⲉ· ϣⲁⲩⲁⲛⲁ-",
+      "ⲗⲁⲙⲃⲁⲛⲉ ⲙ̅ⲙⲟⲟⲩ· ⲉⲛⲉⲡⲟⲩⲣⲁⲛⲓⲟⲛ· ⲛ̅ⲥⲉⲛⲁⲩ ⲉ",
+      "ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ· ⲛ̅ⲥⲉⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲛ̅ⲧⲉ",
+      "⟦i⟧[Fol. 12a ⲕ̅ⲅ̅]⟦/i⟧ ⲡⲉⲩ|ϩⲏⲧ· ϫⲓ ⲟⲩⲟⲉⲓⲛ ⲛ̅ⲥⲉⲟⲩⲣⲟⲧ ⲁⲩⲱ ⲛ̅ⲥⲉⲉⲩ-",
+      "ⲫⲣⲁⲛⲉ ⲙ̅ⲙⲟⲟⲩ· ⲙⲛ̅ ⲡⲛⲟⲩⲧⲉ ϩⲛ̅ ⲛ̅ⲁⲅⲁⲑⲟⲛ ⲉⲧ ⲙ̅-",
+      "ⲙⲁⲩ· ⲉⲩϣⲁⲛⲛⲁⲩ ⲇⲉ ⲉ ⲣⲟⲟⲩ ϣⲁⲩⲥⲟⲗⲥⲗ̅ ⲛ̅ⲥⲉⲣ̅",
+      "ⲡⲱⲃϣ̅ ϫⲉ ⲁⲩϣⲡ̅ ϩⲓⲥⲉ ⲉ ⲡⲧⲏⲣϥ̅· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲟⲛ ⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "me my food every day. An angel gave it to me at night and kept my body going. And the palm tree gave me twelve bunches a year, and each month I ate one bunch. He also made the other plants that grow on the mountain sweet in my mouth, like honey. For it is written, “Man shall not live by bread alone, but by every word that comes from the mouth of God shall man live.” If you do the will of God, he will take care of you in every place. For he said in the holy Gospel, “Do not be anxious about what you will eat, or what you will drink, or what you will wear. Your Father in heaven knows what you need before you ask him. Seek his kingdom and his righteousness, and these things will be added to you.”’",
+    "“When I heard these things I marvelled greatly. I said to him, ‘O my holy father, where do you go for the synaxis on the Sabbath and the Lord’s day?’ He said to me, ‘O my holy father, an angel of God comes and gives me communion on the Sabbath and the Lord’s day. And everyone who lives in the desert for God’s sake and does not see other men — an angel comes and gives them communion and comforts them. And when they long to see men, they are taken up to heaven, and they see all the saints and greet them; their hearts are filled with light, and they are glad and rejoice with God in those good things. When they see them, they are comforted and forget that they ever suffered at all. Afterwards"
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Page 11",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲥⲉⲕⲟⲧⲟⲩ ⲉ ⲛⲉⲩⲥⲱⲙⲁ· ⲛ̅ⲥⲉϭⲱ ⲉⲩⲥⲗ̅ⲥⲱⲗ ⲛ̅ ⲟⲩ-",
+      "ⲙⲏⲏϣⲉ ⲛ̅ ⲟⲩⲟⲉⲓϣ· ⲉϣϫⲉ ⲛⲧⲁⲩⲡⲱⲱⲛⲉ ⲉ ⲡ ⲕⲉ",
+      "ⲁⲓⲱⲛ ϩⲓ̅ⲧⲙ̅ ⲡⲟⲩⲣⲟⲧ ⲛ̅ⲧⲁⲩⲛⲁⲩ ⲉ ⲣⲟϥ· ⲙⲉⲩⲣ̅",
+      "ⲡⲙⲉⲉⲩⲉ ⲣⲱ ϫⲉ ⲟⲩⲛ̅ ⲕⲟⲥⲙⲟⲥ· ϣⲟⲟⲡ· ⲛ̅ ⲧⲉⲣ",
+      "ⲉⲓⲥⲱⲧⲙ̅ ⲇⲉ ⲁⲓⲣⲁϣⲉ ⲉⲙⲁⲧⲉ ϫⲉ ⲁⲓⲣ̅ ⲡⲙ̅ⲡϣⲁ ⲛ̅",
+      "ⲥⲱⲧⲙ̅ ⲉ ⲛⲁⲓ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟ̅ⲟⲧϥ̅· ⲁⲩⲱ ⲁⲓⲣ̅ ⲡⲱⲃϣ̅ ⲛ̅",
+      "ⲛⲁϩⲓⲥⲉ ⲧⲏⲣⲟⲩ ⲛ̅ⲧⲁⲓϣⲟⲡⲟⲩ· ⲉⲓⲙⲟⲟϣⲉ ϩⲛ̅ ⲛ̅ⲧⲟⲟⲩ·",
+      "ⲁⲩϭⲟⲙ ⲉⲓ ⲉ ⲡⲁ ⲥⲱⲙⲁ· ⲁⲩⲱ ⲁⲩⲙⲛ̅ⲧ̅ⲃⲣ̅ⲣⲉ ⲉⲓ ⲉ",
+      "ⲡⲁ ⲥⲱⲙⲁ ⲙⲛ̅ ⲧⲁ ⲯⲩⲭⲏ· ⲡⲉϫⲁⲓ ⲇⲉ ⲛⲁϥ ⲇⲉ ⲛ̅",
+      "ⲁⲓⲁⲁⲧ ⲁⲛⲟⲕ ϫⲉ ⲁⲓⲙ̅ⲡϣⲁ ⲛ̅ ⲛⲁⲩ ⲉ ⲡⲉⲕϩⲟ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ⲁⲩⲱ ⲁⲓⲙ̅ⲡϣⲁ ⲛ̅ ⲥⲱⲧⲙ̅ ⲉ ⲛⲉⲕϣⲁϫⲉ ⲉⲧ ϩⲟⲗϭ̅·",
+      "ⲡⲉϫⲁϥ ϭⲉ | ⲛⲁⲓ· ϫⲉ ⲧⲱⲟⲩⲛ ⲡⲁ ⲥⲟⲛ· ⲛ̅ⲧⲛ̅ⲃⲱⲕ ⟦i⟧[Fol. 12b ⲕ̅ⲇ̅]⟦/i⟧",
+      "ⲉ ⲡⲙⲁ ⲉⲛⲉⲛ ϩⲏⲧϥ̅· ⲁⲛⲧⲱⲟⲩⲛ· ⲁⲛⲙⲟⲟϣⲉ ⲙⲛ̅",
+      "ⲛⲉⲛⲉⲣⲏⲩ· ⲙ̅ⲙⲏⲗⲓⲟⲛ ⲥⲛⲁⲩ ⲏ̅ ϣⲟⲙⲛ̅ⲧ̅· ⲟⲩϣⲡⲏⲣⲉ",
+      "ⲉⲙⲁⲧⲉ· ⲧⲉ ⲧⲉϣⲡⲏⲣⲉ ⲙ̅ ⲡⲉⲓ ϩⲗ̅ⲗⲟ ⲙ̅ ⲙⲁⲕⲁⲣⲓⲟⲥ·",
+      "ⲁⲩⲱ ⲛ̅ ⲁⲑⲗⲓⲧⲏⲥ ⲛ̅ⲙⲟⲟϣⲉ ⲇⲉ· ⲁⲛⲉⲓ ⲉϫⲛ̅ ⲟⲩⲕⲁ-",
+      "ⲗⲏⲃⲉ· ⲛ̅ ⲧⲉⲣ ⲛ̅ⲃⲱⲕ ⲇⲉ ⲉ ϩⲟⲩⲛ ⲉ ⲧⲕⲁⲗⲩⲃⲉ ⲁϥⲁϩⲉ",
+      "ⲣⲁⲧϥ̅ ⲁϥϣⲗⲏⲗ ⲛⲙ̅ⲙⲁⲓ·",
+      "Ⲛ ⲧⲉⲣ ⲛ̅ϫⲱⲕ ⲇⲉ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲉϣⲗⲏⲗ· ⲁⲛϯ ⲙ̅ ⲡϩⲁⲙⲏⲛ·",
+      "ⲁⲛϩⲙⲟⲟⲥ ⲇⲉ ϩⲓ ⲟⲩⲥⲟⲡ ⲁⲛϭⲱ ⲛ̅ ϣⲁϫⲉ ⲙ̅ ⲙⲛ̅ⲧ̅ⲛⲟϭ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲙ̅ ⲡⲛⲁⲩ ⲙ̅ ⲡⲣⲏ ⲉϥⲛⲁϩⲱⲧⲡ̅·",
+      "ⲁⲓϭⲱϣⲧ̅ ⲁⲓⲛⲁⲩ ⲉⲩⲟⲉⲓⲕ ⲉϥⲕⲏ ⲉ ϩⲣⲁⲓ ⲙⲛ̅ ⲟⲩϩⲛⲁⲩ",
+      "ⲙ̅ ⲙⲟⲟⲩ· ⲡⲉϫⲁϥ ⲛⲁⲓ̅ ϫⲉ ⲧⲱⲟⲩⲛ ⲡⲁ ⲥⲟⲛ ⲛⲅ̅",
+      "ⲟⲩⲱⲙ· ⲁⲩⲱ ⲛⲅ̅ ⲥⲱ ⲙ̅ ⲡⲉⲓ ⲕⲟⲩⲓ ⲙ̅ ⲙⲟⲟⲩ· ϫⲉ ϯ",
+      "ⲛⲁⲩ ⲉ ⲣⲟⲕ ϫⲉ ⲉⲕⲕⲩⲛⲇⲩⲛⲉⲩⲉ· ϩⲁ ⲡⲉϩⲕⲟ· ⲙⲛ̅",
+      "ⲡⲉⲓⲃⲉ ⲙⲛ̅ ⲡϩⲓⲥⲉ ⲛ̅ ⲛⲉϩⲓⲟⲟⲩⲉ· ⲁⲛⲟⲕ ⲇⲉ ⲡⲉϫⲁⲓ |",
+      "ⲛⲁϥ ϫⲉ ϥⲟⲛϩ̅ ⲛ̅ϭⲓ ⲡⲛⲟⲩⲧⲉ ⲡⲡⲁⲛⲧⲱⲕⲣⲁⲧⲱⲣ· ϫⲉ ⟦i⟧[Fol. 13a ⲕ̅ⲉ̅]⟦/i⟧",
+      "ⲛ̅ ϯⲛⲁⲟⲩⲱⲙ ⲁⲛ ⲟⲩⲇⲉ ⲛ̅ ϯⲛⲁⲥⲱ ⲁⲛ ϣⲁⲛ ⲧⲛ̅-",
+      "ⲥⲟⲟⲩⲧⲛ̅ ⲉ ⲃⲟⲗ ⲛ̅ⲧⲛ̅ⲟⲩⲱⲙ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· Ⲛ̅ ⲧⲉⲣ",
+      "ⲉⲓϭⲱ ⲇⲉ ⲉⲓϭⲱⲣϣ̅ ⲉ ⲣⲟϥ ⲙⲟⲅⲓⲥ ⲁⲛⲥⲟⲟⲩⲧⲛ̅ ⲉ ⲃⲟⲗ·",
+      "ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· ⲁⲛⲡⲱϣ ⲙ̅ ⲡⲟⲉⲓⲕ ⲁⲛⲟⲩⲱⲙ· ⲁⲛⲕⲱ",
+      "ⲉⲡⲁϩⲟⲩ ⲛ̅ ϩⲏⲧϥ̅· ⲁⲛⲥⲱ ⲇⲉ ⲟⲛ ⲙ̅ ⲡⲉⲥⲛⲁⲩ ϩⲙ̅",
+      "ⲡⲉϩⲛⲁⲩ ⲙ̅ ⲙⲟⲟⲩ· ⲁⲛⲥⲉⲓ ⲁⲩⲱ ⲁⲛⲕⲱ ⲉⲡⲁϩⲟⲩ ⲛ̅",
+      "ϩⲏⲧϥ̅· ⲁⲩⲱ ⲁⲛⲣ̅ ⲧⲉⲩϣⲏ ⲧⲏⲣⲥ̅ ⲛ̅ϣⲗⲏⲗ· ⲉ ⲡⲛⲟⲩⲧⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "they are brought back to their bodies, and they remain comforted for a long time. Once they have been carried over to the other age by the joy of what they have seen, they do not even remember that there is a world.’",
+    "“When I heard this I rejoiced greatly that I had been found worthy to hear these things from him; and I forgot all the hardships I had suffered walking in the mountains. Strength came into my body, and renewal came to my body and my soul. I said to him, ‘Blessed am I, for I have been found worthy to see your holy face and to hear your sweet words.’ Then he said to me, ‘Get up, my brother, and let us go to the place where we live.’",
+    "“We got up and walked together two or three miles — the wonder of this blessed old man and athlete was very great — and as we walked we came to a hut. When we went into the hut, he stood and prayed with me; and when we had finished the prayer, we said the Amen. We sat down together and talked of the greatness of God. At the time when the sun was setting, I looked and saw bread set out, and a vessel of water. He said to me, ‘Get up, my brother, eat, and drink this little water, for I see you are in danger from hunger and thirst and the hardship of the journey.’ I said to him, ‘As God the Almighty lives, I will neither eat nor drink unless we sit down and eat together.’ When I had pressed him for a long while, at last we sat down together, broke the bread and ate, and there was some left over. We both drank from the vessel of water, were satisfied, and there was some left over. And we spent the whole night praying to God"
+   ]
+  },
+  {
+   "n": "12",
+   "label": "Page 12",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϣⲁ ϩⲧⲟⲟⲩⲉ· ⲛ̅ ⲧⲉⲣⲉ ϩⲧⲟⲟⲩⲉ ⲇⲉ ϣⲱⲡⲉ ⲁⲓⲛⲁⲩ ⲉ",
+      "ⲡⲉϥϩⲟ ⲛ̅ⲧ ⲁϥϣⲓⲃⲉ ⲁϥⲡⲱⲛⲉ· ϩⲱⲥ ⲛϥ̅ⲣ̅ ⲑⲉ ⲛ̅ ⲕⲉ-",
+      "ⲣⲱⲙⲉ ⲁϥⲣ̅ ⲑⲉ ⲛ̅ ⲟⲩⲕⲱϩⲧ̅ ⲧⲏⲣϥ̅· ⲁⲩⲱ ⲁ ⲧⲉϥ-",
+      "ⲙⲟⲣⲫⲏ ϯ ϩⲟⲧⲉ ⲛⲁⲓ ⲉⲙⲁⲧⲉ· ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲓ·",
+      "ϫⲉ ⲙ̅ⲡⲣ̅ ⲣ̅ϩⲟⲧⲉ ⲡⲁ ⲥⲟⲛ· ⲡⲁ ⲡⲛⲟⲩⲧⲉ· ⲛ̅ⲧⲁ ⲡϫⲥ̅ ⲅⲁⲣ",
+      "ⲧⲛ̅ⲛⲟⲟⲩⲕ ⲉϥⲓ ⲡⲣⲟⲟⲩϣ ⲙ̅ ⲡⲁ ⲥⲱⲙⲁ ⲛⲅ̅ ⲧⲟⲙⲥϥ̅ |",
+      "⟦i⟧[Fol. 13b ⲕ̅ⲋ̅]⟦/i⟧ ϩⲣⲁⲓ ⲅⲁⲣ ϩⲙ̅ ⲡⲟⲟⲩ ⲛ̅ϩⲟⲟⲩ ϯⲛⲁϫⲱⲕ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ⲧⲁⲟⲓⲕⲟⲛⲟⲙⲓⲁ ⲧⲁⲃⲱⲕ ⲉ ⲡⲙⲁ ⲛ̅ ⲙ̅ⲧⲟⲛ ϣⲁ ⲉⲛⲉϩ·",
+      "ⲛⲉⲥⲟⲩ ⲙⲛ̅ⲧⲁⲥⲉ ⲅⲁⲣ ⲙ̅ ⲡⲉⲃⲟⲧ ⲡⲁⲱⲛⲉ ⲡⲉ ⲡⲉϩⲟⲟⲩ",
+      "ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲡⲉϫⲁϥ ⲟⲛ ⲛⲁⲓ ϫⲉ ⲉⲕϣⲁⲛⲃⲱⲕ ⲉⲕⲏⲙⲉ",
+      "ⲧⲁϣⲉⲟⲉⲓϣ ⲙ̅ ⲡⲁ ⲣ̅ ⲡⲙⲉⲉⲩⲉ· ⲉⲩⲥϯ ⲛⲟⲩϥⲉ ⲛ̅",
+      "ⲛⲉⲥⲛⲏⲩ· ⲡⲉⲧ ⲛⲁϯ ⲛ̅ ⲟⲩⲡⲣⲟⲥⲫⲟⲣⲁ· ϩⲙ̅ ⲡⲁ ⲣⲁⲛ",
+      "ⲉⲩⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲛⲁⲓ· ⲓ̅ⲥ̅ ϩⲱⲱϥ ⲛⲁⲛ̅ⲧϥ̅ ϩⲛ̅ ⲧϣⲟⲣⲡ̅",
+      "ⲛ̅ⲟⲩⲛⲟⲩ ⲙ̅ ⲡϣⲟ ⲛ̅ⲣⲟⲙⲡⲉ· ⲁⲛⲟⲕ ⲇⲉ ⲡⲉϫⲁⲓ ⲛⲁϥ·",
+      "ϫⲉ ⲉϣⲱⲡⲉ ⲟⲩϩⲏⲕⲉ ⲡⲉ ⲉⲙⲛ̅ [ϣ]ϭⲟⲙ ⲙ̅ⲙⲟϥ· ⲉϯ",
+      "ⲛ̅ ⲟⲩⲡⲣⲟⲥⲫⲟⲣⲁ ⲙ̅ ⲡⲉⲕⲣⲁⲛ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ",
+      "ⲙⲁⲣⲉϥⲧⲙ̅ⲙⲉ ⲟⲩⲥⲟⲛ ⲛ̅ ϩⲏⲕⲉ ϩⲙ̅ ⲡⲁ ⲣⲁⲛ·",
+      "Ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲉϣⲱⲡⲉ ⲟⲩϩⲏⲕⲉ ⲡⲉ ⲙⲛ̅ ϣϭⲟⲙ",
+      "ⲙ̅ⲙⲟϥ ⲉⲧⲙ̅ⲙⲟϥ· ⲕⲛⲁⲛ̅ⲧϥ̅ ⲁⲛ ⲉ ⲡⲇⲩⲡⲛⲟⲛ ⲛ̅",
+      "ⲧϣⲟⲣⲡ̅ ⲛ̅ ⲟⲩⲛⲟⲩ ⲙ̅ ⲡϣⲟ ⲛ̅ ⲣⲟⲙⲡⲉ· ⲡⲉϫⲁϥ ⲛⲁⲓ̈",
+      "ϫⲉ ⲙⲁⲣⲉϥϯ ⲟⲩⲕⲟⲩⲓ ⲛ̅ ⲥⲧⲟⲓ ϩⲙ̅ ⲡⲁ ⲣⲁⲛ· ⲁⲛⲟⲕ ⲇⲉ",
+      "⟦i⟧[Fol. 14a ⲕ̅ⲍ̅]⟦/i⟧ ⲡⲉϫⲁⲓ | ⲛⲁϥ· ϫⲉ ⲉϣⲱⲡⲉ· ⲟⲩϩⲏⲕⲉ ⲡⲉ ⲙⲛ̅ ϣϭⲟⲙ",
+      "ⲙ̅ⲙⲟϥ ⲉϯ ⲥⲧⲟⲓ· ⲉ ϩⲣⲁⲓ ⲙ̅ ⲡⲉⲕⲣⲁⲛ· ⲉ ⲧⲃⲉ ⲧⲙⲛ̅ⲧ̅-",
+      "ϩⲏⲕⲉ· ⲁⲓⲟ ⲡⲁ ⲉⲓⲱⲧ ⲉⲧ ⲛⲁⲛⲟⲩϥ ⲙⲁⲣⲉ ⲡⲉⲕⲛⲁ ⲧⲁϩⲟⲛ",
+      "ⲧⲏⲣⲛ̅ ϫⲉ ⲡⲉⲧ ⲕ̅ⲛⲁⲁⲓⲧⲉⲓ ⲙ̅ⲙⲟϥ ⲛ̅ⲧ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲡⲛⲟⲩⲧⲉ ⲛⲁⲧⲁⲁϥ ⲛⲁⲕ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲙⲁⲣⲉϥⲁϩⲉ",
+      "ⲣⲁⲧϥ̅ ⲛϥ̅ϫⲉ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ⲥⲟⲡ ⲛ̅ϣⲗⲏⲗ ⲉ ⲡⲛⲟⲩⲧⲉ·",
+      "ϩⲙ̅ ⲡⲁ ⲣⲁⲛ ⲁⲩⲱ ⲡϫⲥ̅ ⲓ̅ⲥ̅ ⲛⲁⲛⲧϥ̅ ⲉ ⲡϣⲟ ⲛ̅ⲣⲟⲙⲡⲉ·",
+      "ⲛϥ̅ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲙⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ· ⲁⲛⲟⲕ ⲇⲉ",
+      "ⲡⲉϫⲁⲓ ⲛⲁϥ ϫⲉ ⲱ̅ ⲡⲁ ⲉⲓⲱⲧ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲉϣⲱⲡⲉ ϯⲙ̅-",
+      "ⲡϣⲁ· ϯⲟⲩⲱϣ ⲉⲧⲣⲁ ϣⲱⲡⲉ· ϩⲙ̅ ⲡⲉⲕⲧⲟⲡⲟⲥ· ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲉⲕϣⲁⲛⲗⲟ ϩⲙ̅ ⲡⲉⲓ ⲥⲱⲙⲁ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ",
+      "ⲙ̅ⲡⲱⲣ ⲡⲁ ϣⲏⲣⲉ· ⲙ̅ⲡ ⲟⲩⲧⲟϣⲕ̅ ⲅⲁⲣ ⲉ ϯⲟⲓⲕⲟ-",
+      "ⲛⲟⲙⲓⲁ· ⲁⲗⲗⲁ ⲛ̅ⲧⲁ ⲡϫⲥ̅ ⲧⲟϣⲕ̅ ⲉⲩⲥⲟⲗⲥⲗ̅ ⲛ̅ ⲛⲉⲥ-"
+     ]
+    }
+   ],
+   "ours": [
+    "until dawn. When dawn came, I saw that his face had changed and was altered, as if he were another man; he had become like fire all over, and his appearance frightened me greatly. He said to me, ‘Do not be afraid, my brother, man of God. Christ has sent you to take care of my body and bury it; for today I will complete my course and go to the place of rest for ever.’ For that day was the sixteenth of the month Paoni.",
+    "“He said to me again, ‘When you go to Kēme (Egypt), proclaim my memory among the brothers as a sweet fragrance. Whoever makes an offering in my name, in memory of me, Iēsous will bring him in at the first hour of the thousand years.’ I said to him, ‘And if he is a poor man and cannot afford to make an offering in your name?’ He said to me, ‘Let him feed a poor brother in my name.’ I said to him, ‘If he is poor and cannot feed one, will you not bring him to the banquet at the first hour of the thousand years?’ He said to me, ‘Let him offer a little incense in my name.’ I said to him, ‘If he is poor and cannot offer incense in your name because of his poverty — I beg you, my good father, let your mercy reach all of us; for what you ask of God, God will give you.’ He said to me, ‘Let him stand and say a prayer to God three times in my name, and the Lord Iēsous will bring him into the thousand years, and he will have an inheritance with all the saints.’",
+    "“I said to him, ‘O my holy father, if I am worthy, I would like to live in your holy place when you leave this body.’ He said to me, ‘Not so, my son; for you have not been appointed to this charge. Christ has appointed you to comfort the"
+   ]
+  },
+  {
+   "n": "13",
+   "label": "Page 13",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲏⲩ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲉⲧ ϣⲟⲟⲡ ϩⲙ̅ ⲡϫⲁⲓⲉ· ⲉ ⲧⲣⲉ ⲕⲧⲁϣⲉ-",
+      "ⲟⲉⲓϣ ⲙ̅ⲙⲟⲟⲩ ⲙⲛ̅ ⲡⲉⲩⲥϯ ⲛⲟⲩϥⲉ· ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ",
+      "ⲛ ⲛⲉⲥⲛⲏⲩ· ⲛ̅ ⲣϥ̅ϣⲙ̅ϣⲉ ⲛⲟⲩⲧⲉ | ⲉⲩϩⲏⲩ ⲛ̅ ⲛⲉⲧ ⟦i⟧[Fol. 14b ⲕ̅ⲏ̅]⟦/i⟧",
+      "ⲥⲱⲧⲙ̅ ⲃⲱⲕ ⲛⲁⲕ ⲉ ⲃⲟⲗ ⲉ ⲕⲏⲙⲉ ⲱ̅ ⲡⲁ ϣⲏⲣⲉ ⲛⲅ̅",
+      "ϣⲱⲡⲉ· ⲉⲕⲙⲏⲛ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡϩⲱⲃ ⲉⲧ ⲛⲁⲛⲟⲩϥ· ⲁⲛⲟⲕ",
+      "ⲇⲉ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁⲓⲡⲁϩⲧ̅ ⲉϫⲙ̅ ⲡⲕⲁϩ· ⲡⲉϫⲁⲓ ⲛⲁϥ",
+      "ϫⲉ ⲥⲙⲟⲩ ⲉ ⲣⲟⲓ ⲡⲁ ⲉⲓⲱⲧ· ⲛ̅ⲧⲉ ⲟⲩⲛⲁⲧⲁϩⲟⲓ ϩⲁϩⲧⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ· ⲛ̅ⲑⲉ ⲛ̅ⲧⲁⲓⲙ̅ⲡϣⲁ ⲛ̅ ⲛⲁⲩ ⲉ ⲣⲟⲕ ϩⲓϫⲙ̅ ⲡⲕⲁϩ",
+      "ⲛ̅ⲧⲁⲙ̅ⲡϣⲁ ⲟⲛ ⲛ̅ ⲛⲁⲩ ⲉ ⲣⲟⲕ ϩⲙ̅ ⲡ ⲕⲉ ⲁⲓⲱⲛ· ϩⲁϩ-",
+      "ⲧⲙ̅ ⲡϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅·",
+      "Ⲛ̅ⲧⲟϥ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲓ̅· ϫⲉ ⲡⲁ ϣⲏⲣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ",
+      "ⲛⲁⲗⲩⲡⲉⲓ ⲙ̅ⲙⲟⲕ ⲁⲛ ϩⲛ̅ ⲗⲁⲁⲩ ⲛ̅ϩⲱⲃ ⲉϥⲉⲧⲁϫⲣⲟⲕ",
+      "ϩⲛ̅ ⲧϥ̅ⲁⲅⲁⲡⲏ· ⲛ̅ⲧⲉ ⲛⲉⲕⲃⲁⲗ ϫⲓ ⲟⲩⲟⲉⲓⲛ· ϩⲛ̅ ⲧϥ̅-",
+      "ⲙⲛ̅ⲧ̅ⲛⲟⲩⲧⲉ· ⲛ̅ⲛⲉ ⲕⲣⲓⲕⲉ ⲟⲩⲇⲉ ⲛ̅ⲛⲉ ⲕϩⲉ· ⲁⲗⲗⲁ",
+      "ⲉⲕⲛⲁⲙⲁⲧⲉ ⲙ̅ ⲫⲱⲃ· ⲛ̅ⲧⲁⲕϩⲓ ⲧⲟⲟⲧⲕ̅ ⲉ ⲣⲟϥ·",
+      "ⲉⲣⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲥⲕⲉⲡⲁⲍⲉ ⲙ̅ⲙⲟⲕ· ⲛ̅ⲥⲉⲛⲁϩⲙⲉⲕ",
+      "ⲉⲛ ⲉⲡⲉⲓⲃⲟⲩⲗⲏ ⲛ̅ ⲛⲓⲟⲩⲇⲁⲓ ⲛ̅ⲛⲉ ⲩϩⲉ ⲉ ⲗⲁⲁⲩ ⲛ̅",
+      "ⲕⲁⲧⲏⲅⲟⲣⲓⲁ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲕ· ϩⲛ̅ ⲧⲉⲕϭⲓⲛⲁⲡⲁⲛⲧⲁ ⲉ",
+      "ⲡⲛⲟⲩⲧⲉ·",
+      "Ⲛ̅ ⲧⲉⲣ ⲉϥⲟⲩⲱ ⲇⲉ ⲉϥϫⲱ ⲛ̅ ⲛⲁⲓ | ⲁϥⲧⲱⲟⲩⲛ ⲁϥϣⲗⲏⲗ ⟦i⟧[Fol. 15a ⲕ̅ⲑ̅]⟦/i⟧",
+      "ⲉ ⲡⲛⲟⲩⲧⲉ ϩⲛ̅ ϩⲉⲛⲁϣⲁϩⲟⲙ ⲙⲛ̅ ϩⲉⲛⲣⲙ̅ⲉⲓⲟⲟⲩⲉ",
+      "ⲉⲩⲟϣ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁϥⲛ̅ⲕⲟⲧⲕ̅ ⲉ ⲡⲕⲁϩ· ⲁϥϫⲱⲕ ⲉ ⲃⲟⲗ",
+      "ⲛ̅ⲧⲉϥⲟⲓⲕⲟⲛⲟⲙⲓⲁ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲁϥϯ ⲙ̅ ⲡϥ̅-",
+      "ⲡⲛⲁ̅ ⲛ̅ ϭⲓϫ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϩⲛ̅ ⲥⲟⲩ ⲙⲛ̅ⲧⲁⲥⲉ ⲙ̅ ⲡⲉⲃⲟⲧ",
+      "ⲡⲁⲱⲛⲉ· ⲁⲛⲟⲕ ⲇⲉ ⲁⲓⲥⲱⲧⲙ̅ ⲉ ϩⲉⲛⲫⲱⲛⲏ ⲛ̅ⲁⲅⲅⲉ-",
+      "ⲗⲟⲥ ⲉⲩϩⲩⲙⲛⲉⲩⲉ ϩⲓ ⲑⲏ ⲙ̅ ⲡⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲡⲁ ⲟⲛ-",
+      "ⲛⲟϥⲣⲓⲟⲥ· Ⲁⲩⲱ ⲛⲉⲣⲉ ⲟⲩⲛⲟϭ ⲛ̅ ⲟⲩⲣⲟⲧ ϣⲟⲟⲡ ϩⲛ̅",
+      "ⲧⲉϥϭⲓⲛⲁⲡⲁⲛⲧⲁ ⲉ ⲡⲛⲟⲩⲧⲉ· ⲁⲛⲟⲕ ⲇⲉ ⲁⲓⲕⲁⲧ ⲕⲁ",
+      "ϩⲏⲩ ⲛ̅ ⲧⲁⲗⲟⲃⲏⲧⲉ ⲉⲧ ⲧⲟ ϩⲓⲱⲱⲧ ⲁⲓϯ ⲛ̅ⲧⲉⲥⲡⲁϣⲉ·",
+      "ⲉ ⲧⲕⲁⲓⲥⲉ· ⲧ ⲕⲉ ⲡⲁϣⲉ ⲇⲉ ⲁⲓϭⲟⲗⲧ̅ ⲙ̅ⲙⲟⲥ ϫⲉ",
+      "ⲛ̅ⲛⲉⲓϭⲱ ⲉⲓⲕⲏ ⲕⲁ ϩⲏⲩ· Ⲁⲓϯ ⲇⲉ ⲙ̅ ⲡϥ̅ⲥⲱⲙⲁ ⲉ",
+      "ⲡⲉⲥⲏⲧ ⲉ ⲡⲟⲩⲱϣ ⲛ̅ ⲟⲩⲡⲉⲧⲣ ⲁⲓⲥⲱⲧⲙ̅ ⲉ ⲡⲉϩⲣⲟⲟⲩ",
+      "ⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲉⲩⲣⲁϣⲉ ⲁⲩⲱ ⲉⲩⲱϣ ⲉ ⲃⲟⲗ",
+      "ϫⲉ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ·"
+     ]
+    }
+   ],
+   "ours": [
+    "holy brothers who live in the desert, so that you may proclaim them and their sweet fragrance among the brothers who serve God, for the good of those who hear. Go out to Kēme, my son, and keep on in the good work.’",
+    "“At once I threw myself on the ground and said to him, ‘Bless me, my father, so that I may be found before God; and as I have been found worthy to see you on earth, may I be found worthy to see you again in the other age, before the Lord Iēsous Christ.’ He said to me, ‘My son, God will not grieve you in anything. May he strengthen you in his love, so that your eyes may receive light in his divinity. You will not turn aside or fall, but you will complete the work you have set your hand to. The angels will shelter you and keep you from the plots of the Jews (?), so that they may find no accusation against you when you meet God.’",
+    "“When he had finished saying these things, he rose and prayed to God with sighs and many tears. Afterwards he lay down on the ground and completed the charge God had given him, and he gave his spirit into the hands of God on the sixteenth of the month Paoni. I heard the voices of angels singing hymns before the blessed Apa Onnophrios, and there was great joy at his meeting with God. I took off the cloak I was wearing; half of it I tore off for a shroud, and the other half I wrapped around myself, so as not to go naked. I laid his body down in a cleft of the rock, and I heard the voice of a multitude of angels rejoicing and crying out, ‘Alleluia.’"
+   ]
+  },
+  {
+   "n": "14",
+   "label": "Page 14",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁⲓϯ ⲇⲉ ⲙ̅ ⲡⲁ ϣⲗⲏⲗ ⲉ ϩⲣⲁⲓ ⲉ ϫⲱϥ· ⲁⲩⲱ ⲁⲓϭⲱⲗ ⲛ̅",
+      "⟦i⟧[Fol. 15b ⲗ̅]⟦/i⟧ ⲟⲩⲁϣⲏ ⲛ̅ ⲱⲛⲉ· ⲉ ϩⲣⲁⲓ ⲉ ϫⲱϥ ⲁⲓⲁϩ | ⲉ ⲣⲁⲧ ⲁⲓϣⲗⲏⲗ·",
+      "ⲡⲙⲉϩ ⲥⲡ̅ ⲥⲛⲁⲩ· ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁ ⲧⲃⲛ̅ⲛⲉ ϩⲉ·",
+      "ⲁⲛⲟⲕ ⲇⲉ ⲁⲓⲣ̅ ϣⲡⲏⲣⲉ ⲉⲙⲁⲧⲉ· ⲙ̅ ⲡⲉⲛⲧⲁϥϣⲱⲡⲉ·",
+      "ⲁⲓⲟⲩⲱⲙ ⲙ̅ ⲡⲉⲛⲧⲁϥⲥⲉⲉⲡⲉ ⲙ̅ ⲡⲟⲉⲓⲕ· ⲁⲩⲱ ⲁⲓⲥⲱ",
+      "ⲙ̅ ⲡⲙⲟⲟⲩ ⲛ̅ⲧⲁϥⲥⲉⲉⲡⲉ ⲉ ⲣⲟⲛ· ⲛ̅ ⲧⲉⲣ ⲉⲓⲛⲁⲩ ⲇⲉ ϫⲉ",
+      "ⲙ̅ ⲡⲟⲩⲱϣ ⲁⲛ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲡⲉ ⲉ ⲧⲣⲁϭⲱ ⲙ̅ ⲡⲉⲓ ⲙⲁ·",
+      "ⲁⲓⲡⲉⲣϣ̅ ⲧⲟⲟⲧ ⲉ ⲃⲟⲗ ⲁⲓϣⲗⲏⲗ ⲉ ϩⲣⲁⲓ ⲉ ⲡϫ̅ⲥ̅· ⲁⲩⲱ",
+      "ⲉⲓⲥ ⲡⲣⲱⲙⲉ ⲛ̅ⲧⲁϥⲉⲓ ϣⲁ ⲣⲟⲓ ⲛ̅ ϣⲟⲣⲡ̅ ⲁϥϯ ϭⲟⲙ",
+      "ⲛⲁⲓ· ⲁϥⲉⲓ ⲟⲛ ϣⲁ ⲣⲟⲓ ⲛ̅ⲑⲉ ⲛ̅ ⲧⲉϩⲟⲩⲉⲓⲧⲉ· Ⲡⲉϫⲁϥ",
+      "ⲛⲁⲓ· ϫⲉ ⲡⲁ ⲡⲛⲟⲩⲧⲉ ⲁ ⲡⲉⲛϫⲥ̅ ⲧⲁⲙⲟⲛ ⲙ̅ⲡⲟⲟⲩ ϫⲉ",
+      "ⲕⲛⲏⲩ ϣⲁ ⲣⲟⲛ ⲉ ⲡⲉⲓ ⲙⲁ· ⲉⲓⲥ ⲥⲉ ⲛ̅ⲣⲟⲙⲡⲉ ⲙ̅ⲡ ⲉⲛ-",
+      "ⲛⲁⲩ ⲉ ⲣⲱⲙⲉ ⲉⲓ ⲙⲏ ⲧⲉⲓ ⲛ̅ⲧⲟⲕ ⲙⲁⲩⲁⲁⲕ· ⲛ̅ ⲧⲉⲣ ⲛ̅ⲱ̅ⲥⲕ̅",
+      "ⲇⲉ ⲛϣⲁϫⲉ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ·",
+      "Ⲗⲟⲓⲡⲟⲛ ⲡⲉϫⲁⲛ ⲛⲁϥ ϫⲉ ⲱ ⲡⲉⲛⲥⲟⲛ· ⲥⲙⲛ̅ ⲡⲉⲕϩⲏⲧ ⲛ̅",
+      "ⲟⲩⲕⲟⲩⲓ ⲛ̅ ⲟⲉⲓⲕ ϫⲉ ⲛ̅ⲧⲁⲕ ⲉⲓ̅ ϩⲛ̅ ⲟⲩϩⲓⲏ ⲉⲥⲟⲩⲏⲏⲩ·",
+      "⟦i⟧[Fol. 16a ⲗ̅ⲁ̅]⟦/i⟧ ⲁ ⲡϫⲥ̅ ⲇⲉ ⲧⲟϣⲛ̅ ⲉ ⲧⲣ ⲛ̅ϭⲱ ⲙⲛ̅ ⲛⲉⲛ|ⲉⲣⲏⲩ· ⲛ̅",
+      "ⲟⲩϩⲟⲟⲩ· ⲧⲛ̅ⲣⲁϣⲉ ⲇⲉ ⲛⲙ̅ⲙⲁⲕ· ⲱ̅ ⲡⲉⲛⲥⲟⲛ ⲙ̅",
+      "ⲙⲉⲣⲓⲧ· Ⲛ̅ ϩⲟⲥⲟⲛ ⲇⲉ ⲛ̅ ϣⲁϫⲉ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· ⲉⲓⲥ",
+      "ϩⲏⲏⲧⲉ· ⲁⲩⲉⲓⲛⲉ ⲉ ϩⲟⲩⲛ ⲛ̅ ϯⲟⲩ ⲛ̅ⲟⲉⲓⲕ· ⲉⲩϩⲏⲙ",
+      "ⲁⲩⲱ ⲉⲩⲣⲟⲟⲩⲧ ϩⲱⲥ ϫⲉ ⲛ̅ⲧⲁⲩϣⲁⲧⲟⲩ ϩⲛ̅ ⲧⲉⲧⲣⲓⲣ·",
+      "ⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲁⲩⲉⲓⲛⲉ ⲇⲉ ⲟⲛ ⲛ̅ ⲟⲩⲛ̅ⲕⲁ ⲉ ϣⲁⲩⲟⲩⲟⲙϥ̅",
+      "ⲁⲛϩⲙⲟⲟⲥ ⲇⲉ ⲁⲛⲟⲩⲱⲙ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· ⲁⲩⲱ ⲡⲉϫⲁϥ",
+      "ⲛⲁⲓ ϫⲉ ⲉⲓⲥ ⲧⲙⲉϩ ⲥⲟ ⲛ̅ⲣⲟⲙⲡⲉ ϫⲓⲛ ⲛ̅ⲧⲁⲛⲉⲓ ⲉ ⲡⲉⲓ",
+      "ⲙⲁ ϥⲧⲟⲟⲩ ⲛ̅ ⲟⲉⲓⲕ ⲛⲉⲧ ⲧⲏϣ ⲛⲁⲛ ⲙ̅ ⲙⲏⲏⲛⲉ·",
+      "ⲉⲩⲉⲓⲛⲉ ⲙ̅ⲙⲟⲟⲩ ⲛⲁⲛ ⲉ ⲃⲟⲗ ϩⲓⲧⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲛ̅ ⲧⲉⲣ",
+      "ⲕ̅ⲉⲓ̅ ⲇⲉ ϣⲁ ⲣⲟⲛ ⲙ̅ⲡⲟⲟⲩ ⲉⲓⲥ ⲧⲕ̅ ⲧⲟ ⲁⲩⲛ̅ⲧⲥ̅ ⲛⲁⲕ· ⲁⲩⲱ",
+      "ⲉⲙ ⲛ̅ⲉⲓⲙⲉ ⲉⲛⲉϩ ϫⲉ ⲛ̅ⲧⲁⲩⲉⲓ ⲧⲱⲛ ⲁⲗⲗⲁ ⲛ̅ⲛⲏⲩ",
+      "ⲉ ϩⲟⲩⲛ ⲛ̅ϩⲉ ⲉ ⲣⲟⲟⲩ ⲉⲩ ⲕⲏ ⲉ ϩⲣⲁⲓ· ⲛ̅ ⲧⲉⲣ ⲛ̅ⲟⲩⲱ ⲇⲉ",
+      "ⲛ̅ⲟⲩⲱⲙ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ⲁⲛⲣ̅ ⲧⲉⲩϣⲏ ⲧⲏⲣⲥ̅ ⲛ̅ϣⲗⲏⲗ",
+      "ϣⲁ ϩⲧⲟⲟⲩⲉ· ϩⲧⲟⲟⲩⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣ ⲉϥϣⲱⲡⲉ· ⲁⲓⲡⲁⲣⲁ-",
+      "⟦i⟧[Fol. 16b ⲗ̅ⲃ̅]⟦/i⟧ ⲕⲁⲗⲉⲓ | ⲙ̅ⲙⲟⲟⲩ ⲉ ⲧⲣⲉⲩⲕⲁⲁⲧ ϩⲁ ϩⲧⲏⲩ ϣⲁ ⲡⲉϩⲟⲟⲩ",
+      "ⲙ̅ ⲡⲁ ⲙⲟⲩ·",
+      "Ⲡⲉϫⲁⲩ ⲛⲁⲓ ϫⲉ ⲱ̅ ⲡⲉⲛⲥⲟⲛ ⲙ̅ ⲡϩⲱⲃ· ⲧⲏϣ ⲛⲁⲕ ⲁⲛ"
+     ]
+    }
+   ],
+   "ours": [
+    "“I made my prayer over him and piled a heap of stones over him. I stood and prayed a second time, and at once the palm tree fell. I marvelled greatly at what had happened. I ate what was left of the bread and drank the water that had been left for us. When I saw that it was not God’s will for me to stay in that place, I spread out my hands and prayed to the Lord. And see, the man who had come to me at first and given me strength came to me again, as before.",
+    "“He said to me, ‘Man of God, our Lord told us today that you were coming to us here. See, for sixty years we have not seen a man, except you alone.’ When we had talked together a long time, they said to me, ‘O our brother, strengthen your heart with a little bread, for you have come a long way. The Lord has appointed us to stay together for a day, and we rejoice in you, O our beloved brother.’ While we were still talking, see, they brought in five loaves, warm and fresh, as if they had just been baked in the oven; and then they brought a dish that they used to eat. We sat down and ate together. And he said to me, ‘See, it is sixty (?) years since we came to this place, and four loaves are appointed for us every day, brought to us from God. When you came to us today, see, the fifth was brought for you. We have never known how they come; we just go in and find them set out.’",
+    "“When we had finished eating, we spent the whole night praying until dawn. When dawn came, I begged them to let me stay with them until the day of my death. They said to me, ‘O our brother, it has not been appointed for you"
+   ]
+  },
+  {
+   "n": "15",
+   "label": "Page 15",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉ ⲃⲟⲗ ⲉ ⲧⲣⲉ ⲕϭⲱ ⲙ̅ ⲡⲉⲓ ⲙⲁ· ⲁⲗⲗⲁ ⲧⲱⲟⲩⲛ ⲛⲅ̅ ⲃⲱⲕ",
+      "ⲉ ⲕⲏⲙⲉ· ⲛⲅ̅ ϫⲱ ⲛ̅ ⲛⲉ ⲛⲧⲁⲕⲛⲁⲩ ⲉ ⲣⲟⲟⲩ· ⲉ ⲛⲉⲥⲛⲏⲩ",
+      "ⲉⲩⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲛⲁⲩ· ⲁⲩⲱ ⲉⲩϩⲏⲩ ⲛ̅ ⲛⲉⲧ ⲥⲱⲧⲙ̅· ⲁⲛⲟⲕ",
+      "ⲇⲉ ⲁⲓⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲟⲩ ⲉ ⲧⲣⲉⲩ ϫⲱ ⲉ ⲣⲟⲓ ⲛ̅ ⲛⲉⲩ-",
+      "ⲣⲁⲛ ⲛ̅ⲧⲟⲟⲩ ⲇⲉ ⲙ̅ⲡ ⲟⲩⲡⲉⲓⲑⲉ ⲛ̅ ϫⲟⲟⲩ ⲉ ⲣⲟⲟⲩ·",
+      "ⲁⲓⲁⲛⲁⲅⲕⲁⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲁⲩⲱ ⲟⲛ ⲙ̅ⲡ ⲟⲩϫⲱ ⲉ ⲣⲟⲓ ⲛ̅",
+      "ⲛⲉⲩⲣⲁⲛ· ⲁⲩⲟⲩⲱϣⲃ̅ ⲡⲉϫⲁⲩ ϫⲉ ⲡⲉ ⲛⲧⲁϥϯ ⲣⲁⲛ ⲉ",
+      "ⲗⲁⲁⲩ ⲛⲓⲙ· ⲁⲩⲱ ⲉⲧ ⲥⲟⲟⲩⲛ ⲛ̅ ϩⲱⲃ ⲛⲓⲙ ⲛ̅ⲧⲟϥ ⲉⲧ",
+      "ⲥⲟⲟⲩⲛ ⲛ̅ ⲛⲉⲛⲣⲁⲛ· ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲉⲛⲥⲟⲛ ⲁⲣⲓ ⲡⲉⲛ-",
+      "ⲙⲉⲉⲩⲉ ϣⲁⲛⲧ ⲛ̅ⲛⲁⲩ ⲉ ⲣⲟⲕ ϩⲙ̅ ⲡⲏⲓ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "ⲥⲡⲟⲩⲇⲁⲍⲉ ⲇⲉ ⲙ̅ⲡ ⲣ̅ ⲕⲁ ⲡⲕⲟⲥⲙⲟⲥ ⲉ ⲣ̅ ϩⲁⲗ ⲙ̅-",
+      "ⲙⲟⲕ· ϫⲉ ⲁϥⲣ̅ ϩⲁⲗ ⲛ ⲟⲩⲙⲏⲏϣⲉ· ⲛ̅ ⲧⲉⲣ ⲟⲩⲱ̅ | ⲇⲉ ⟦i⟧[Fol. 17a ⲗ̅ⲅ̅]⟦/i⟧",
+      "ⲛ̅ ⲛⲁⲓ· ⲁⲩⲥⲙⲟⲩ ⲉ ⲣⲟⲓ ⲁⲩⲱ ⲁⲩⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟⲓ·",
+      "ⲁⲓⲉⲓ̈ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲩⲟⲩ· ⲛ̅ ⲧⲉⲣ ⲉⲓ̈ⲟⲩⲉ",
+      "Ⲙ̅ⲙⲟⲟⲩ ⲛ̅ⲁⲩϩⲟⲟⲩ ⲙ̅ ⲙⲟⲟϣⲉ· ⲁⲓⲉⲓ ⲉ ⲃⲟⲗ ⲉ ϩⲣⲁⲓ ⲉϫⲛ̅",
+      "ⲟⲩⲡⲩⲅⲏ ⲙ̅ⲙⲟⲟⲩ· ⲁⲛⲟⲕ ⲇⲉ ⲁⲓϩⲙⲟⲟⲥ ⲛ̅ ⲟⲩⲕⲟⲩⲓ",
+      "ⲉ ⲧⲃⲉ ⲡϩⲓⲥⲉ· ⲁⲩⲱ ⲛⲉⲩⲛ̅ ϩⲉⲛⲛⲟϭ ⲛ̅ϣⲏⲛ ⲣⲏⲧ",
+      "ϩⲓϫⲛ̅ ⲧⲡⲩⲅⲏ· ⲛ̅ ⲧⲉⲣ ⲉⲓⲙⲓⲕⲉ ⲁⲩⲱ ⲛ̅ⲧⲁⲙ̅ⲧⲟⲛ ⲛ̅",
+      "ⲟⲩⲕⲟⲩⲓ· ⲁⲓϭⲱ ⲉⲓϯⲟⲩⲟⲓ ϩⲛ̅ ⲛ̅ϣⲏⲛ· ⲉⲓⲣ̅ ϣⲡⲏⲣⲉ·",
+      "ⲁⲩⲱ ⲉⲓⲙⲉⲉⲩⲉ ⲉ ⲃⲟⲗ ϫⲉ ⲛⲓⲙ ⲡⲉ ⲛ̅ⲧⲁϥⲧⲱⲱϭⲉ ⲙ̅-",
+      "ⲙⲟⲟⲩ ⲙ̅ ⲡⲉⲓ ⲙⲁ· ⲁⲩⲱ ⲟⲛ ⲟⲩⲛ̅ ϩⲉⲛⲃⲛ̅ⲛⲉ ⲛ̅ϩⲏⲧⲟⲩ",
+      "ⲉⲩⲟⲧⲡ̅ ⲛ̅ⲕⲁⲣⲡⲟⲥ· ⲙⲛ̅ ϩⲉⲛⲕⲓⲧⲣⲉ ⲁⲩⲱ ϩⲉⲛϩⲣ̅ⲙⲁⲛ·",
+      "ⲙⲛ̅ ϩⲉⲛⲕⲛ̅ⲧⲉ· ⲙⲛ̅ ϩⲉⲛϫⲙ̅ⲡⲉϩ· ⲙⲛ̅ ϩⲉⲛⲉⲗⲟⲟⲗⲉ·",
+      "ⲁⲩⲱ ϩⲉⲛⲇⲟⲣⲁⲕⲓⲟⲛ· ⲙⲛ̅ ϩⲉⲛⲕⲓⲥⲙⲁ· ⲙⲛ̅ ϩⲉⲛ ⲕⲉ",
+      "ϣⲏⲛ ⲉⲩϣⲉϣ ⲥϯ ⲛⲟⲩϥⲉ ⲉ ⲃⲟⲗ· ⲧⲡⲩⲅⲏ ⲛⲉⲥⲧⲁⲩⲉ",
+      "ⲙⲟⲟⲩ ⲉ ⲃⲟⲗ ⲉⲥⲧⲥⲟ ⲛ̅ ⲛ̅ϣⲏⲛ ⲧⲏⲣⲟⲩ ⲉⲧ ⲣⲏⲧ ϩⲙ̅",
+      "ⲡⲙⲁ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲛ̅ ϩⲟⲥⲟⲛ | ⲇⲉ ⲉⲓⲣ̅ ϣⲡⲏⲣⲉ· ⲛ̅ ⟦i⟧[Fol. 17b ⲗ̅ⲇ̅]⟦/i⟧",
+      "ⲛ̅ϣⲏⲛ· ⲁⲩⲱ ⲉⲓⲑⲉⲱⲣⲉⲓ ⲙ̅ⲙⲟⲟⲩ ⲙⲛ̅ ⲛⲉⲩⲕⲁⲣⲡⲟⲥ·",
+      "ⲉⲓⲥ ϥⲧⲟⲟⲩ ⲛ̅ ϣⲏⲣⲉ ϣⲏⲙ ⲁⲩⲉⲓ̈ ⲙ̅ ⲡⲟⲩⲉ ⲉⲛⲉⲥⲱⲟⲩ",
+      "ϩⲛ̅ ⲧⲉⲩϩⲓⲕⲱⲛ· ⲉⲣⲉ ϩⲉⲛⲃⲁⲗⲟⲧ ⲉⲛⲉⲥⲟⲟⲩ ⲧⲟ ϩⲓⲱⲟⲩ·",
+      "ⲙ̅ ⲡⲉⲥⲙⲟⲧ ⲛ̅ ϩⲉⲛ ⲡⲉⲣⲓⲥⲱⲙⲁ· ⲛ̅ ⲧⲉⲣ ⲟⲩⲡⲱϩ ⲇⲉ",
+      "ⲉ ⲣⲟⲓ ⲡⲉϫⲁⲩ ⲛⲁⲓ̈ ϫⲉ ⲭⲁⲓⲣⲉ ⲡⲁ ⲡⲛⲟⲩⲧⲉ ⲡⲉⲛⲙⲉⲣⲓⲧ",
+      "ⲛ̅ ⲥⲟⲛ·",
+      "Ⲁⲛⲟⲕ ⲇⲉ ⲁⲓⲡⲁϩⲧ̅ ⲁⲓⲟⲩⲱϣⲧ̅ ⲛⲁⲩ· ⲛ̅ⲧⲟⲟⲩ ⲇⲉ ⲁⲩ-"
+     ]
+    }
+   ],
+   "ours": [
+    "to stay in this place. Get up, go to Kēme, and tell the brothers what you have seen, as a remembrance of them and for the good of those who hear.’ I begged them to tell me their names, but they would not agree to say them. I pressed them, and still they did not tell me their names. They answered, ‘He who gave a name to everyone, and who knows all things — he knows our names. Now, our brother, remember us until we see you in the house of God. Be zealous; do not let the world lead you astray, for it has led a multitude astray.’ When they had said this, they blessed me and said goodbye, and I left them.",
+    "“When I was a day’s walk away from them, I came out upon a spring of water. I sat down for a little while because of my weariness. Great trees were growing around the spring. When I had rested and recovered a little, I began to walk among the trees, marvelling and wondering who had planted them in this place. Among them were palm trees laden with fruit, and citrons, pomegranates, figs, apples (?), grapevines, peaches, jujubes (?), and other trees that gave off a sweet scent. The spring poured out water and watered all the trees that grew in that place.",
+    "“While I was marvelling at the trees and gazing at them and their fruit, see, four young men came from far off, beautiful in form, with fine skins wrapped around them like loincloths. When they reached me, they said, ‘Greetings, man of God, our beloved brother.’ I bowed down and did reverence to them; and they"
+   ]
+  },
+  {
+   "n": "16",
+   "label": "Page 16",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲟⲩⲛⲟⲥⲧ̅ ⲁⲩⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟⲓ· ⲛⲉⲩϣⲟⲟⲡ ϩⲛ̅ ⲟⲩⲛⲟϭ",
+      "ⲛ̅ⲥϭⲣⲁϩⲧ̅· ⲉⲩⲟ ⲛ̅ⲑⲉ ⲛ̅ ⲛⲉ ⲛⲧⲁⲩⲡⲱⲛⲉ ⲉ ⲡ ⲕⲉ ⲁⲓⲱⲛ",
+      "ϩⲙ̅ ⲡⲉⲩⲣⲁϣⲉ ⲙⲛ̅ ⲡⲉⲩⲥⲟⲗⲥⲗ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲓ· ⲁⲩϭⲱ",
+      "ⲇⲉ ⲉⲩⲕⲟⲧϥ̅ ⲛ̅ ⲛ̅ⲕⲁⲣⲡⲟⲥ ϩⲛ̅ ⲛ̅ϣⲏⲛ· ⲉⲩϯ ⲙ̅ⲙⲟⲟⲩ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲧⲁⲧⲁⲡⲣⲟ· ⲁⲛⲟⲕ ⲇⲉ ⲁ ⲡⲁ ϩⲏⲧ ⲉⲩⲫⲣⲁⲛⲉ·",
+      "ⲉ ⲧⲃⲉ ⲑⲉ ⲉⲧ ⲟⲩϩⲗⲟⲗⲉ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲓ· ⲁⲓⲣ̅ ⲥⲁϣϥ̅ ⲅⲁⲣ",
+      "ⲛ̅ϩⲟⲟⲩ ϩⲁ ϩⲧⲏⲩ ⲛ̅ ⲟⲩⲱⲙ ϩⲛ̅ ⲛ̅ⲕⲁⲣⲡⲟⲥ ⲛ̅ ⲛ̅ϣⲏⲛ·",
+      "⟦i⟧[Fol. 18a ⲗ̅ⲉ̅]⟦/i⟧ ⲁⲓϫⲛⲟⲩ ⲟⲩ ϫⲉ ⲉ ⲃⲟⲗ | ⲧⲱⲛ ⲁ ⲧⲉⲧⲛ̅ⲉⲓ ⲉ ⲡⲉⲓ ⲙⲁ·",
+      "ⲁⲩⲱ ⲛ̅ⲧⲉⲧⲛ̅ ϩⲉⲛⲣⲙ̅ ⲧⲱⲛ· Ⲡⲉϫⲁⲩ ⲛⲁϥ · ϫⲉ ⲡⲉⲛ-",
+      "ⲥⲟⲛ· ⲁ ⲡⲛⲟⲩⲧⲉ ⲧⲛ̅ⲛⲟⲟⲩⲕ ϣⲁ ⲣⲟⲛ ⲧⲛ̅ⲛⲁϫⲱ ⲉ ⲣⲟⲕ",
+      "ⲙ̅ ⲡⲉⲛⲃⲓⲟⲥ ⲧⲏⲣϥ̅· ⲁⲛⲟⲛ ⲅⲁⲣ ⲁⲛⲟⲛ ⲛ̅ ⲣⲙ̅ ⲟⲩ-",
+      "ⲡⲟⲗⲓⲥ ⲛ̅ⲧⲉ ⲕⲏⲙⲉ ϫⲉ ⲡⲙ̅ϫⲉ· ⲛⲉⲛⲉⲓⲟⲟⲧⲉ ⲇⲉ ⲛⲉ",
+      "ϩⲉⲛⲃⲟⲩⲗⲉⲩⲧⲏⲥ ⲛⲉ ⲛ̅ⲧⲉ ⲧⲡⲟⲗⲓⲥ· ⲁⲛⲟⲛ ⲇⲉ ⲁⲩ-",
+      "ⲛⲟϫⲛ̅ ⲉ ⲧⲁⲛⲍⲏⲃⲉ· ⲉ ⲧⲣⲉⲩ ⲡⲁⲓⲇⲉⲩⲉ ⲙ̅ⲙⲟⲛ· ⲛⲉⲛ-",
+      "ϣⲟⲟⲡ ⲇⲉ ϩⲉⲛϯⲁⲛⲍⲏⲃⲉ ⲛ̅ ⲟⲩⲱⲧ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· ⲉⲛⲟ",
+      "ⲛ̅ ⲟⲩϩⲏⲧ ⲛ̅ ⲟⲩⲱⲧ·",
+      "Ⲛ̅ ⲧⲉⲣ ⲛ̅ⲡⲁⲓⲇⲉⲩⲉ ⲇⲉ ϩⲉⲛⲧⲁⲛⲍⲏⲃⲉ· ⲁⲩⲛⲟϫⲛ̅ ⲉ ⲡⲍⲏ-",
+      "ⲙⲓⲟⲛ ⲛ̅ ⲧⲉⲣ ⲟⲩⲡⲁⲓⲇⲉⲩⲉ ⲙ̅ⲙⲟⲛ· ⲕⲁⲗⲱⲥ ϩⲛ̅ ⲟⲩⲱⲣϫ̅",
+      "ⲛⲓⲙ ϩⲓ ⲥⲟⲫⲓⲁ ⲛⲓⲙ ⲛ̅ⲧⲉ ⲡⲉⲓ ⲕⲟⲥⲙⲟⲥ· ⲛ̅ⲟⲩⲉϣ ⲡⲁⲓ-",
+      "ⲇⲉⲩⲉ ⲇⲉ ⲧⲉⲛⲟⲩ ϩⲛ̅ ⲧⲥⲟⲫⲓⲁ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲟⲩϩⲟⲟⲩ",
+      "ⲇⲉ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩϩⲟⲟⲩ· ⲛ̅ϣⲁϫⲉ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ϩⲉⲛ",
+      "ⲛⲉⲓ ϣⲁϫⲉ· ⲁ ⲡⲙⲉⲉⲩⲉ ⲉⲧ ⲛⲁⲛⲟⲩϥ ⲣ̅ ϩⲱⲃ ϩⲙ̅",
+      "⟦i⟧[Fol. 18b ⲗ̅ⲋ̅]⟦/i⟧ ⲡⲉⲛⲣⲱⲙⲉ· | ⲉⲧ ϩⲓ ϩⲟⲩⲛ· ⲁⲛⲧⲱⲟⲩⲛ ⲙ̅ ⲡϥ̅ⲧⲟⲟⲩ",
+      "ⲁⲛⲧⲁⲁⲛ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲧⲟⲟⲩ· ⲉ ⲧⲣⲛ̅ ⲉⲥⲩⲭⲁⲍⲉ ⲙ̅ⲙⲟⲛ·",
+      "ϣⲁⲛ ⲧⲛ̅ⲛⲁⲩ ⲉ ⲑⲉ ⲉⲧ ⲉⲣⲉ ⲡϫⲥ̅ ⲛⲁⲧⲟϣⲛ̅ ⲙ̅ⲙⲟⲥ·",
+      "ⲁⲛϫⲓⲥⲉ ⲛⲙ̅ⲙⲁⲛ ⲛ̅ ϩⲉⲛⲕⲟⲩⲓ ⲛ̅ⲟⲉⲓⲕ ⲛ̅ⲁⲡϣⲁⲩ ⲛ̅",
+      "ⲥⲁϣϥ̅ ⲛ̅ϩⲟⲟⲩ·",
+      "Ⲛ̅ ⲧⲉⲣ ⲛ̅ⲟⲩⲉ ⲇⲉ ⲉ ϩⲟⲩⲛ ϩⲙ̅ ⲡⲧⲟⲟⲩ· ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁⲩⲉⲕ-",
+      "ⲥⲧⲁⲥⲓⲥ ϩⲉ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱⲛ· ⲁⲩⲣⲱⲙⲉ ⲉϥⲟ ⲛ̅ ⲟⲩⲟⲉⲓⲛ",
+      "ⲧⲏⲣϥ̅ ⲁⲙⲁϩⲧⲉ ⲛ̅ⲧⲛ̅ϭⲓϫ· ⲁϥ̅ⲛⲧⲛ̅ ⲉ ⲡⲉⲓ ⲙⲁ·",
+      "ⲛ̅ⲧⲉⲛⲉⲓ ⲇⲉ ⲉ ⲡⲉⲓ ⲙⲁ· ⲁⲛϭⲓⲛⲉ ⲛ̅ ⲟⲩⲣⲱⲙⲉ ⲛ̅ ϩⲁⲅⲓⲟⲥ",
+      "ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲁ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲙ̅ ⲡϫⲥ̅ ⲧⲁⲁⲛ ⲉ",
+      "ⲧⲟⲟⲧϥ̅ ⲁϥϭⲱ ⲉϥⲧⲥⲁⲃⲟ ⲙ̅ⲙⲟⲛ ⲉ ⲣ̅ ϩⲙ̅ϩⲁⲗ ⲙ̅",
+      "ⲡⲛⲟⲩⲧⲉ ⲛ̅ ⲟⲩⲣⲟⲙⲡⲉ ⲛ̅ϩⲟⲟⲩ· ϩⲙ̅ ⲡϫⲱⲕ ⲇⲉ ⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "raised me up and greeted me. They were in great calm, like those who have passed into the other age, so glad were they and so kind to me. They began to pick the fruit from the trees and put it into my mouth, and my heart was glad at the sweetness they showed me. I spent seven days with them, eating the fruit of the trees.",
+    "“I asked them, ‘Where are you from, that you have come to this place? What is your town?’ They said to me, ‘Our brother, God has sent you to us, and we will tell you our whole life. We are men of a city of Kēme called Pemje. Our fathers were councillors of the city. They sent us to school to be educated, and we were in the same school together, of one heart. When we had been educated in the school, they sent us on to higher studies (?), until we had been educated well in every branch of learning and all the wisdom of this world. Now we wanted to be educated in the wisdom of God. One day, as we talked together about these things, the good thought took hold of our inner man. We rose up and went out to the mountain, and gave ourselves to the mountain, to live in quiet until we should see the way the Lord would appoint for us. We took with us a few loaves, enough for seven days.",
+    "“‘When we went into the mountain, at once an ecstasy came upon us. A man all of light took our hands and brought us to this place. When we came here, we found a man, a saint of God, and the angel of the Lord handed us over to him. He spent a year teaching us to serve God. At the end of"
+   ]
+  },
+  {
+   "n": "17",
+   "label": "Page 17",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲧⲣⲟⲙⲡⲉ ⲁϥⲙ̅ⲧⲟⲛ ⲙ̅ⲙⲟϥ ⲛ̅ϭⲓ ⲡϩⲗ̅ⲗⲟ ⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ⲙ̅ ⲙⲁⲕⲁⲣⲓⲟⲥ· ⲁⲛⲟⲛ ⲇⲉ ⲙⲁⲩⲁⲁⲛ ⲡⲉⲧ ϣⲟⲟⲡ ⲙ̅",
+      "ⲡⲉⲓ ⲙⲁ ⲱ̅ ⲡⲉⲛϫⲥ̅ ⲛ̅ ⲥⲟⲛ· ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲧⲛ̅ϩⲟⲙⲟⲗⲟⲅⲉⲓ",
+      "ⲛⲁⲕ ⲙ̅ ⲡϫⲥ̅· ϫⲉ ⲉⲓⲥ ⲥⲉ ⲛ̅ⲣⲟⲙⲡⲉ· ⲧⲛ̅ⲥⲟⲟⲩⲛ ⲁⲛ ⲛ̅",
+      "ϯⲡⲉ | ⲛ̅ⲟⲉⲓⲕ· ⲟⲩⲇⲉ ⲗⲁⲁⲩ ⲛ̅ ⲧⲣⲟⲫⲏ· ⲛ̅ⲥⲁ ⲛⲉⲓ· ⟦i⟧[Fol. 19a ⲗ̅ⲍ̅]⟦/i⟧",
+      "ϣⲏⲛ ⲙ̅ⲙⲁⲧⲉ· ⲉⲛⲟⲛϩ̅ ⲉ ⲛⲉⲩⲕⲁⲣⲡⲟⲥ· ⲉⲛϣⲁⲛⲟⲩⲱϣ",
+      "ⲅⲁⲣ ⲉ ⲛⲁⲩ ⲉ ⲛⲉⲛⲉⲣⲏⲩ· ⲛ̅ⲛⲏⲩ ⲕⲁⲧⲁ ϩⲃ̅ⲇⲱⲙⲁⲥ",
+      "ⲉ ⲡⲉⲓ ⲙⲁ ⲛ̅ⲛⲁⲩ ⲉ ⲛⲉⲛⲉⲣⲏⲩ· ⲛ̅ⲧⲛ̅ⲣ̅ ⲧⲉⲩϣⲏ ⲧⲏⲣⲥ̅",
+      "ⲛ̅ ⲧⲕⲩⲣⲓⲁⲕⲏ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲛ̅ⲧⲉ ⲡⲟⲩⲁ̅",
+      "ⲡⲟⲩⲁ̅ ⲃⲱⲕ ⲛϥ̅ⲡⲟⲗⲩⲧⲉⲩⲉ· ⲡⲉϫⲁⲓ ⲇⲉ ⲛⲁⲩ ϫⲉ ⲉ",
+      "ⲧⲉⲧⲛ̅ⲥⲩⲛⲁⲅⲉ ⲧⲱⲛ· ⲡⲉϫⲁⲩ ⲛⲁⲓ ϫⲉ ⲛ̅ⲥⲟⲟⲩϩ ⲉ ⲡⲉⲓ",
+      "ⲙⲁ ⲉ ⲧⲃⲉ ⲡⲉⲓ ϩⲱⲃ· ⲉⲡⲉⲓ ⲇⲏ ⲕⲁⲧⲁ ⲥⲁⲃⲃⲁⲧⲟⲛ",
+      "ϣⲁϥⲉⲓ ⲛ̅ϭⲓ ⲟⲩⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ⲧⲉ ⲡⲛⲟⲩⲧⲉ ⲛϥ̅ⲥⲩⲛⲁⲅⲉ",
+      "ⲙ̅ⲙⲟⲛ ⲙ̅ ⲡⲥⲁⲃⲃⲁⲧⲟⲛ· ⲙⲛ̅ ⲧⲕⲩⲣⲓⲁⲕⲏ· ⲛⲉⲓϣⲟⲟⲡ",
+      "ⲇⲉ ⲛⲙ̅ⲙⲁⲩ ⲉⲓⲣⲁϣⲉ ⲉⲙⲁⲧⲉ·",
+      "Ϩⲣⲁⲓ ⲇⲉ ϩⲙ̅ ⲡⲙⲉϩ ⲥⲁϣϥ̅ ⲛ̅ϩⲟⲟⲩ ϥⲛⲏⲩ ⲛ̅ϭⲓ ⲟⲩⲁⲅⲅⲉ-",
+      "ⲗⲟⲥ ⲛ̅ⲧⲉ ⲡϫⲥ̅· ⲛϥ̅ⲥⲩⲛⲁⲅⲉ ⲙ̅ⲙⲟⲛ ⲛⲙ̅ⲙⲁⲕ ϩⲓ ⲟⲩⲥⲟⲡ·",
+      "ⲡⲣⲱⲙⲉ ⲇⲉ ⲉⲧ ⲛⲁⲥⲩⲛⲁⲅⲉ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟⲧϥ̅ ⲙ̅ ⲡⲁⲅⲅⲉ-",
+      "ⲗⲟⲥ ⲉⲧ ⲙ̅ⲙⲁⲩ ϥⲛⲁⲧⲃ̅ⲃⲟ ⲉ ⲃⲟⲗ | ϩⲛ̅ ⲛⲟⲃⲉ ⲛⲓⲙ· ⟦i⟧[Fol. 19b ⲗ̅ⲏ̅]⟦/i⟧",
+      "ⲁⲩⲱ ⲙⲛ̅ ⲗⲁⲁⲩ ⲛ̅ ⲁⲛϯⲅⲏⲙⲉⲛⲟⲥ ⲛⲁⲉϣϭⲙ̅ϭⲟⲙ ⲉ",
+      "ⲣⲟϥ· ⲛ̅ ϩⲟⲥⲟⲛ ⲇⲉ ⲛϣⲁϫⲉ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ⲁⲓ̈ϣⲱⲗⲙ̅",
+      "ⲉⲩⲥϯⲛⲟⲩϥⲉ ⲛⲟϭ ⲙ̅ ⲡⲉⲓϣⲱⲗⲙ̅ ⲛ̅ⲧⲉϥϩⲉ· ⲉⲛⲉϩ· ⲛ̅",
+      "ⲧⲉⲩⲛⲟⲩ ⲛ̅ⲧⲁ ⲡⲉⲥϯⲛⲟⲩϥⲉ ⲧⲁϩⲟⲛ· ⲁⲛⲧⲱⲟⲩⲛ ⲁⲛⲁ-",
+      "ⲁϩⲉ ⲣⲁⲧⲛ̅ ⲁⲛⲥⲙⲟⲩ ⲉ ⲡⲛⲟⲩⲧⲉ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁϥⲉⲓ",
+      "ⲛ̅ϭⲓ ⲟⲩⲁⲅⲅⲉⲗⲟⲥ· ⲁϥⲥⲩⲛⲁⲅⲉ ⲙ̅ⲙⲟⲛ ⲙⲛ̅ ⲛⲉⲛⲉ-",
+      "ⲣⲏⲩ· ϩⲙ̅ ⲡⲥⲱⲙⲁ ⲙⲛ̅ ⲡⲉⲥⲛⲟϥ ⲙ̅ ⲡϫⲥ̅· ⲁⲛⲟⲕ ⲇⲉ",
+      "ⲁⲓⲣ̅ⲑⲉ ⲛ̅ ⲛⲉⲧ ϩⲓⲛⲏⲃ ⲉ ⲧⲃⲉ ⲑⲟⲧⲉ ⲛ̅ⲧⲁⲓⲛⲁⲩ ⲉ ⲣⲟⲥ·",
+      "ⲁϥⲥⲙⲟⲩ ⲇⲉ ⲉ ⲣⲟⲛ ⲁϥⲃⲱⲕ ⲉ ϩⲣⲁⲓ ⲙ̅ ⲡⲏⲩⲉ ⲉⲛϭⲱϣⲧ̅",
+      "ⲛ̅ⲥⲱϥ ϩⲛ̅ ⲛⲉⲛⲃⲁⲗ· ⲛ̅ ⲧⲉⲣ ϥ̅ⲃⲱⲕ ⲇⲉ ⲁⲩⲛⲏⲫⲉ ⲙ̅-",
+      "ⲙⲟⲓ ⲡⲉϫⲁⲩ ⲛⲁⲓ ϫⲉ ⲧⲁϫⲣⲟ ⲛⲅ̅ ϭⲙ̅ϭⲟⲙ ⲛⲅ̅ ϣⲱⲡⲉ",
+      "ⲛ̅ ⲟⲩⲣⲱⲙⲉ ⲛ̅ ϫⲱⲱⲣⲉ· ⲛ̅ⲧⲉⲩⲛⲟⲩ ⲁⲓⲛⲏⲫⲉ ⲛ̅ⲑⲉ ⲛ̅",
+      "ⲛⲉⲧ ϩⲁ ⲡⲏⲣⲡ̅· ⲁⲩⲱ ⲁⲛⲣ̅ ⲧⲉⲩϣⲏ ⲧⲏⲣⲥ̅ ⲛ̅ ⲧⲕⲩⲣⲓ|-",
+      "ⲁⲕⲏ· ⲛ̅ⲁϩⲉ ⲣⲁⲧⲛ̅ ⲛ̅ϣⲗⲏⲗ ϣⲁ ϩⲧⲟⲟⲩⲉ· ⲛ̅ ⲧⲉⲣⲉ ⟦i⟧[Fol. 20a ⲗ̅ⲑ̅]⟦/i⟧",
+      "ⲡⲟⲩⲟⲉⲓⲛ ⲇⲉ ⲉⲓ ⲉ ϩⲣⲁⲓ ⲛ̅ ϣⲱⲣⲡ̅ ⲛ̅ ⲧⲕⲩⲣⲓⲁⲕⲏ· ⲉⲓⲥ"
+     ]
+    }
+   ],
+   "ours": [
+    "the year, the holy and blessed old man went to his rest; and now we alone are left in this place, O our lord brother. See, we confess to you in the Lord: for sixty years we have known no bread, nor any food, except these trees, and we live on their fruit. When we want to see one another, we come to this place every week to see one another, and we spend the whole of the Lord’s day together. Afterwards each one goes off and follows his way of life.’",
+    "“I said to them, ‘Where do you go for the synaxis?’ They said to me, ‘We gather in this place for that reason; for every Sabbath an angel of God comes and gives us communion, on the Sabbath and the Lord’s day.’ I stayed with them, rejoicing greatly. ‘On the seventh day an angel of the Lord will come and give communion to us, and to you with us. The man who receives communion from the hand of that angel will be cleansed of all sins, and no adversary will be able to prevail against him.’",
+    "“While we were talking together, I smelled a great fragrance; I had never smelled anything like it. As soon as the fragrance reached us, we rose up, stood, and blessed God. Then an angel came and gave us communion together, in the body and blood of Christ. I was like a man asleep, for fear of what I saw. He blessed us and went up to heaven, while we followed him with our eyes. When he had gone, they brought me to myself, saying, ‘Be strong and of good courage, and be a man of strength.’ At once I came to myself, like those who come round from wine. And we spent the whole night of the Lord’s day standing in prayer until dawn. When the light rose at dawn on the Lord’s day, see,"
+   ]
+  },
+  {
+   "n": "18",
+   "label": "Page 18",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϩⲏⲏⲧⲉ ⲟⲛ ⲉⲓⲥ ⲡⲉ ⲥϯ ⲛⲟⲩϥⲉ ⲉⲧ ⲛⲟⲧⲙ̅ ⲁⲛϣⲱⲗⲙ̅",
+      "ⲙ̅ⲙⲟϥ· ⲁⲛϩⲏⲇⲁⲛⲉ ⲛ̅ⲥⲱϥ ⲁⲩⲱ ⲁ ⲉⲩⲫⲣⲁⲛⲉ ⲛ̅ⲑⲉ",
+      "ⲛ̅ ⲛⲉⲧ ϩⲙ̅ ⲡ ⲕⲉ ⲁⲓⲱⲛ·",
+      "Ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁϥⲉⲓ ⲛ̅ϭⲓ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲁϥⲥⲩⲛⲁⲅⲉ ⲙ̅ⲙⲟⲛ",
+      "ⲁⲩⲱ ⲁϥⲥⲙⲟⲩ ⲉ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲙ̅ⲙⲟⲛ ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ",
+      "ϫⲉ ⲉϥⲉϣⲱⲡⲉ ⲛⲁⲕ ⲛ̅ ⲟⲩⲱⲛϩ̅ ϣⲁ ⲉⲛⲉϩ· ⲙⲛ̅ ⲟⲩ-",
+      "ⲡⲣⲟⲫⲏϯⲁ ⲛ̅ ⲁⲧ ⲧⲁⲕⲟ· ⲁⲛⲟⲛ ⲇⲉ ⲧⲏⲣⲛ̅ ϩⲓ ⲟⲩⲥⲟⲡ·",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩⲧⲁⲡⲣⲟ ⲛ̅ ⲟⲩⲱⲧ· ⲁⲛⲟⲩⲱϣⲃ̅ ϫⲉ ϩⲁ-",
+      "ⲙⲏⲛ· ⲉϥⲉϣⲱⲡⲉ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁϥⲕⲟⲧϥ̅ ⲉ ⲣⲟⲓ ⲛ̅ϭⲓ",
+      "ⲡⲁⲅⲅⲉⲗⲟⲥ ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲧⲱⲟⲩⲛ ⲛⲅ̅ ⲧⲱⲟⲩⲛ ·",
+      "ⲉ ⲕⲏⲙⲉ· ⲛⲅ̅ ϫⲱ ⲛ̅ⲛⲉⲛⲧⲁⲕⲛⲁⲩ ⲉ ⲣⲟⲟⲩ ⲉ ⲛⲉⲥ-",
+      "ⲛⲏⲩ· ⲙ̅ ⲙⲁⲓⲛⲟⲩⲧⲉ· ϫⲉ ⲕⲁⲥ ⲉⲩⲛⲁⲕⲱϩ ⲛ̅ ⲙ̅",
+      "ⲡⲟⲗⲩϯⲁ ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲓⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟϥ ⲉ",
+      "⟦i⟧[Fol. 20b ⲙ̅]⟦/i⟧ ⲧⲣⲉϥ ⲕⲁⲁⲧ | ϩⲁϩⲧⲏⲩ· ⲡⲉϫⲁϥ ⲛⲁⲓ ϫⲉ ⲛ̅ⲧⲁ ⲡϫⲥ̅",
+      "ⲧⲉϣ ⲡϩⲱⲃ ⲛⲁⲛ ⲁⲛ· ⲉ ⲧⲣⲛ̅ ⲣ̅ ϩⲱⲃ ⲉⲩⲧⲱⲧ ⲛ̅ ϩⲏⲧ·",
+      "ⲁⲗⲗⲁ ⲉⲣⲉ ⲡⲛⲟⲩⲧⲉ ϯ ⲙ̅ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲕⲁⲧⲁ ⲑⲉ ⲉⲧ",
+      "ϥ̅ⲛⲁϣϥⲓ·",
+      "Ⲧⲉⲛⲟⲩ ϭⲉ ⲧⲱⲟⲩⲛ ⲛⲅ̅ ⲃⲱⲕ ϫⲉ ⲧⲁⲓ ⲧⲉ ⲑⲉ ⲛ̅ⲧⲁϥⲧⲟϣⲥ̅",
+      "ⲛⲁⲕ ⲁϥⲥⲙⲟⲩ ⲇⲉ ⲉ ⲣⲟⲓ· ⲁϥⲃⲱⲕ ⲙ̅ ⲡⲏⲩⲉ ϩⲛ̅",
+      "ⲟⲩⲉⲟⲟⲩ· ⲁⲩⲉⲓⲛⲉ ⲇⲉ ⲛ̅ ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ ϩⲩⲡⲟⲣⲁ",
+      "ⲁⲛⲟⲩⲱⲙ ⲙⲛ̅ ⲛⲉⲛⲉⲣⲏⲩ ⲁⲩⲱ ⲁⲓ̈ⲉⲓ ⲉ ⲃⲟⲗ ϩⲓ ⲧⲟⲟ-",
+      "ⲧⲟⲩ ⲉⲩⲑⲡⲟ ⲙ̅ⲙⲟⲓ ⲉ ⲃⲟⲗ ⲉⲛⲁ ⲥⲟⲟⲩ ⲙ̅ ⲙⲏⲗⲓⲟⲛ·",
+      "ⲁⲓ̈ⲡⲁⲣⲁⲕⲁⲗⲉⲓ ⲇⲉ ⲙ̅ⲙⲟⲟⲩ· ϫⲉ ϫⲱ ⲉ ⲣⲟⲓ ⲛ̅ ⲛⲉⲧⲛ̅",
+      "ⲣⲁⲛ· ⲛ̅ⲧⲟⲟⲩ ⲇⲉ ⲁⲩϫⲱ ⲉ ⲣⲟⲓ ⲛ̅ ⲛⲉⲩⲣⲁⲛ ⲡⲟⲩⲁ",
+      "ⲡⲟⲩⲁ· ⲡϣⲱⲣⲡ̅ ⲡⲉ ⲓⲱ̅ⲥ̅· ⲡⲙⲉϩ ⲥⲛⲁⲩ ⲡⲉ ⲁⲛⲇⲣⲉⲁⲥ·",
+      "ⲡⲙⲉϩ ϣⲟⲙⲛ̅ⲧ̅ ⲡⲉ ϩⲏⲣⲁⲕⲗⲁⲙⲱⲛ· ⲡⲙⲉϩ ϥⲧⲟⲟⲩ",
+      "ⲡⲉ ⲑⲉⲟⲫⲓⲗⲟⲥ· ⲛ̅ⲧⲟⲟⲩ ⲇⲉ ⲁⲩϩⲱⲛ ⲉ ⲧⲟⲟⲧ· ⲉ ϫⲱ",
+      "ⲙ̅ ⲡⲉⲩⲣⲁⲛ· ⲉ ⲛⲉⲥⲛⲏⲩ ⲉⲩⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲛⲁⲩ· ⲁⲛⲟⲕ",
+      "ⲇⲉ ϩⲱ ⲛⲉⲓⲥⲟⲡⲥⲡ̅ ⲙ̅ⲙⲟⲟⲩ· ⲉ ⲧⲣⲉⲩ ⲣ̅ ⲡⲁ ⲙⲉⲉⲩⲉ·",
+      "⟦i⟧[Fol. 21a ⲙ̅ⲁ̅]⟦/i⟧ Ⲁⲛϣⲗⲏⲗ ⲇⲉ ⲁⲛⲁⲥⲡⲁⲍⲉ | ⲛ ⲛⲉⲛⲉⲣⲏⲩ· ⲁⲓⲙⲟⲟϣⲉ",
+      "ⲉ ⲃⲟⲗ ⲉⲓⲗⲩⲡⲏ ⲉⲙⲁⲧⲉ· ⲁⲗⲗⲁ ⲉ ⲧⲃⲉ ⲡⲉⲥⲙⲟⲩ ⲛ̅ⲧⲁ",
+      "ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲧⲁⲁⲩ ⲛⲁⲓ ⲛⲉⲓⲣⲁϣⲉ ⲡⲉ· ⲁⲓⲉⲓ ⲇⲉ ⲉ ⲃⲟⲗ",
+      "ⲉ ⲕⲏⲙⲉ ⲛ̅ ⲟⲩϩⲓⲏ· ⲛ̅ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ϩⲟⲟⲩ ⲙ̅ ⲙⲟⲟϣⲉ·",
+      "ⲁⲩⲱ ⲛ ⲧⲉⲣ ⲉⲓϩⲉ· ⲉ ⲛⲉⲥⲛⲏⲩ ⲙ̅ ⲙⲁⲓⲛⲟⲩⲧⲉ ⲁⲓⲙ̅ⲧⲟⲛ"
+     ]
+    }
+   ],
+   "ours": [
+    "once again there was the sweet fragrance. We breathed it in and delighted in it, and were glad, like those in the other age. Then the angel came and gave us communion, and blessed each one of us, saying, ‘May it be to you for eternal life and for food (?) that does not perish.’ And all of us together, with one mouth, answered, ‘Amen, so be it.’",
+    "“Then the angel turned to me and said, ‘Get up, go to Kēme, and tell the God-loving brothers what you have seen, so that they may emulate the ways of life of the saints.’ I begged him to let me stay with them. He said to me, ‘Christ has not given it to us to do things as our own heart pleases; God gives to each according to what he can bear. Now then, get up and go, for this is the way he has appointed for you.’ He blessed me and went up to heaven in glory.",
+    "“They brought in a great deal of food, and we ate together. Then I left them, and they went with me about six miles to see me off. I begged them, ‘Tell me your names,’ and they told me their names one by one: the first was Iōhannēs, the second Andreas (Andrew), the third Hēraklamōn (Heraklamon), the fourth Theophilos (Theophilus). They charged me to tell their names to the brothers, so that they would be remembered; and I begged them to remember me. We prayed and said goodbye to one another. I walked away very sad; but because of the blessing the saints had given me, I was rejoicing.",
+    "“I came out to Kēme by a road of three days’ walking. When I found some God-loving brothers, I rested"
+   ]
+  },
+  {
+   "n": "19",
+   "label": "Page 19",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙ̅ⲙⲟⲓ ϩⲁ ϩⲧⲏⲩ· ⲙ̅ ⲙⲏⲧ ⲛ̅ϩⲟⲟⲩ· ⲁⲩⲱ ⲁⲓ̈ϫⲱ ⲉ",
+      "ⲣⲟⲟⲩ ⲛ̅ⲑⲉ ⲛ̅ⲧⲁⲥϣⲱⲡⲉ ⲙ̅ⲙⲟⲓ· ⲛ̅ ⲧⲟⲟⲩ ⲇⲉ ⲡⲉϫⲁⲩ ϫⲉ",
+      "ⲁⲗⲏⲑⲱⲥ ⲁⲕⲙ̅ⲡϣⲁ ⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ϩⲙⲟⲧ· ⲛⲉ ϩⲉⲛⲙⲁⲓ-",
+      "ⲛⲟⲩⲧⲉ ⲅⲁⲣ ⲛⲉ ⲛⲉⲥⲛⲏⲩ· ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲁⲩⲱ ⲛⲉ ϩⲉⲛ",
+      "ⲁⲅⲱⲛⲓⲥⲧⲏⲥ ⲛⲉ· ⲛ̅ⲣⲉϥϣⲙ̅ϣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϩⲙ̅ ⲡⲉⲩ-",
+      "ϩⲏⲧ ⲧⲏⲣϥ̅· ⲁⲩⲱ ⲡⲉⲩⲙⲁ ⲛ̅ ϣⲱⲡⲉ ⲡⲉ ϣⲓⲏⲧ· ⲁⲩ-",
+      "ϭⲉⲡⲏ ⲇⲉ ⲁⲩⲥϩⲁⲓ ⲛ̅ ⲛⲉⲓ ϣⲁϫⲉ ⲛ̅ⲧⲁⲩⲥⲟⲧⲙⲟⲩ ⲉ ⲃⲟⲗ",
+      "ϩⲓ ⲧⲟⲟⲧϥ̅ ⲛ̅ ⲁⲡⲁ ⲡⲁⲡⲛⲟⲩⲧⲉ ⲁⲩⲧⲁⲭⲩ ⲁⲩⲧⲁⲁⲩ ⲉⲩ-",
+      "ϫⲱⲱⲙⲉ· ⲁⲩϫⲟⲟⲩϥ ⲉ ϣⲓⲏⲧ· ⲁⲩⲕⲁⲁϥ ϩⲛ̅ ⲧⲕ̅ⲕⲗⲏ-",
+      "ⲥⲓⲁ ⲉⲩϩⲏⲩ· ⲛ̅ ⲛⲉⲧ ⲛⲁⲥⲱⲧⲙ̅ ⲉ ⲣⲟϥ ⲁⲩⲱ ⲛⲉⲩϣⲁϫⲉ",
+      "ⲛ̅ ϩⲏⲧϥ̅· ⲉϥⲟ̅ ⲙ̅ ⲙⲉⲗⲉⲧⲏⲥⲓⲥ ⲛⲁⲩ ϩⲛ̅ ⲧⲁⲡⲣⲟ | ⲛ̅ ⟦i⟧[Fol. 21b ⲙ̅ⲃ̅]⟦/i⟧",
+      "ⲟⲩⲟⲛ ⲛⲓⲙ· ⲉⲩϯⲉⲟⲟⲩ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲉⲩⲥⲙⲟⲩ",
+      "ⲉ ⲛⲉϥⲡⲉⲧ ⲟⲩⲁⲁⲃ· ϩⲓⲧⲛ̅ ⲧⲉⲭⲁⲣⲓⲥ· ⲙⲛ̅ ⲧⲙⲛ̅ⲧ̅-",
+      "ⲙⲁⲓⲣⲱⲙⲉ ⲙ̅ ⲡⲉⲛϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅· ⲡⲁⲓ ⲉ ⲃⲟⲗ ϩⲓ",
+      "ⲧⲟⲟⲧϥ̅ ⲡⲉⲟⲟⲩ ⲛⲁϥ ⲙⲛ̅ ⲡϥ̅ⲉⲓⲱⲧ ⲛ̅ ⲁⲅⲁⲑⲟⲥ ⲙⲛ̅",
+      "ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ϣⲁ ⲉⲛⲉϩ ⲛ̅ ⲉⲛⲉϩ· ϩⲁⲙⲏⲛ·",
+      "— ··· — ··· — ··· — ··· — ··· —",
+      "⟦i⟧COLOPHON⟦/i⟧",
+      "ⲉⲅⲱ ⲃⲓⲕⲧⲟⲣ ⲉⲗⲁⲭ[ⲓⲥⲧⲟⲥ] ⲇⲓⲁⲕⲟ[ⲛⲟⲥ] ⲩ̅ⲩ̅ ⲙⲁⲕⲁⲣⲓⲟⲥ",
+      "ⲙⲉⲣⲕⲟⲩⲣⲓⲟⲥ ⲇⲓⲁⲕⲟ[ⲛⲟⲥ] ⲧⲟⲩ ⲁⲅⲓⲟⲩ ⲙⲉⲣ[ⲕⲩⲣⲓⲟⲩ]",
+      "ⲙⲉⲅⲁⲥⲧⲣⲁⲧⲏⲗⲁⲧⲁ ⲁⲡⲟ ⲧⲏⲥ ⲡⲟⲗⲉⲟⲥ ⲗⲁⲧⲱⲛ",
+      "ⲉⲅⲣⲁⲯⲁⲥ ⲃⲓⲃⲗⲟⲥ ⲙⲛⲏⲥⲑⲏϯ ⲙⲟⲩ ⲕ̅ⲉ̅ ⲟⲧⲁⲛ",
+      "ⲉⲗⲑⲏⲥ ⲉⲛ ⲧⲏ ⲃⲁⲥⲓⲗⲓⲁ ⲥⲟⲩ",
+      "— ··· — ··· — ··· — ··· — ··· —",
+      "ⲉⲅⲣⲁⲫⲏⲙⲩⲛⲏ ⲧⲩⲃⲓ ⲅ̅ ⲁⲡⲟ ⲧⲱⲛ ⲁⲅⲓⲟⲛ ⲙⲁⲣ-",
+      "ⲧ[ⲩⲣⲱⲛ] ⲯⲕⲁ ⲉⲧⲟⲩⲥ ⲧⲝⲉ ⲓⲛⲇ ⲅ̅",
+      "— ··· — ··· — ··· —",
+      "Ϩⲓ̈ⲧⲛ̅ ⲇⲉⲥⲡⲟⲇⲏ ⲙⲛ̅ ⲧⲙⲛ̅ⲧ̅ⲃⲁⲓⲣⲟⲟⲩϣ ⲛ̅ ⲛⲉⲛⲉⲓⲟⲟⲧⲉ",
+      "ⲙⲛ̅ ⲛⲙ̅ⲙⲉⲣⲁⲧⲉ ⲛ̅ⲥⲛⲏⲩ ⲁⲃⲃⲁ ⲁⲃⲣⲁϩⲁⲙ ⲡⲉ-",
+      "ⲡⲣⲁⲉⲓⲥⲧⲟⲥ ⲙⲡ ⲙⲛ̅ ⲡⲁⲣⲭ[ⲏ]ⲇⲓⲁⲕⲟ[ⲛⲟⲥ] ⲁⲃⲃⲁ",
+      "ⲭⲁⲏⲗ ⲙⲛ̅ ⲡⲇⲉⲩⲇⲉⲗⲁⲣⲏⲥ ⲍⲁⲭⲁⲣⲓⲁⲥ ⲡⲇⲓⲁ-",
+      "ⲕⲟ[ⲛⲟⲥ] ⲁⲩⲱ ⲡⲙⲟⲛⲟⲭⲟⲥ ⲙ̅ ⲡⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ",
+      "ⲙ̅ ⲫⲁⲅⲓⲟⲥ ⲙⲉⲣ[ⲕⲟⲩⲣⲓⲟⲥ] ⲡⲉⲥⲧⲣⲁⲧⲏⲗⲁⲧⲏⲥ"
+     ]
+    }
+   ],
+   "ours": [
+    "with them ten days and told them how it had happened to me. They said, ‘Truly you have been found worthy of a great grace. For those brothers are lovers of God and athletes, who serve God with all their heart.’”",
+    "Their dwelling was Shiēt (Scetis). They made haste and wrote down these words that they had heard from Apa Papnoute; they quickly made them into a book, sent it to Shiēt and placed it in the church, for the good of those who would hear it. Their words in it became something to meditate on in everyone’s mouth, giving glory to God and blessing his saints, through the grace and the love for mankind of our Lord Iēsous Christ, through whom be glory to him and to his good Father and the Holy Spirit for ever and ever. Amen.",
+    "[Colophon, in Greek.] I, Biktōr (Victor), the least of deacons, son of the blessed Merkourios (Mercurius), deacon of Saint Merkourios the great general, from the city of Latopolis, wrote this book. Remember me, Lord, when you come into your kingdom. Written on the 3rd of Tybi, in the year 721 of the holy Martyrs, year 365, third indiction.",
+    "[In Coptic.] Through the zeal and diligence of our fathers and beloved brothers, Abba Abraham the superior, the archdeacon Abba Chaēl (Chael), and the second-in-charge Zacharias, deacon and monk of the monastery of Saint Merkourios the general,"
+   ]
+  },
+  {
+   "n": "20",
+   "label": "Page 20",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲁⲓ ⲉⲧ ϣⲟⲟⲡ ϩⲙ̅ ⲡⲧⲟⲟⲩ ⲛ̅ ⲧⲃⲱ· ⲁⲩⲥⲙⲛ̅ ⲡⲉⲓ",
+      "ϫⲱⲱⲙⲉ ϩⲛ̅ ⲛⲉⲩϩⲓⲥⲉ ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟⲟⲩ ⲁⲩⲕⲁⲁϥ",
+      "ϩⲙ̅ ⲡⲉⲩⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ· ϫⲉ ⲕⲁⲥ ⲉⲩⲛⲁⲱϣ ⲛ̅",
+      "ϩⲏⲧϥ̅ ⲉⲩϩⲏⲩ ⲙⲛ̅ ⲟⲩⲡⲗⲩⲣⲟⲫⲟⲣⲓⲁ ⲛ̅ ⲛⲉⲧ ⲛⲁⲱϣ",
+      "ⲛ̅ ϩⲏⲧϥ̅ ⲙⲛ̅ ⲡⲉⲧ ⲛⲁⲥⲱⲧⲙ̅ ⲉ ⲣⲟϥ ϩⲛ̅ ⲟⲩϯ ϩⲧⲏϥ",
+      "ϫⲉ ⲕⲁⲥ ⲉⲣⲉ ⲡⲉⲛⲥ̅ⲏ̅ⲣ̅ ⲛ̅ ⲁⲅⲁⲑⲟⲥ ⲙⲛ̅ ⲡⲡⲉⲧ",
+      "ⲟⲩⲁⲁⲃ ⲁⲡⲁ ⲟⲛⲛⲟⲫⲣⲓⲟⲥ ⲡⲁⲛⲁⲭⲱⲣⲓⲧⲏⲥ ⲛⲁ-",
+      "ⲥⲙⲟⲩ ⲉ ⲣⲟⲟⲩ ⲙⲛ̅ ⲡⲥⲱⲟⲩϩ ⲉ ϩⲟⲩⲛ ⲙ̅ ⲡⲉⲩ-",
+      "ⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ ⲧⲏⲣϥ̅ ϩⲙ̅ ⲡⲉⲥⲙⲟⲩ ⲛ̅ ⲧⲡⲉ ⲁⲩⲱ",
+      "ⲡⲉⲥⲙⲟⲩ ⲙ̅ ⲡⲕⲁϩ ⲉ ⲡϫⲏⲕ ⲉ ⲃⲟⲗ ⲙ̅ ⲡⲧⲏⲣϥ̅",
+      "ⲛϥ̅ⲕⲱ ⲟⲩⲥⲙⲟⲩ ⲙⲛ̅ ⲟⲩⲥⲉⲓ ⲙⲛ̅ ⲟⲩϩⲓ ⲛⲟⲩϥⲉ",
+      "ⲙⲛ̅ ⲟⲩⲥⲱⲧⲏⲣⲓⲁ ⲉⲩⲙⲏⲛ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲉⲩⲙⲟⲛⲁⲥ-",
+      "ⲧⲏⲣⲓⲟⲛ· ⲛϥ̅ⲧⲟⲩϫⲟⲟⲩ ⲛ̅ϭⲟⲣϭⲥ̅ ⲙ̅ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ",
+      "ⲙⲛ̅ ⲛ̅ⲣⲱⲙⲉ ⲙ̅ ⲡⲟⲛⲩⲣⲟⲥ· ⲉⲩϣⲁⲛⲉⲓ ⲇⲉ ⲟⲛ ⲉ",
+      "ⲃⲟⲗ ϩⲛ̅ ⲥⲱⲙⲁ ⲡⲣⲟⲥ ⲡⲉⲧ ⲕⲏ ⲉ ϩⲣⲁⲓ ⲛ̅ⲣⲱⲙⲉ",
+      "ⲛⲓⲙ· ⲉⲩⲉⲥⲱⲧⲙ̅ ⲇⲉ ⲕⲁⲗⲱⲥ ⲛ̅ϩⲙ̅ϩⲁⲗ ⲉⲧ ⲛⲁ-",
+      "ⲛⲟⲩⲥ ⲁⲩⲱ ⲙ̅ ⲡⲓⲥⲧⲟⲥ ⲉⲡⲉⲓ ⲇⲏ ⲛⲉⲧⲛ̅ ⲧⲛ̅ϩⲟⲧ ⲉ",
+      "ϩⲉⲛⲕⲟⲩⲓ ϯ[ⲛⲁⲕⲁⲑ]ⲓⲥⲧⲁ ⲙ̅ⲙⲱⲧⲛ̅ ⲉϫⲛ̅ ϩⲁϩ ⲃⲱⲕ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲡⲣⲁϣⲉ ⲙ̅ ⲡⲉⲕϫⲥ̅ ⲁⲩⲱ ⲛ̅ⲥⲉⲣⲙ̅ⲡϣⲁ",
+      "ⲛ̅ϫⲓ ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ ⲙⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ ⲧⲏⲣⲟⲩ",
+      "ϩⲁⲙⲏⲛ ⲉⲥⲉϣⲟⲡⲉ·"
+     ]
+    }
+   ],
+   "ours": [
+    "which is on the Mountain of Tbo, this book was made from their own labours, and they placed it in their monastery, so that those who read in it, and those who listen to it attentively, may read it with profit and full assurance. And may our good Saviour and the holy Apa Onnophrios the anchorite bless them and the whole community of their monastery with the blessing of heaven and the blessing of the earth, to the fulfilment of all things, and leave a blessing, plenty, profit and salvation abiding in their monastery; may he save them from the snares of the devil and of evil men; and when they leave the body, toward what is set before all men, may they rightly hear, “Good and faithful servants, since you were faithful over a little, I will set you over much; enter into the joy of your Lord,” and be made worthy to receive an inheritance with all the saints. Amen, so be it."
+   ]
+  }
+ ],
+ "prev": {
+  "id": "cm08",
+  "label": "The Life of John the Monk"
+ },
+ "next": {
+  "id": "cm10",
+  "label": "A Discourse on Abbaton, the Angel of Death, by Timothy, Archbishop of Alexandria"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "December 2026",
+  "note": "Our own translation from the Coptic text, made for this library and free to read, copy and use. It has been read a second time against the Coptic, word by word, and corrected where the first draft had strayed; the notes point out Coptic words and readings worth noticing. It has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "This is the Sahidic Coptic Life of Apa Onnophrios, told by Paphnutius, from British Museum MS Oriental 7027, as published by E. A. Wallis Budge in Coptic Martyrdoms (1914). Our English is our own, made from the Coptic. The story was also widely read in Greek, Latin and other languages.",
+   "Places: Shmoun is Hermopolis in Middle Egypt; Pemje is Oxyrhynchus; Shiēt is Scetis (the Wadi Natrun), the great monastic centre west of the Delta. The 16th of Paoni, Onnophrios’s feast, falls in June. The “synaxis” is the gathering for prayer and communion.",
+   "On page 14 the story jumps: Paphnutius is suddenly speaking with a group of hermits who are not introduced. Something seems to have dropped out of the text here, and we have translated it as it stands.",
+   "Pages 19–20 hold the scribe’s notes. The Greek part names the same scribe, Victor of Latopolis (Esna), as the Life of John the Monk. It is dated the 3rd of Tybi, year 721 of the Martyrs (about A.D. 1004/5). The Coptic part names Abraham, superior of the monastery of Saint Mercurius at Edfu (“the Mountain of Tbo”), with his archdeacon Chael and Zacharias, as the men who paid for the book.",
+   "Words marked (?) are uncertain: the name of the monastery Erete on page 6, two of the fruit trees on page 15, the “higher studies” on page 16, “sixty” on page 14, “food” on page 18, and “the Jews” on page 13, which may be a copying slip for a word such as “enemies”.",
+   "Corrections made on the second reading: on page 14 the first draft had smoothed over the gap with “one of them said”; the Coptic simply has “He said to me”, and we now leave it so. On page 3 the monk and the nun “fell” together (ϩⲉ ⲉⲃⲟⲗ, to fall or perish), not merely “went off”.",
+   "Words worth noticing: on page 7 the Coptic quotes Isaiah 40:31 as “they will walk and not hunger” (ϩⲕⲟ), where the Greek and English Bibles have “not faint” — a reading that suits hermits living without bread. On page 12 Onnophrios promises that those who honour him will be brought in “at the first hour of the thousand years”, the millennium of Revelation 20, a hope common in Coptic saints’ lives. On page 14 the hermits first say “sixty years”, then “the sixth (ⲥⲟ) year”; we read sixty both times, taking ⲥⲟ as a slip for ⲥⲉ. On page 18 the angel’s blessing literally says “an imperishable prophecy” (ⲡⲣⲟⲫⲏⲧⲓⲁ), almost certainly a slip for trophē, “food”.",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Shiēt (Scetis), Papnoute (Paphnutius), Thēbaeis (Thebaid), Timotheos (Timothy), Hēlias (Elijah), Iōhannēs (John), Israēl (Israel), Ēsaias (Isaiah), Iēsous (Jesus), Kēme (Egypt), Andreas (Andrew), Hēraklamōn (Heraklamon), Theophilos (Theophilus), Biktōr (Victor), Merkourios (Mercurius), Chaēl (Chael). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}

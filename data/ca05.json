@@ -1,0 +1,913 @@
+{
+ "id": "ca05",
+ "title": "An Encomium on Saint John the Baptist, attributed to Saint John Chrysostom",
+ "copt": true,
+ "codex": "British Museum MS Oriental 7024",
+ "rights": "Coptic only; edited by E. A. Wallis Budge, Coptic Apocrypha (1913), public domain",
+ "intro": [
+  "A sermon in praise of John the Baptist, handed down under the name of John Chrysostom. Besides the Gospel story it draws on an apocryphal book, said to have been found in Jerusalem, in which the Savior shows the apostles the heavens and the place prepared for John the Baptist.",
+  "It is a good example of how apocryphal revelations went on being read in the Coptic church inside sermons, long after books like those of Nag Hammadi had been put away.",
+  "Our own English translation is printed below, page by page. Turn on Coptic to see Budge’s Coptic beside it.",
+  "Our own English translation is printed below, page by page. Turn on Coptic to see Budge’s Coptic beside it."
+ ],
+ "questions": [
+  "The Baptist is honoured highly here. How do the Gnostic books in the library treat him, for example the Testimony of Truth?",
+  "Which words here do you recognise from the library’s page of words and names? Greek words such as pneuma, psyche, kosmos and soter are spelled the same in Coptic.",
+  "This work comes from the same Egypt, and the same language, as the Nag Hammadi books, but from the church that rejected them. What would its writer and the writer of the Gospel of Truth agree on, and where would they part?"
+ ],
+ "license": "Coptic text edited by E. A. Wallis Budge, Coptic Apocrypha in the Dialect of Upper Egypt (London: British Museum, 1913), which is in the public domain. The electronic text is the one distributed with Marcion (Milan Konvicka, marcion.sourceforge.net).",
+ "source_url": "https://sourceforge.net/projects/marcion/files/1.8/texts/",
+ "preface": [
+  "Page numbers are those of Budge’s Coptic text. Notes in italics (such as “Fol. 3a”) mark the leaves of the manuscript or are Budge’s remarks. Square brackets mark letters he restored, and ▩ marks lost letters. His footnotes and his marks of “sic” are left out, and letters the scribe added above the line are set in the line. Budge’s English translation of this work is in this library, on the shelf “English for the Coptic shelf”. The Coptic has not been checked against the printed book."
+ ],
+ "sections": [
+  {
+   "n": "1",
+   "label": "Page 1",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁ. Ⲱ. Ⲓ̅Ⲥ̅. ⲬⲤ̅. ϤⲐ.",
+      "— ··· — ··· — ··· — ··· —",
+      "⟦i⟧Fol. 1a ⲁ̅⟦/i⟧ ⲞⲨⲈⲄⲔⲰⲘⲒⲞⲚ Ⲉ ⲀϤⲦⲀⲨⲞⲞϤ Ⲛ̅ϬⲒ ⲠⲈⲚ",
+      "ⲠⲈⲦ ⲞⲨⲀⲀⲂ Ⲛ̅ ⲈⲒ̈ⲰⲦ ⲈⲦ ⲦⲀⲒ̈ⲎⲨ ⲔⲀⲦⲀ",
+      "ⲤⲘⲞⲦ ⲚⲒⲘ· ⲪⲀⲄⲒⲞⲤ ⲀⲠⲀ ⲒⲰϨⲀⲚⲚⲎⲤ",
+      "ⲠⲀⲢⲬⲈⲠⲒⲤⲔⲞⲠⲞⲤ Ⲛ̅ ⲔⲰⲤⲦⲀⲚϮⲚⲞⲨⲠⲞ-",
+      "ⲖⲒ̈Ⲥ· ⲀⲨⲰ ⲠⲈⲬⲢⲨⲤⲞⲤⲦⲞⲘⲞⲤ ⲈⲦ ⲞⲨⲀⲀⲂ·",
+      "Ⲉ ⲠⲈⲞⲞⲨ ⲘⲚ̅ ⲠⲦⲀⲒ̈Ⲟ̅ Ⲙ̅ ⲠϨⲀⲄⲒⲞⲤ ⲒⲰ-",
+      "ϨⲀⲚⲚⲎⲤ ⲠⲂⲀⲠϮⲤⲦⲎⲤ· ⲀⲨⲰ ⲠⲈⲠⲢⲞ-",
+      "ⲆⲢⲞⲘⲞⲤ ⲈⲦ ⲞⲨⲀⲀⲂ· ⲀⲨⲰ ⲠⲤⲨⲄⲄⲈⲚⲎⲤ",
+      "Ⲙ̅ ⲠⲈⲬⲤ̅· ⲠⲈⲦⲈ Ⲙ̅ⲠⲈ ϤⲦⲰⲞⲨⲚ ϨⲘ̅ ⲠⲈϪ-",
+      "ⲠⲞ̅ Ⲛ̅ ⲚⲈϨⲒ̈ⲞⲘⲈ Ⲛ̅ϬⲒ ⲠⲈⲦⲞ̅ Ⲛ̅ ⲚⲞϬ Ⲉ",
+      "ⲢⲞϤ· ⲠⲈ ⲚⲦⲀ ⲠⲚⲞⲨⲦⲈ ϪⲀⲤⲦϤ̅ ϨⲘ̅",
+      "ⲠⲦⲀⲒ̈Ⲟ̅· ⲘⲚ̅ ⲠⲈⲞⲞⲨ· ⲠⲀⲢⲀ ⲚⲈⲦ ⲞⲨⲀⲀⲂ",
+      "ⲦⲎⲢⲞⲨ· ⲠⲈⲦ ⲞⲨⲞⲦⲂ̅ ⲈⲚⲀⲄⲄⲈⲖⲞⲤ ϨⲘ̅",
+      "ⲠⲦⲂ̅ⲂⲞ· Ⲛ̅Ⲧ ⲀϤⲦⲀⲨⲈ ⲠⲒ̈ⲈⲄⲔⲰⲘⲒⲞⲚ ⲆⲈ·",
+      "Ⲉ ⲦⲂⲈ ⲠⲈϨⲢⲎⲦⲞⲚ ⲈⲦ ⲤⲎϨ· ϨⲘ ⲠⲈⲨ-",
+      "ⲀⲄⲄⲈⲖⲒ̈ⲞⲚ Ⲛ̅ ⲔⲀⲦⲀ ⲘⲀⲐⲐⲀⲒⲞⲤ· ⲈϤⲂⲰⲖ",
+      "Ⲉ ⲢⲞⲚ Ⲛ̅ ⲦⲖⲈⲜⲒ̈Ⲥ· ⲈⲦ ⲤⲎϨ Ⲛ̅ ϨⲎⲦϤ· ϪⲈ",
+      "Ⲛ̅ⲦⲀ ⲦⲈⲦⲚ̅ⲈⲒ Ⲉ ⲂⲞⲖ Ⲉ ⲦⲈⲢⲎⲘⲞⲤ Ⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "Alpha. Omega. Iēsous (Jesus) Christ. Amen.",
+    "An encomium spoken by our holy father, honored in every way, Saint Apa Iōhannēs (John), archbishop of Kōnstantinoupolis (Constantinople), the holy Chrysostomos (Chrysostom), to the glory and honor of the holy Iōhannēs the Baptist, the holy Forerunner and kinsman of Christ: the one than whom no one greater has risen among those born of women, whom God raised up in honor and glory above all the saints, who is purer than the angels. He spoke this encomium on the passage written in the Gospel according to Maththaios (Matthew), explaining to us the words written there: “What did you go out into the desert to"
+   ]
+  },
+  {
+   "n": "2",
+   "label": "Page 2",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲚⲀⲨ Ⲉ ⲞⲨ· ϨⲚ̅ ⲞⲨⲈⲒⲢⲎⲚⲎ Ⲛ̅ⲦⲈ ⲠⲚⲞⲨⲦⲈ·",
+      "ⲈⲢⲈ ⲚϤ̅ⲤⲘⲞⲨ ⲈⲦ ⲞⲨⲀⲀⲂ ⲚⲀⲈⲒ Ⲉ ϨⲢⲀⲒ̈",
+      "Ⲉ ϪⲰⲚ Ⲛ̅ⲦⲚ̅ⲞⲨϪⲀⲒ̈ ϨⲒ̈ ⲞⲨⲤⲞⲠ ϨⲀⲘⲎⲚ·",
+      "Ⲛⲁ ⲙⲉⲣⲁⲁⲧⲉ ϯⲉⲡⲓⲧⲩⲙⲉⲓ̈ ⲉ ⲧⲁⲩⲉ ϩⲉⲛⲕⲟⲩⲓ̈ ⲛ̅ⲁⲓ̈ⲡⲉⲛⲟⲥ",
+      "ⲁⲩⲱ ⲛ̅ⲕⲁⲧⲟⲣⲑⲱⲙⲁ | ⲉ ⲡⲃⲁⲡϯⲥⲧⲏⲥ ⲉⲧ ⲟⲩⲁⲁⲃ· ⟦i⟧Fol. 1b ⲃ̅⟦/i⟧",
+      "ⲁⲩⲱ ⲡⲉⲡⲣⲟⲇⲣⲟⲙⲟⲥ ⲉⲧ ⲧⲁⲓ̈ⲏⲩ· ⲡϩⲁⲅⲓⲟⲥ ⲓⲱϩⲁⲛ-",
+      "ⲛⲏⲥ ⲡⲥⲩⲛⲅⲉⲛⲏⲥ ⲙ̅ ⲡⲉⲭⲥ̅· ϯⲟ ⲛ̅ϩⲃⲁ ⲉⲙⲁⲧⲉ ϫⲉ",
+      "ⲙⲛ̅ϣϭⲟⲙ ⲙ̅ ⲡⲁ ⲗⲁⲥ ⲉⲧ ϭⲟϫⲃ̅· ⲉ ⲧⲁⲩⲟ̅ ⲛ̅ ⲛⲉϥ-",
+      "ⲁⲣⲉⲧⲏ· ⲙⲛ̅ ⲡⲉϥⲧⲁⲓ̈ⲟ· ⲕⲁⲧⲁ ⲡϥ̅ⲙ̅ⲡϣⲁ· Ⲕⲁⲓ̈ ⲅⲁⲣ",
+      "ⲁ ⲛⲉⲛⲉⲓ̈ⲟⲟⲧⲉ ⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅ ⲑⲉⲟⲫⲟⲣⲟⲥ ⲛ̅ ⲉⲡⲓⲥⲕⲟⲡⲟⲥ",
+      "ⲛ̅ⲧ ⲁⲩϣⲱⲡⲉ ϩⲁ ⲧⲉⲛϩⲏ· ⲉⲧⲉ ⲁⲑⲁⲛⲁⲥⲓⲟⲥ ⲡⲉ ⲙⲛ̅",
+      "ⲑⲉⲟⲫⲩⲗⲟⲥ ⲙⲛ̅ ⲕⲩⲣⲓⲗⲗⲟⲥ ⲙⲛ̅ ⲓ̈ⲛⲛⲟⲕⲉⲛϯⲟⲥ· ⲁⲩ-",
+      "ⲧⲁⲩⲉ ϩⲁϩ ⲛ̅ⲁⲓ̈ⲡⲉⲛⲟⲥ ⲉ ⲣⲟⲕ ⲱ̅ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡ-",
+      "ϯⲥⲧⲏⲥ· ⲱ̅ ⲡⲉⲧⲉ ⲙ̅ⲡⲉ ϥⲧⲱⲟⲩⲛ ϩⲙ̅ ⲡⲉϫⲡⲟ̅ ⲛ̅",
+      "ⲛⲉϩⲓ̈ⲟⲙⲉ ⲛ̅ϭⲓ ⲡⲉⲧⲟ̅ ⲛ̅ ⲛⲟϭ ⲉ ⲣⲟⲕ·",
+      "Ⲛⲓⲙ ϩⲛ̅ ⲛⲉⲛⲉⲓⲟⲟⲧⲉ ⲛ̅ⲁⲣⲭⲁⲓⲟⲛ ⲡⲉⲧⲉ ⲙ̅ⲡⲉ ϥⲉⲅⲕⲱ-",
+      "ⲙⲓ̈ⲁⲍⲉ· ⲙ̅ⲙⲟⲕ ⲱ̅ ⲡⲟⲩⲏⲏⲃ· ⲁⲩⲱ ⲡϣⲏⲣⲉ ⲙ̅",
+      "ⲡⲟⲩⲏⲏⲃ· Ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ ⲁⲩⲱ ⲡϣⲏⲣⲉ ⲙ̅ ⲡⲉⲡⲣⲟ-",
+      "ⲫⲏⲧⲏⲥ ⲡⲉⲡⲁⲣⲑⲉⲛⲟⲥ ⲁⲩⲱ ⲡⲙⲁⲣⲧⲩⲣⲟⲥ ⲡϩⲓ̈ⲥⲁⲅⲅⲉ-",
+      "ⲗⲟⲥ· ⲁⲩⲱ Ⲡⲉϣⲃⲏⲣ ⲙ̅ ⲡⲡⲁⲧϣⲉⲗⲉⲉⲧ ⲙ̅ⲙⲉ ⲡⲉⲭⲥ̅·",
+      "ⲡϩⲁⲅⲓ̈ⲟⲥ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· | ⲡⲃⲁⲡϯⲥⲧⲏⲥ· Ⲁⲗⲏⲑⲱⲥ ⲁ ⟦i⟧Fol. 2a ⲅ̅⟦/i⟧",
+      "ⲡⲕ̅ⲣⲁⲛ ⲙⲛ̅ ⲡⲉⲕⲣ̅ ⲡⲙⲉⲩⲉ ϣⲱⲡⲉ ⲙ̅ ⲡⲁϩⲣⲉ ⲙ̅",
+      "ⲙⲛ̅ⲧ̅ⲥⲁⲉⲓ̈ⲛ· ⲉϥⲧⲁⲗϭⲟ ⲛ̅ϣⲱⲛⲉ ⲛⲓ̈ⲙ· Ⲉⲓϣⲁϫⲉ",
+      "ⲉ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲉ ⲛⲧ ⲁϥⲭⲁⲗⲓ̈ⲛⲟⲩ ⲙ̅ ⲡⲗⲁⲥ ⲙ̅ ⲡϥ̅-",
+      "ⲉⲓ̈ⲱⲧ ϩⲓ̈ⲧⲛ̅ ⲧϥ̅ϭⲓⲛⲱ̅ⲱ̅ ⲙ̅ⲙⲟϥ· Ⲁⲩⲱ ⲟⲛ ⲁϥⲧⲣⲉ",
+      "ⲧⲧⲁⲡⲣⲟ̅ ⲙ̅ ⲡϥ̅ⲉⲓ̈ⲱⲧ ⲟⲩⲱⲛ ϩⲓ̈ⲧⲛ̅ ⲧϥ̅ϭⲓⲛϫⲡⲟϥ· ⲛ̅",
+      "ⲧⲉⲣ ⲟⲩϫⲛ̅ ⲉ ⲍⲁⲭⲁⲣⲓ̈ⲁⲥ ⲅⲁⲣ· ϫⲉ ⲕⲟⲩⲉϣ ⲙⲟⲩⲧⲉ",
+      "ⲉ ⲣⲟϥ ϫⲉ ⲛⲓ̈ⲙ· Ⲛ̅ⲧⲟϥ ⲇⲉ ϩⲓⲧⲛ̅ ⲧϭⲓⲛϯ ⲙⲁⲉⲓⲛ ⲛ̅ⲧⲉϥ-",
+      "ϭⲓϫ· ⲁϥⲁⲓ̈ⲧⲉⲓ ⲛ̅ ⲟⲩⲡⲓ̈ⲛⲁⲅⲓ̈ⲥ· ⲁϥⲥϩⲁⲓ̈ ⲙ̅ ⲡⲉⲓ̈",
+      "ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ⲥϩⲁⲓ̈ ⲛ̅ϣⲟⲩⲣ̅ϣⲡⲏⲣⲉ ⲙ̅ⲙⲱⲟⲩ Ⲓⲱⲧⲁ· ⲁⲩⲱ",
+      "Ⲱ ⲙⲛ̅ ⲁⲗⲫⲁ· Ϩⲙ̅ ⲡⲧⲣⲉϥⲥϩⲁⲓ̈ ⲇⲉ ⲁ ⲣⲱϥ· ⲟⲩⲱⲛ",
+      "ⲛ̅ⲧⲉⲩⲛⲟⲩ· ⲁⲩⲱ ⲁ ⲡⲉϥⲗⲁⲥ ⲃⲱⲗ ⲉⲃⲟⲗ ⲁϥϣⲁϫⲉ·",
+      "ⲁⲩⲱ ⲁϥϭⲙ̅ϭⲟⲙ· ⲁϥⲱϣ ⲉ ⲃⲟⲗ· ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅",
+      "ⲥⲙⲏ ϫⲉ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲉ ⲡϥ̅ⲣⲁⲛ·"
+     ]
+    }
+   ],
+   "ours": [
+    "see?” In the peace of God. May his holy blessings come upon us, and may we all be saved together. Amen.",
+    "My beloved, I want to speak a few praises and deeds of the holy Baptist, the honored Forerunner, Saint Iōhannēs, the kinsman of Christ. I am deeply troubled, because my feeble tongue cannot tell his virtues and his honor as he deserves. Our holy, God-bearing fathers, the bishops who came before us — Athanasios (Athanasius) and Theophilos (Theophilus) and Cyril and Innokentios (Innocent) — spoke many praises of you, Iōhannēs the Baptist, you than whom no one greater has risen among those born of women. Who among our fathers of old has not praised you, O priest and son of a priest, prophet and son of a prophet, virgin and martyr, equal of the angels and friend of Christ, the true bridegroom, the holy Iōhannēs the Baptist? Truly your name and your memory have become a healing medicine that cures every sickness.",
+    "When I speak of Iōhannēs, I speak of the one who loosed his father’s tongue by being conceived, and opened his father’s mouth by being born. For when they asked Zacharias, “What do you want him to be called?”, he made signs with his hand and asked for a writing tablet, and wrote these three wonderful letters: Iota, and O, and Alpha. As he wrote, his mouth opened at once, his tongue was loosed and he spoke. He grew strong, and cried out in a loud voice: “Iōhannēs is his name.”"
+   ]
+  },
+  {
+   "n": "3",
+   "label": "Page 3",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ϩⲛ̅ ⲟⲩⲙⲉ ⲅⲁⲣ ⲡⲣⲁⲛ ⲛ̅ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲟⲩϣⲟⲩⲣ̅ ϣⲡⲏⲣⲉ",
+      "⟦i⟧Fol. 2b ⲇ̅⟦/i⟧ ⲙ̅ⲙⲟϥ ⲡⲉ | Ⲛ̅ⲧⲟϥ ⲅⲁⲣ ⲡⲉ ⲧⲗⲁⲙⲡⲁⲥ ⲛ̅ ⲧⲟⲓⲕⲟⲩ-",
+      "ⲙⲉⲛⲏ ⲧⲏⲣⲥ̅· Ⲁⲗⲗⲁ ⲡⲁ ⲗⲁⲥ ϭⲟϫⲃ̅ ⲉⲙⲁⲧⲉ ⲛ̅",
+      "ⲛⲁϩⲣⲛ̅ ⲡⲟⲩⲛ̅ⲧⲃⲁ ⲛ̅ ⲛⲉϥⲁⲣⲉⲧⲏ· ϯⲟⲩⲱϣ ϭⲉ ⲉ ϯ",
+      "ⲡⲁ ⲟⲩⲟⲓ· ⲉ ϩⲟⲩⲛ ⲉ ⲡⲡⲉⲗⲁⲅⲟⲥ ⲙ̅ ⲡⲛⲟⲏⲙⲁ· Ⲉⲡⲉⲓ",
+      "ⲇⲏ ϭⲉ ⲛ̅ ⲧⲉⲣ ϥ̅ϣⲱⲡⲉ ⲛ̅ϭⲓ ⲡϩⲟⲩⲙⲓ̈ⲥⲉ ⲛ̅ ⲏⲣⲱⲇⲏⲥ",
+      "ⲡⲉⲧ ⲥϩⲟⲩⲟⲣⲧ̅· ⲁⲥⲉⲓ̈ ⲉ ϩⲟⲩⲛ ⲛ̅ϭⲓ ⲧϣⲉⲉⲣⲉ ⲛ̅ ⲏⲣⲱ-",
+      "ⲇⲓ̈ⲁⲥ ⲁⲥⲟⲣⲭⲉⲓ̈ ⲁⲩⲱ ⲁⲥⲣ̅ⲁⲛⲁϥ ⲛ̅ ⲏⲣⲱⲇⲏⲥ ⲙⲛ̅ ⲛⲉⲧ",
+      "ⲛⲏϫ ⲛⲙ̅ⲙⲁϥ· ⲛ̅ⲧⲟϥ Ⲇⲉ ⲁϥϩⲟⲙⲟⲗⲟⲅⲉⲓ̈ ⲉ ϯ ⲛⲁⲥ",
+      "ⲙ̅ ⲡⲉⲧ ⲉⲥⲁⲓ̈ⲧⲉⲓ̈ ⲙ̅ⲙⲟϥ· Ⲧⲁⲓ̈ ⲇⲉ ⲁⲥⲃⲱⲕ ϣⲁ ⲧⲉⲥ-",
+      "ⲙⲁⲁⲩ ⲉ ⲧⲣⲉ ⲥⲧⲟⲩⲛⲟⲉⲓⲁⲧⲥ̅ ⲉ ⲃⲟⲗ· Ⲛ̅ⲧⲟⲥ ⲇⲉ ⲡⲉ-",
+      "ϫⲁⲥ ⲛⲁⲥ· ϫⲉ ⲁⲓ̈ⲧⲉⲓ̈ ⲛ̅ ⲧⲁⲡⲉ ⲛ̅ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡ-",
+      "ϯⲥⲧⲏⲥ· ⲁⲩⲱ ⲙⲁⲣⲟⲩⲧⲁⲁⲥ ⲛⲏ ϩⲓ̈ϫⲛ̅ ⲟⲩⲡⲓ̈ⲛⲁⲝ·",
+      "Ⲁⲥⲕⲟⲧⲥ̅ ⲇⲉ ϣⲁ ⲡⲣ̅ⲣⲟ ⲡⲉϫⲁⲥ ⲛⲁϥ ϫⲉ· ⲙⲁ ⲛⲁⲓ̈",
+      "ⲧⲉⲛⲟⲩ ⲛ̅ ⲧⲁⲡⲉ ⲛ̅ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡϯⲥⲧⲏⲥ ϩⲓ̈ϫⲛ̅",
+      "ⲟⲩⲡⲓ̈ⲛⲁⲝ· Ⲡⲣ̅ⲣⲟ ⲇⲉ ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲉ ⲧⲁⲁⲥ ⲛⲁⲥ·",
+      "⟦i⟧Fol. 3a ⲉ̅⟦/i⟧ ⲁϥⲧⲛ̅ⲛⲟⲟⲩ ⲥⲡⲉⲕⲟⲩⲗⲁⲧⲱⲣ ⲉ ⲡⲉϣⲧⲉ|ⲕⲟ̅· ⲉ ⲧⲣⲉ",
+      "ϥϥⲓ̈ ⲛ̅ ⲧⲁⲡⲉ ⲛ̅ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· ⲁϥⲉⲛⲧⲥ̅ ⲇⲉ ϩⲓϫⲙ̅",
+      "ⲡⲡⲓⲛⲁⲝ· ⲁϥⲧⲁⲁⲥ ⲛ̅ ⲧϣⲉⲉⲣⲉ ϣⲏⲙ ⲁⲩⲱ ⲁⲥⲛ̅ⲧⲥ̅",
+      "ⲁⲥⲧⲁⲁⲥ ⲛ̅ ⲧⲉⲥⲙⲁⲁⲩ·",
+      "Ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ⲇⲉ ⲁⲩϯ ⲡⲉⲩⲟⲩⲟⲓ̈ ⲁⲩϥⲓ ⲙ̅ ⲡⲉϥⲥⲱⲙⲁ·",
+      "ⲁⲩⲧⲟⲙⲥϥ̅· Ⲁⲩⲱ ⲁⲩϫⲓ̈ ⲡⲟⲩⲱ ⲛ̅ ⲓⲥ̅· ⲛ̅ ⲧⲉⲣⲉ",
+      "ϥⲥⲱⲧⲙ̅ ⲇⲉ ⲛ̅ϭⲓ̈ ⲓⲥ̅· ⲁϥⲁⲛⲁⲭⲱⲣⲉⲓ̈ ⲉⲩⲙⲁ ⲛ̅ ϫⲁⲓ̈ⲉ·",
+      "ⲁϥⲃⲱⲕ ⲉ ϩⲟⲩⲛ ⲉⲩⲙⲁ ⲙⲁⲩⲁⲁϥ· Ⲛ̅ ⲧⲉⲣ ⲟⲩⲥⲱⲧⲙ̅",
+      "ⲇⲉ ⲛ̅ϭⲓ ⲙ̅ ⲙⲏⲏϣⲉ ⲁⲩⲟⲩⲁϩⲟⲩ ⲛ̅ⲥⲁ ⲓⲥ̅· Ⲓⲥ̅ ⲇⲉ· ⲛ̅",
+      "ⲧⲉⲣⲉ ϥⲛⲁⲩ ⲉⲙ ⲙⲏⲏϣⲉ· ⲁϥϣⲛ̅ ϩⲧⲏϥ ϩⲁ ⲣⲟⲟⲩ:",
+      "ⲣⲟⲩϩⲉ ⲇⲉ ⲛ̅ ⲧⲉⲣ ϥ̅ϣⲱⲡⲉ· ⲁⲩϯ ⲡⲉⲩⲟⲩⲟⲓ̈ ⲉ ⲣⲟϥ",
+      "ⲛ̅ϭⲓ ⲙ̅ ⲙⲁⲑⲏⲧⲏⲥ· ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ· ϫⲉ ⲡⲙⲁ ⲟⲩ-",
+      "ϫⲁⲓ̈ⲉ ⲡⲉ· ⲕⲁ ⲙ̅ ⲙⲏⲏϣⲉ ⲉ ⲃⲟⲗ· ϫⲉ ⲕⲁⲥ ⲉⲩⲉⲃⲱⲕ",
+      "ⲉ ⲃⲟⲗ· ⲉⲛϯⲙⲉ· ⲉⲧ ⲙ̅ⲡⲉⲩⲕⲱⲧⲉ· ⲛ̅ⲥⲉϣⲱⲡ ⲛⲁⲩ",
+      "ⲙ̅ ⲡⲉⲧ ⲟⲩⲛⲁⲟⲩⲟⲙϥ̅·",
+      "Ⲓⲥ̅ ⲇⲉ ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉ ⲙⲛ̅ ⲧⲏⲧⲛ̅ ⲙ̅ⲙⲁⲩ ⲉ ϯ ⲛⲁⲩ ⲉ",
+      "ⲧⲣⲉ ⲩⲟⲩⲱⲙ· ⲛⲧⲟⲟⲩ ⲇⲉ ⲡⲉϫⲁⲩ ⲛⲁϥ ϫⲉ ⲙⲛ̅ ⲧⲁⲛ",
+      "ⲗⲁⲁⲩ ⲙ̅ ⲡⲉⲓ̈ ⲙⲁ ⲛ̅ⲥⲁ ϯⲟⲩ ⲛ̅ⲟⲉⲓⲕ ⲛ̅ⲉⲓ̈ⲟⲩⲧ ⲙⲛ̅ ⲧⲃⲧ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "Truly the name of Iōhannēs is a thing to wonder at. He is the lamp of the whole world. But my tongue is much too weak before the great number of his virtues. So I want to launch out on the sea of thought.",
+    "When the birthday of Ērōdēs (Herod), that accursed man, came, the daughter of Hērōdias (Herodias) came in and danced, and pleased Ērōdēs and those reclining at table with him. He promised to give her whatever she asked. She went to her mother so that she could tell her what to ask. Her mother said: “Ask for the head of Iōhannēs the Baptist, and have them give it to you on a dish.” She went back to the king and said to him: “Give me the head of Iōhannēs the Baptist on a dish, now.” The king ordered it to be given to her. He sent a guard to the prison to bring the head of Iōhannēs. The guard brought it on the dish and gave it to the girl, and she took it and gave it to her mother. His disciples hurried and took his body and buried it, and they went and told Iēsous.",
+    "When Iēsous heard, he went away by himself to a deserted place. When the crowds heard, they followed Iēsous. When Iēsous saw the crowds, he had pity on them. When evening came, the disciples hurried to him and said: “This place is deserted. Send the crowds away, so that they can go into the villages around us and buy themselves something to eat.” Iēsous said to them: “You give them something to eat.” They said to him: “We have nothing here but five loaves and two"
+   ]
+  },
+  {
+   "n": "4",
+   "label": "Page 4",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲥⲛⲁⲩ· Ⲓⲥ̅ ⲇⲉ ⲡⲉϫⲁϥ | ⲛⲁⲩ ϫⲉ ⲁⲛⲓ ⲥⲟⲩ ⲉ ⲡⲉⲓ̈ ⟦i⟧Fol. 3b ⲋ̅⟦/i⟧",
+      "ⲙⲁ :— ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛⲙ̅ ⲙⲏⲏϣⲉ· ⲉ ⲧⲣⲩ̅ⲛⲟϫⲟⲩ",
+      "ⲉϫⲙ̅ ⲡⲉⲭⲟⲣⲧⲟⲥ· ⲁϥϫⲓ̈ ⲙ̅ ⲡϯⲟⲩ ⲛ̅ⲟⲉⲓⲕ ⲙⲛ̅ ⲡⲧⲃⲧ̅",
+      "ⲥⲛⲁⲩ ⲁϥϥⲓ̈ ⲉⲓⲁⲧϥ̅ ⲉϩⲣⲁⲓ̈ ⲉ ⲧⲡⲉ· ⲁϥⲥⲙⲟⲩ ⲉ ⲣⲟⲟⲩ·",
+      "ⲁϥⲡⲟϣⲟⲩ· ⲁϥⲧⲁⲁⲩ ⲛⲙ̅ ⲙⲁⲑⲏⲧⲏⲥ· Ⲙ̅ ⲙⲁⲑⲏⲧⲏⲥ",
+      "ⲇⲉ ⲁⲩϯ ⲛⲙ̅ ⲙⲏⲏϣⲉ ⲁⲩⲟⲩⲱⲙ ⲧⲏⲣⲟⲩ ⲁⲩⲥⲉⲓ̈· ⲁⲩⲱ",
+      "ⲛ̅ⲗⲁⲕⲙ̅ ⲛ̅ⲧ ⲁⲩⲥⲉⲉⲡⲉ· ⲁⲩⲙⲉϩ ⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ⲕⲟⲧ·",
+      "ⲛⲉⲧ ⲟⲩⲱⲙ ⲇⲉ ⲛⲉⲩⲛⲁⲣ̅ ⲁ ϯⲟⲩ ⲛ̅ϣⲟ̅ ⲛ̅ⲣⲱⲙⲉ·",
+      "ⲭⲱⲣⲓⲥ ϣⲏⲣⲉ ϣⲏⲙ ϩⲓ̈ ⲥϩⲓ̈ⲙⲉ·",
+      "Ϯⲟⲩⲱϣ ⲙⲉⲛ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ· ⲉ ϫⲱ ⲉ ⲣⲱⲧⲛ̅ ⲙ̅ ⲡⲧⲁⲓ̈ⲟ",
+      "ⲛ̅ ⲓⲱϩⲁⲛⲛⲏⲥ· ⲁⲩⲱ ϫⲉ ⲟⲩⲁϣ ⲙ̅ ⲙⲓ̈ⲛⲉ ⲧⲉ ⲧⲁⲅⲁⲡⲏ",
+      "ⲛ̅ⲧⲁ ⲡⲉⲭⲥ̅ ⲁⲁⲥ ⲛⲁϥ ϫⲉ ⲡⲉϥϣⲃⲏⲣ ⲡⲉ· ⲁⲩⲱ ⲡⲉϥ-",
+      "ⲥⲩⲅⲅⲉⲛⲏⲥ ⲡⲉ· ⲛ̅ⲑⲉ ⲛ̅ⲧ ⲁϥⲙⲉⲣⲓ̈ⲧϥ̅ ⲛ̅ϯϩⲉ ⲧⲏⲣⲥ̅·",
+      "Ⲡⲉⲓ ϯⲟⲩ ⲅⲁⲣ ⲛ̅ⲟⲉⲓ̈ⲕ ⲙⲛ̅ ⲡⲉⲡ?ⲃⲧ̅ ⲥⲛⲁⲩ ⲛ̅ⲧ ⲁϥⲧⲙ̅-",
+      "ⲙⲉ· ⲡⲉⲓ ϯⲟⲩ ⲛ̅ϣⲟ ⲛ̅ⲣⲱⲙⲉ ⲉ ⲃⲟⲗ ⲛ̅ ϩⲏⲧⲟⲩ· ⲭⲱⲣⲓⲥ",
+      "ϣⲏⲣⲉ ϣⲏⲙ ϩⲓ̈ ⲥϩⲓ̈ⲙⲉ ⁛—",
+      "Ⲡⲙⲏⲏϣⲉ ⲅⲁⲣ ⲛ̅ⲧ ⲁⲩⲥⲱⲟⲩϩ | ⲉ ⲧⲃⲉ ⲡⲣⲓ̈ⲙⲉ ⲛ̅ ⲓⲱϩⲁⲛ- ⟦i⟧Fol. 4a ⲍ̅⟦/i⟧",
+      "ⲛⲏⲥ· ⲟⲩⲣⲓⲙⲉ ⲙⲛ̅ ⲓⲥ̅ ⲉϥⲣ̅ ϩⲏⲃⲉ ⲛ̅ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· ⲁϥ-",
+      "ⲥⲉⲣ ⲧⲁⲅⲁⲡⲏ ϩⲁ ⲣⲟϥ· ϩⲱⲥ ⲉ ⲡⲉϥⲥⲩⲅⲅⲉⲛⲏⲥ ⲡⲉ· ⲁⲩⲱ",
+      "ⲡⲉϥϣⲃⲏⲣ ⲡⲉ· Ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ⲛ̅ ⲧⲉⲣⲉ ⲙ̅ ⲙⲁⲑⲏⲧⲏⲥ ϫⲟⲟⲥ",
+      "ⲛⲁϥ ϫⲉ ⲕⲁ ⲙ̅ ⲙⲏⲏϣⲉ ⲉ ⲃⲟⲗ ⲛ̅ⲥⲉⲃⲱⲕ ⲛ̅ⲥⲉϣⲱⲡ ⲛⲁⲩ",
+      "ⲙ̅ ⲡⲉⲧ ⲟⲩⲛⲁⲟⲩⲟⲙϥ̅· ⲛ̅ⲧⲟϥ ⲇⲉ ⲙ̅ⲡ ϥ̅ⲟⲩⲱϣ ⲉ ⲧⲣⲉ",
+      "ⲩⲃⲱⲕ ⲉⲩⲛⲏⲥⲧⲉⲩⲉ· ϯ ϩⲧⲏⲕ ⲉ ⲡϣⲁϫⲉ ⲙ̅ ⲡⲉⲓ̈ ⲙⲁ· ⲛ̅",
+      "ϣⲟⲣⲡ̅ ⲙⲉⲛ ⲛ̅ ⲧⲉⲣ ϥ̅ⲥⲱⲧⲙ̅ ⲛ̅ϭⲓ ⲓⲥ̅ ⲉ ⲧⲃⲉ ⲓⲱϩⲁⲛⲛⲏⲥ",
+      "ⲡⲃⲁⲡϯⲥⲧⲏⲥ· ⲁϥⲁⲛⲁⲭⲱⲣⲉⲓ̈ ⲁⲩⲟⲩⲁϩⲟⲩ ⲛ̅ⲥⲱϥ",
+      "ⲛ̅ϭⲓ ⲡⲙⲏⲏϣⲉ ϩⲛ̅ ⲟⲩϭⲉⲡⲏ· Ⲗⲟⲓⲡⲟⲛ ⲛ̅ ⲧⲉⲣ ϥ̅ⲛⲁⲩ",
+      "ⲉ ⲣⲟⲟⲩ ⲛ̅ϭⲓ ⲡⲛⲁⲏⲧ ⲛ̅ ϣⲁⲛϩⲧⲏϥ ⲓⲥ̅· ⲁϥϣⲛ̅ ϩⲧⲏϥ",
+      "ⲉ ϫⲱⲟⲩ· ϩⲱⲥ ϫⲉ ⲟⲩϣⲱⲥ ⲉⲛⲁⲛⲟⲩϥ ⲡⲉ ⲛ̅ ⲟⲩⲟⲉⲓϣ",
+      "ⲛⲓⲙ· ⲛ̅ ⲧⲉⲣⲉ ⲙ̅ ⲙⲁⲑⲏⲧⲏⲥ ⲇⲉ ϫⲛⲟⲩϥ ϫⲉ ⲕⲁ ⲙ̅",
+      "ⲙⲏⲏϣⲉ ⲉ ⲃⲟⲗ ⲛ̅ⲥⲉⲃⲱⲕ ⲛ̅ⲥⲉϣⲱⲡ ⲛⲁⲩ ⲙ̅ ⲡⲉⲧ ⲟⲩ-",
+      "ⲛⲁⲟⲩⲟⲙϥ̅· Ⲡⲉϫⲉ ⲡⲥⲏ̅ⲣ̅ ⲛⲁⲩ ϫⲉ ⲙ̅ⲙⲟⲛ· ⲉϥ-",
+      "ⲙⲉⲉⲩⲉ | ϫⲉ ⲁϣ ⲛ̅ ⲉⲩⲭⲁⲣⲓ̈ⲥϯⲁ ⲉ ϯⲛⲁϫⲓ̈ⲧⲥ̅ ⲛ̅ ⟦i⟧Fol. 4b ⲏ̅⟦/i⟧",
+      "ⲛⲁϩⲣⲛ̅ ⲡⲁ ⲥⲩⲅⲅⲉⲛⲏⲥ· ⲛ̅ ⲛⲉ ⲛⲧ ⲁⲩⲉⲓ ϣⲁ ⲣⲟⲓ ⲉ",
+      "ⲧⲃⲏⲏⲧϥ̅· ⲉⲩⲥⲕⲩⲗⲗⲉⲓ ⲛ̅ ⲧⲉⲓ ϩⲉ· Ⲉϣⲱⲡⲉ ⲉⲩϣⲁⲛ-"
+     ]
+    }
+   ],
+   "ours": [
+    "fish.” Iēsous said to them: “Bring them here to me.” He told the crowds to sit down on the grass. He took the five loaves and the two fish, looked up to heaven, blessed them and broke them, and gave them to the disciples, and the disciples gave them to the crowds. They all ate and were full, and they filled twelve baskets with the pieces left over. Those who ate were about five thousand men, not counting children and women.",
+    "My beloved, I want to tell you of Iōhannēs’s honor, and what kind of love Christ had for him, since he was his friend and his kinsman, and how much he loved him. For these five loaves and two fish fed five thousand men, not counting children and women. The crowd had gathered because of the mourning for Iōhannēs. Iēsous mourned Iōhannēs with them, and showed his love for him, as his kinsman and his friend. That is why, when the disciples told him, “Send the crowds away, so that they can go and buy themselves something to eat,” he did not want them to go away hungry.",
+    "Notice the meaning of this passage. First, when Iēsous heard about Iōhannēs the Baptist, he went away, and the crowd quickly followed him. Then, when the compassionate Iēsous saw them, he had pity on them, as was always his good way. When the disciples asked him to send the crowds away, so that they could go and buy themselves something to eat, the Savior said to them: “No.” He was thinking: What thanks will I receive before my kinsman from those who came to me because of him, and took all this trouble? If they"
+   ]
+  },
+  {
+   "n": "5",
+   "label": "Page 5",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲃⲱⲕ ⲛⲁⲩ ⲉⲩⲛⲏⲥⲧⲉⲩⲉ ⲛ̅ ⲧⲉⲓ̈ ϩⲉ· ⲥⲉⲛⲁⲥⲱϣⲙ̅ ϩⲓ̈",
+      "ⲧⲉϩⲓ̈ⲏ· ⲛⲑⲉ ⲛ̅ⲧⲁ ⲓⲱⲥⲏⲫ ⲡⲡⲁⲧⲣⲓ̈ⲁⲣⲭⲏⲥ ⲥⲣ̅",
+      "ⲧⲁⲅⲁⲡⲏ ⲉ ⲃⲟⲗ ⲉ ⲧⲃⲉ ⲡⲙⲟⲩ ⲛ̅ ⲓ̈ⲁⲕⲱⲃ ⲡⲉϥⲉⲓ̈ⲱⲧ·",
+      "Ⲧⲁⲓ̈ ⲧⲉ ⲑⲉ ⲛ̅ⲧⲁ ⲓⲥ̅ ⲁⲁⲥ· ⲁϥⲥⲣ̅ ⲧⲁⲅⲁⲡⲏ ⲉ ⲃⲟⲗ ϩⲁ",
+      "ⲡⲉϥⲥⲩⲅⲅⲉⲛⲏⲥ ⲓⲱϩⲁⲛⲛⲏⲥ· Ⲗⲟⲓⲡⲟⲛ ⲁⲩϯ ⲥⲩⲛⲏⲑⲓ̈ⲁ",
+      "ⲧⲁⲓ̈ ⲙⲛ̅ ⲧⲉⲓ̈ ⲁⲅⲁⲡⲏ ϣⲱⲡⲉ ⲉⲩⲙⲏⲛ ⲉ ⲃⲟⲗ ⲛ̅ ⲟⲩⲟⲛ",
+      "ⲛⲓⲙ· ⲉ ⲧⲃⲉ ⲛⲁ ⲡⲉⲩⲅⲉⲛⲟⲥ· ⲉ ⲧⲣⲉ ⲩⲥⲣ̅ ⲧⲁⲅⲁⲡⲏ",
+      "ϩⲁ ⲣⲟⲟⲩ· ⲉⲩϣⲁⲛⲙⲟⲩ· ϯⲟⲩⲱϣ ⲟⲩⲛ ⲉ ϫⲱ ⲉ",
+      "ⲣⲱⲧⲛ̅ ⲛ̅ ⲕⲉ ⲛⲟⲏⲙⲁ ⲉϥϫⲟⲥⲉ ⲁⲩⲱ ⲉϥϣⲟⲕϩ̅· Ⲡⲉ-",
+      "ϫⲁϥ ⲛ̅ϭⲓ ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ ⲉⲧ ⲟⲩⲁⲁⲃ ϫⲉ· Ⲁϥⲥⲱⲧⲙ̅",
+      "ⲛ̅ϭⲓ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲉ ⲛⲉϩⲃⲏⲩⲉ ⲙ̅ ⲡⲉⲭⲥ̅· ⲉϥϣⲟⲟⲡ",
+      "ϩⲣⲁⲓ̈ ϩⲙ̅ ⲡⲉϣⲧⲉⲕⲟ̅· Ⲁϥⲙⲟⲩⲧⲉ ⲉ ⲥⲛⲁⲩ ⲛ̅ ⲛϥ̅-",
+      "ⲙⲁⲑⲏⲧⲏⲥ ⲁϥϫⲟⲟⲩⲥⲟⲩ ϣⲁ ⲡϫⲥ̅· ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ",
+      "ⲛ̅ⲧⲟⲕ ⲡⲉⲧ ⲛⲏⲩ· ϫⲓⲛ ⲧⲁⲣⲛ̅ϭⲱϣⲧ̅ ϩⲏⲧϥ̅ ⲛ̅ ⲕⲉ ⲟⲩⲁ· |",
+      "⟦i⟧Fol. 5a ⲑ̅⟦/i⟧ Ⲗⲟⲓ̈ⲡⲟⲛ ⲛ̅ ⲧⲉⲣ ⲟⲩⲉⲓ̈ ϣⲁ ⲓⲥ̅· ⲡⲉϫⲁⲩ ⲛⲁϥ ϫⲉ ⲓⲱϩⲁⲛ-",
+      "ⲛⲏⲥ ⲡⲃⲁⲡϯⲥⲧⲏⲥ ⲡⲉ ⲛⲧ ⲁϥⲧⲛ̅ⲛⲟⲟⲩⲛ ϣⲁ ⲣⲟⲕ ⲉϥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ· ϫⲉ ⲛ̅ⲧⲟⲕ ⲡⲉⲧ ⲛⲏⲩ ϫⲓⲛ ⲧⲁⲣⲛ̅ϭⲱϣⲧ̅ ϩⲏⲧϥ̅",
+      "ⲛ̅ ⲕⲉ ⲟⲩⲁ· Ϩⲛ̅ ⲧⲉⲩⲛⲟⲩ ⲇⲉ ⲉⲧ ⲙ̅ⲙⲁⲩ ⲉⲛⲉ ⲁϥ-",
+      "ⲧⲁⲗϭⲉ ⲟⲩⲙⲏⲏϣⲉ· ⲁⲩⲱ ⲡⲉϫⲁϥ ⲛ̅ ⲛ̅ϥⲁⲓϣⲓ̈ⲛⲉ ⲛ̅",
+      "ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· ϫⲉ ⲃⲱⲕ ⲛ̅ⲧⲉⲧⲛ̅ϫⲱ ⲉ ⲓⲱϩⲁⲛⲛⲏⲥ ⲛ̅ ⲛⲉ",
+      "ⲛⲧⲁ ⲧⲉⲧⲛ̅ⲛⲁⲩ ⲉ ⲣⲟⲟⲩ· ⲙⲛ̅ ⲛⲉ ⲛ̅ⲧⲁ ⲧⲉⲧⲛⲥⲱⲧⲙ̅ ⲉ",
+      "ⲣⲟⲟⲩ· Ϫⲉ ⲛ̅ⲃⲗ̅ⲗⲉ ⲛⲁⲩ ⲉ ⲃⲟⲗ· ⲛ̅ϭⲁⲗⲉ ⲙⲟⲟϣⲉ·",
+      "ⲛⲉⲧ ⲙⲟⲟⲩⲧ ⲧⲱⲟⲩⲛ· ⲛ̅ϩⲏⲕⲉ ⲥⲉⲉⲩⲁⲅⲅⲉⲗⲓ̈ⲍⲉ ⲛⲁⲩ·",
+      "ⲁⲩⲱ ⲛⲁⲓ̈ⲁⲧϥ̅ ⲙ̅ ⲡⲉⲧⲉ ⲛ ϥ̅ⲛⲁⲥⲕⲁⲛⲇⲁⲗⲓ̈ⲍⲉ ⲁⲛ ⲛ̅",
+      "ϩⲏⲧ :— Ⲁⲛⲟⲕ ⲡⲉ ⲛⲧ ⲁⲓ̈ⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟⲕ· ⲙ̅ ⲡⲉⲕⲉⲓⲱⲧ",
+      "ⲍⲁⲭⲁⲣⲓⲁⲥ ⲙⲛ̅ ⲉⲗⲩⲥⲁⲃⲉⲧ ⲧⲉⲕⲙⲁⲁⲩ· Ⲁⲛⲟⲕ ⲡⲉ ⲛⲧ",
+      "ⲁⲓⲉⲓ̈ ϣⲁ ⲣⲟⲕ· ⲉⲕϣⲟⲟⲡ ϩⲛ̅ ⲧⲕⲁⲗⲁϩⲏ ⲛ̅ ⲉⲗⲩⲥⲁⲃⲉⲧ",
+      "ⲧⲉⲕⲙⲁⲁⲩ ⁛— Ⲉⲓ̈ϣⲟⲟⲡ ϩⲱⲱⲧ ϩⲛ̅ ⲧⲕⲁⲗⲁϩⲏ ⲙ̅",
+      "ⲙⲁⲣⲓⲁ· ⲧⲁ ⲙⲁⲁⲩ· ⲁⲓ̈ⲁⲥⲡⲁⲍⲉ ⲙ̅ⲙⲟⲕ· ⲁⲩⲱ ⲁⲕ-",
+      "⟦i⟧Fol. ⲓ̅⟦/i⟧ ⲥⲕⲓ̈ⲣⲧⲁ ϩⲣⲁⲓ̈ ⲛ̅|ϩⲏⲧⲥ̅·",
+      "Ⲁⲛⲟⲕ ⲟⲛ ⲡⲉ ⲛⲧ ⲁⲓ̈ⲉⲓ̈ ϣⲁ ⲣⲟⲕ ⲛ̅ ϫⲡ̅ ⲙⲏⲏⲧⲉ ⲛ̅",
+      "ⲧⲉⲩϣⲏ· ⲛ̅ ⲥⲟⲩ ⲙⲛ̅ⲧⲟⲩⲉ ⲛ̅ ⲧⲱⲃⲉ· ⲁⲓ̈ϫⲓ̈ ⲃⲁⲡϯⲥⲙⲁ",
+      "ϩⲛ̅ ⲛⲉⲕϭⲓϫ ⲉⲧ ⲟⲩⲁⲁⲃ· Ⲁⲗⲏⲑⲱⲥ ⲱ̅ ⲓⲱϩⲁⲛⲛⲏⲥ·",
+      "ⲡⲉⲧⲉ ϣⲁⲩⲟⲩⲁϩⲙⲉϥ ϫⲉ ⲧⲉⲭⲁⲣⲓ̈ⲥ ⲁⲕⲙⲁⲧⲉ ⲛ̅ ⲟⲩ-"
+     ]
+    }
+   ],
+   "ours": [
+    "go away hungry like this, they will faint on the road. So, just as Iōsēph (Joseph) the patriarch held a love-feast at the death of Iakōb (Jacob) his father, in the same way Iēsous held a love-feast for his kinsman Iōhannēs. And from then on this custom and this love-feast were established for everyone, for those of their own family: to hold a love-feast for them when they die.",
+    "Now I want to tell you another thought, high and deep. The holy evangelist said: Iōhannēs heard in prison about the works of Christ. He called two of his disciples and sent them to the Lord, saying: “Are you the one who is coming, or should we look for someone else?” When they came to Iēsous, they said to him: “Iōhannēs the Baptist sent us to you to ask: Are you the one who is coming, or should we look for someone else?” At that very hour he had healed a crowd. He said to Iōhannēs’s messengers: “Go and tell Iōhannēs what you have seen and heard: the blind see, the lame walk, the dead rise, the poor have the good news preached to them. And blessed is anyone who does not stumble because of me.”",
+    "[As if Christ were saying to Iōhannēs:] It is I who gave you to your father Zacharias and your mother Elysabet (Elizabeth). It is I who came to you when you were in the womb of Elysabet your mother. I too was in the womb of Maria (Mary) my mother. I greeted you, and you leaped in her womb. It is I, too, who came to you at thirty years of age and received baptism from your holy hands. Truly, Iōhannēs, whose name means “grace”, you have received a"
+   ]
+  },
+  {
+   "n": "6",
+   "label": "Page 6",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲟϭ ⲉϥⲛ̅ ⲧⲡⲉ ⲛ̅ⲧⲁⲓ̈ⲟ ⲛⲓ̈ⲙ· ϩⲙ̅ ⲡⲧⲣ ⲕ̅ϣⲱⲡⲉ ⲛ̅ ⲁⲝⲓⲟⲥ",
+      "ⲉ ⲃⲁⲡϯⲍⲉ ⲙ̅ⲙⲟⲓ̈· Ⲁⲛⲟⲕ ⲡⲉⲧ ⲛⲏⲩ· ⲁⲩⲱ ⲛ̅ⲧ ⲁⲓ̈ϫⲓ̈",
+      "ⲃⲁⲡϯⲥⲙⲁ ⲉ ⲃⲟⲗ ϩⲓ̈ ⲧⲟⲟⲧⲕ̅· Ⲁⲛⲟⲕ ⲡⲉⲧ ⲛⲁϥⲓ̈ ⲙ̅",
+      "ⲡⲛⲟⲃⲉ ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ Ⲛⲧⲟⲕ ⲱ̅ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲉ ⲛ̅ⲧ",
+      "ⲁⲓ̈ⲥⲟⲧⲡⲕ̅· ⲁⲛⲟⲕ ⲙⲛ̅ ⲡⲁ ⲉⲓⲱⲧ ⲉⲧ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ·",
+      "ⲙⲛ̅ ⲡⲉⲡⲛ̅ⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲁⲓ̈ϫⲟⲟⲩⲕ̅ ⲙ̅ ⲡⲣⲟⲇⲣⲟⲙⲟⲥ·",
+      "ⲁⲩⲱ ⲛ̅ ϫⲁⲩⲙⲟⲉⲓⲧ ϩⲓ̈ ϩⲏ ⲙ̅ⲙⲟⲓ̈·",
+      "Ⲗⲟⲓ̈ⲡⲟⲛ ⲁϫⲓⲥ ⲛⲙ̅ ⲙⲏⲏϣⲉ ϫⲉ ⲙⲉⲧⲁⲛⲟⲓ̈ ⲁⲥϩⲱⲛ",
+      "ⲅⲁⲣ ⲉ ϩⲟⲩⲛ ⲛ̅ϭⲓ ⲧⲙⲛ̅ⲧⲉⲣⲟ ⲛⲙ̅ ⲡⲏⲩⲉ· Ⲡⲉⲧ ⲉⲣⲉ",
+      "ⲛ̅ⲣⲱⲙⲉ ⲙⲉⲉⲩⲉ ⲉ ⲣⲟϥ ⲁⲛ· ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧ ⲁϥϫⲟⲟⲥ·",
+      "ϫⲉ Ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲛⲟⲕ ϯⲛⲁⲣ̅ ⲟⲩϩⲱⲃ ϩⲛ̅ ⲛⲉⲧⲛ̅ϩⲟⲟⲩ",
+      "ⲟⲩϩⲱⲃ ⲛ̅ ϣⲡⲏⲣⲉ· ⲁⲩⲱ ⲉⲧⲉⲧⲛ̅ϣⲁⲛⲥⲱⲧⲙ̅ | ⲛ̅ⲧⲉⲧⲛⲁ- ⟦i⟧Fol. 6a ⲓ̅ⲁ̅⟦/i⟧",
+      "ⲡⲓⲥⲧⲉⲩⲉ ⲁⲛ· Ⲡⲉϫⲁϥ ⲛ̅ϭⲓ ⲓⲥ̅ ⲛ̅ ⲛ̅ϥⲁⲓϣⲓ̈ⲛⲉ ⲛ̅",
+      "ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· ϫⲉ ⲃⲱⲕ ⲛ̅ⲧⲉⲧⲛ̅ϫⲱ ⲉ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲛ̅ ⲛⲉ",
+      "ⲛⲧⲁ ⲧⲉⲧⲛ̅ⲛⲁⲩ ⲉ ⲣⲟⲟⲩ· ⲙⲛ̅ ⲛⲉ ⲛ̅ⲧⲁ ⲧⲉⲧⲛ̅ⲥⲱⲧⲙ̅",
+      "ⲉ ⲣⲟⲟⲩ· Ϫⲉ ⲛ̅ⲃⲗ̅ⲗⲉ ⲛⲁⲩ ⲉ ⲃⲟⲗ· ⲛ̅ϭⲁⲗⲉ",
+      "ⲙⲟⲟϣⲉ· Ⲛⲉⲧ ⲙⲟⲟⲩⲧ ⲧⲱⲟⲩⲛ· ⲛ̅ϩⲏⲕⲉ ⲥⲉⲉⲩⲁⲅ-",
+      "ⲅⲉⲗⲓ̈ⲍⲉ ⲛⲁⲩ· ⲁⲩⲱ ⲛⲁⲓ̈ⲁⲧϥ̅ ⲙ̅ ⲡⲉⲧⲉ ⲛϥ̅ⲛⲁⲥⲕⲁⲛ-",
+      "ⲇⲁⲗⲓ̈ⲍⲉ ⲁⲛ ⲛ̅ ϩⲏⲧ·",
+      "Ⲛ ⲧⲉⲣⲉ ⲛⲁⲓ̈ ⲇⲉ ⲃⲱⲕ ⲁϥⲁⲣⲭⲉⲓ ⲛ̅ ϫⲟⲟⲥ ⲛⲙ̅ ⲙⲏⲏϣⲉ",
+      "ⲉ ⲧⲃⲉ ⲓⲱϩⲁⲛⲛⲏⲥ Ϫⲉ ⲛ̅ⲧⲁ ⲧⲉⲧⲛ̅ⲉⲓ ⲉ ⲃⲟⲗ ⲉ ⲧⲉⲣⲉⲙⲟⲥ",
+      "ⲉ ⲛⲁⲩ ⲉ ⲟⲩ : ⲉⲩⲕⲁϣ ⲉⲣⲉ ⲡⲧⲏⲩ ⲕⲓ̈ⲙ ⲉ ⲣⲟϥ ⁛—",
+      "Ⲁⲗⲗⲁ ⲛ̅ⲧⲁ ⲧⲉⲧⲛ̅ⲉⲓ ⲉ ⲃⲟⲗ ⲉ ⲛⲁⲩ ⲉ ⲟⲩ· ⲉⲩⲣⲱⲙⲉ",
+      "ⲉⲣⲉ ϩⲉⲛϩⲃ̅ⲥⲱ ⲉⲩϭⲏⲛ ⲧⲟ̅ ϩⲓ̈ⲱⲱϥ Ⲉⲓⲥ ⲛⲉⲧ ⲫⲟⲣⲉⲓ̈ ⲛ̅",
+      "ⲛ̅ϩⲃ̅ⲥⲱ ⲉⲧ ϭⲏⲛ ⲥⲉ ϩⲛ̅ ⲛ̅ⲏⲓ ⲛ̅ ⲛⲣ̅ⲣⲱⲟⲩ :— ⲁⲗⲗⲁ ⲛⲧⲁ",
+      "ⲧⲉⲧⲛ̅ⲉⲓ ⲉ ⲃⲟⲗ ⲉ ⲛⲁⲩ ⲉ ⲟⲩ ⲉⲩⲡⲣⲟⲫⲏⲧⲏⲥ· ⲉϩⲉ ϯϫⲱ",
+      "ⲙ̅ⲙⲟⲥ ⲛⲏⲧⲛ̅ ϫⲉ ⲟⲩϩⲟⲩ ⲉ ⲡⲣⲟⲫⲏⲧⲏⲥ ⲡⲉ· Ⲡⲁⲓ̈ ⲅⲁⲣ",
+      "ⲡⲉⲧ | ⲥⲏϩ ⲉ ⲧⲃⲏⲏⲧϥ̅ ϫⲉ Ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲛⲟⲕ ϯⲛⲁ ⟦i⟧Fol. 6b ⲓ̅ⲃ̅⟦/i⟧",
+      "ϫⲟⲟⲩ ⲡⲁ ⲁⲅⲅⲉⲗⲟⲥ ϩⲁ ⲧⲉⲕϩⲏ ⲛϥ̅ⲥⲟⲟⲩⲧⲛ̅ ⲛ̅ ⲧⲉⲕϩⲓ̈ⲏ·",
+      "ϩⲁⲙⲏⲛ ϯϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲏⲧⲛ̅ ϫⲉ ⲙ̅ⲡⲉ ϥⲧⲱⲟⲩⲛ ϩⲙ̅",
+      "ⲡⲉϫⲡⲟ ⲛ̅ ⲛⲉϩⲓ̈ⲟⲙⲉ ⲛ̅ϭⲓ ⲡⲉⲧⲟ̅ ⲛ̅ⲛⲟϭ ⲉ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ",
+      "ⲡⲃⲁⲡϯⲥⲧⲏⲥ· ⲡⲕⲟⲩⲓ̈ ⲇⲉ ⲉ ⲣⲟϥ ⲡⲛⲟϭ ⲉ ⲣⲟϥ ⲡⲉ ϩⲛ̅",
+      "ⲧⲙⲛ̅ⲧⲉⲣⲟ ⲛⲙ̅ ⲡⲏⲩⲉ·",
+      "Ⲟⲩⲁⲛⲁⲅⲕⲁⲓ̈ⲟⲛ ⲇⲉ ⲉ ⲣⲟⲛ ⲡⲉ· ⲉ ⲧⲣⲛ̅ⲧⲁⲙⲱⲧⲛ̅ ⲉ ⲧⲃⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "great honor, higher than every honor, in becoming worthy to baptize me. I am the one who is coming, and who received baptism from you. I am the one who will take away the sin of the world. It is you, Iōhannēs, whom I chose. I and my Father in heaven and the Holy Spirit sent you as forerunner, as a guide going before me. So, tell the crowds: Repent, for the kingdom of heaven has come near — something people do not expect, as he said: “Look, I am doing a work in your days, a work of wonder, and if you hear of it you will not believe it.”",
+    "Iēsous said to Iōhannēs’s messengers: “Go and tell Iōhannēs what you have seen and heard: the blind see, the lame walk, the dead rise, the poor have the good news preached to them. And blessed is anyone who does not stumble because of me.” When they had gone, he began to speak to the crowds about Iōhannēs: “What did you go out into the desert to see? A reed shaken by the wind? Then what did you go out to see? A man dressed in soft clothes? Those who wear soft clothes are in kings’ houses. Then what did you go out to see? A prophet? Yes, I tell you, more than a prophet. This is the one of whom it is written: Look, I am sending my angel ahead of you, who will prepare your way. Truly I tell you, among those born of women no one has risen greater than Iōhannēs the Baptist. Yet the least in the kingdom of heaven is greater than he.”",
+    "We need to explain"
+   ]
+  },
+  {
+   "n": "7",
+   "label": "Page 7",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲉϩⲣⲏⲧⲟⲛ· ϩⲁϩ ⲅⲁⲣ ϩⲛ̅ ⲛⲉⲧⲉ ⲛ̅ⲥⲉⲧⲁϫⲣⲏⲩ ⲁⲛ·",
+      "ϩⲛ̅ ⲛⲉⲅⲣⲁⲫⲏ ⲉⲩⲙⲉⲉⲩⲉ ⲉ ⲡⲁⲓ̈ ϫⲱ ⲙ̅ⲙⲟⲥ· ⲉⲩⲕⲁϣ",
+      "ⲛⲁⲙⲉ ⲉⲣⲉ ⲡⲧⲏⲩ ⲕⲓ̈ⲙ ⲉ ⲣⲟϥ· ⲏ ⲙ̅ⲙⲟⲛ ⲉⲛϣⲏⲛ",
+      "ⲧⲏⲣⲟⲩ· ⲉⲧ ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ· ⲉⲓⲧⲉ ⲃⲛ̅ⲛⲉ· ⲉⲓⲧⲉ ⲕⲛ̅ⲧⲉ·",
+      "ⲉⲓⲧⲉ ⲛⲟⲩϩⲉ· ⲉⲓⲧⲉ ϣⲃⲓ̈ⲃ· ⲉⲓⲧⲉ ϣⲟⲛⲧⲉ· ϣⲁ ϩⲣⲁⲓ̈",
+      "ⲉⲛϫⲟ ⲛ̅ ⲧⲥⲱϣⲉ· ⲉⲩϣⲁⲛⲁⲩⲝⲁⲛⲉ ⲛ̅ⲧⲉ ⲡⲧⲏⲩ ⲕⲓ̈ⲙ",
+      "ⲉ ⲣⲟⲟⲩ ϣⲁⲩⲕⲓ̈ⲙ· ⲉ ⲡⲉⲓ ⲥⲁ ⲙⲛ̅ ⲡⲁⲓ̈ ⲙⲉⲣⲉ ⲗⲁⲁⲩ",
+      "ⲛ̅ ⲁⲑⲏⲧ ⲛⲁⲉⲓ̈ⲙⲉ ⲉ ⲣⲟⲟⲩ· ⲙⲁⲗⲓ̈ⲥⲧⲁ ⲛ̅ⲥⲁⲃⲉ· Ⲁⲗⲗⲁ",
+      "ⲛ̅ⲧⲁ ⲡⲥⲏ̅ⲣ̅ ϫⲟⲟⲥ ⲉ ⲧⲃⲉ ⲧⲥⲏⲃⲉ ⲛ̅ϫⲱ ⲉ ϩⲟⲩⲛ ⲉ ϩⲉⲛ-",
+      "⟦i⟧Fol. 7a ⲓ̅ⲅ̅⟦/i⟧ ϣⲟⲉⲓ̈ⲧ ⲉ ⲙⲛ̅ ⲗⲁⲁⲩ ϩⲓ̈ⲱ|ⲱϥ ⲉⲣⲉ ⲡⲉϥϩⲣⲟⲟⲩ ⲱϣ ⲉ",
+      "ⲃⲟⲗ· ⲛ̅ⲧⲉ ⲛⲉⲧ ⲥⲱⲧⲙ̅ ⲙ̅ⲡⲟⲩⲉ ϫⲟⲟⲥ ϫⲉ ⲛ̅ⲧⲁ ⲟⲩ-",
+      "ϣⲱⲡⲉ ⲁ ⲧⲉⲓ ⲥⲏⲃⲉ ⲛ̅ϫⲱ ⲱϣ ⲉ ⲃⲟⲗ·",
+      "Ⲛⲧⲉⲩⲛⲟⲩ ϣⲁⲩⲥⲱⲟⲩϩ ⲉ ⲛⲁⲩ ⲉ ⲡⲉ ⲛⲧ ⲁϥϣⲱⲡⲉ·",
+      "ϣⲁⲩⲉⲓ̈ⲙⲉ ϫⲉ ⲁ ⲛⲓⲙ ⲡϣⲏⲣⲉ ⲛ̅ ⲛⲓ̈ⲙ ϫⲣⲟ̅ ϩⲙ̅",
+      "ⲡⲁⲅⲱⲛ· Ⲁⲩⲱ ⲁ ⲛⲓⲙ ⲡϣⲏⲣⲉ ⲛ̅ ⲛⲓⲙ· ϫⲉ ⲥϩⲁⲓ̈",
+      "ϩⲛ̅ ⲧⲁⲛⲍⲏⲃⲉ· Ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ⲁ ⲧⲉⲓ̈ ⲥⲏⲃⲉ ⲛ̅ϫⲱ ⲱϣ ⲉ",
+      "ⲃⲟⲗ· ϩⲙ̅ ⲡⲙⲁ ⲉⲧ ⲉⲣⲉ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ ⲛ̅ ϩⲏⲧϥ̅·",
+      "ⲉϥⲡⲣⲟⲫⲏⲧⲉⲩⲉ· Ⲁⲩⲱ ⲥⲱⲟⲩϩ ⲧⲏⲣⲟⲩ ϩⲓ̈ ⲟⲩⲥⲟⲡ·",
+      "ϫⲉ ⲉⲩⲉϫⲓ̈ ⲥⲃⲱ· ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ⲣⲱ ⲛ̅ⲧⲁ ⲡⲥⲏ̅ⲣ̅ ϫⲟⲟⲥ ϫⲉ",
+      "ⲛ̅ⲧⲁ ⲧⲉⲧⲛ̅ⲉⲓ̈ ⲉ ⲃⲟⲗ ⲉ ⲧⲉⲣⲏⲙⲟⲥ ⲉ ⲛⲁⲩ ⲉ ⲟⲩ· ⲉⲩⲕⲁϣ",
+      "ⲉⲣⲉ ⲡⲧⲏⲩ ⲕⲓ̈ⲙ ⲉ ⲣⲟϥ :— Ⲁⲗⲗⲁ ⲛ̅ⲧⲁ ⲧⲉⲧⲛ̅ⲉⲓ ⲉ ⲃⲟⲗ",
+      "ⲉ ⲛⲁⲩ ⲉ ⲟⲩ· ⲉⲩⲣⲱⲙⲉ ⲉⲣⲉ ϩⲉⲛϩⲃ̅ⲥⲱ ⲉⲩϭⲏⲛ ⲧⲟ̅",
+      "ϩⲓ̈ⲱⲱϥ· Ⲉⲓⲥ ⲛⲉⲧ ⲫⲟⲣⲉⲓ ⲛ̅ ⲛ̅ϩⲃ̅ⲥⲱ ⲉⲧ ϭⲏⲛ ⲥⲉϩⲛ̅",
+      "ⲛ̅ⲏⲓ ⲛ̅ ⲛⲣ̅ⲣⲱⲟⲩ· ⲡⲉⲓ ⲍⲩⲧⲏⲙⲁ ⲟⲩⲛ ⲁⲛⲟⲩⲟⲛϩϥ̅",
+      "ⲛⲏⲧⲛ̅ ⲉ ⲃⲟⲗ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ· ϯⲛⲁⲟⲩⲉⲛϩ̅ ⲡⲉⲓ̈ ⲕⲉ",
+      "ⲇⲓ̈ⲏⲅⲏⲙⲁ ⲛⲏⲧⲛ̅ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲟⲩⲱϣ ⲙ̅ ⲡⲛⲟⲩⲧⲉ·",
+      "⟦i⟧Fol. 7b ⲓ̅ⲇ̅⟦/i⟧ Ⲉⲡⲉⲓ ⲇⲏ ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ⲧⲁ ⲡⲕⲁⲧⲁ|ⲕⲗⲩⲥⲙⲟⲥ· ⲙ̅ⲙⲟⲟⲩ",
+      "ⲁϣⲁⲓ̈ ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ ϩⲛ̅ ⲛⲉϩⲟⲟⲩ ⲛⲱϩⲉ· ⲁ ⲧⲁϣⲏ ⲛⲙ̅",
+      "ⲙⲟⲩ ⲛⲉⲓⲟⲟⲩⲉ ϩⲗⲟⲓⲗⲉ ⲙ̅ ⲡⲥⲱⲙⲁ ⲛ̅ ⲁⲇⲁⲙ· ⲁⲩ-",
+      "ϥⲓⲧϥ̅ ⲁⲩⲟⲩⲁϩϥ̅ ϩⲛ̅ ⲧⲙⲏⲏⲧⲉ ⲛ̅ ⲑⲓⲉⲗⲏ̅ⲙ̅· Ⲁ ⲡⲙⲟⲟⲩ",
+      "ⲛ̅ ⲕⲁϩ ⲛ̅ⲟⲙⲉ ⲉ ϫⲱϥ ⲁϥϩⲟⲥϥ̅· ⲛ̅ ⲧⲉⲣⲉ ⲡⲥⲏ̅ⲣ̅ ⲉⲓ",
+      "ⲉϥⲙⲟⲟϣⲉ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲉϥϯⲥⲃⲱ ⲉϥϫⲱ",
+      "ⲙ̅ⲙⲟⲥ· Ϫⲉ ⲣ̅ϣⲁⲛ ⲟⲩⲁ ⲇⲓ̈ⲁⲕⲟⲛⲉⲓ̈ ⲛⲁⲓ̈ ⲡⲁ ⲉⲓⲱⲧ",
+      "ⲛⲁⲧⲁⲓ̈ⲟϥ· Ⲡⲁ ⲉⲓⲱⲧ ⲙⲁⲧⲟⲩϫⲟⲓ̈ ⲉ ⲃⲟⲗ ϩⲛ̅ ϯⲟⲩ-"
+     ]
+    }
+   ],
+   "ours": [
+    "this passage to you. Many who are not grounded in the Scriptures think it means a reed shaken by the wind, or not. But all the trees on the earth — palm, fig, sycamore, persea, acacia, down to the plants of the field — when they grow tall and the wind moves them, they sway this way and that. Every simple person knows that, let alone the learned. What the Savior was speaking of is the pipe that is blown in the places where nothing grows. When its sound goes out, those who hear it say: “Something has happened; the pipe has sounded.” At once they gather to see what has happened, and they learn who, son of whom, has won in the games, and who, son of whom, has been written into the school. So it is with this pipe: it sounds in the place where the prophet is, prophesying, and they all gather at once to be taught. That is why the Savior said: “What did you go out into the desert to see? A reed shaken by the wind? Then what did you go out to see? A man dressed in soft clothes? Those who wear soft clothes are in kings’ houses.” So we have made this question plain to you, my beloved.",
+    "Now, by the will of God, I will tell you another story. At the time when the flood of water rose over the earth in the days of Nōhe (Noah), the great mass of waters rolled the body of Adam along. They carried it off and set it down in the middle of Ierousalēm (Jerusalem), and the muddy water covered it and buried it. When the Savior came walking in that place, teaching and saying: “If anyone serves me, my Father will honor him. Father, save me from this"
+   ]
+  },
+  {
+   "n": "8",
+   "label": "Page 8",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲛⲟⲩ :— Ⲙ ⲡⲛⲁⲩ ⲙⲉⲛ ⲛ̅ⲧⲁ ⲡⲥⲏ̅ⲣ̅· ϫⲉ ⲡⲁⲓ̈ ⲉⲣⲉ",
+      "ⲡⲧⲃⲥ̅ ⲛ̅ ⲧϥ̅ⲟⲩⲣⲏⲏⲧⲉ ⲛ̅ ⲟⲩⲛⲁⲙ· ⲟⲩⲛⲏϩ ⲉϫⲛ̅ ⲧⲁⲡⲉ",
+      "ⲛ̅ ⲁⲇⲁⲙ· ϣⲁ ⲡⲉⲓ̈ ⲙⲁ ⲡⲉ ⲡϣⲁϫⲉ· Ⲕⲁⲓ̈ ⲅⲁⲣ ⲟⲩⲛ̅",
+      "ϩⲁϩ ⲛ̅ ⲭⲣⲉⲱⲥ ⲉ ⲣⲟⲛ ⲉ ⲧⲃⲉ ⲡⲉⲓ̈ ϣⲁϫⲉ· ⲁⲗⲗⲁ",
+      "ⲙ̅ ⲡⲛⲁⲩ ⲁⲛ ⲡⲉ ⲡⲁⲓ̈· ⲉ ⲧⲃⲉ ϫⲉ ⲛⲉⲣⲉ ⲡⲁⲣⲓⲥⲧⲟⲛ",
+      "ⲙ̅ ⲡⲥⲩⲅⲅⲉⲛⲏⲥ ⲙ̅ ⲡⲁⲧϣⲉⲗⲉⲉⲧ ⲙ̅ ⲙⲉ ⲡⲉⲭⲥ̅ ⲕⲏ",
+      "ϩⲁ ⲣⲱⲛ·",
+      "Ⲉⲕϣⲁⲛⲑⲉⲱⲣⲉⲓ̈ ⲅⲁⲣ ⲕⲛⲁⲛⲁⲩ ⲉⲩⲁϣⲉ ⲛ̅ⲣⲱⲙⲉ ⲉⲩ-",
+      "ϫⲓϣⲕⲁⲕ ⲉ ⲃⲟⲗ ⲉ ⲡⲉⲭⲥ̅ ϩⲛ̅ ⲁⲙⲛ̅ⲧⲉ· ϫⲉ ⲛⲁ ⲛⲁⲛ",
+      "ⲡϫⲥ̅ ⲛⲁ ⲛⲁⲛ· Ⲕⲛⲁⲥⲱⲧⲙ̅ ⲟⲛ ⲉ ϩⲁϩ ⲛ̅ⲗⲟⲩⲗⲁⲓ̈ |",
+      "ϫⲉ ⲡϫⲥ̅ ⲙⲁ ⲧⲟⲩⲛⲉⲥ ⲧⲉⲕϭⲟⲙ· ⲛⲅ̅ ⲉⲓ̈ ⲉ ⲧⲟⲩϫⲟⲛ ⟦i⟧Fol. 8a ⲓ̅ⲉ̅⟦/i⟧",
+      "ⲡⲉⲛ ⲛⲟⲩⲧⲉ ⲡⲁⲅⲁⲑⲱⲥ· ⲁⲩⲱ ⲙ̅ ⲙⲁⲓ̈ⲣⲱⲙⲉ ⲡⲉⲭⲥ̅·",
+      "ϩⲓ̈ⲧⲙ̅ ⲡⲁϣⲁⲓ̈ ⲛ̅ ⲛⲉⲕⲙⲛ̅ⲧϣⲁⲛϩⲧⲏϥ· ⲁⲕⲥⲉⲕ ⲟⲩⲟⲡ?",
+      "ⲛⲓ̈ⲙ ϣⲁ ⲣⲟⲕ ⲙ̅ⲡⲟⲟⲩ· Ⲁⲕⲥⲱⲧⲉ ⲛ̅ ⲛⲉⲧ ϣⲟⲟⲡ ϩⲛ̅",
+      "ⲁⲙⲛ̅ⲧⲉ· ϫⲓ̈ⲛ ⲧⲁⲣⲭⲏ ⲁⲕⲥⲉⲕ ⲛ̅ⲣⲉϥⲣ̅ⲛⲟⲃⲉ ⲧⲏⲣⲟⲩ",
+      "ϣⲁ ⲣⲟⲕ ϩⲙ̅ ⲡⲟⲩⲱⲛϩ̅· Ⲟⲩⲡⲟⲣⲛⲏ ⲁⲕⲁⲁⲥ ⲙ̅ ⲡⲁⲣ̅-",
+      "ⲑⲉⲛⲟⲥ· ⲁⲕⲕⲁ ⲛⲉⲥⲛⲟⲃⲉ ⲛⲁⲥ ⲉ ⲃⲟⲗ· Ⲟⲩⲗⲓ̈ⲥⲧⲏⲥ·",
+      "ⲁⲕϫⲓ̈ⲧϥ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ· Ⲟⲩⲧⲉⲗⲱⲛⲏⲥ",
+      "ⲁⲕⲁⲁϥ ⲛ̅ ⲉⲩⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ· ⲟⲩⲇⲓ̈ⲱⲕⲧⲏⲥ· ⲁⲕⲁⲁϥ",
+      "ⲛ̅ⲁⲡⲟⲥⲧⲟⲗⲟⲥ· Ⲁⲕⲥⲱⲧⲉ ⲛ̅ ⲛⲉⲧ ⲙⲏⲣ· ⲁⲕⲧⲟⲩⲛⲟⲥ",
+      "ⲛⲉ ⲛⲧ ⲁⲩϩⲉ· Ⲁⲕⲥⲱⲟⲩϩ ⲉ ϩⲟⲩⲛ ⲛ̅ ⲛⲉ ⲛⲧⲁⲩϫⲱⲱⲣⲉ",
+      "ⲉ ⲃⲟⲗ·",
+      "Ⲁⲕⲱϣ ⲉ ⲃⲟⲗ ⲉ ⲟⲩⲟⲛ ⲛⲓ̈ⲙ ϩⲛ̅ ⲧⲉⲕⲧⲁⲡⲣⲟ̅ ⲛ̅ ⲛⲟⲩⲧⲉ·",
+      "Ϫⲉ ⲁⲙⲏⲓ̈ⲧⲛ̅ ϣⲁ ⲣⲟⲓ̈· ⲟⲩⲟⲛ ⲛⲓ̈ⲙ ⲉⲧ ϩⲟⲥⲉ· ⲁⲩⲱ ⲉⲧ",
+      "ⲟ̅ⲧⲡ̅· ⲁⲛⲟⲕ ϯⲛⲁϯ ⲙ̅ⲧⲟⲛ ⲛⲏⲧⲛ̅· Ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲟⲛ",
+      "ⲙ̅ ⲡⲟⲟⲩ· ⲁⲕⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛ̅ ⲛⲉⲕⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧ ⲟⲩ-",
+      "ⲁⲁⲃ· ⲉⲕϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲩ ϫⲉ· ⲉⲧⲉⲧⲛ̅ⲁⲁⲣⲭⲉⲓ̈ | ϫⲓⲛ ⟦i⟧Fol. 8b ⲓ̅ⲋ̅⟦/i⟧",
+      "ⲑⲓⲉⲗ̅ⲏ̅ⲙ̅· ϣⲁ ϩⲣⲁⲓ̈ ⲉ ⲡϫⲱⲕ ⲉ ⲃⲟⲗ ⲛ̅ ⲧⲟⲓⲕⲟⲩ-",
+      "ⲙⲉⲛⲏ· Ⲛⲧⲱⲧⲛ̅ ⲛⲉⲧⲟ̅ ⲙ̅ ⲙⲛ̅ⲧⲣⲉ ⲛ̅ ⲛⲉ ⲛⲧⲁ ⲛⲓ̈ⲟⲩ-",
+      "ⲇⲁⲓ̈ ⲁⲁⲩ ⲛⲁⲓ̈ ⲃⲱⲕ ϩⲱⲧ ⲧⲏⲩⲧⲛ̅· ⲛ̅ⲧⲉⲧⲛ̅ⲧⲁϣⲉⲟⲉⲓ̈ϣ",
+      "ⲛⲁⲩ ⲛ̅ ⲟⲩⲥⲱⲧⲏⲣⲓ̈ⲁ ⲛ̅ ⲕⲁ ⲛⲟⲃⲉ ⲉ ⲃⲟⲗ· Ⲙⲡⲣ̅ ⲛⲟⲩϫⲉ",
+      "ⲛ̅ ⲛ̅ⲣϥ̅ⲣ̅ⲛⲟⲃⲉ ⲛ̅ⲥⲁⲃⲟⲗ ⲙ̅ⲙⲱⲧⲛ̅· ⲁⲗⲗⲁ ϣⲟⲡⲟⲩ ⲉ",
+      "ⲣⲱⲧⲛ̅ ⲉⲩⲙⲉⲧⲁⲛⲟⲓ̈ⲁ· Ⲛ̅ⲧⲉⲗⲱⲛⲏⲥ ϯ ⲙⲉⲧⲁⲛⲟⲓⲁ",
+      "ⲛⲁⲩ· Ⲛ̅ⲡⲟⲣⲛⲏ ⲕⲁ ⲛⲉⲩⲛⲟⲃⲉ ⲛⲁⲩ ⲉ ⲃⲟⲗ·"
+     ]
+    }
+   ],
+   "ours": [
+    "hour” — at the moment the Savior said this, the toe of his right foot rested on the head of Adam. That is as far as this story goes. There is much more we could say about it, but this is not the time, because the feast of the kinsman of Christ, the true bridegroom, is before us.",
+    "If you look closely, you will see how many people cry out to Christ in Amente: “Have mercy on us, Lord, have mercy on us.” You will hear many shout: “Lord, rouse your power and come to save us. Our good God, Christ the lover of humankind, by the multitude of your mercies you have drawn every soul to yourself today. You have redeemed those who were in Amente. From the beginning you have drawn all sinners to yourself in life. A prostitute you made a virgin, and forgave her sins. A robber you took into paradise. A tax collector you made an evangelist. A persecutor you made an apostle. You have redeemed the prisoners and raised up the fallen. You have gathered in those who were scattered. You have cried out to everyone with your divine mouth: Come to me, all who are weary and burdened, and I will give you rest.”",
+    "And today you have commanded your holy apostles, saying to them: “Begin from Ierousalēm and go to the ends of the earth. You are witnesses of what the Jews did to me. Go, and preach to them the salvation of the forgiveness of sins. Do not throw the sinners out from among you, but receive them in repentance. Give repentance to the tax collectors; forgive the prostitutes their sins.”"
+   ]
+  },
+  {
+   "n": "9",
+   "label": "Page 9",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "Ⲁⲧⲉⲧⲛ̅ⲛⲁⲩ ⲟⲛ ⲙ̅ ⲡⲟⲟⲩ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ· ⲉ ⲑⲉ",
+      "ⲛ̅ⲧⲁ ⲡⲉⲭ̅ⲣ̅ⲥ̅ ⲣ̅ ϩⲟⲩⲟ ⲧⲁⲓ̈ⲟ ⲙ̅ ⲡⲉϥⲥⲩⲅⲅⲉⲛⲏⲥ· ⲡⲉ-",
+      "ⲡⲣⲟⲇⲣⲟⲙⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡϯⲥⲧⲏⲥ·",
+      "Ⲁϥϯ ⲧⲁⲓ̈ⲟ ⲛⲁϥ ϩⲛ̅ ⲧⲡⲉ· ⲁϥⲣ̅ϩⲟⲩⲉ ϯⲧⲁⲓ̈ⲟ ⲛⲁϥ ϩⲓϫⲙ̅",
+      "ⲡⲕⲁϩ· ⲁⲥϣⲱⲡⲉ ⲇⲉ ϩⲙ̅ ⲡⲧⲣⲉϥϫⲡⲟ ⲙ̅ ⲡⲉⲛϫⲥ̅ ⲓⲥ̅",
+      "ⲉϫⲙ̅ ⲡⲕⲁϩ· ϩⲙ̅ ⲡⲙⲁ ⲛ̅ ϭⲟⲓⲗⲉ ϩⲛ̅ ⲃⲏⲑⲗⲉⲉⲙ·",
+      "Ⲁ ⲡϩⲱⲧⲃ̅ ⲛ̅ ⲛ̅ϣⲏⲣⲉ ⲕⲟⲩⲓ̈ ϣⲱⲡⲉ· ϩⲓ̈ⲧⲛ̅ ⲏⲣⲱⲇⲏⲥ",
+      "ⲡⲁⲥⲉⲃⲏⲥ· Ⲗⲟⲓ̈ⲡⲟⲛ ⲛ̅ ⲧⲉⲣⲉ ⲡⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ⲅⲁ-",
+      "ⲃⲣⲓ̈ⲏⲗ ⲧⲟⲩⲛⲟⲉⲓⲁⲧϥ̅ ⲛ̅ ⲓⲱⲥⲏⲫ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲟⲩⲣⲁⲥⲟⲩ·",
+      "⟦i⟧Fol. 9a ⲓ̅ⲍ̅⟦/i⟧ ⲁϥϫⲓ ⲙ̅ ⲡϣⲏⲣⲉ ϣⲏⲙ ⲓⲥ̅ ⲙⲛ̅ ⲧⲉϥⲙⲁⲁⲩ· | Ⲁⲩⲃⲱⲕ",
+      "ⲉ ϩⲣⲁⲓ̈ ⲉ ⲕⲏⲙⲉ· ⲉⲓⲧⲁ ⲛ̅ ⲧⲉⲣⲉ ⲉⲗⲩⲥⲁⲃⲉⲧ ϫⲓ̈ ⲛ̅",
+      "ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ϩⲛ̅ ⲟⲩϣⲧⲟⲣⲧⲣ̅· ⲁⲥⲡⲱⲧ ⲛⲙ̅ⲙⲁϥ ⲉ ⲧⲉⲣⲏ-",
+      "ⲙⲟⲥ· Ⲗⲟⲓ̈ⲡⲟⲛ ⲛ̅ ⲧⲉⲣⲉ ⲛ̅ⲇⲩⲙⲓ̈ⲟⲥ ⲛ̅ ⲏⲣⲱⲇⲏⲥ ⲡⲱⲧ",
+      "ϩⲓ̈ ⲡⲁϩⲟⲩ ⲙ̅ⲙⲟⲥ ⲙⲛ̅ ⲡⲉⲥϣⲏⲣⲉ ⲉ ⲧⲣⲉ ⲩϩⲱⲧⲃ̅ ⲙ̅-",
+      "ⲙⲟϥ· ⲁⲥⲕⲧⲉ ⲉⲓ̈ⲁⲧⲥ̅· ⲁⲥⲛⲁⲩ ⲉ ⲣⲟⲟⲩ· ϫⲉ ⲁⲩϩⲱⲛ",
+      "ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲥ· ⲛ̅ⲧⲟⲥ ⲇⲉ ⲙⲛ̅ ⲡⲉⲥϣⲏⲣⲉ ⲁⲥⲡⲱϩ ⲉ",
+      "ⲧⲡⲉⲧⲣⲁ ⲙ̅ ⲡⲧⲟⲟⲩ· ⲁⲥⲱϣ ⲉ ⲃⲟⲗ· ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ",
+      "ⲧⲡⲉⲧⲣⲁ· ϣⲱⲡ ⲙ̅ⲙⲟⲓ̈ ⲉⲣⲟ̅· ⲙⲛ̅ ⲡⲁ ϣⲏⲣⲉ· ϩⲛ̅",
+      "ⲧⲉⲩⲛⲟⲩ ⲇⲉ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲁ ⲧⲡⲉⲧⲣⲁ ⲟⲩⲱⲛ ⲛ̅",
+      "ⲣⲱⲥ· ⲁⲥⲡⲱϩ ⲁⲥϣⲟⲡⲟⲩ ⲉ ⲣⲟⲥ· ⲁⲥϣⲱⲡⲉ ⲛⲁⲥ",
+      "ⲛ̅ ⲟⲩⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ ⲉϥⲥϭⲣⲁϩⲧ̅ ⲙⲛ̅ ⲟⲩⲙⲁ ⲉϥⲉ-",
+      "ⲥⲩⲭⲁⲍⲉ·",
+      "Ⲙ̅ ⲡⲛⲁⲩ ⲉϣⲁⲣⲉ ⲧⲉⲭⲣⲓ̈ⲁ ϣⲱⲡⲉ· ⲛ̅ⲥⲃⲱⲕ ⲉ ⲡ ⲙⲁ·",
+      "ⲛ̅ ⲧⲡⲉⲧⲣⲁ ϣⲁⲥⲟⲩⲱⲛ ⲛⲁⲩ ⲙⲁⲩⲁⲁⲥ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ",
+      "ⲛⲥ̅ϣⲱⲧⲙ̅· ϩⲓ̈ⲧⲛ̅ ⲧⲉ ⲡⲣⲟ̅ⲛⲓ̈ⲁ ⲙ̅ ⲡⲛⲟⲩⲧⲉ· ⲛⲉ ⲟⲩⲙⲁ",
+      "ⲡⲉ ⲉϥⲟⲩⲁⲥϣ̅ ⲉ ⲃⲟⲗ· ϩⲓ̈ⲧⲛ̅ ⲧⲉⲩϭⲓⲛⲃⲱⲕ ⲉ ⲃⲟⲗ·",
+      "ⲙⲛ̅ ⲧⲉⲩϭⲓⲛⲃⲱⲕ ⲉϩⲟⲩⲛ· Ⲁⲩⲱ ⲉⲩϣⲁⲛⲁⲓ̈ⲧⲉⲓ ⲛ̅ ⲧⲉ-",
+      "ⲩⲭⲣⲓ̈ⲁ ϣⲁⲩϭⲛ̅ⲧⲥ̅· Ⲉϣⲱⲡⲉ ⲇⲉ ⲉ ϩⲉⲛϣϫⲉ ⲛⲉ ⲏ ϩⲉⲛⲉ-",
+      "⟦i⟧Fol. 9b ⲓ̅ⲏ̅⟦/i⟧ ⲃⲓ̈ⲱ ϩⲟⲟⲩⲧ ⲛ̅ⲉ· ⲛ̅ ⲧⲉⲓ̈ ϩⲉ ϣⲁⲩ|ⲃⲱⲕ ⲉ ϩⲟⲩⲛ· ⲁⲩⲱ",
+      "ϣⲁⲣⲉ ⲡⲣⲟ̅ ⲙ̅ ⲡⲕⲁⲧⲁⲕⲓ̈ⲟⲛ ⲟⲩⲱⲛ ⲙⲁⲩⲁⲁϥ· ⲛϥ̅-",
+      "ϣⲱⲧⲙ̅ ⲙⲁⲩⲁⲁϥ· Ⲉϣⲱⲡⲉ ⲙⲉⲛ ⲛⲉϩⲟⲟⲩ ⲙ̅ ⲡϣⲱⲙ",
+      "ⲛⲉ· ϣⲁⲣⲉ ⲟⲩⲁⲏⲣ ⲉϥⲏⲏⲃ· ϣⲱⲡⲉ ⲛⲁⲩ ⲉ ⲧⲙ̅ ⲧⲣⲉ",
+      "ⲕⲁⲩⲙⲁ ⲉⲛⲱⲭⲗⲉⲓ ⲛⲁⲩ· Ⲉϣⲱⲡⲉ ⲛⲉϩⲟⲟⲩ ⲛ̅ⲧⲉ ⲡⲣⲱ",
+      "ⲛⲉ· ϣⲁⲣⲉ ⲡⲁⲏⲣ ϣⲱⲡⲉ ⲉϥϩⲏⲙ ⲉ ⲧⲙ̅ ⲧⲣⲉ ⲡⲁⲣⲟϣ"
+     ]
+    }
+   ],
+   "ours": [
+    "You have seen too, my beloved, how Christ honored his kinsman, the holy Forerunner Iōhannēs the Baptist, all the more. He gave him honor in heaven, and gave him greater honor still on earth.",
+    "When our Lord Iēsous was born on earth, in the inn in Bēthleem (Bethlehem), the killing of the little children took place under Ērōdēs the godless. When the archangel Gabriēl (Gabriel) warned Iōsēph in a dream, he took the child Iēsous and his mother and they went down to Kēme (Egypt). Then Elysabet took Iōhannēs in alarm and fled with him into the desert. When Ērōdēs’s officers ran after her and her son to kill him, she looked up and saw that they had come close to her. She and her son came to the rock of the mountain, and she cried out: “Rock, take me in, with my son!” At that very hour the rock opened its mouth. She reached it, and it took her in, and it became for her a quiet monastery, a place for prayer and silence.",
+    "When there was need for them to go out to any place, the rock would open by itself for them, and afterward close again, by the providence of God. It was a place made wide for their going out and their coming in. When they asked for what they needed, they found it. If it was a woman or a man who was poor, they went in the same way: the door of the dwelling opened by itself, and closed by itself. If it was the days of summer, a cool breeze came to them, so that the heat did not trouble them. If it was the days of winter, the air became warm, so that the cold"
+   ]
+  },
+  {
+   "n": "10",
+   "label": "Page 10",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϯϩⲓ̈ⲥⲉ ⲛⲁⲩ· Ⲧⲁⲓ̈ ⲧⲉ ⲑⲉ ⲉⲛⲉⲩϣⲟⲟⲡ· ⲙⲛ̅ ⲛⲉⲑⲩⲣⲓⲟⲛ",
+      "ⲛ̅ ⲁⲅⲣⲓ̈ⲟⲛ· ⲉⲩⲟ̅ ⲛϩ̅ⲛⲙⲉⲣⲟⲥ ⲉ ϩⲟⲩⲛ ⲉ ⲣⲟⲟⲩ ϣⲁ",
+      "ⲡⲉϩⲟⲟⲩ ⲙ̅ ⲡⲟⲩⲱⲛϩ̅ ⲉ ⲃⲟⲗ ⲙ̅ ⲡϩⲁⲅⲓ̈ⲟⲥ ⲓⲱϩⲁⲛⲛⲏⲥ·",
+      "ϩⲓϫⲙ̅ ⲡⲉⲓ̈ⲟⲣⲇⲁⲛⲏⲥ·",
+      "Ⲗⲟⲓⲡⲟⲛ ⲙⲁⲣⲛ̅ ⲕⲧⲟⲛ ⲛ̅ⲧⲛ̅ϫⲱ ⲉ ⲣⲱⲧⲛ̅ ⲛ̅ ϩⲉⲛⲁⲡⲟⲙⲉ-",
+      "ⲣⲟⲩⲥ ϩⲛ̅ ⲛ̅ⲧⲁⲓ̈ⲟ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲙ̅",
+      "ⲡⲉϥⲙⲉⲣⲓⲧ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· ⲕⲁⲧⲁ ⲛⲉ ⲉⲛⲧ ⲁⲛϩⲉ ⲉ ⲣⲟⲟⲩ",
+      "ϩⲛ̅ ⲛ̅ϫⲱⲱⲙⲉ ⲛ̅ⲁⲣⲭⲁⲓ̈ⲟⲛ· ⲛⲁⲓ̈ ⲛ̅ⲧⲁ ⲛⲉⲛⲉⲓⲟⲟⲧⲉ",
+      "ⲛ̅ⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲥⲁϩⲟⲩ ⲁⲩⲕⲁⲁⲩ ϩⲛ̅ ⲧⲃⲓ̈ⲃⲗⲓ̈ⲟⲑⲩⲕⲏ ⲛ̅",
+      "ⲑⲁⲅⲓ̈ⲁ ⲙ̅ ⲡⲟⲗⲓⲥ· ⲑⲓⲉⲗⲏ̅ⲙ̅· Ⲁⲥϣⲱⲡⲉ ⲙ̅ⲙⲟⲓ̈ ⲉⲓ-",
+      "ϣⲟⲟⲡ ϩⲛ̅ ⲑⲓⲉⲗⲏ̅ⲙ̅· ⲁⲩⲱ ⲛⲉⲓ̈ⲟⲩⲏⲏϩ· ϩⲛ̅ ⲟⲩⲉⲕⲕⲗⲏ-",
+      "ⲥⲓ̈ⲁ· ⲉⲣⲉ ⲟⲩϩⲗ̅ⲗⲟ̅ ⲙ̅ ⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ ⲙ̅ ⲙⲁⲓ̈ | ⲛⲟⲩⲧⲉ ⟦i⟧Fol. 10a ⲓ̅ⲑ̅⟦/i⟧",
+      "ϣⲟⲟⲡ ⲛ̅ ϩⲏⲧⲥ̅ ⲉϥⲇⲓ̈ⲟⲓ̈ⲕⲏ ⲙ̅ⲙⲟⲥ· ⲛⲉⲓ̈ϣⲟⲟⲡ ⲡⲉ ϩⲙ̅",
+      "ⲡⲙⲁ ⲉⲧ ⲙ̅ⲙⲁⲩ· ϣⲁⲛⲧⲁⲣ̅ ⲡϣⲁ ⲛ̅ ⲧⲁⲛⲁⲥⲧⲁⲥⲓⲥ ⲙ̅",
+      "ⲡⲉⲛ ϫⲟⲉⲓ̈ⲥ ⲓⲥ̅ ⲡⲉⲭⲥ̅· ⲙⲛ̅ ⲡϣⲁ ⲙ̅ ⲡⲉⲥ⳨ⲟ̅ⲥ̅ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ·",
+      "Ⲁⲛⲟⲕ ⲇⲉ ⲛⲉⲓ̈ⲙⲟⲩϣⲧ̅ ϩⲛ̅ ⲛ̅ϫⲱⲱⲙⲉ· ⲁⲩⲱ ⲉⲓⲥⲟⲗⲥⲗ̅",
+      "ⲙ̅ⲙⲟⲓ̈· ⲁⲓ̈ϩⲉ ⲉⲩⲕⲟⲩⲓ̈ ⲛ̅ϫⲱⲱⲙⲉ ⲛ̅ ⲁⲣⲭⲁⲓ̈ⲟⲛ ⲉⲁ ⲛ̅",
+      "ⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲥⲁϩϥ̅· ⲛ̅ ⲧⲉⲓ̈ ϩⲉ ϫⲉ ⲁⲥϣⲱⲡⲉ ⲙ̅ⲙⲟⲛ",
+      "ⲁⲛⲟⲛ ⲛ̅ⲁⲡⲟⲥⲧⲟ̅ⲗⲟⲥ ⲉⲛⲥⲟⲟⲩϩ· ⲉ ϩⲟⲩⲛ ⲙⲛ̅ ⲡⲉⲛ-",
+      "ⲥⲏ̅ⲣ̅· ϩⲓ̈ϫⲙ̅ ⲡⲧⲟⲟⲩ ⲛ̅ ⲛ̅ϫⲟⲉⲓ̈ⲧ· ⲙⲛ̅ⲛ̅ⲥⲁ ⲧⲣⲉ ϥ̅ⲧⲱⲟⲩⲛ",
+      "ⲉ ⲃⲟⲗ ϩⲛ̅ ⲛⲉⲧ ⲙⲟⲟⲩⲧ· ⲁⲩⲱ ⲛⲉϥϣⲁϫⲉ ⲛⲙ̅ⲙⲁⲛ",
+      "ⲉϥϩⲱⲛ ⲉ ⲧⲟⲟⲧⲛ̅· Ϫⲉ ⲃⲱⲕ ⲉ ⲃⲟⲗ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ",
+      "ⲧⲏⲣϥ̅ ⲛ̅ⲧⲉⲧⲛ̅ⲧⲁϣⲉⲟⲉⲓ̈ϣ ⲛⲁⲩ ⲙ̅ ⲡⲉⲩⲁⲅⲅⲉⲗⲓ̈ⲟⲛ ⲛ̅",
+      "ⲧⲙⲛ̅ⲧⲉⲣⲟ :—",
+      "Ⲁϥϣⲁϫⲉ ⲛⲙ̅ⲙⲁⲛ ⲉ ⲧⲃⲉ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡϯⲥⲧⲏⲥ·",
+      "ⲙⲛ̅ ⲛ̅ⲧⲁⲓ̈ⲟ ⲛ̅ⲧ ⲁϥⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲛⲁϥ ϩⲛ̅ ⲙ̅",
+      "ⲡⲏⲩⲉ ⁛— Ⲁⲛⲟⲛ ⲇⲉ ⲡⲉϫⲁⲛ ⲛⲁϥ ϫⲉ ⲟⲩⲡⲉⲧⲉϣϣⲉ",
+      "ⲉ ⲣⲟⲛ ⲡⲉ· ⲉ ⲧⲣ ⲛⲉⲓ̈ⲙⲉ ⲕⲁⲗⲱⲥ ⲉ ⲧⲃⲉ ⲡⲉⲕⲙⲉⲣⲓ̈ⲧ·",
+      "ⲁⲩⲱ ⲡⲉⲕⲥⲩⲅⲅⲉⲛⲏⲥ | ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· ⲉ ⲃⲟⲗ ϫⲉ ⲁⲕⲣ̅ ⟦i⟧Fol. 10b ⲕ̅⟦/i⟧",
+      "ⲙⲛ̅ⲧⲣⲉ ⲛⲁⲛ ϫⲉ ϯⲛⲁⲭⲁⲣⲓⲍⲉ ⲛⲁϥ ⲛ̅ ⲧⲙⲉϩ ϣⲟⲙⲧⲉ",
+      "ⲙ̅ ⲡⲉ· ⲛ̅ⲇⲱⲣⲉⲁⲥϯⲕⲟⲛ· ⲙⲛ̅ ⲛ̅ⲁⲅⲁⲑⲟⲛ ⲉⲧ ϣⲟⲟⲡ",
+      "ϩⲣⲁⲓ̈ ⲛ̅ ϩⲏⲧⲥ̅· ⲉ ⲡⲙⲁ ⲙ̅ ⲡⲉⲥⲛⲟϥ ⲛ̅ⲧ ⲁϥⲡⲁϩⲧϥ̅",
+      "ⲉ ⲃⲟⲗ ⲉ ⲧⲃⲏⲏⲧ· Ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲉⲛϫⲟⲉⲓ̈ⲥ ⲙⲁⲧⲁⲙⲟⲛ"
+     ]
+    }
+   ],
+   "ours": [
+    "did not trouble them. This is how they lived, and the wild animals lived beside them, sharing with them, until the day the holy Iōhannēs was revealed at the Iordanēs (Jordan).",
+    "Now let us turn and tell you a few of the honors God granted to his beloved Iōhannēs, from what we have found in the ancient books. These are what our fathers the apostles wrote down and placed in the library of the holy city, Ierousalēm. It happened that I was in Ierousalēm, staying in a church where a holy old man, a God-loving elder, was in charge. I stayed in that place until the feast of the resurrection of our Lord Iēsous Christ and the feast of the holy Cross. I was searching in the books and refreshing myself, and I found a small, ancient book which the apostles had written, in this way:",
+    "“It happened that we, the apostles, were gathered with our Savior on the Mount of Olives, after he had risen from the dead. He was speaking with us and giving us his commands: ‘Go out into the whole world and preach the gospel of the kingdom to them.’ He spoke with us about Iōhannēs the Baptist and the honors he had granted him in the heavens. We said to him: ‘We need to know well about your beloved and your kinsman Iōhannēs, because you told us that you would give him the third heaven, as a gift, with the good things in it, in return for his blood, which he poured out for your sake. So now, our Lord, tell us"
+   ]
+  },
+  {
+   "n": "11",
+   "label": "Page 11",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲉ ⲧⲃⲏⲏⲧϥ̅ ϩⲛ̅ ⲟⲩⲱⲣϫ̅· ⲁⲩⲱ ⲛⲅ̅ ⲧⲥⲁⲃⲟⲛ ⲉ ⲧⲡⲉ ⲉⲧ",
+      "ⲙ̅ⲙⲁⲩ ⲧⲁⲓ̈ ⲛ̅ⲧ ⲁⲕⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟⲥ ⲛ̅ ⲓⲱϩⲁⲛⲛⲏⲥ",
+      "ⲡⲉⲕⲙⲉⲣⲓ̈ⲧ· ⲙⲛ̅ ⲛⲁⲅⲁⲑⲟⲛ ⲛ̅ⲧ ⲁⲕⲥⲃ̅ⲧⲱⲧⲟⲩ ⲛ̅ ϩⲏⲧⲥ̅·",
+      "ⲁⲩⲱ ⲛⲅ̅ ⲧⲥⲁⲃⲟⲛ ⲉ ⲣⲟϥ· ⲛ̅ⲧⲟϥ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲉ ⲧⲃⲉ ϫⲉ",
+      "ⲁⲕϫⲟⲟⲥ ⲛⲁⲛ· ϫⲉ ⲙⲛ̅ ⲟⲩⲟⲛ ϩⲛ̅ ⲙ̅ ⲡⲏⲩⲉ· ⲧⲛ̅ⲧⲱⲛ",
+      "ⲉ ⲣⲟϥ ϩⲙ̅ ⲡⲉⲟⲟⲩ· ⲙⲛ̅ ⲡⲧⲁⲓ̈ⲟ ⲛ̅ⲧⲁ ⲡⲁ ⲉⲓ̈ⲱⲧ",
+      "ⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟϥ ⲛⲁϥ·",
+      "Ⲛⲧⲉⲩⲛⲟⲩ ⲇⲉ ⲉⲧ ⲙ̅ⲙⲁⲩ· ⲁ ⲡⲉⲛⲥ̅ⲏ̅ⲣ̅ ⲕⲉⲗⲉⲩⲉ· ⲁϥ-",
+      "ⲉⲓ̈ⲛⲉ ⲉ ⲡⲉⲥⲏⲧ ⲛ̅ ⲟⲩⲕⲗⲟⲟⲗⲉ ⲛ̅ ⲟⲩⲟⲉⲓ̈ⲛ· Ⲁϥⲁⲗⲉ",
+      "ⲉ ϫⲱⲛ ⟦i⟧(?)⟦/i⟧ ⲁⲩⲱ ⲁϥⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛⲁⲛ ⲁⲛⲟⲛ ⲛ̅ⲁⲡⲟⲥ-",
+      "ⲧⲟⲗⲟⲥ ⲁⲛⲁⲗⲉ ⲛⲙ̅ⲙⲁϥ ⲉ ⲧⲉⲕⲗⲟⲟⲗⲉ· ⲁϥⲉⲛⲧⲛ̅ ⲉ",
+      "ϩⲣⲁⲓ̈ ⲉ ⲧϣⲟⲣⲡ̅ ⲙ̅ ⲡⲉ· ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲧⲙⲉϩ ⲥⲛ̅ⲧⲉ :—",
+      "Ⲉⲓⲧⲁ ⲁϥϫⲱⲱⲃⲉ ⲛ̅ ⲧⲙⲉϩ ϣⲟⲙⲧⲉ ⲙ̅ ⲡⲉ· ⲙ̅ⲡ ⲉϥⲕⲁⲁⲛ",
+      "ⲉ ⲃⲱⲕ ⲉ ϩⲟⲩⲛ· ⲉ ⲣⲟⲥ· ⲁⲗⲗⲁ ⲁϥϥⲓ̈ⲧⲛ̅ ⲉ ⲧⲙⲉϩ",
+      "⟦i⟧Fol. 11a ⲕ̅ⲁ̅⟦/i⟧ ϥⲧⲟⲉ ⲙ̅ ⲡⲉ· ⲙⲛ̅ ⲧⲙⲉϩ | ϯⲉ· ⲉⲓⲧⲁ ⲧⲙⲉϩ ⲥⲟ̅ ⲙⲛ̅",
+      "ⲧⲙⲉϩ ⲥⲁϣϥⲉ· ⲁⲩⲱ ⲙⲛ̅ ⲉϥⲕⲁⲁⲛ ⲉ ⲃⲱⲕ ⲉ ϩⲟⲩⲛ·",
+      "ⲙⲛ̅ⲛ̅ⲥⲁ ⲧⲣϥ̅ⲧⲁⲙⲟⲛ ⲉ ⲛⲁⲓ̈ ⲧⲏⲣⲟⲩ· Ⲡⲁⲗⲓⲛ ⲟⲛ ⲁϥ-",
+      "ⲉⲛⲧⲛ̅ ⲉ ϩⲟⲩⲛ ⲉ ⲧⲙϩ̅ ϣⲟⲙⲧⲉ ⲙ̅ⲡⲉ· ⲁⲛⲣ̅ ϣⲡⲏⲣⲉ ⲙ̅",
+      "ⲡⲉⲥⲥⲁ· ⲙⲛ̅ ⲧⲉⲥⲉⲩⲡⲟⲣⲓ̈ⲁ ⲙⲛ̅ ⲡⲉⲥⲛⲟϭ ⲛ ⲉⲟⲟⲩ·",
+      "Ⲁⲩⲱ ⲁⲛⲛⲁⲩ ⲉ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡϯⲥⲧⲏⲥ ⲙⲛ̅ ⲍⲁⲭⲁ-",
+      "ⲣⲓ̈ⲁⲥ ⲡⲉϥⲉⲓⲱⲧ ⲙⲛ̅ ⲉⲗⲩⲥⲁⲃⲉⲧ ⲧⲉϥⲙⲁⲁⲩ· ⲉⲩⲥⲧⲟ-",
+      "ⲗⲓ̈ⲍⲉ ϩⲛ̅ ⲟⲩⲛⲟϭ ⲛ̅ ⲉⲟⲟⲩ· ⲉⲩⲫⲟⲣⲉⲓ̈ ⲛ̅ ϩⲉⲛⲱⲛⲉ·",
+      "ⲙ̅ ⲙⲉ ⲛ̅ⲕⲓ̈ⲕⲁⲥ ⲙⲛ̅ ϩⲉⲛⲱⲛⲉ ⲛ̅ⲁⲩⲁⲁⲛ ⲁⲩⲁⲁⲛ· ⲁ",
+      "ⲡⲉⲛⲥ̅ⲏ̅ⲣ̅ ⲧⲣⲉ ⲛⲁϩⲉ ⲣⲁⲧⲛ̅ ⲙ̅ⲡ ⲙ̅ⲧⲟ ⲉ ⲃⲟⲗ ⲛ̅ ⲓ̈ⲱϩⲁⲛ-",
+      "ⲛⲏⲥ· ⲓⲱϩⲁⲛⲛⲏⲥ ⲙⲉⲛ ⲁϥⲧⲣⲉ ϥⲁϩⲉ ⲣⲁⲧϥ̅ ϩⲛ̅ ⲧⲉⲛ-",
+      "ⲙⲏⲏⲧⲉ· ⲍⲁⲭⲁⲣⲓⲁⲥ ϩⲱⲱϥ ϩⲛ̅ ⲧⲉϥⲟⲩⲛⲁⲙ·",
+      "Ⲉⲗⲩⲥⲁⲃⲉⲧ ⲧⲉϥⲙⲁⲁⲩ ϩⲛ̅ ⲧⲉϥϩⲃⲟⲩⲣ· Ⲁⲛⲟⲛ ⲇⲉ",
+      "ϩⲱⲱⲛ ⲛⲁⲡⲟ̅ⲥⲧⲟⲗⲟⲥ· ⲁϥⲧⲣⲉ ⲛⲁϩⲉ ⲣⲁⲧⲛ̅ ⲕⲁⲧⲁ",
+      "ⲟⲣⲇⲓ̈ⲛⲟⲛ· ϫⲓ̈ⲛ ⲡⲉⲛ ⲉⲓⲱⲧ ⲡⲉⲧⲣⲟⲥ ϣⲁ ⲙⲁⲑ-",
+      "ⲑⲓ̈ⲁⲥ· ⲁϥⲙⲟⲟϣⲉ ϩⲓ̈ ⲑⲏ ⲙ̅ⲙⲟⲛ· ⲛ̅ϭⲓ ⲡⲉⲛⲥⲏ̅ⲣ̅·",
+      "ⲁϥⲧⲥⲁⲃⲟⲛ ⲉ ⲧⲡⲉ ⲧⲏⲣⲥ̅· ⲁϥⲧⲥⲁⲃⲟⲛ ⲉⲛⲁⲅⲁⲑⲟⲛ",
+      "⟦i⟧Fol. 11b ⲕ̅ⲃ̅⟦/i⟧ ⲙⲛ̅ ⲛ̅ⲁⲡⲟⲗⲁⲩⲥⲓ̈ⲥ· ⲉⲧ | ⲥⲃ̅ⲧⲱⲧ ϩⲣⲁⲓ̈ ⲛ̅ ϩⲏⲧⲥ̅· ⲛⲁⲓ̈",
+      "ⲛ̅ⲧ ⲁϥⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟⲟⲩ· ⲛ̅ ⲇⲱⲣⲉⲁⲥϯⲕⲟⲛ ⲙ̅ ⲡⲉϥ-",
+      "ⲙⲉⲣⲓⲧ· ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· ϫⲉ ϥⲛⲁⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲛ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "about it plainly, and show us that heaven, which you have given to your beloved Iōhannēs, and the good things you have prepared in it. And show us him, Iōhannēs, since you told us that no one in the heavens is equal to him in the glory and the honor my Father has given him.’",
+    "“At that very hour our Savior gave a command and brought down a cloud of light. He climbed onto it, and told us apostles to climb on with him. He took us up to the first heaven, and then the second. Then he passed by the third heaven; he did not let us go into it, but took us to the fourth heaven and the fifth, then the sixth and the seventh, and he did not let us go in, after he had shown us all these things. Then he took us into the third heaven, and we marveled at its beauty, its abundance and its great glory.",
+    "“And we saw Iōhannēs the Baptist with Zacharias his father and Elysabet his mother, robed in great glory, wearing true stones and precious stones of every kind. Our Savior had us stand before Iōhannēs. Iōhannēs he had stand in the middle; Zacharias at his right; Elysabet his mother at his left. And us, the apostles, he had stand in order, from our father Petros (Peter) to Matthias. Our Savior walked about with us. He showed us the whole heaven, and the good things and the delights prepared in it, which he has given as a gift to his beloved Iōhannēs, so that Iōhannēs may grant them to"
+   ]
+  },
+  {
+   "n": "12",
+   "label": "Page 12",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲟⲩⲟⲛ ⲛⲓ̈ⲙ ⲉⲧ ⲛⲁⲣ̅ ⲡⲙⲉⲉⲩⲉ· ⲛ̅ ⲓⲱϩⲁⲛⲛⲏⲥ ϩⲓ̈ϫⲙ̅",
+      "ⲡⲕⲁϩ· ϫⲉ ⲛ̅ⲧⲟϥ ⲡⲉ ⲡϥ̅ⲥⲩⲅⲅⲉⲛⲏⲥ· ⲁⲩⲱ ⲡⲉϥϫⲁⲩ",
+      "ⲙⲟⲉⲓⲧ·",
+      "Ϯⲱⲣⲕ̅ ⲛⲏⲧⲛ̅ ⲁⲛⲟⲕ ⲓ̈ⲁⲕⲕⲱⲃⲟⲥ ⲡⲥⲟⲛ ⲙ̅ ⲡϫⲥ̅· ⲡⲉⲧ",
+      "ϩⲓ̈ⲥⲧⲟⲣⲓⲍⲉ ⲛ̅ ⲛⲁⲓ̈· ϫⲉ ⲛ̅ ϯⲛⲁϩⲉⲡ ⲗⲁⲁⲩ ⲁⲛ ⲉ ⲣⲱⲧⲛ̅·",
+      "ϩⲛ̅ ⲛ̅ⲁⲅⲁⲑⲟⲛ ⲛ̅ⲧ ⲁⲓ̈ⲛⲁⲩ ⲉ ⲣⲟⲟⲩ ⲙⲛ̅ ⲛⲁⲡⲟⲗⲁⲩⲥⲓⲥ",
+      "ⲉⲧ ⲥⲃ̅ⲧⲱⲧ ϩⲛ̅ ⲧⲙϩ̅ ϣⲟⲙⲧⲉ ⲙ̅ ⲡⲉ· Ⲛⲁⲓ̈ ⲛ̅ⲧⲁ",
+      "ⲡⲛⲟⲩⲧⲉ ⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲙ̅ ⲡϩⲁⲅⲓ̈ⲟⲥ ⲓⲱϩⲁⲛⲛⲏⲥ·",
+      "ϫⲉ ϥⲛⲁⲧⲁⲁⲩ ⲛ̅ ⲟⲩⲟⲛ ⲛⲓ̈ⲙ· ⲉⲧ ⲛⲁⲣ̅ ⲡⲉϥⲙⲉⲉⲩⲉ",
+      "ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ· Ⲉⲓⲧⲁ ⲛⲉⲣⲉ ⲡⲁⲩⲗⲟⲥ ⲙⲛ̅ ⲗⲟⲩⲕⲁⲥ·",
+      "ⲁⲩⲱ ⲡⲕⲉ ⲙⲁⲣⲕⲟⲥ ⲛⲙ̅ⲙⲁⲛ ⲡⲉ· Ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲁ ⲡⲥⲏ̅ⲣ̅",
+      "ⲛ̅ ⲁⲅⲁⲑⲱⲥ ⲙⲟⲩⲧⲉ ⲉ ⲡⲥⲁϣϥ̅ ⲛ̅ⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ϫⲓⲛ",
+      "ⲙⲓ̈ⲭⲁⲏⲗ ⲡⲛⲟϭ ⲛ̅ ⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ· ⲁⲩⲱ ⲡⲁⲣⲭⲏ-",
+      "ⲥⲧⲣⲁϯⲅⲟⲥ ⲛ̅ ⲧϭⲟⲙ ⲛⲙ̅ ⲡⲏⲩⲉ· ϣⲁ ⲥⲉⲇⲉ-",
+      "ⲕⲓ̈ⲏⲗ· ⲁⲩⲱ ⲁϥⲙⲟⲩⲧⲉ ⲉ ⲣⲟⲛ ⲛ̅ⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲕⲁⲧⲁ",
+      "ⲟⲣⲇⲓ̈ⲛⲟⲛ· Ⲁⲩⲱ ⲕⲁⲧⲁ ⲡⲉⲛⲣⲁⲛ ϫⲓ̈ⲛ ⲡⲉⲛ ⲉⲓ̈|ⲱⲧ ⟦i⟧Fol. 12a ⲕ̅ⲅ̅⟦/i⟧",
+      "ⲡⲉⲧⲣⲟⲥ ⲡⲛⲟϭ ⲛ̅ ⲁⲡⲟⲥⲧⲟⲗⲟⲥ ϣⲁ ⲙⲁⲣⲕⲟⲥ ⲡⲉⲩⲁⲅ-",
+      "ⲅⲉⲗⲓⲥⲧⲏⲥ· Ⲁⲩⲱ ⲡⲉϫⲁϥ ⲛⲁⲛ ϫⲉ ⲛ̅ⲧⲱⲧⲛ̅ ⲱ̅ ⲛⲁ",
+      "ⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ⲁⲩⲱ ⲛⲁ ⲗⲩⲧⲟⲩⲣⲅⲟⲥ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ⲙⲛ̅ ⲛⲁ ⲁⲡⲟⲥⲧⲟⲗⲟⲥ· ⲛ̅ⲧⲱⲧⲛ̅ ⲛⲉⲧⲟ̅ ⲙ̅ ⲙⲛ̅ⲧ̅ⲣⲉ ⲛ̅",
+      "ⲧⲁ ϭⲓⲛϫⲡⲟ ⲙⲛ̅ ⲛⲁⲙⲟⲕϩⲥ̅· ⲁⲩⲱ ⲧⲁ ϭⲓⲛⲥ⳨ⲟ̅ⲩ̅",
+      "ⲙ̅ⲙⲟⲓ̈·",
+      "Ⲛ̅ ⲧⲉⲓ̈ ϩⲉ ⲟⲛ ϯϯ ⲛⲏⲧⲛ̅ ⲛ̅ⲟⲩⲙⲛ̅ⲧⲛ̅ⲧⲣⲉ· ⲉⲓⲥ ϩⲏⲏⲧⲉ",
+      "ϯϯ ⲛ̅ ⲧⲙⲉϩ ϣⲟⲙⲧⲉ ⲙ̅ⲡⲉ· ⲛ̅ ⲇⲱⲣⲉⲁⲥϯⲕⲟⲛ ⲛ̅",
+      "ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡϯⲥⲧⲏⲥ· ⲁⲩⲱ ⲡⲁ ϣⲃⲏⲣ ⲁⲩⲱ ⲡⲁ",
+      "ⲥⲩⲅⲅⲉⲛⲏⲥ· Ⲗⲟⲓⲡⲟⲛ ⲟⲛ ⲧⲁϣⲉⲟⲉⲓ̈ϣ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ",
+      "ⲧⲏⲣϥ̅ ϫⲉ ⲗⲁⲁⲩ ⲛ̅ ⲣⲱⲙⲉ ⲛⲓ̈ⲙ ⲉⲧ ⲛⲁⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲙ̅",
+      "ⲡⲁⲓ̈ ⲙⲉⲣⲓ̈ⲧ ⲓⲱϩⲁⲛⲛⲏⲥ ϩⲓϫⲙ̅ ⲡⲕⲁϩ· Ⲉⲓ̈ⲧⲉ ϩⲛ̅ ⲟⲩ-",
+      "ⲡⲣⲟⲥⲫⲟⲣⲁ· ⲉⲓⲧⲉ ⲟⲩⲁⲅⲁⲡⲏ ⲉⲓⲧⲉ ⲟⲩⲙⲛ̅ⲧⲛⲁ ⲉⲧ",
+      "ⲟⲩⲛⲁⲧⲁⲁⲩ ⲛ̅ ⲛ̅ϩⲏⲕⲉ· ⲏ ⲉ ⲡⲉϥⲧⲟⲡⲟⲥ ϩⲙ̅ ⲡⲉϥⲣⲁⲛ",
+      "ⲏ ⲡⲉⲧ ⲛⲁⲥϩⲁⲓ ⲙ̅ ⲡϫⲱⲱⲙⲉ· ⲙ̅ ⲡⲉⲕⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ⲛϥ̅ⲧⲁⲁϥ ⲉ ϩⲟⲩⲛ ⲉ ⲧⲉⲕⲕⲗⲏⲥⲓⲁ· Ⲏ ⲡⲉⲧ ⲛⲁ",
+      "ϩⲱⲃⲥ̅ ⲛ̅ ⲧⲉⲧⲣⲁⲡⲉⲍⲁ ⲙ̅ ⲡⲉⲕⲧⲟⲡⲟⲥ ϩⲛ̅ ϩⲉⲛⲉⲛⲧⲏ|ⲙⲁ ⟦i⟧Fol. 12b ⲕ̅ⲇ̅⟦/i⟧",
+      "ⲉⲩⲧⲁⲓ̈ⲏⲩ· ⲛ̅ⲧⲟⲕ ⲡⲉⲧ ⲛⲁϫⲓ̈ⲧⲟⲩ ⲉ ϩⲟⲩⲛ ⲉ ⲧⲙⲉϩ"
+     ]
+    }
+   ],
+   "ours": [
+    "everyone who keeps the memory of Iōhannēs on earth, because he is his kinsman and his guide.",
+    "“I swear to you — I, Iakkōbos (James), the brother of the Lord, who am telling these things — that I will hide nothing from you of the good things I saw, and the delights prepared in the third heaven, which God has granted to the holy Iōhannēs to give to everyone who keeps his memory on earth. Paulos (Paul) and Loukas (Luke) and also Markos (Mark) were with us.",
+    "“After this the good Savior called the seven archangels, from Michaēl (Michael), the great archangel and chief commander of the power of the heavens, to Sedekiel, and he called us the apostles in order, by name, from our father Petros, the great apostle, to Markos the evangelist. And he said to us: ‘You, my archangels and holy ministers, and my apostles: you are witnesses of my birth and my sufferings and my cross. So now I make you witnesses again. Look, I give the third heaven as a gift to Iōhannēs the Baptist, my friend and my kinsman.’",
+    "“‘And I proclaim it to the whole world: anyone at all who keeps the memory of my beloved Iōhannēs on earth — with an offering, or a love-feast, or alms given to the poor; or at his shrine, in his name; or who writes the book of your holy memory and gives it to the church; or who covers the table of your shrine with fine cloths — you are the one who will bring them into the third"
+   ]
+  },
+  {
+   "n": "13",
+   "label": "Page 13",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϣⲟⲙⲧⲉ ⲙ̅ ⲡⲉ ⲛ̅ⲧ ⲁⲓ̈ⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟⲥ ⲛⲁⲕ· ⲁⲩⲱ ⲛⲅ̅",
+      "ϩⲟⲃⲥⲟⲩ ϩⲛ̅ ⲛ̅ⲉⲛⲇⲩⲙⲁ ⲛ̅ⲉⲡⲟⲩⲣⲁⲛⲓ̈ⲟⲛ·",
+      "Ϯϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲕ ⲱ̅ ⲡⲁ ⲙⲉⲣⲓ̈ⲧ ⲓⲱϩⲁⲛⲛⲏⲥ· ⲡⲁⲓ̈ ⲛ̅ⲧ",
+      "ⲁϥⲣ̅ ⲙ̅ⲡϣⲁ ⲛ̅ ⲃⲁⲡϯⲍⲉ ⲙ̅ⲙⲟⲓ̈ ϩⲛ̅ ⲛⲉϥϭⲓϫ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ϫⲉ ⲣ̅ϣⲁⲛ ⲟⲩⲁ ϯ ⲛ̅ ⲟⲩⲁⲡⲁⲣⲭⲏ ⲉ ⲡⲉⲕ-",
+      "ⲧⲟⲡⲟⲥ ϩⲙ̅ ⲡⲉⲕⲣⲁⲛ· ⲏ ⲡⲉⲧ ⲛⲁⲧⲙ̅ⲙⲉ ⲟⲩⲁ ⲁϥ-",
+      "ϩⲕⲟⲉⲓⲧ ϩⲙ̅ ⲡⲉⲕⲣⲁⲛ· ⲏ ⲡⲉⲧ ⲛⲁⲧⲥⲉ ⲟⲩⲁ ⲉϥⲟⲃⲉ·",
+      "ⲏ ⲡⲉⲧ ⲛⲁϩⲱⲃⲥ̅ ⲛ̅ ⲟⲩⲁ ⲉϥⲕⲏ ⲕⲁ ϩⲏⲩ ϩⲙ̅ ⲡⲉⲕⲣⲁⲛ·",
+      "ⲛ̅ ϯⲛⲁⲧⲥⲁⲃⲟⲟⲩ ⲁⲛ ⲉ ⲁⲙⲛ̅ⲧⲉ· ⲁⲗⲗⲁ ⲉⲕⲉϫⲓ̈ⲧⲟⲩ ⲉ",
+      "ϩⲟⲩⲛ ⲉ ⲡⲱⲛϩ̅ ϣⲁ ⲉⲛⲉϩ· Ⲁⲩⲱ ϯⲛⲁ ⲧⲣⲉ ⲛⲁⲁⲅⲅⲉ-",
+      "ⲗⲟⲥ ϩⲟⲃⲥⲟⲩ ⲛ̅ ⲛⲉⲩⲧⲛϩ̅ ⲛ̅ ⲟⲩⲟⲉⲓ̈ⲛ· Ⲁⲩⲱ ϯⲛⲁⲭⲁ-",
+      "ⲣⲓⲍⲉ ⲛⲁⲩ ⲛ̅ ⲛⲁⲅⲁⲑⲟⲛ ⲉⲧ ϩⲛ̅ ⲧⲁ ⲙⲛ̅ⲧⲉⲣⲟ̅· Ⲉⲣⲉ ⲡⲁ",
+      "ⲉⲓⲱⲧ ⲛⲁⲥⲙⲟⲩ ⲉ ⲧⲉⲕϭⲓϫ ⲛ̅ ⲟⲩⲛⲁⲙ· ⲧⲁⲓ̈ ⲛ̅ⲧ ⲁⲕⲕⲱ",
+      "ⲙ̅ⲙⲟ̅ ⲉϫⲛ̅ ⲧⲁ ⲁⲡⲉ· Ⲉⲣⲉ ⲡⲁ ⲗⲁⲥ ⲛⲁⲥⲙⲟⲩ ⲉ ⲧⲉⲕ-",
+      "⟦i⟧Fol. 13a ⲕ̅ⲉ̅⟦/i⟧ ⲧⲁⲡⲣⲟ· ⲙⲛ̅ ⲡⲉⲕ|ⲗⲁⲥ· ⲡⲁⲓ̈ ⲛ̅ⲧ ⲁⲕϫⲟⲟⲥ ⲛ̅ ϩⲏⲧϥ̅·",
+      "ϫⲉ ⲉⲓⲥ ⲡⲉ ϩⲓ̈ⲉⲓⲃ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲡⲁⲓ̈ ⲉⲧ ⲛⲁϥⲓ̈ ⲙ̅ ⲡⲛⲟⲃⲉ",
+      "ⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ·",
+      "Ⲁⲛⲟⲕ ⲅⲁⲣ ⲡⲉ ϩⲛ̅ ⲟⲩⲙⲉ· ⲁⲩⲱ ⲗⲁⲁⲩ ⲛ̅ⲣⲱⲙⲉ ⲛⲓⲙ",
+      "ⲉⲧ ⲛⲁⲣ̅ ⲡⲉⲕⲙⲉⲉⲩⲉ ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ· Ϩⲁⲙⲏⲛ ϯϫⲱ",
+      "ⲙ̅ⲙⲟⲥ ⲛⲁⲕ· ⲡⲁ ⲥⲩⲅⲅⲉⲛⲏⲥ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ϫⲉ ⲛ̅ ϯⲛⲁⲧ-",
+      "ⲥⲁⲃⲟⲟⲩ ⲁⲛ ⲉ ⲁⲙⲛ̅ⲧⲉ ϣⲁ ⲉⲛⲉϩ· Ⲟⲩⲇⲉ ⲛⲉϥⲕⲟ-",
+      "ⲗⲁⲥⲓⲥ· ϣⲁ ϩⲣⲁⲓ̈ ⲉ ⲡⲉⲓ ⲉⲣⲟ̅ ⲛ̅ ⲕⲱϩⲧ̅ ⲉⲧ ⲉⲣⲉ ⲣⲱⲙⲉ",
+      "ⲛⲓ̈ⲙ· ⲛⲁⲇⲓ̈ⲁⲡⲉⲣⲁ ⲙ̅ⲙⲟϥ· ⲉⲓⲧⲉ ⲇⲓ̈ⲕⲁⲓⲟⲥ· ⲉⲓⲧⲉ",
+      "ⲣⲉϥⲣ̅ⲛⲟⲃⲉ· ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲟⲛ ⲡⲉⲓ ⲕⲉ ⲭⲁⲣⲓⲥⲙⲁ·",
+      "ϯⲛⲁⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟϥ ⲛⲁⲕ· Ϩⲱⲥⲧⲉ ⲡϫⲓ̈ⲟⲟⲣ ⲙ̅ ⲡⲉⲓ",
+      "ⲉⲣⲟ̅ ⲛ̅ ⲕⲱϩⲧ̅· ⲉⲧⲉ ⲧⲉⲥⲕⲁⲫⲟⲥ ⲛ̅ ⲛⲟⲩⲃ ⲧⲉ· ⲛⲉⲧ",
+      "ⲛⲁⲣ̅ ⲡⲉⲕⲙⲉⲉⲩⲉ ϩⲓϫⲙ̅ ⲡⲕⲁϩ· ⲕⲛⲁϫⲓ̈ⲟⲟⲣ ⲙ̅ⲙⲟⲟⲩ",
+      "ⲛ̅ ϩⲏⲧϥ̅ ϩⲙ̅ ⲡⲉⲓⲉⲣⲟ̅ ⲛ̅ ⲕⲱϩⲧ̅ ⲉⲧ ⲙ̅ⲙⲁⲩ :— Ⲡⲉϫⲁⲛ",
+      "ⲛⲁϥ ⲁⲛⲟⲛ ⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ϫⲉ ⲡⲉⲛϫⲟⲉⲓⲥ· ⲟⲩⲏⲏⲣ ⲛ̅",
+      "⟦i⟧Fol. 13b ⲕ̅ⲋ̅⟦/i⟧ ⲥⲧⲁⲇⲓ̈ⲟⲛ ⲡⲉ ⲡⲡⲉⲗⲁⲅⲟⲥ· ⲙ̅ | ⲡⲉⲓⲉⲣⲟ̅ ⲛ̅ ⲕⲱϩⲧ̅ ⲉⲧ",
+      "ⲙ̅ⲙⲁⲩ· ⲙⲁⲧⲥⲁⲃⲟⲛ ϫⲉ ⲕⲁⲥ ⲉⲛⲉⲧⲥⲁⲃⲉ ⲛ̅ⲣⲱⲙⲉ",
+      "ⲉⲧⲉϥϩⲟⲧⲉ :—",
+      "Ⲡⲉϫⲉ ⲡⲉⲛⲥⲏⲣ ⲛⲁⲛ· ϫⲉ ϯⲛⲁⲧⲁⲙⲱⲧⲛ̅ ⲉ ⲧⲉϥϣⲓ̈ ⲏ",
+      "ⲙⲛ̅ ⲡϣⲓ̈ ⲙ̅ ⲡⲉⲥⲕⲁⲫⲟⲥ ⲛ̅ⲛⲟⲩⲃ· ⲧⲁⲓ̈ ⲛ̅ⲧ ⲁⲓ̈ⲧⲁⲁⲥ ⲙ̅"
+     ]
+    }
+   ],
+   "ours": [
+    "heaven, which I have given you, and clothe them in heavenly garments. I say this to you, my beloved Iōhannēs, who was worthy to baptize me with his holy hands: if anyone gives a first offering to your shrine in your name, or feeds someone hungry in your name, or gives a thirsty person to drink, or clothes someone naked in your name, I will not let them see Amente. You will bring them into life forever. I will have my angels cover them with their wings of light, and I will grant them the good things that are in my kingdom.",
+    "“‘My Father will bless your right hand, which you laid on my head. My tongue will bless your mouth and your tongue, with which you said: Look, the Lamb of God, who takes away the sin of the world. For truly I am he. And anyone at all who keeps your memory on earth — truly I tell you, my kinsman Iōhannēs, I will not let them see Amente forever, nor its punishments, up to the river of fire that everyone must cross, whether righteous or sinner. And look, I will grant you this further gift: the ferry across this river of fire, whose boat is of gold. Those who keep your memory on earth, you will ferry them across in it, on that river of fire.’",
+    "“We apostles said to him: ‘Our Lord, how many stadia across is the expanse of that river of fire? Tell us, so that we can teach people to fear it.’ Our Savior said to us: ‘I will tell you its length, and the length of the golden boat which I have given to"
+   ]
+  },
+  {
+   "n": "14",
+   "label": "Page 14",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲡⲁ ⲙⲉⲣⲓⲧ ⲓⲱϩⲁⲛⲛⲏⲥ· Ⲡⲡⲉⲗⲁⲅⲟⲥ ⲙ̅ ⲡⲉⲓⲉⲣⲟ̅ ⲛ̅",
+      "ⲕⲱϩⲧ̅ ⲙⲁⲁⲃ ϩⲟⲉⲓ̈ⲙ ϫⲓⲛ ⲡⲉⲕⲣⲟ̅ ϣⲁ ⲡⲉⲕⲣⲟ̅· ⲁⲩⲱ",
+      "ϫⲓⲛ ⲛ̅ ϩⲛ̅ⲙⲉϣⲁ ⲛ̅ ϩⲏⲙⲉ· ⲙⲁⲁⲃ ⲛ̅ ⲥⲧⲁⲇⲓ̈ⲟⲛ ⲕⲁⲧⲁ",
+      "ϩⲟⲉⲓ̈ⲙ· Ⲁⲛⲟⲕ ⲇⲉ ϯϯ ⲛ̅ ⲧⲉⲥⲕⲁⲫⲟⲥ ⲛ̅ ⲛⲟⲩⲃ ⲛ̅",
+      "ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲁ ⲥⲩⲅⲅⲉⲛⲏⲥ· ⲉ ⲡϫⲓⲟⲟⲣ ⲙ̅ ⲡⲉⲓⲉⲣⲟ̅",
+      "ⲛ̅ ⲕⲱϩⲧ̅· ⲉ ⲧⲣ ϥ̅ⲇⲓ̈ⲁⲡⲉⲣⲁ ⲛ̅ ϩⲏⲧϥ̅ ⲛ̅ ⲛⲉⲧ ⲛⲁⲉⲓⲣⲉ",
+      "ⲙ̅ ⲡⲉϥⲙⲉⲉⲩⲉ ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ· ϣⲁ ϩⲣⲁⲓ̈ ⲉⲩⲕⲗⲁⲥⲙⲁ",
+      "ϣⲏⲙ ⲛ̅ⲟⲉⲓⲕ· ⲙⲛ̅ ⲟⲩϫⲱ ⲙ̅ ⲙⲟⲩ ⲛⲱⲣϣ̅· ⲉⲩϣⲁⲛⲉⲓ̈",
+      "ⲉ ⲑⲁⲏ ⲛ̅ ϩⲏⲙⲉ ϣⲁⲓ̈ⲃⲁⲡϯⲍⲉ ⲙ̅ⲙⲟⲟⲩ ϩⲙ̅ ⲡⲉⲓⲉⲣⲟ",
+      "ⲛ̅ ⲕⲱϩⲧ̅· Ⲉⲩϣⲁⲛⲉⲓ̈ ⲉⲩⲛⲁⲃⲁⲡϯⲍⲉ ⲛ̅ ⲟⲩⲟⲛ ⲛⲓ̈ⲙ",
+      "ⲉϥⲉⲓⲣⲉ· ⲙ̅ ⲡⲙⲉⲉⲩⲉ ⲛ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· ϣⲁⲣⲉ ⲡⲓ̈ⲉⲣⲟ ⲛ̅",
+      "ⲕⲱϩⲧ̅ ⲣ̅ ⲑⲉ ⲙ̅ ⲡⲙⲟⲟⲩ ⲛ̅ ⲧⲥⲓ̈|ⲟⲟⲩⲛ· ⲁⲩⲱ ⲛ̅ ⲑⲉ ⲛ̅ ⟦i⟧Fol. 14a ⲕ̅ⲍ̅⟦/i⟧",
+      "ⲟⲩⲙⲟⲟⲩ ⲉϥϩⲏⲙ ⲛ̅ ⲛⲁϩⲣⲁⲩ· ϣⲁⲧ ⲙ̅ ⲡⲙⲁ ⲉⲧ ⲉⲣⲉ",
+      "ⲡⲣⲱⲙⲉ ⲛⲁϫⲱⲕⲙ̅ ⲛ̅ ϩⲏⲧϥ̅· ⲙ̅ⲙⲁⲧⲉ ϩⲙ̅ ⲡⲓ̈ⲉⲣⲟ ⲛ̅",
+      "ⲕⲱϩⲧ·",
+      "Ⲉ ⲧⲃⲉ ⲡⲁⲓ̈ ⲣⲱⲙⲉ ⲛⲓ̈ⲙ ⲉϥⲛⲁⲣ̅ ⲡⲉⲕⲙⲉⲉⲩⲉ ϩⲓϫⲙ̅ ⲡⲕⲁϩ",
+      "ⲱ̅ ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲁ ϣⲃⲏⲣ· ⲁⲩⲱ ⲡⲁ ⲥⲩⲅⲅⲉⲛⲏⲥ· ⲉⲓⲧⲉ",
+      "ϩⲛ̅ ⲟⲩⲡⲣⲟⲥⲫⲟⲣⲁ· ⲉⲓⲧⲉ ⲁⲡⲁⲣⲭⲏ· ⲉⲓⲧⲉ ⲇⲱⲣⲟⲛ",
+      "ⲛⲓⲙ ⲉⲧ ⲟⲩⲛⲁⲧⲁⲁⲩ ⲉ ϩⲟⲩⲛ ⲉ ⲡⲉⲕⲧⲟ̅ⲡⲟⲥ ⲉ ⲡⲣ̅",
+      "ⲡⲙⲉⲉⲩⲉ ⲙ̅ ⲡⲉⲕⲣⲁⲛ ⲉⲧ ⲟⲩⲁⲁⲃ· Ϯⲕⲉⲗⲉⲩⲉ ⲛⲁⲕ ⲉ",
+      "ⲧⲣⲉ ⲕ[ⲇⲓⲁ]ⲡⲉⲣⲁ ⲙ̅ⲙⲟⲟⲩ ϩⲙ̅ ⲡⲉⲓⲉⲣⲟ̅ ⲛ̅ ⲕⲱϩⲧ̅· ϩⲛ̅",
+      "ⲧⲉⲥⲕⲁⲫⲟⲥ ⲛ̅ ⲛⲟⲩⲃ ⲛ̅ⲧ ⲁⲓ̈ⲭⲁⲣⲓ̈ⲍⲉ ⲙ̅ⲙⲟⲥ ⲛⲁⲕ· ⲁⲩⲱ",
+      "ⲛⲅ̅ ϫⲓ̈ⲧⲟⲩ ⲉ ϩⲟⲩⲛ ⲉ ⲧⲙⲉϩ ϣⲟⲙⲧⲉ ⲙ̅ ⲡⲉ ⲛ̅ⲥⲉⲁⲡⲟ-",
+      "ⲗⲁⲩⲉ ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ ⲛⲁⲅⲁⲑⲟⲛ ⲉⲧ ⲥⲃ̅ⲧⲱⲧ ⲁⲩⲱ ⲉⲧ",
+      "ⲙⲏⲛ ⲉ ⲃⲟⲗ ϣⲁ ⲉⲛⲉϩ :—",
+      "Ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲛ ⲧⲉⲣⲉ ⲡⲉⲛ ⲥⲏ̅ⲣ̅ ⲛ̅ ⲁⲅⲁⲑⲟⲥ ϫⲉ ⲛⲁⲓ̈",
+      "ⲛⲁⲛ· ⲁⲛⲣⲁϣⲉ ⲉⲙⲁⲧⲉ ⲉϫⲛ̅ ⲛ̅ ⲛⲟϭ ⲛ̅ ⲧⲁⲓ̈ⲟ ⲛ̅ⲧⲁ",
+      "ⲡⲛⲟⲩⲧⲉ ⲭⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟⲟⲩ ⲛ̅ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡ-",
+      "ϯⲥⲧⲏⲥ· ⲡⲉϫⲁϥ ⲛⲁⲛ ⲟⲛ ϫⲉ ⲁⲙⲏⲓ̈ⲧⲛ̅ ⲛ̅ⲧⲁⲧⲥⲁⲃⲉ",
+      "ⲧⲏⲩⲧⲛ̅ ⲉ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ ⲛ̅ | ⲧⲙⲉϩ ϣⲟⲙⲧⲉ ⲙ̅ⲡⲉ ⲙ̅ⲡⲉ ⟦i⟧Fol. 14b ⲕ̅ⲏ̅⟦/i⟧",
+      "Ⲁⲩⲱ ⲁϥⲧⲣⲉ ⲛⲙⲟⲟϣⲉ ϩⲛ̅ ⲛ̅ⲇⲓ̈ⲟⲥⲙⲏ ⲙ̅ ⲡⲙⲁ ⲉⲧ",
+      "ⲙ̅ⲙⲁⲩ ⲉⲩϯⲕⲁⲣⲡⲟⲥ ⲧⲏⲣⲟⲩ· ⲕⲁⲧⲁ ⲛⲉⲩⲅⲉⲛⲟⲥ· ⲁⲩⲱ",
+      "ⲛⲉⲩϣⲉϣ ⲥϯ ⲛⲟⲩϥⲉ ⲉ ⲃⲟⲗ· Ⲁⲩⲱ ⲛ̅ϩⲩⲡⲱⲣⲁⲟⲛ",
+      "ⲕⲁⲧⲁ ⲧⲉⲓ̈ ϩⲉ ⲙⲛ̅ ⲛ̅ ϣⲏⲛ ⲧⲏⲣⲟⲩ ⲉⲧ ϩⲙ̅ ⲡⲙⲁ ⲉⲧ"
+     ]
+    }
+   ],
+   "ours": [
+    "my beloved Iōhannēs. The expanse of this river of fire is thirty waves from shore to shore, and thirty stadia to each wave. I give the golden boat to Iōhannēs my kinsman for crossing the river, so that he may ferry over in it those who keep his memory on earth, even if it is only a small piece of bread and a cup of cold water. When they come to the far shore of the sea, I baptize them in the river of fire. When they come to be baptized, anyone who keeps Iōhannēs’s memory, the river of fire becomes like the water of the spring, like warm water for bathing, in the place where the person is to be washed, there in the river of fire.’",
+    "“‘So anyone at all who keeps your memory on earth, Iōhannēs my friend and my kinsman — with an offering, or a first gift, or any gift brought to your shrine in memory of your holy name — I command you to ferry them across the river of fire in the golden boat I have granted you, and bring them into the third heaven, so that they may enjoy the good things prepared there, which last forever.’",
+    "“When our good Savior had said these things to us, we rejoiced greatly at the great honors God had granted to Iōhannēs the Baptist. He said to us again: ‘Come, and I will show you the paradise of the third heaven.’ He had us walk among the sweet-scented plants of that place, bearing all their fruits after their kinds and pouring out their fragrance, and the fruit trees in the same way, and all the trees that were in that"
+   ]
+  },
+  {
+   "n": "15",
+   "label": "Page 15",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙ̅ⲙⲁⲩ· ⲉⲩϯ ⲕⲁⲣⲡⲟⲥ ⲧⲏⲣⲟⲩ ⲕⲁⲧⲁ ⲛⲉⲩⲅⲉⲛⲟⲥ ϫⲓⲛ",
+      "ⲛⲉⲩⲛⲟⲩⲛⲉ ϣⲁ ϩⲣⲁⲓ̈ ⲉ ϫⲱⲟⲩ ⲛ̅ⲇⲓ̈ⲟⲥⲙⲏ· ⲛ̅ⲕⲓ̈ⲛⲁ-",
+      "ⲙⲱⲙⲟⲛ· ϩⲓ̈ ⲁⲙⲱⲙⲟⲛ· ϩⲓ̈ ⲙⲁⲥϯⲭⲉ· ϩⲓ̈ ⲙⲟⲩⲥ-",
+      "ⲭⲁⲧⲱⲛ· ⲉⲩϣⲉϣ ⲥϯ ⲛⲟⲩϥⲉ ⲉ ⲃⲟⲗ· ⲉⲩⲥⲟⲧⲡ̅ ⲉ ⲟⲩⲉⲧ",
+      "ⲡⲟⲩⲁ ⲡⲟⲩⲁ·",
+      "Ⲡⲉϫⲉ ⲑⲱⲙⲁⲥ ⲙ̅ ⲡⲥⲏ̅ⲣ̅· ϫⲉ ⲡϫⲥ̅ ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲕⲧⲥⲁⲃⲟ",
+      "ⲛⲉⲛϣⲏⲛ ⲧⲏⲣⲟⲩ· ⲛ̅ⲥϯ ⲛⲟⲩϥⲉ ⲉⲧ ϩⲙ̅ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ·",
+      "ⲛ̅ϩⲩⲡⲱⲣⲁⲟⲛ ⲙⲛ̅ ⲛ̅ⲃⲛ̅ⲛⲉ· Ⲙⲁⲧⲥⲁⲃⲟⲛ ϫⲉ ⲟⲩⲛ̅",
+      "ⲟⲩⲏⲏⲣ ⲛ̅ ⲗⲟⲟⲩ ⲕⲁⲧⲁ ⲃⲛ̅ⲛⲉ· ⲏ ⲟⲩⲛ̅ ⲟⲩⲏⲏⲣ ⲛ̅",
+      "ⲃⲗ̅ⲃⲓ̈ⲗⲉ ⲕⲁⲧⲁ ⲃⲱ ⲛ̅ ⲕⲁⲧⲁⲗⲱⲟⲩ· Ⲁⲩⲱ ⲟⲩⲛ̅ ⲟⲩⲏⲏⲣ",
+      "ⲛ̅ ⲥⲙⲁϩ ⲕⲁⲧⲁ ⲃⲱ ⲛ̅ ⲉⲗⲟⲟⲗⲉ· Ⲡⲉϫⲉ ⲡⲥⲏ̅ⲣ̅· ϫⲉ ⲛ̅",
+      "ϯⲛⲁϩⲉⲡ ⲗⲁⲁⲩ ⲉ ⲣⲱⲧⲛ̅ ⲁⲛ ϩⲙ̅ ⲡⲉ ⲛⲧⲁ ⲧⲉⲧⲛ̅ϣⲓ̈ⲛⲉ",
+      "⟦i⟧Fol. 15a ⲕ̅ⲑ̅⟦/i⟧ ⲛ̅ⲥⲱϥ· Ⲉ ⲧⲃⲉ ⲡⲙⲁ ⲛ̅ ⲉⲗⲟ̅|ⲟⲗⲉ ⲛ̅ⲧⲁ ⲧⲉⲧⲛ̅ϫⲛⲟⲩⲓ̈·",
+      "ⲕⲁⲧⲁ ⲟⲩⲥⲙⲁϩ· ⲟⲩⲛ̅ ⲟⲩⲧⲃⲁ ⲛ̅ⲃⲗ̅ⲃⲓ̈ⲗⲉ ϩⲓ̈ⲱⲱϥ·",
+      "ⲕⲁⲧⲁ ⲟⲩⲃⲗ̅ⲃⲓ̈ⲗⲉ ϣⲁϥⲣ̅ ⲥⲟⲟⲩ ⲙ̅ ⲙⲏⲧⲣⲓ̈ⲧⲏⲥ·",
+      "Ⲉ ⲧⲃⲉ ⲛ̅ⲃⲛ̅ⲛⲉ ⲇⲉ ⲟⲛ ⲙ̅ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ· ⲟⲩⲧⲃⲁ ⲕⲁⲧⲁ-",
+      "ⲗⲱⲟⲩ· ⲛⲉⲩϣⲓⲏ ⲡⲉ ⲡϣⲓ̈ ⲛ̅ ⲟⲩⲣⲱⲙⲉ· ⲛ̅ⲕⲛ̅ⲧⲉ ⲟⲛ",
+      "ⲕⲁⲧⲁ ⲧⲉⲓ̈ ϩⲉ ⲟⲩⲧⲃⲁ ⲕⲁⲧⲁ ⲟⲩⲕⲗⲁⲇⲟⲥ· ⲟⲩⲕⲛ̅ⲧⲉ ⲛ̅",
+      "ⲟⲩⲱⲧ· ϣⲁⲣⲉ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ⲣⲱⲙⲉ ⲟⲩⲱⲙ ⲛ̅ⲥⲉⲥⲉⲓ̈·",
+      "Ⲟⲩϩⲙⲥ̅ ⲛ̅ ⲟⲩⲱⲧ ⲛⲥ̅ⲟⲩⲟ̅ ⲛ̅ⲧⲉ ⲡⲡⲁⲣⲁⲇⲓ̈ⲥⲟⲥ· ⲟⲩⲛ̅",
+      "ⲟⲩⲧⲃⲁ ⲛ̅ⲃⲗ̅ⲃⲓ̈ⲗⲉ ⲕⲁⲧⲁ ϩⲙⲥ̅· ⲁⲩⲱ ϥⲧⲟⲟⲩ ⲛ̅ϣⲓ̈ ⲛ̅ⲥⲟⲩⲟ",
+      "ⲉ ⲡⲟⲩⲁ· ⲛ̅ ⲕⲓ̈ⲇⲣⲓⲟⲛ· ⲟⲛ· ⲕⲁⲧⲁ ⲧⲉⲓ̈ ϩⲉ· ⲟⲩⲧⲃⲁ",
+      "ⲕⲁⲧⲁ ⲟⲩⲃⲱ ⲉϥϫⲟⲥⲉ ⲉⲙⲁⲧⲉ· Ⲛ̅ϫⲙ̅ⲡⲉϩ ⲁⲩⲱ ⲡⲑⲟⲩ-",
+      "ⲣⲁⲕⲓ̈ⲟⲛ ⲙ̅ ⲡⲉⲓ̈ ϣⲓ̈ ⲛ̅ ⲟⲩⲱⲧ ⲟⲩⲧⲃⲁ ⲕⲁⲧⲁ ⲟⲩⲕⲗⲁ-",
+      "ⲇⲟⲥ· ⲁⲩⲱ ϣⲁⲣⲉ ϣⲟⲙⲛ̅ⲧ̅ ⲛ̅ⲣⲱⲙⲉ ⲟⲩⲱⲙ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ϩⲏⲧϥ̅ ⲛ̅ⲥⲉⲥⲉⲓ̈ :—",
+      "Ⲛⲁⲓ̈ ⲛⲉ ⲛⲁⲅⲁⲑⲟⲛ ⲛ̅ⲧ ⲁⲓ̈ⲥⲃ̅ⲧⲱⲧⲟⲩ ⲛ̅ ⲟⲩⲟⲛ ⲛⲓ̈ⲙ ⲉⲧ",
+      "ⲛⲁⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲙ̅ ⲡⲁ ⲙⲉⲣⲓ̈ⲧ· ⲁⲩⲱ ⲡⲁ ⲥⲩⲅⲅⲉⲛⲏⲥ·",
+      "ⲓⲱϩⲁⲛⲛⲏⲥ ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ· Ⲛⲁⲓ̈ⲁⲧⲟⲩ ⲛ̅ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧ",
+      "ⲛⲁⲣ̅ ⲡⲙ̅ⲡϣⲁ· ⲛ̅ ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ̈ ⲛ̅ ⲛⲉⲓ̈ ⲁⲅⲁⲑⲟⲛ |",
+      "⟦i⟧Fol. 15b ⲗ̅⟦/i⟧ ⲛⲁⲓ̈ ⲉⲧⲉ ⲙ̅ⲡⲉ ⲃⲁⲗ ⲛⲁⲩ ⲉ ⲣⲟⲟⲩ· ⲟⲩⲇⲉ ⲙ̅ⲡⲉ",
+      "ⲙⲁⲁϫⲉ ⲥⲟⲧⲙⲟⲩ· ⲟⲩⲇⲉ ⲙ̅ⲡ ⲟⲩⲁⲗⲉ ⲉ ϩⲣⲁⲓ̈ ⲉϫⲙ̅",
+      "ⲡϩⲏⲧ ⲛ̅ ⲛ̅ⲣⲱⲙⲉ· ⲛⲁⲓ̈ ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲥⲃ̅ⲧⲱⲧⲟⲩ ⲛ̅",
+      "ⲛⲉⲧ ⲙⲉ ⲙ̅ⲙⲟϥ· ⲙⲛ̅ ⲛⲉⲧ ⲙⲉ ⲛ̅ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲉϥ-"
+     ]
+    }
+   ],
+   "ours": [
+    "place, bearing all their fruits after their kinds, from their roots to their tops: diosme, cinnamon, amomum, mastic and muskaton, pouring out their fragrance, each one choicer than the next.",
+    "“Thōmas (Thomas) said to the Savior: ‘Lord, you have shown us all the fragrant trees in paradise, the fruit trees and the palms. Tell us how many dates there are to a palm, or how many grapes to a cluster, and how many clusters to a vine.’ The Savior said: ‘I will hide nothing from you of what you have asked. As for the vine you asked about: to each cluster there are ten thousand grapes on it, and each grape makes six measures of wine. As for the palms of paradise: ten thousand dates to a cluster, and each cluster is as long as a man is tall. So too the figs: ten thousand to a branch, and one fig feeds three men and they are full. Each ear of wheat in paradise has ten thousand grains, and each grain gives four measures of flour. The cedars too in the same way: ten thousand to a tree, and the tree very tall. The apple and the thourakion are of the same size: ten thousand to a branch, and three men eat from one and are full.’",
+    "“‘These are the good things I have prepared for everyone who keeps the memory of my beloved and my kinsman Iōhannēs on earth. Blessed is everyone who will be worthy to inherit these good things, which no eye has seen, no ear has heard, and which have not entered the human heart: things God has prepared for those who love him, and those who love Iōhannēs, his"
+   ]
+  },
+  {
+   "n": "16",
+   "label": "Page 16",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϣⲃⲏⲣ· ⲁⲩⲱ ⲡⲉϥⲥⲩⲅⲅⲉⲛⲏⲥ· ⲡⲁⲓ̈ ⲉⲧⲉ ⲙ̅ⲡⲉ ⲟⲩⲟⲛ",
+      "ⲙⲁⲧⲉ· ⲙ̅ⲡⲉ ⲟⲩⲟ[ⲛ] ⲙⲛ̅ ⲡⲧⲁⲓ̈ⲟ ⲛ̅ⲧ ⲁϥⲙⲁⲧⲉ ⲙ̅ⲙⲟϥ·",
+      "ϩⲛ̅ ⲧⲡⲉ ⲁⲩⲱ ϩⲓϫⲙ̅ ⲡⲕⲁϩ· ⲡⲁⲓ̈ ⲛ̅ⲧ ⲁϥⲣ̅ ⲡⲙ̅ⲡϣⲁ ⲛ̅",
+      "ⲃⲁⲡϯⲍⲉ ⲙ̅ ⲡϣⲏⲣⲉ ⲙ̅ ⲡⲛⲟⲩⲧⲉ ϩⲛ̅ ⲛⲉϥϭⲓϫ ⲉⲧ",
+      "ⲟⲩⲁⲁⲃ· ⲁⲩⲱ ⲁϥⲑⲉⲱⲣⲉⲓ ⲛ̅ ⲧⲉⲧⲣⲓⲁⲥ ⲉⲧ ⲟⲩⲁⲁⲃ·",
+      "ⲡϣⲏⲣⲉ ϩⲛ̅ ⲛⲉϥϭⲓϫ ⲉϥⲃⲁⲡϯⲍⲉ ⲙ̅ⲙⲟϥ· ⲧⲉⲥⲙⲏ ⲙ̅",
+      "ⲡⲉⲓⲱⲧ ⲛ̅ⲧ ⲁϥⲥⲱⲧⲙ̅ ⲉ ⲣⲟⲥ· ϫⲉ ⲛ̅ⲧⲟⲕ ⲡⲉ ⲡⲁ ϣⲏⲣⲉ",
+      "ⲡⲁ ⲙⲉⲣⲓⲧ ⲡⲉ ⲛⲧⲁ ⲡⲁ ⲟⲩⲱϣ ϣⲱⲡⲉ ϩⲣⲁⲓ̈ ⲛ̅ ϩⲏⲧϥ̅",
+      "Ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ ⲛ̅ⲧ ⲁϥⲉⲓ̈ ⲉ ⲃⲟⲗ ϩⲛ̅ ⲧⲡⲉ· ⲁϥ-",
+      "ⲟⲩⲱϩ ⲉ ϩⲣⲁⲓ̈ ⲉ ϫⲱϥ ⲙ̅ ⲡⲉⲓⲛⲉ ⲛ̅ ⲟⲩϭⲣⲟⲙⲡⲉ",
+      "Ⲡⲉϫⲉ ⲡⲉⲧⲣⲟⲥ ⲟⲛ ⲙ̅ ⲡⲥ̅ⲏ̅ⲣ̅· ϫⲉ ⲡⲉⲛϫⲥ̅ ⲁⲩⲱ ⲡⲉⲛ",
+      "ⲛⲟⲩⲧⲉ· ⲙⲁⲧⲁⲙⲟⲛ ϫⲉ ⲟⲩ ⲡⲉ ⲡⲧⲱϣ ⲛ̅ ⲛⲉⲓ ⲟⲩⲟⲥⲣ̅",
+      "ⲙⲛ̅ ⲛⲉⲓ̈ ⲗⲩⲭⲛⲓ̈ⲁ· ⲡⲉϫⲉ | ⲡⲥ̅ⲏ̅ⲣ̅ ϫⲉ ⲟⲩⲗⲩⲭⲛⲓⲁ ⟦i⟧Fol. 16a ⲗ̅ⲁ̅⟦/i⟧",
+      "ⲕⲁⲧⲁ ⲟⲩⲟⲥⲣ̅· ⲁⲩⲱ ⲥⲁϣϥ̅ ⲛ̅ ϣⲕⲟⲗ· ⲕⲁⲧⲁ ⲗⲩⲭ-",
+      "ⲛⲓ̈ⲁ· ⲥⲁϣϥ̅ ⲛ̅ϣⲕⲟⲗ· ⲉⲩⲙⲟⲩϩ ⲉⲩⲣ̅ ⲟⲩⲟⲉⲓⲛ· Ⲣⲱⲙⲉ",
+      "ⲛⲓ̈ⲙ ⲉⲧ ⲛⲁϫⲉⲣⲟ̅ ⲙ̅ ⲡϩⲏⲃⲥ̅ ⲙ̅ ⲡⲧⲟⲡⲟⲥ ⲙ̅ ⲡϩⲁϭⲓ̈ⲟⲥ",
+      "ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· ⲕⲁⲛ ϩⲓ̈ ⲑⲏ ⲛ̅ ⲧⲉϥϩⲓ̈ⲕⲱⲛ· ⲉⲩⲛⲁⲇⲓ̈ⲁ-",
+      "ⲡⲉⲣⲁ ⲙ̅ⲙⲟϥ ⲙ̅ ⲡⲉⲓⲉⲣⲟ̅ ⲛ̅ ⲕⲱϩⲧ̅ ϩⲛ̅ ⲧⲉⲥⲕⲁⲫⲟⲥ ⲛ̅",
+      "ⲛⲟⲩⲃ· ⲧⲁⲓ̈ ⲛ̅ⲧ ⲁⲓ̈ⲭⲁⲣⲓ̈ⲍⲉ ⲙ̅ⲙⲟⲥ ⲙ̅ ⲡⲁ ⲙⲉⲣⲓⲧ",
+      "ⲓ̈ⲱϩⲁⲛⲛⲏⲥ· Ⲛ̅ⲧⲉ ⲛⲉⲓ̈ ⲗⲩⲭⲛⲓ̈ⲁ ϣⲱⲡⲉ ⲉⲩϫⲉⲣⲟ̅ ϩⲓ",
+      "ⲑⲏ ⲙ̅ⲙⲟⲟⲩ· ⲉⲩⲣ̅ ⲟⲩⲟⲉⲓⲛ ⲉ ⲣⲟⲟⲩ ϣⲁⲛⲧ ⲟⲩ-",
+      "ⲡⲁⲣⲁⲅⲉ ⲛ̅ ⲛⲉϩⲓ̈ⲟⲟⲩⲉ ⲛ̅ ⲕⲁⲕⲉ· ⲛ̅ⲥⲉϫⲓ̈ⲧⲟⲩ ⲉ ϩⲟⲩⲛ",
+      "ⲉ ⲧⲙⲉϩ ϣⲟⲙⲧⲉ ⲙ̅ ⲡⲉ· ⲧⲁⲓ̈ ⲛ̅ⲧ ⲁⲓ̈ⲧⲁⲁⲥ ⲛ̅ⲇⲱⲣⲉⲁⲥ-",
+      "ϯⲕⲟⲛ ⲙ̅ ⲡⲁ ⲙⲉⲣⲓ̈ⲧ ⲓⲱϩⲁⲛⲛⲏⲥ· ⲛ̅ⲥⲉⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ̈",
+      "ⲛ̅ ⲛⲁⲅⲁⲑⲟⲛ ⲉⲧ ϣⲟⲟⲡ· ϩⲣⲁⲓ̈ ⲛ̅ ϩⲏⲧⲥ̅ ϣⲁ ⲉⲛϩ̅·",
+      "Ⲛⲁⲓ̈ ⲇⲉ ⲛ̅ ⲧⲉⲣ ϥ̅ϫⲟⲟⲩ ⲛⲁⲛ ⲛ̅ϭⲓ ⲡⲥ̅ⲏ̅ⲣ̅ ⲛ̅ ⲁⲅⲁⲑⲟⲥ·",
+      "ⲁϥⲁⲗⲉ ⲉϫⲛ̅ ⲧⲉⲕⲗⲟⲟⲗⲉ· ⲁϥⲕⲉⲗⲉⲩⲉ ⲉ ⲧⲣⲉ ⲛⲁⲗⲉ",
+      "ⲛⲙ̅ⲙⲁϥ· ⲁϥⲉⲛⲧⲛ̅ ⲉ ⲡⲉⲥⲏⲧ· ⲁϥⲟⲩⲁϩⲛ̅ ϩⲓ̈ϫⲙ̅",
+      "ⲡⲧⲟⲟⲩ ⲛ̅ ⲛ̅ϫⲟⲉⲓⲧ· ⲁϥⲁϩⲉ ⲣⲁⲧϥ̅ | ⲁϥϣⲗⲏⲗ ⲛⲙ̅- ⟦i⟧Fol. 16b ⲗ̅ⲃ̅⟦/i⟧",
+      "ⲙⲁⲛ ⲡⲉϫⲁϥ ⲛⲁⲛ ϫⲉ ϯⲣⲏⲛⲏ ⲛⲏⲧⲛ̅· Ⲛ̅ ⲧⲉⲣ ϥ̅ϫⲉ",
+      "ⲛⲁⲓ̈ ⲛⲁⲛ· ⲁϥⲃⲱⲕ ⲉ ϩⲣⲁⲓ̈ ⲉⲙ̅ ⲡⲏⲩⲉ· ϩⲛ̅ ⲟⲩⲛⲟϭ",
+      "ⲛ̅ ⲉⲟⲟⲩ· ⲉⲣⲉ ⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ϩⲩⲙⲛⲉⲩⲉ ⲉ ⲣⲟϥ·",
+      "Ⲁⲗⲏⲑⲱⲥ ⲱ̅ ⲛⲁ ⲙⲉⲣⲁⲧⲉ· ⲙⲛ̅ ⲡⲉⲧ ⲧⲛ̅ⲧⲱⲛ ⲉ ⲓⲱϩⲁⲛ-",
+      "ⲛⲏⲥ ⲡⲃⲁⲡϯⲥⲧⲏⲥ ϩⲛ̅ ⲧⲡⲉ· ⲁⲩⲱ ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ· ⲟⲩⲇⲉ"
+     ]
+    }
+   ],
+   "ours": [
+    "friend and his kinsman, than whom no one has risen equal in the honor he reached in heaven and on earth. He was worthy to baptize the Son of God with his holy hands, and he saw the holy Trinity: the Son in his hands, as he baptized him; the voice of the Father, which he heard saying, You are my Son, my beloved, in whom my will is done; and the Holy Spirit, which came out of heaven and rested on him in the form of a dove.’",
+    "“Petros said to the Savior again: ‘Our Lord and our God, tell us what these oars and these lamps mean.’ The Savior said: ‘There is a lamp for each oar, and seven wicks to each lamp, seven wicks, filled and giving light. Anyone who lights a lamp at the shrine of the holy Iōhannēs, or even before his image, will be ferried across the river of fire in the golden boat that I have granted to my beloved Iōhannēs. And these lamps will burn for them and light their way until they have passed the roads of darkness, and they will be brought into the third heaven, which I have given as a gift to my beloved Iōhannēs, and they will inherit the good things that are in it forever.’",
+    "“When the good Savior had said these things to us, he climbed onto the cloud and told us to climb on with him. He brought us down and set us on the Mount of Olives. He stood and prayed with us, and said to us: ‘Peace to you.’ When he had said this to us, he went up to the heavens in great glory, while the angels sang hymns to him.”",
+    "Truly, my beloved, there is no one equal to Iōhannēs the Baptist in heaven or on earth. Nor"
+   ]
+  },
+  {
+   "n": "17",
+   "label": "Page 17",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ⲙⲛ̅ ⲟⲩⲟⲛ ϫⲟⲥⲉ ⲡⲁⲣⲁ ⲣⲟϥ ϩⲙ̅ ⲡⲉⲟⲟⲩ ⲕⲁⲧⲁ ⲑⲉ ⲛ̅ⲧ",
+      "ⲁϥϫⲟⲟⲥ ⲛ̅ϭⲓ ⲡⲁⲧⲧⲁⲡⲣⲟ ⲛ̅ ⲁⲧ ϫⲓ̈ ϭⲟⲗ ⲡⲉⲭⲥ̅· Ϫⲉ",
+      "ⲙ̅ⲡⲉ ϥⲧⲱⲟⲩⲛ ϩⲙ̅ ⲡⲉϫⲡⲟ̅ ⲛ̅ ⲛⲉϩⲓ̈ⲟⲙⲉ ⲛ̅ϭⲓ ⲡⲉⲧⲟ̅ ⲛ̅",
+      "ⲛⲟϭ ⲉ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡϯⲥⲧⲏⲥ· ⲉⲓⲥ ϩⲏⲏⲧⲉ ⲁⲧⲉⲧⲛ̅-",
+      "ⲉⲓ̈ⲙⲉ ⲉ ⲡⲉⲟⲟⲩ ⲙⲛ̅ ⲡⲧⲁⲓ̈ⲟ· ⲛ̅ⲧⲁ ⲡⲛⲟⲩⲧⲉ ⲭⲁⲣⲓ̈ⲍⲉ",
+      "ⲙ̅ⲙⲟϥ ⲛ̅ ⲓⲱϩⲁⲛⲛⲏⲥ· ⲡⲃⲁⲡϯⲥⲧⲏⲥ· Ⲛ̅ⲧⲱⲧⲛ̅ ϩⲱⲧ",
+      "ⲧⲏⲩⲧⲛ̅ ⲁⲣⲓ̈ ⲁⲡⲁ ⲧⲟⲟⲧ ⲧⲏⲩⲧⲛ̅ ⲉ ϯⲙⲛ̅ⲧⲛⲁ ϩⲓ̈ ⲁⲅⲁⲡⲏ",
+      "ϩⲓ̈ ⲡⲣⲟⲥⲫⲟⲣⲁ ϩⲙ̅ ⲡϥ̅ⲣⲁⲛ ⲉⲧ ⲟⲩⲁⲁⲃ· ⲧⲉⲧⲛ̅ ⲥⲟⲟⲩⲛ",
+      "ⲱ̅ ⲛⲁ ⲥⲛⲏⲩ· ϫⲉ ⲟⲩⲗⲁⲁⲩ ⲡⲉ ⲡⲃⲓ̈ⲟⲥ ⲙ̅ ⲡⲣⲱⲙⲉ·",
+      "ϩⲓ̈ϫⲙ̅ ⲡⲕⲁϩ·",
+      "Ⲉϣⲱⲡⲉ ⲕⲟⲩⲱϣ ⲉ ⲟⲩϫⲁⲓ̈ ⲛⲅ̅ ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ̈ ⲙ̅ ⲡⲱⲛϩ̅",
+      "ϣⲁ ⲉⲛⲉϩ· ϭⲉⲡⲏ ⲛⲅ̅ ⲥⲱⲧⲉ ⲛⲅ̅ ⲥⲱⲧⲉ ⲛ̅ ⲛⲕ̅ⲛⲟⲃⲉ ϩⲛ̅",
+      "⟦i⟧Fol. 17a ⲗ̅ⲅ̅⟦/i⟧ ϩⲉⲛ|ⲙⲛ̅ⲧⲛⲁ· ⲁⲩⲱ ⲛⲉⲕⲁⲛⲟⲙⲓ̈ⲁ ϩⲛ̅ ϩⲉⲛⲙⲛ̅ⲧϣⲁⲛ-",
+      "ϩⲧⲏϥ ⲉ ϩⲟⲩⲛ ⲉⲛϩⲏⲕⲉ· ⲙⲛ̅ ⲛⲉⲧ ϣⲁⲁⲧ· Ϫⲉ ⲕⲁⲥ ⲉ",
+      "ⲕⲛⲁⲁⲡⲟⲗⲁⲩⲉ ⲙ̅ⲙⲟⲕ ϩⲛ̅ ⲛⲁⲅⲁⲑⲟⲛ ⲉⲧ ϩⲛ̅ ⲙ̅ ⲙⲁ ⲛ̅",
+      "ϣⲱⲡⲉ ⲙ̅ ⲡⲣⲁϣⲉ· ⲙⲛ̅ ⲡⲧⲉⲗⲏⲗ· Ⲁⲩⲱ ⲕⲁⲛ ⲁⲕⲣ̅ ⲛⲟⲃⲉ·",
+      "ⲕⲟⲧⲕ̅ ⲛⲅ̅ ⲙⲉⲧⲁⲛⲟⲓ̈· ⲁⲩⲱ ϥⲛⲁⲕⲱ ⲛⲁⲕ ⲉ ⲃⲟⲗ ⲛ̅",
+      "ⲛⲉⲕⲛⲟⲃⲉ· ⲟⲩⲛⲁⲏⲧ ⲅⲁⲣ ⲡⲉ ⲡⲛⲟⲩⲧⲉ· ⲁⲩⲱ ⲟⲩϣⲁⲛ",
+      "ϩⲧⲏϥ ⲡⲉ· Ⲁⲩⲱ ⲟⲩⲙⲁⲓ̈ ⲣⲱⲙⲉ ⲡⲉ· ϣⲁϥϣⲛ̅ϩⲧⲏϥ",
+      "ⲉϫⲛ̅ ⲛ̅ⲕⲁⲕⲓ̈ⲁ ⲛ̅ ⲛⲉⲧ ⲛⲁⲕⲧⲟⲟⲩ ⲉ ⲣⲟϥ· ϥϫⲱ ⲅⲁⲣ",
+      "ⲙ̅ⲙⲟⲥ ϩⲓⲧⲛ̅ ⲓ̈ⲉⲍⲉⲕⲓⲏⲗ ⲡⲉ ⲡⲣⲟⲫⲏⲧⲏⲥ ϫⲉ ⲛ̅ ϯⲟⲩⲉϣ",
+      "ⲡⲙⲟⲩ ⲁⲛ ⲙ̅ ⲡⲣⲉϥⲣ̅ⲛⲟⲃⲉ· ⲛ̅ⲑⲉ ⲉ ⲧⲣⲉ ϥⲕⲧⲟϥ ⲉ ⲃⲟⲗ",
+      "ϩⲛ̅ ⲧⲉϥϩⲓ̈ⲏ ⲉⲑⲟⲟⲩ ⲛϥ̅ⲙⲉⲧⲁⲛⲟⲓ̈ ⲛϥ̅ⲱⲛϩ̅·",
+      "Ⲁⲩⲱ ⲟⲛ ϫⲉ ⲣ̅ϣⲁⲛ ⲟⲩⲁⲛⲟⲙⲟⲥ ⲕⲧⲟϥ ϩⲛ̅ ⲧⲉϥⲕⲁⲕⲓ̈ⲁ·",
+      "ⲛϥ̅ⲉⲓⲣⲉ ⲛ̅ ⲟⲩⲇⲓ̈ⲕⲁⲓ̈ⲟⲥⲩⲛⲏ· ⲛ̅ ϯⲛⲁⲣ̅ ⲡⲙⲉⲉⲩⲉ ⲁⲛ ⲛ̅",
+      "ⲛⲉϥⲁⲛⲟⲙⲓ̈ⲁ ⲛ̅ⲧ ⲁϥⲁⲁⲩ ⲡⲉϫⲉ ⲡϫⲥ̅· ⲁⲗⲗⲁ ⲧⲇⲓ̈-",
+      "ⲕⲁⲓ̈ⲟⲥⲩⲛⲏ ⲉⲧ ϥ̅ⲛⲁⲁⲥ ϥⲛⲁⲱⲛϩ̅ ⲛ̅ ϩⲏⲧⲥ̅· Ϥϫⲱ ⲟⲛ",
+      "ⲙ̅ⲙⲟⲥ ϩⲛ̅ ⲕⲉ ⲙⲁ· ϫⲉ ⲕⲧⲉ ⲧⲏⲩⲧⲛ̅ ϣⲁ ⲣⲟⲓ̈ ⲛ̅ϣⲏⲣⲉ",
+      "ⲛ̅ⲧ ⲁⲩⲟⲩⲉ ⲉ ⲃⲟⲗ· ⲁⲩⲱ ⲁⲛⲟⲕ ϯⲛⲁⲧⲁⲗϭⲉ ⲛⲉⲧⲛ̅",
+      "⟦i⟧Fol. 17b ⲗ̅ⲇ̅⟦/i⟧ ⲟⲩⲱ|ϣϥ̅· ϥϫⲱ ⲟⲛ ⲙ̅ⲙⲟⲥ· ϩⲛ̅ ⲕⲉ ⲙⲁ ϫⲉ ⲛ̅ⲧ ⲁⲓⲉⲓ",
+      "ⲁⲛ ⲉ ⲧⲉϩⲙ̅ ⲛ̅ⲇⲓ̈ⲕⲁⲓ̈ⲟⲥ· ⲁⲗⲗⲁ ⲛ̅ⲣⲉϥⲣ̅ⲛⲟⲃⲉ· ⲉⲩ-",
+      "ⲙⲉⲧⲁⲛⲟⲓ̈ⲁ· Ⲁⲧⲉⲧⲛ̅ⲉⲓ̈ⲙⲉ ⲱ̅ ⲛⲁⲙⲉⲣⲁⲧⲉ· ϫⲉ",
+      "ⲛⲁⲛⲟⲩ ⲧⲙⲛ̅ⲧⲛⲁ· ⲁⲩⲱ ⲥⲥⲟⲧⲡ̅ ⲛ̅ϭⲓ ⲧⲁⲅⲁⲡⲏ· ⲙ̅ⲡⲣ̅",
+      "ⲧⲣⲉ ⲗⲁⲁⲩ ⲙ̅ⲙⲟⲛ ⲕⲁ ⲧⲟⲟⲧϥ̅ ⲉ ⲃⲟⲗ ⲉϥϯ ⲙⲛ̅ⲧⲛⲁ"
+     ]
+    }
+   ],
+   "ours": [
+    "is there anyone higher than he in glory, as Christ, whose mouth cannot lie, said: “Among those born of women, no one has risen greater than Iōhannēs the Baptist.” So you have learned the glory and the honor God granted to Iōhannēs the Baptist.",
+    "You too, then, set your hands to mercy, to the love-feast and to the offering, in his holy name. You know, my brothers, that a person’s life on earth is nothing. If you want to be saved and inherit eternal life, hurry and redeem your sins with acts of mercy, and your wrongdoings with acts of compassion toward the poor and those in need, so that you may enjoy the good things in the dwelling places of joy and gladness. And even if you have sinned, turn and repent, and he will forgive you your sins. For God is merciful and compassionate and a lover of humankind. He has pity on the wickedness of those who turn back to him. For he says through Ezekiel the prophet: I do not want the death of the sinner, but that he should turn from his evil way, repent and live. And again: If a lawless man turns from his wickedness and does what is right, I will not remember the wrongs he has done, says the Lord; he will live in the righteousness he does. He says again in another place: Turn back to me, children who have strayed, and I will heal your wounds. And he says in another place: I did not come to call the righteous, but sinners to repentance.",
+    "You have understood, my beloved, that mercy is good and love is choice. Let no one hold back his hand from giving mercy"
+   ]
+  },
+  {
+   "n": "18",
+   "label": "Page 18",
+   "title": "",
+   "paras": [
+    {
+     "lines": [
+      "ϩⲓ̈ ⲁⲅⲁⲡⲏ ⲛ̅ ⲛ̅ϩⲏⲕⲉ ⲙⲛ̅ ⲛⲉⲧ ⲣ̅ ϭⲣⲱϩ· ⲕⲁⲧⲁ",
+      "ⲧⲉϥϭⲟⲙ·",
+      "Ⲁⲩⲱ ⲟⲛ ⲛ̅ⲧⲉⲧⲛ̅ϯ ⲡⲣⲟⲥⲫⲟⲣⲁ ⲉⲛⲕ̅ⲕⲗⲏⲥⲓ̈ⲁ ϩⲙ̅ ⲡⲣⲁⲛ",
+      "ⲛ̅ ⲛⲉⲧ ⲟⲩⲁⲁⲃ· Ⲉϫⲛ̅ ⲛⲁⲓ̈ ⲇⲉ ⲧⲏⲣⲟⲩ ⲙⲁⲣⲛ̅ ϯⲉⲟⲟⲩ",
+      "ⲙ̅ ⲡⲛⲟⲩⲧⲉ ⲙⲛ̅ ⲡϥ̅ⲡⲣⲟⲇⲣⲟⲙⲟⲥ· ⲉⲧ ⲟⲩⲁⲁⲃ ⲓ̈ⲱϩⲁⲛ-",
+      "ⲛⲏⲥ ⲡⲃⲁⲡϯⲥⲧⲏⲥ· ⲁⲩⲱ ⲡⲡⲁⲣⲑⲉⲛⲟⲥ· ⲁⲩⲱ ⲡⲙⲁⲣ-",
+      "ⲧⲩⲣⲟⲥ· ⲁⲩⲱ ⲡⲥⲩⲅⲅⲉⲛⲏⲥ· ⲙ̅ ⲡⲉⲛϫⲥ̅ ⲓⲥ̅ ⲡⲉⲭⲥ̅·",
+      "ⲡⲁⲓ̈ ⲛ̅ⲧⲁϥⲭⲁⲣⲓ̈ⲍⲉ ⲛⲁϥ ⲛ̅ ⲛⲓⲛⲟϭ ⲛ̅ ⲧⲁⲓ̈ⲟ̅· ⲡⲁⲓ̈ ⲉ",
+      "ⲃⲟⲗ ϩⲓ̈ ⲧⲟⲟⲧϥ̅ ⲉⲣⲉ ⲉⲟⲟⲩ ⲛⲓ̈ⲙ ϩⲓ̈ ⲧⲁⲓ̈ⲟ ⲛⲓ̈ⲙ ⲡⲣⲉⲡⲉⲓ",
+      "ⲛⲁϥ ⲙⲛ̅ ⲡⲉϥⲉⲓⲱⲧ ⲛ̅ⲁⲅⲁⲑⲱⲥ ⲙⲛ̅ ⲡⲉⲡⲛⲁ̅ ⲉⲧ ⲟⲩⲁⲁⲃ",
+      "ϣⲁ ⲉⲛⲉϩ ⲛ̅ ⲉⲛⲉϩ ϩⲁⲙⲏⲛ·",
+      "— ··· — ··· — ··· — ··· —",
+      "— ··· — ··· — ··· — ··· —"
+     ]
+    }
+   ],
+   "ours": [
+    "and love to the poor and to those in want, as far as he is able. And give offerings to the churches in the name of the saints.",
+    "For all these things, let us give glory to God and to his holy Forerunner, Iōhannēs the Baptist, the virgin and martyr and kinsman of our Lord Iēsous Christ, who granted him these great honors; through whom all glory and all honor are fitting to him, with his good Father and the Holy Spirit, for ever and ever. Amen."
+   ]
+  }
+ ],
+ "prev": {
+  "id": "ca04",
+  "label": "The Life of Bishop Pisentius, by John the Elder"
+ },
+ "next": {
+  "id": "ca06",
+  "label": "The Instructions of Apa Pachomius, the Archimandrite"
+ },
+ "ours": {
+  "by": "this library",
+  "date": "17 December 2026",
+  "note": "Our own translation from Budge’s Coptic text, made for this library and free to read, copy and use. It is a first draft: it has been read against the Coptic page by page, and compared with Budge’s English of 1913 in the hard places, but it has not been reviewed by a second Coptic reader. A sentence that runs over a page break is finished on the page where it starts.",
+  "notes": [
+   "On page 1, the Coptic ends the heading with the number 99. In Greek letters it adds up to the same value as “Amen”, and scribes used it that way, so we have printed “Amen”.",
+   "On page 2, Zacharias writes the three letters Iota, O and Alpha, which spell the name John (Ioa) in shortened form.",
+   "On page 5, the words in square brackets are ours: the preacher suddenly speaks as Christ, addressing John, without saying so.",
+   "On page 7, the “pipe” is a long reed horn blown to call people together; the preacher reads Jesus’ “reed shaken by the wind” as that sound. The “school” translates a Coptic word for the register of pupils.",
+   "On page 8, Coptic Amente is the underworld, the place of the dead.",
+   "On page 9, the persea (Coptic shbib) is an Egyptian fruit tree.",
+   "On page 14, “thirty waves” is the Coptic measure as it stands; Budge left the word untranslated.",
+   "On page 15, diosme, amomum, mastic and muskaton are fragrant plants and resins of the ancient world; thourakion is an unknown fruit tree. The “measures” are the Greek metretes, about 39 litres.",
+   "Names are kept as this book’s Coptic spells them, with the usual English form in parentheses at the first mention: Iēsous (Jesus), Iōhannēs (John), Kōnstantinoupolis (Constantinople), Chrysostomos (Chrysostom), Maththaios (Matthew), Athanasios (Athanasius), Theophilos (Theophilus), Innokentios (Innocent), Ērōdēs (Herod), Hērōdias (Herodias), Iōsēph (Joseph), Iakōb (Jacob), Elysabet (Elizabeth), Maria (Mary), Nōhe (Noah), Ierousalēm (Jerusalem), Bēthleem (Bethlehem), Gabriēl (Gabriel), Kēme (Egypt), Iordanēs (Jordan), Petros (Peter), Iakkōbos (James), Paulos (Paul), Loukas (Luke), Markos (Mark), Michaēl (Michael), Thōmas (Thomas). Where the Coptic spells a name more than one way, we follow the spelling at each place. Names of peoples and groups (Jews, Pharisees, Greeks and the like) are left in their English forms."
+  ]
+ }
+}
