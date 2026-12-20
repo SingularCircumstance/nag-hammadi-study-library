@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Sans+Coptic&family=Noto+Serif+Ethiopic:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1512);--ink:light-dark(#16201b,#e6ebe7);--mute:light-dark(#56635c,#9fb0a6);--band:light-dark(#1f4d3a,#163a2b);--onband:#f3f7f4;--pale:light-dark(#e6eee8,#1a2620);--line:light-dark(#cfdcd3,#2a3a31);--acc:light-dark(#2448b8,#9db4ff);--accbg:light-dark(#e3e9fb,#1c2647);--green:light-dark(#1f4d3a,#a6d8bd)}
+:root{color-scheme:light dark;--bg:light-dark(#fbf6e9,#0f1512);--ink:light-dark(#16201b,#e6ebe7);--mute:light-dark(#56635c,#9fb0a6);--band:light-dark(#1f4d3a,#163a2b);--onband:#f3f7f4;--pale:light-dark(#f1e8d2,#1a2620);--line:light-dark(#dccba3,#2a3a31);--acc:light-dark(#2448b8,#9db4ff);--accbg:light-dark(#e3e9fb,#1c2647);--green:light-dark(#1f4d3a,#a6d8bd)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
@@ -22,6 +22,17 @@ a{color:var(--acc)}button,input,select{font:inherit}
 body.coptic .sec.al .vr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 @media(max-width:760px){body.coptic .sec.al .vr{grid-template-columns:minmax(0,1fr)}body.coptic .sec.al .vr .c{margin-bottom:16px}}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* papyrus page (light theme), same papyrus as the video cards */
+html,body{background-color:#d5b679}
+body{background:#d5b679 url(assets/papyrus.jpg) repeat;background-size:600px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body{background:var(--bg)}}
+:root[data-theme=dark] body{background:var(--bg)}
+.legend:empty,.legend:not(:has(span:not([hidden]))){display:none}
+.codex{box-shadow:0 2px 6px rgba(60,40,15,.18)}
+.pilot{box-shadow:0 2px 6px rgba(60,40,15,.15)}
+#rbody{background:var(--bg);border-radius:8px;box-shadow:0 3px 14px rgba(60,40,15,.22);margin-top:22px;padding-left:28px;padding-right:28px}
+@media(max-width:600px){#rbody{padding-left:16px;padding-right:16px;border-radius:0}}
+.bar{box-shadow:0 2px 8px rgba(60,40,15,.15)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -70,9 +81,7 @@ header p{margin:0;max-width:62ch;opacity:.92}
 </style>
 <section id="shelf" class="wrap" aria-label="The codices">
   <div class="legend">
-    <span style="--c:var(--accbg)">Ready to read</span>
     <span style="--c:var(--pale)" id="lgnext">Public-domain translation found, to be added</span>
-    <span style="--c:var(--line)">Fragments only, nothing to publish</span>
   </div>
   <div class="codices" id="codices"></div>
   <div class="feat">
