@@ -3,7 +3,7 @@
  "lead": [
   "Short crayon-style videos that tell the texts one episode at a time.",
   "Every quote on screen is from the translation in this library, with its page number; blue bubbles are our explanations, and orange dashed boxes mark what the text leaves open.",
-  "Season 1 tells the big story in order, mostly from the Secret Book of John; Seasons 2 to 4 cover Thomas, Mary, Philip, Judas and the Pistis Sophia. All scripts are written, and videos are added as the narration is recorded.",
+  "Season 1 tells the big story in order, mostly from the Secret Book of John. New episodes are added here as they come out.",
   "Names in our own explanations are given as the Coptic spells them, with the usual English form in parentheses at the first mention. Quotes, titles and link labels keep the spelling of the translation they come from."
  ],
  "seasons": [
@@ -18,7 +18,8 @@
      "source": "Secret Book of John (II,1)",
      "pages": "pp. 1–2",
      "link": "ii1-ii-1",
-     "status": "Drawings done; waiting for narration"
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/leE9wRcfp2I"
     },
     {
      "code": "S1·E02",
@@ -27,7 +28,8 @@
      "source": "Secret Book of John (II,1)",
      "pages": "pp. 2–4",
      "link": "ii1-ii-3",
-     "status": "Drawings done; waiting for narration"
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/Vi4H80HsgY8"
     },
     {
      "code": "S1·E03",
@@ -36,7 +38,8 @@
      "source": "Secret Book of John (II,1)",
      "pages": "pp. 4–6",
      "link": "ii1-ii-4",
-     "status": "Drawings done; waiting for narration"
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/1omhgIPovqM"
     },
     {
      "code": "S1·E04",
@@ -45,7 +48,8 @@
      "source": "Secret Book of John (II,1)",
      "pages": "pp. 6–9",
      "link": "ii1-ii-6",
-     "status": "Drawings done; waiting for narration"
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/AoIwk6NT7A4"
     },
     {
      "code": "S1·E05",
@@ -54,7 +58,8 @@
      "source": "Secret Book of John (II,1)",
      "pages": "pp. 9–10",
      "link": "ii1-ii-9",
-     "status": "Drawings done; waiting for narration"
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/5Hl4QwErv5E"
     },
     {
      "code": "S1·E06",
@@ -63,7 +68,8 @@
      "source": "Secret Book of John (II,1)",
      "pages": "pp. 10–13",
      "link": "ii1-ii-10",
-     "status": "Drawings done; waiting for narration"
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/R5xlkUBiG_w"
     },
     {
      "code": "S1·E07",
@@ -72,7 +78,8 @@
      "source": "Secret Book of John (II,1)",
      "pages": "pp. 13–15",
      "link": "ii1-ii-12",
-     "status": "Drawings done; waiting for narration"
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/5A1evVk9ysY"
     },
     {
      "code": "S1·E08",
@@ -81,7 +88,8 @@
      "source": "Secret Book of John (II,1)",
      "pages": "pp. 15–19",
      "link": "ii1-ii-13",
-     "status": "Drawings done; waiting for narration"
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/1xrQHrQdZoM"
     },
     {
      "code": "S1·E09",
@@ -90,749 +98,8 @@
      "source": "Secret Book of John (II,1)",
      "pages": "pp. 19–20",
      "link": "ii1-ii-14",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S1·E10",
-     "id": "s1e10",
-     "title": "The Garden Trap",
-     "source": "Secret Book of John (II,1)",
-     "pages": "pp. 20–22",
-     "link": "ii1-ii-15",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S1·E11",
-     "id": "s1e11",
-     "title": "Eve and the Eagle",
-     "source": "Secret Book of John (II,1)",
-     "pages": "pp. 22–24",
-     "link": "ii1-ii-16",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S1·E12",
-     "id": "s1e12",
-     "title": "Cain, Abel and Seth",
-     "source": "Secret Book of John (II,1), with Substance of the Archons (II,4)",
-     "pages": "pp. 24–25; II,4 p. 91",
-     "link": "ii1-ii-17",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S1·E13",
-     "id": "s1e13",
-     "title": "Where Do Souls Go?",
-     "source": "Secret Book of John (II,1)",
-     "pages": "pp. 25–27",
-     "link": "ii1-ii-18",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S1·E14",
-     "id": "s1e14",
-     "title": "Fate and the Shining Cloud",
-     "source": "Secret Book of John (II,1)",
-     "pages": "pp. 27–29",
-     "link": "ii1-ii-19",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S1·E15",
-     "id": "s1e15",
-     "title": "Norea and the Ark",
-     "source": "Substance of the Archons (II,4)",
-     "pages": "pp. 86–96",
-     "link": "ii4-7",
-     "status": "Pilot video below (older style); new drawings done, waiting for narration",
-     "video": "video/s1e15-norea.mp4"
-    },
-    {
-     "code": "S1·E16",
-     "id": "s1e16",
-     "title": "Eleleth Explains the Rulers",
-     "source": "Substance of the Archons (II,4)",
-     "pages": "pp. 93–97",
-     "link": "ii4-9",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S1·E17",
-     "id": "s1e17",
-     "title": "The Angels' Trick",
-     "source": "Secret Book of John (II,1)",
-     "pages": "pp. 29–30",
-     "link": "ii1-ii-19",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S1·E18",
-     "id": "s1e18",
-     "title": "Three Times Into the Dark",
-     "source": "Secret Book of John (II,1)",
-     "pages": "pp. 30–32",
-     "link": "ii1-ii-20",
-     "status": "Drawings done; waiting for narration"
-    }
-   ]
-  },
-  {
-   "name": "Season 2: The Sayings of Jesus",
-   "about": "The whole Gospel of Thomas, all 114 sayings in order, in twelve episodes.",
-   "episodes": [
-    {
-     "code": "S2·E01",
-     "id": "s2e01",
-     "title": "Seek and Find",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "prologue, sayings 1–10",
-     "link": "thomas-0",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S2·E02",
-     "id": "s2e02",
-     "title": "Who Is Jesus Like?",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 11–20",
-     "link": "thomas-11",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S2·E03",
-     "id": "s2e03",
-     "title": "Making the Two into One",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 21–30",
-     "link": "thomas-21",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S2·E04",
-     "id": "s2e04",
-     "title": "A Lamp on the Stand",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 31–40",
-     "link": "thomas-31",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S2·E05",
-     "id": "s2e05",
-     "title": "Become Passersby",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 41–50",
-     "link": "thomas-41",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S2·E06",
-     "id": "s2e06",
-     "title": "The Living One in Front of You",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 51–60",
-     "link": "thomas-51",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S2·E07",
-     "id": "s2e07",
-     "title": "Salome and the Stories",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 61–70",
-     "link": "thomas-61",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S2·E08",
-     "id": "s2e08",
-     "title": "The Pearl, the Log and the Stone",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 71–80",
-     "link": "thomas-71",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S2·E09",
-     "id": "s2e09",
-     "title": "Images and Light",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 81–90",
-     "link": "thomas-81",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S2·E10",
-     "id": "s2e10",
-     "title": "The Kingdom Is Like a Woman",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 91–100",
-     "link": "thomas-91",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S2·E11",
-     "id": "s2e11",
-     "title": "The True Mother and the Lost Sheep",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 101–107",
-     "link": "thomas-101",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S2·E12",
-     "id": "s2e12",
-     "title": "Already Spread Out on the Earth",
-     "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 108–114",
-     "link": "thomas-108",
-     "status": "Drawings done; waiting for narration"
-    }
-   ]
-  },
-  {
-   "name": "Season 3: Mariham and the Disciples",
-   "about": "The Gospels of Mary, Philip and Judas.",
-   "episodes": [
-    {
-     "code": "S3·E01",
-     "id": "s3e01",
-     "title": "Mary Comforts the Disciples",
-     "source": "Gospel of Mary (Berlin Codex)",
-     "pages": "pp. 7–10",
-     "link": "mary",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S3·E02",
-     "id": "s3e02",
-     "title": "Mary's Vision and Peter's Doubt",
-     "source": "Gospel of Mary (Berlin Codex)",
-     "pages": "pp. 10–19",
-     "link": "mary",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S3·E03",
-     "id": "s3e03",
-     "title": "Philip: Names and Mirrors",
-     "source": "Gospel of Philip (II,3)",
-     "pages": "pp. 52–69",
-     "link": "philip",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S3·E04",
-     "id": "s3e04",
-     "title": "Philip: The Dyer and the Bridal Chamber",
-     "source": "Gospel of Philip (II,3)",
-     "pages": "pp. 61–86",
-     "link": "philip",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S3·E05",
-     "id": "s3e05",
-     "title": "Philip: Jesus and Mary",
-     "source": "Gospel of Philip (II,3)",
-     "pages": "pp. 59, 63–64",
-     "link": "philip",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S3·E06",
-     "id": "s3e06",
-     "title": "Judas and the Laughing Jesus",
-     "source": "Gospel of Judas (Codex Tchacos)",
-     "pages": "pp. 33–37",
-     "link": "ct3",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S3·E07",
-     "id": "s3e07",
-     "title": "Judas's Dream and the Shining Cloud",
-     "source": "Gospel of Judas (Codex Tchacos)",
-     "pages": "pp. 44–58",
-     "link": "ct3",
-     "status": "Drawings done; waiting for narration"
-    }
-   ]
-  },
-  {
-   "name": "Season 4: Pistis Sophia",
-   "about": "Book 1 of the Pistis Sophia: Iēsous (Jesus) returns in light, Sophia's fall and her cries for help, and the disciples taking turns, in seven episodes.",
-   "episodes": [
-    {
-     "code": "S4·E01",
-     "id": "s4e01",
-     "title": "Eleven Years and a Great Light",
-     "source": "Pistis Sophia, Book 1",
-     "pages": "chapters 1–6",
-     "link": "ps1-1",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S4·E02",
-     "id": "s4e02",
-     "title": "The Robe of Light",
-     "source": "Pistis Sophia, Book 1",
-     "pages": "chapters 6–15",
-     "link": "ps1-10",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S4·E03",
-     "id": "s4e03",
-     "title": "Mary Steps Forward, Sophia Looks Up",
-     "source": "Pistis Sophia, Book 1",
-     "pages": "chapters 17, 29–31",
-     "link": "ps1-29",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S4·E04",
-     "id": "s4e04",
-     "title": "Sophia Cries Out",
-     "source": "Pistis Sophia, Book 1",
-     "pages": "chapters 32–33",
-     "link": "ps1-32",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S4·E05",
-     "id": "s4e05",
-     "title": "Peter Has Had Enough",
-     "source": "Pistis Sophia, Book 1",
-     "pages": "chapters 22, 36–42",
-     "link": "ps1-36",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S4·E06",
-     "id": "s4e06",
-     "title": "A Wreath of Light",
-     "source": "Pistis Sophia, Book 1",
-     "pages": "chapters 58–59",
-     "link": "ps1-58",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S4·E07",
-     "id": "s4e07",
-     "title": "Out of the Chaos",
-     "source": "Pistis Sophia, Book 1",
-     "pages": "chapters 60–61",
-     "link": "ps1-60",
-     "status": "Drawings done; waiting for narration"
-    }
-   ]
-  },
-  {
-   "name": "Season 5: The Gospel of Truth",
-   "about": "A sermon, not a story: forgetting the Father, waking up, and coming home to rest. Six episodes.",
-   "episodes": [
-    {
-     "code": "S5·E01",
-     "id": "s5e01",
-     "title": "Error and the Fog",
-     "source": "Gospel of Truth",
-     "pages": "Prologue; Error and Forgetfulness",
-     "link": "truth-0",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S5·E02",
-     "id": "s5e02",
-     "title": "Fruit on the Tree",
-     "source": "Gospel of Truth",
-     "pages": "The Gospel",
-     "link": "truth-the-gospel",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S5·E03",
-     "id": "s5e03",
-     "title": "The Living Book",
-     "source": "Gospel of Truth",
-     "pages": "The Book of the Living; The Return to Unity",
-     "link": "truth-the-book-of-the-living",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S5·E04",
-     "id": "s5e04",
-     "title": "Broken Jars and Bad Dreams",
-     "source": "Gospel of Truth",
-     "pages": "The Parable of the Jars; Coming into Being; The Parable of the Nightmares; The Revelation of the Son",
-     "link": "truth-the-parable-of-the-jars",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S5·E05",
-     "id": "s5e05",
-     "title": "The Ninety-Nine and the One",
-     "source": "Gospel of Truth",
-     "pages": "The Parable of the Sheep; Doing the Father's Will; Restoring what was Needed",
-     "link": "truth-the-parable-of-the-sheep",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S5·E06",
-     "id": "s5e06",
-     "title": "The Name and the Place of Rest",
-     "source": "Gospel of Truth",
-     "pages": "The Father's Paradise; The Father's Name; The Place of Rest; Conclusion",
-     "link": "truth-the-father-s-paradise",
-     "status": "Drawings done; waiting for narration"
-    }
-   ]
-  },
-  {
-   "name": "Season 6: The Thunder, Perfect Mind",
-   "about": "A poem of riddles in a divine woman's voice: “I am the first and the last.” Five episodes.",
-   "episodes": [
-    {
-     "code": "S6·E01",
-     "id": "s6e01",
-     "title": "Look at Me",
-     "source": "Thunder, Perfect Mind (VI,2)",
-     "pages": "Section 1",
-     "link": "vi2-1",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S6·E02",
-     "id": "s6e02",
-     "title": "Wife and Virgin, Mother and Daughter",
-     "source": "Thunder, Perfect Mind (VI,2)",
-     "pages": "Sections 2–3",
-     "link": "vi2-2",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S6·E03",
-     "id": "s6e03",
-     "title": "Greeks and Barbarians",
-     "source": "Thunder, Perfect Mind (VI,2)",
-     "pages": "Sections 4–5",
-     "link": "vi2-4",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S6·E04",
-     "id": "s6e04",
-     "title": "Perfect Mind",
-     "source": "Thunder, Perfect Mind (VI,2)",
-     "pages": "Section 6",
-     "link": "vi2-6",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S6·E05",
-     "id": "s6e05",
-     "title": "Find Me and Live",
-     "source": "Thunder, Perfect Mind (VI,2)",
-     "pages": "Section 7",
-     "link": "vi2-7",
-     "status": "Drawings done; waiting for narration"
-    }
-   ]
-  },
-  {
-   "name": "Season 7: On the Origin of the World",
-   "about": "The longest telling of the big story, from before chaos to the end of the age. Eleven episodes.",
-   "episodes": [
-    {
-     "code": "S7·E01",
-     "id": "s7e01",
-     "title": "Before the Chaos",
-     "source": "On the Origin of the World (II,5)",
-     "pages": "Sections 1–2",
-     "link": "ii5-1",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S7·E02",
-     "id": "s7e02",
-     "title": "The Ruler Rises Out of the Water",
-     "source": "On the Origin of the World (II,5)",
-     "pages": "Sections 3–4",
-     "link": "ii5-3",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S7·E03",
-     "id": "s7e03",
-     "title": "Seven Heavens and a Big Boast",
-     "source": "On the Origin of the World (II,5)",
-     "pages": "Sections 5–6",
-     "link": "ii5-5",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S7·E04",
-     "id": "s7e04",
-     "title": "Sabaoth Changes Sides",
-     "source": "On the Origin of the World (II,5)",
-     "pages": "Sections 7–8",
-     "link": "ii5-7",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S7·E05",
-     "id": "s7e05",
-     "title": "Death and Shame",
-     "source": "On the Origin of the World (II,5)",
-     "pages": "Sections 9–10",
-     "link": "ii5-9",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S7·E06",
-     "id": "s7e06",
-     "title": "Adam of Light and Eros",
-     "source": "On the Origin of the World (II,5)",
-     "pages": "Sections 11–12",
-     "link": "ii5-11",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S7·E07",
-     "id": "s7e07",
-     "title": "Paradise, Plants and Stars",
-     "source": "On the Origin of the World (II,5)",
-     "pages": "Sections 13–15",
-     "link": "ii5-13",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S7·E08",
-     "id": "s7e08",
-     "title": "Making the Man, and Eve Gives Life",
-     "source": "On the Origin of the World (II,5)",
-     "pages": "Sections 16–19",
-     "link": "ii5-16",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S7·E09",
-     "id": "s7e09",
-     "title": "The Rulers, Eve and the Tree",
-     "source": "On the Origin of the World (II,5)",
-     "pages": "Sections 20–22",
-     "link": "ii5-20",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S7·E10",
-     "id": "s7e10",
-     "title": "The Curse and Sophia Zoe",
-     "source": "On the Origin of the World (II,5)",
-     "pages": "Sections 23–25",
-     "link": "ii5-23",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S7·E11",
-     "id": "s7e11",
-     "title": "The End of the Age",
-     "source": "On the Origin of the World (II,5)",
-     "pages": "Sections 26–28",
-     "link": "ii5-26",
-     "status": "Drawings done; waiting for narration"
-    }
-   ]
-  },
-  {
-   "name": "Season 8: Pistis Sophia, Book 2",
-   "about": "Sophia is brought out of the chaos and home, then Mariham's (Mary's) questions climb to the mystery of the Ineffable. Eight episodes.",
-   "episodes": [
-    {
-     "code": "S8·E01",
-     "id": "s8e01",
-     "title": "Gabriel, Michael and the Stream of Light",
-     "source": "Pistis Sophia, Book 2",
-     "pages": "Chapters 63–65",
-     "link": "ps2-63",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S8·E02",
-     "id": "s8e02",
-     "title": "The Basilisk, the Dragon and the Way Out",
-     "source": "Pistis Sophia, Book 2",
-     "pages": "Chapters 66–67",
-     "link": "ps2-66",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S8·E03",
-     "id": "s8e03",
-     "title": "Songs of Thanks",
-     "source": "Pistis Sophia, Book 2",
-     "pages": "Chapters 68–74",
-     "link": "ps2-68",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S8·E04",
-     "id": "s8e04",
-     "title": "The Waiting Place",
-     "source": "Pistis Sophia, Book 2",
-     "pages": "Chapters 75–80",
-     "link": "ps2-75",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S8·E05",
-     "id": "s8e05",
-     "title": "Home to the Thirteenth Aeon",
-     "source": "Pistis Sophia, Book 2",
-     "pages": "Chapters 81–82",
-     "link": "ps2-81",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S8·E06",
-     "id": "s8e06",
-     "title": "The Ladder of Glory",
-     "source": "Pistis Sophia, Book 2",
-     "pages": "Chapters 83–90",
-     "link": "ps2-83",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S8·E07",
-     "id": "s8e07",
-     "title": "One Word: the Mystery of the Ineffable",
-     "source": "Pistis Sophia, Book 2",
-     "pages": "Chapters 91–96",
-     "link": "ps2-91",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S8·E08",
-     "id": "s8e08",
-     "title": "Out of One and the Same Paste",
-     "source": "Pistis Sophia, Book 2",
-     "pages": "Chapters 97–101",
-     "link": "ps2-97",
-     "status": "Drawings done; waiting for narration"
-    }
-   ]
-  },
-  {
-   "name": "Season 9: Pistis Sophia, Books 3–6",
-   "about": "What to preach, how often to forgive, what a person is made of, the dragon of the outer darkness, and the last offering. Twelve episodes.",
-   "episodes": [
-    {
-     "code": "S9·E01",
-     "id": "s9e01",
-     "title": "What to Preach",
-     "source": "Pistis Sophia, Book 3",
-     "pages": "chapter 102",
-     "link": "ps3-102",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S9·E02",
-     "id": "s9e02",
-     "title": "How Often to Forgive",
-     "source": "Pistis Sophia, Book 3",
-     "pages": "chapters 103–107",
-     "link": "ps3-103",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S9·E03",
-     "id": "s9e03",
-     "title": "For the Dead and the Sick",
-     "source": "Pistis Sophia, Book 3",
-     "pages": "chapters 108–110",
-     "link": "ps3-108",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S9·E04",
-     "id": "s9e04",
-     "title": "Power, Soul, Counterfeit Spirit",
-     "source": "Pistis Sophia, Book 3",
-     "pages": "chapters 111–113",
-     "link": "ps3-111",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S9·E05",
-     "id": "s9e05",
-     "title": "Fire That Burns Sins Away",
-     "source": "Pistis Sophia, Book 3",
-     "pages": "chapters 114–121",
-     "link": "ps3-114",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S9·E06",
-     "id": "s9e06",
-     "title": "Don't Wait",
-     "source": "Pistis Sophia, Book 3",
-     "pages": "chapters 122–125",
-     "link": "ps3-122",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S9·E07",
-     "id": "s9e07",
-     "title": "The Dragon with Its Tail in Its Mouth",
-     "source": "Pistis Sophia, Book 4",
-     "pages": "chapters 126–130",
-     "link": "ps4-126",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S9·E08",
-     "id": "s9e08",
-     "title": "The Cup of Forgetfulness",
-     "source": "Pistis Sophia, Book 4",
-     "pages": "chapters 131–132",
-     "link": "ps4-131",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S9·E09",
-     "id": "s9e09",
-     "title": "The Keys of the Mysteries",
-     "source": "Pistis Sophia, Book 4",
-     "pages": "chapters 133–135",
-     "link": "ps4-133",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S9·E10",
-     "id": "s9e10",
-     "title": "A Prayer at the Ocean",
-     "source": "Pistis Sophia, Book 5",
-     "pages": "chapters 136–140",
-     "link": "ps5-136",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S9·E11",
-     "id": "s9e11",
-     "title": "Fire, Water, Wine and Blood",
-     "source": "Pistis Sophia, Book 5",
-     "pages": "chapters 141–143",
-     "link": "ps5-141",
-     "status": "Drawings done; waiting for narration"
-    },
-    {
-     "code": "S9·E12",
-     "id": "s9e12",
-     "title": "Everyone Gets a Turn",
-     "source": "Pistis Sophia, Book 6",
-     "pages": "chapters 144–148",
-     "link": "ps6-144",
-     "status": "Drawings done; waiting for narration"
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/3ucdFwNCuZI"
     }
    ]
   }
