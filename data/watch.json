@@ -338,6 +338,92 @@
      "youtube": "https://youtu.be/fDpxNFxr5Yk"
     }
    ]
+  },
+  {
+   "name": "Season 3: Mary, Philip and Judas",
+   "about": "Three short gospels: the Gospel of Mary from the Berlin Codex, the Gospel of Philip from Nag Hammadi, and the Gospel of Judas from Codex Tchacos.",
+   "episodes": [
+    {
+     "code": "S3·ALL",
+     "id": "s3all",
+     "title": "The Whole Season in One Video",
+     "source": "Gospels of Mary, Philip and Judas",
+     "pages": "all 7 episodes, 23 minutes",
+     "link": "mary",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/S7yFmDwvfC0"
+    },
+    {
+     "code": "S3·E01",
+     "id": "s3e01",
+     "title": "Mary Comforts the Disciples",
+     "source": "Gospel of Mary (Berlin Codex)",
+     "pages": "pp. 7–10",
+     "link": "mary",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/dUYRTdr1McU"
+    },
+    {
+     "code": "S3·E02",
+     "id": "s3e02",
+     "title": "Mary's Vision and Peter's Doubt",
+     "source": "Gospel of Mary (Berlin Codex)",
+     "pages": "pp. 10–19",
+     "link": "mary",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/w7_9_KMtZT4"
+    },
+    {
+     "code": "S3·E03",
+     "id": "s3e03",
+     "title": "Philip: Names and Mirrors",
+     "source": "Gospel of Philip (II,3)",
+     "pages": "pp. 52–69",
+     "link": "philip",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/8RblC5VPx5E"
+    },
+    {
+     "code": "S3·E04",
+     "id": "s3e04",
+     "title": "Philip: The Dyer and the Bridal Chamber",
+     "source": "Gospel of Philip (II,3)",
+     "pages": "pp. 61–86",
+     "link": "philip",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/hPsrWzSHLqc"
+    },
+    {
+     "code": "S3·E05",
+     "id": "s3e05",
+     "title": "Philip: Jesus and Mary",
+     "source": "Gospel of Philip (II,3)",
+     "pages": "pp. 59, 63–64",
+     "link": "philip",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/WA022J3ZTZI"
+    },
+    {
+     "code": "S3·E06",
+     "id": "s3e06",
+     "title": "Judas and the Laughing Jesus",
+     "source": "Gospel of Judas (Codex Tchacos)",
+     "pages": "pp. 33–37",
+     "link": "ct3",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/pMxC7B1PzDA"
+    },
+    {
+     "code": "S3·E07",
+     "id": "s3e07",
+     "title": "Judas's Dream and the Shining Cloud",
+     "source": "Gospel of Judas (Codex Tchacos)",
+     "pages": "pp. 44–58",
+     "link": "ct3",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/63pDWaM3qiI"
+    }
+   ]
   }
  ]
 }
