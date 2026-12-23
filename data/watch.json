@@ -202,6 +202,142 @@
      "youtube": "https://youtu.be/MmzMZw84mxo"
     }
    ]
+  },
+  {
+   "name": "Season 2: The Sayings of Jesus",
+   "about": "The whole Gospel of Thomas, all 114 sayings in order, in twelve episodes.",
+   "episodes": [
+    {
+     "code": "S2·ALL",
+     "id": "s2all",
+     "title": "The Whole Season in One Video",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "all 12 episodes, 38 minutes",
+     "link": "thomas-0",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/h2QCxDm8NaE"
+    },
+    {
+     "code": "S2·E01",
+     "id": "s2e01",
+     "title": "Seek and Find",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "prologue, sayings 1–10",
+     "link": "thomas-0",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/QPngzD8nypY"
+    },
+    {
+     "code": "S2·E02",
+     "id": "s2e02",
+     "title": "Who Is Jesus Like?",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 11–20",
+     "link": "thomas-11",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/AVenpG9NZwI"
+    },
+    {
+     "code": "S2·E03",
+     "id": "s2e03",
+     "title": "Making the Two into One",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 21–30",
+     "link": "thomas-21",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/XeGc9O4bGUY"
+    },
+    {
+     "code": "S2·E04",
+     "id": "s2e04",
+     "title": "A Lamp on the Stand",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 31–40",
+     "link": "thomas-31",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/S-spao8t9UA"
+    },
+    {
+     "code": "S2·E05",
+     "id": "s2e05",
+     "title": "Become Passersby",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 41–50",
+     "link": "thomas-41",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/roGYO5eh1IU"
+    },
+    {
+     "code": "S2·E06",
+     "id": "s2e06",
+     "title": "The Living One in Front of You",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 51–60",
+     "link": "thomas-51",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/rlRFdts1uNk"
+    },
+    {
+     "code": "S2·E07",
+     "id": "s2e07",
+     "title": "Salome and the Stories",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 61–70",
+     "link": "thomas-61",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/jKmsh-ghR8I"
+    },
+    {
+     "code": "S2·E08",
+     "id": "s2e08",
+     "title": "The Pearl, the Log and the Stone",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 71–80",
+     "link": "thomas-71",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/XOJwyiV3k2E"
+    },
+    {
+     "code": "S2·E09",
+     "id": "s2e09",
+     "title": "Images and Light",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 81–90",
+     "link": "thomas-81",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/QvcTgPE5t6E"
+    },
+    {
+     "code": "S2·E10",
+     "id": "s2e10",
+     "title": "The Kingdom Is Like a Woman",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 91–100",
+     "link": "thomas-91",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/u8EI7zuhFWI"
+    },
+    {
+     "code": "S2·E11",
+     "id": "s2e11",
+     "title": "The True Mother and the Lost Sheep",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 101–107",
+     "link": "thomas-101",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/_0P0GvP5dII"
+    },
+    {
+     "code": "S2·E12",
+     "id": "s2e12",
+     "title": "Already Spread Out on the Earth",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 108–114",
+     "link": "thomas-108",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/fDpxNFxr5Yk"
+    }
+   ]
   }
  ]
 }
