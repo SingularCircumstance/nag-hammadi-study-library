@@ -205,137 +205,217 @@
   },
   {
    "name": "Season 2: The Sayings of Jesus",
-   "about": "The whole Gospel of Thomas, all 114 sayings in order, in twelve episodes.",
+   "about": "The whole Gospel of Thomas, all 114 sayings, in twenty episodes: one road around a lake, one day and one night, and a man with a pen and a bag of papyrus scraps.",
    "episodes": [
     {
      "code": "S2·ALL",
      "id": "s2all",
      "title": "The Whole Season in One Video",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "all 12 episodes, 38 minutes",
+     "pages": "all 20 episodes, 94 minutes",
      "link": "thomas-0",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/cyVHnPWeSSk"
+     "youtube": "https://youtu.be/sa-l8P90-Zc"
     },
     {
      "code": "S2·E01",
      "id": "s2e01",
-     "title": "Seek and Find",
+     "title": "One Big Fish",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "prologue, sayings 1–10",
+     "pages": "prologue, sayings 1, 2, 8, 38, 17",
      "link": "thomas-0",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/QPngzD8nypY"
+     "youtube": "https://youtu.be/Z-eU3lewXoE"
     },
     {
      "code": "S2·E02",
      "id": "s2e02",
-     "title": "Who Is Jesus Like?",
+     "title": "The Birds Got There First",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 11–20",
-     "link": "thomas-11",
+     "pages": "sayings 3, 5, 91, 52, 51",
+     "link": "thomas-3",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/AVenpG9NZwI"
+     "youtube": "https://youtu.be/UJe8MJaTkTA"
     },
     {
      "code": "S2·E03",
      "id": "s2e03",
-     "title": "Making the Two into One",
+     "title": "Ask the Baby",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 21–30",
-     "link": "thomas-21",
+     "pages": "sayings 4, 22, 46, 37, 21",
+     "link": "thomas-4",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/XeGc9O4bGUY"
+     "youtube": "https://youtu.be/EUiuv3lqDK8"
     },
     {
      "code": "S2·E04",
      "id": "s2e04",
-     "title": "A Lamp on the Stand",
+     "title": "Don't Pull the Weeds",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 31–40",
-     "link": "thomas-31",
+     "pages": "sayings 9, 20, 41, 57, 73, 40, 45",
+     "link": "thomas-9",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/S-spao8t9UA"
+     "youtube": "https://youtu.be/wtDqEqBKI0o"
     },
     {
      "code": "S2·E05",
      "id": "s2e05",
-     "title": "Become Passersby",
+     "title": "Three Things",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 41–50",
-     "link": "thomas-41",
+     "pages": "sayings 12, 13, 62, 43",
+     "link": "thomas-12",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/roGYO5eh1IU"
+     "youtube": "https://youtu.be/hqpUkk-9qGM"
     },
     {
      "code": "S2·E06",
      "id": "s2e06",
-     "title": "The Living One in Front of You",
+     "title": "Everybody Is Drunk",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 51–60",
-     "link": "thomas-51",
+     "pages": "sayings 28, 74, 47, 29",
+     "link": "thomas-28",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/rlRFdts1uNk"
+     "youtube": "https://youtu.be/sJ-tAmLwkjM"
     },
     {
      "code": "S2·E07",
      "id": "s2e07",
-     "title": "Salome and the Stories",
+     "title": "The Dinner Nobody Came To",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 61–70",
-     "link": "thomas-61",
+     "pages": "sayings 63, 64, 65, 66",
+     "link": "thomas-63",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/jKmsh-ghR8I"
+     "youtube": "https://youtu.be/goIeeXHznTA"
     },
     {
      "code": "S2·E08",
      "id": "s2e08",
-     "title": "The Pearl, the Log and the Stone",
+     "title": "Matthew Adds It Up",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 71–80",
-     "link": "thomas-71",
+     "pages": "sayings 100, 36, 78, 95, 109, 81, 110, 76, 54",
+     "link": "thomas-100",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/XOJwyiV3k2E"
+     "youtube": "https://youtu.be/PNO3n98CtkQ"
     },
     {
      "code": "S2·E09",
      "id": "s2e09",
-     "title": "Images and Light",
+     "title": "Number One Hundred",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 81–90",
-     "link": "thomas-81",
+     "pages": "sayings 23, 90, 93, 58, 107",
+     "link": "thomas-23",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/QvcTgPE5t6E"
+     "youtube": "https://youtu.be/HrbKWjirSxY"
     },
     {
      "code": "S2·E10",
      "id": "s2e10",
-     "title": "The Kingdom Is Like a Woman",
+     "title": "Salome's Couch",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 91–100",
-     "link": "thomas-91",
+     "pages": "sayings 61, 89, 70, 75, 59",
+     "link": "thomas-61",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/u8EI7zuhFWI"
+     "youtube": "https://youtu.be/e-rHWDoNaPA"
     },
     {
      "code": "S2·E11",
      "id": "s2e11",
-     "title": "The True Mother and the Lost Sheep",
+     "title": "The Rule Book",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 101–107",
-     "link": "thomas-101",
+     "pages": "sayings 6, 104, 27, 53, 44, 14",
+     "link": "thomas-6",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/_0P0GvP5dII"
+     "youtube": "https://youtu.be/O3nbriWzYqQ"
     },
     {
      "code": "S2·E12",
      "id": "s2e12",
-     "title": "Already Spread Out on the Earth",
+     "title": "The Lion's Lunch",
      "source": "Gospel of Thomas (II,2)",
-     "pages": "sayings 108–114",
-     "link": "thomas-108",
+     "pages": "sayings 60, 7, 11, 56, 80, 87, 112",
+     "link": "thomas-60",
      "status": "Out now on YouTube",
-     "youtube": "https://youtu.be/fDpxNFxr5Yk"
+     "youtube": "https://youtu.be/pfKYDMkoQ9Q"
+    },
+    {
+     "code": "S2·E13",
+     "id": "s2e13",
+     "title": "Bandits at Night",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 103, 35, 98, 16, 10, 82, 71",
+     "link": "thomas-103",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/63kv4knvo80"
+    },
+    {
+     "code": "S2·E14",
+     "id": "s2e14",
+     "title": "Who Hid the Keys?",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 39, 102, 34, 32, 26, 25",
+     "link": "thomas-39",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/KNgDDEq3EFo"
+    },
+    {
+     "code": "S2·E15",
+     "id": "s2e15",
+     "title": "Your Mother Is Outside",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 31, 99, 55, 101, 72, 105, 79",
+     "link": "thomas-31",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/IDdu_KUrD8A"
+    },
+    {
+     "code": "S2·E16",
+     "id": "s2e16",
+     "title": "The Long Way Home",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 96, 97",
+     "link": "thomas-96",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/UfUYYR7hQ2M"
+    },
+    {
+     "code": "S2·E17",
+     "id": "s2e17",
+     "title": "Under Every Stone",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 24, 33, 77, 30, 83",
+     "link": "thomas-24",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/ulsG3g-_LWE"
+    },
+    {
+     "code": "S2·E18",
+     "id": "s2e18",
+     "title": "Become Passersby",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 42, 86, 50, 49, 68, 69, 88",
+     "link": "thomas-42",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/rVa1q2aRJms"
+    },
+    {
+     "code": "S2·E19",
+     "id": "s2e19",
+     "title": "The Twin",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 84, 67, 19, 85, 15, 108, 111",
+     "link": "thomas-84",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/ZF4LTFInTRQ"
+    },
+    {
+     "code": "S2·E20",
+     "id": "s2e20",
+     "title": "Already Here",
+     "source": "Gospel of Thomas (II,2)",
+     "pages": "sayings 18, 92, 94, 113, 48, 106, 114",
+     "link": "thomas-18",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/8uu65NTNH1s"
     }
    ]
   }
