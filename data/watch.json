@@ -418,6 +418,92 @@
      "youtube": "https://youtu.be/8uu65NTNH1s"
     }
    ]
+  },
+  {
+   "name": "Season 3: Mary, Philip and Judas",
+   "about": "Three short gospels: Mary from the Berlin Codex, Philip from Nag Hammadi, and Judas from Codex Tchacos. A woman who saw more than the men wanted to hear, a scrapbook full of riddles, and a Jesus who laughs.",
+   "episodes": [
+    {
+     "code": "S3·ALL",
+     "id": "s3all",
+     "title": "The Whole Season in One Video",
+     "source": "Gospel of Mary, Gospel of Philip (II,3), Gospel of Judas",
+     "pages": "all 7 episodes and the dance battle, 26 minutes",
+     "link": "mary",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/GozNkgYo0RM"
+    },
+    {
+     "code": "S3·E01",
+     "id": "s3e01",
+     "title": "Mary Comforts the Disciples",
+     "source": "Gospel of Mary (Berlin Codex)",
+     "pages": "pp. 7–10",
+     "link": "mary-an-eternal-perspective",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/WyUGfrUbM1M"
+    },
+    {
+     "code": "S3·E02",
+     "id": "s3e02",
+     "title": "Mary's Vision and Peter's Doubt",
+     "source": "Gospel of Mary (Berlin Codex)",
+     "pages": "pp. 10–19",
+     "link": "mary-mary-and-jesus",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/ANOm3Tt_vUY"
+    },
+    {
+     "code": "S3·E03",
+     "id": "s3e03",
+     "title": "Philip: Names and Mirrors",
+     "source": "Gospel of Philip (II,3)",
+     "pages": "pp. 52–69",
+     "link": "philip-life-death-light-and-darkness",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/kPX8SgRra-A"
+    },
+    {
+     "code": "S3·E04",
+     "id": "s3e04",
+     "title": "Philip: The Dyer and the Bridal Chamber",
+     "source": "Gospel of Philip (II,3)",
+     "pages": "pp. 61–86",
+     "link": "philip-becoming-christians",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/DazcX9jbP7g"
+    },
+    {
+     "code": "S3·E05",
+     "id": "s3e05",
+     "title": "Philip: Jesus and Mary",
+     "source": "Gospel of Philip (II,3)",
+     "pages": "pp. 59, 63–64",
+     "link": "philip-father-son-and-holy-spirit",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/8ZGbIUOoO0M"
+    },
+    {
+     "code": "S3·E06",
+     "id": "s3e06",
+     "title": "Judas and the Laughing Jesus",
+     "source": "Gospel of Judas (Codex Tchacos)",
+     "pages": "pp. 33–39",
+     "link": "ct3-1",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/3cC624aCJe8"
+    },
+    {
+     "code": "S3·E07",
+     "id": "s3e07",
+     "title": "Judas's Vision and the Shining Cloud",
+     "source": "Gospel of Judas (Codex Tchacos)",
+     "pages": "pp. 44–58",
+     "link": "ct3-6",
+     "status": "Out now on YouTube",
+     "youtube": "https://youtu.be/9_jBAROxLAQ"
+    }
+   ]
   }
  ]
 }
